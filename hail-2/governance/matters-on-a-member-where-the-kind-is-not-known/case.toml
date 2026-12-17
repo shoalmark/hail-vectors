@@ -1,0 +1,3 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "The standing is a key of a channel, and whether the record is one is not known: it decides nothing, so matters are not refused."

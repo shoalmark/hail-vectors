@@ -1,0 +1,3 @@
+rule = "define.reserved"
+checks = ["envelope"]
+about = "The id carries a scope, a reserved name and a name of 49 bytes, and from is missing: the rules of an address hold in the id by themselves."

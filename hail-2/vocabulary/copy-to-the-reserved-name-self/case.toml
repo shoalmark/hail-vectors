@@ -1,0 +1,3 @@
+rule = "define.copy"
+checks = ["envelope", "vocabulary"]
+about = "A reserved name alone in copy is owner or host."

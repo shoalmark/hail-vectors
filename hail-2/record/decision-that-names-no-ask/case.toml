@@ -1,0 +1,4 @@
+rule = "rule.decision"
+fact = "decision-names-ask"
+checks = ["record"]
+about = "The owner's DECISION names a question that one bot put to another: that is no ask for a decision, and the DECISION is void. So is one that names a plain hail, and one that names nothing of the record. The ask to the owner is open."

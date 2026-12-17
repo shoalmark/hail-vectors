@@ -1,0 +1,8 @@
+by = "person.alex"
+
+[[commit]]
+id = "f1"
+
+[[commit.adds]]
+path = "events/assets/902cce0354e207eb9398557f69b78c38818fabf3db2c969bf0e149dc4b430471.png"
+file = "files/b-902cce0354e207eb"

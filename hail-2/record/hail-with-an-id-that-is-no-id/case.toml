@@ -1,0 +1,3 @@
+rule = "define.name-of-a-file"
+checks = ["record"]
+about = "The value of the id line has not the pattern of an id."

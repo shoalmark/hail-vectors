@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "cdaa83a42e6dfa0a407cd3b8f1d6baaf87b9d2c72058b6dab98cf3414a8517df"
+reports = []
+
+[[faults]]
+code = "h-public-key-type"
+location = "body people/alex/first-key/public"

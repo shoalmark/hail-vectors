@@ -1,0 +1,4 @@
+rule = "define.address"
+checks = ["envelope"]
+about = "A bot with its session and a person, separated by comma and space."
+carries = ["to-with-session"]

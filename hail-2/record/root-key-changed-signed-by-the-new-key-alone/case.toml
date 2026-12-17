@@ -1,0 +1,5 @@
+rule = "rule.governance"
+fact = "root-signed"
+checks = ["record"]
+about = "Only the new key signs: a key that the head does not name governs nothing."
+carries = ["identities/007-owner-replacement-new", "reading-chain/036-h7-untrusted-key-protected", "trusted-files/015-mismatched-key-repair-protected"]

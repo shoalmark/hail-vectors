@@ -1,0 +1,3 @@
+rule = "use.matter-title"
+checks = ["envelope", "vocabulary"]
+about = "A receipt of a matter that closes it and gives it another title."

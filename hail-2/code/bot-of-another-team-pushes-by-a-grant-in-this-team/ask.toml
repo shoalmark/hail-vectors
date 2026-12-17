@@ -1,0 +1,3 @@
+check = "push"
+who = "org.coordinator"
+branch = "refs/heads/brief/x"

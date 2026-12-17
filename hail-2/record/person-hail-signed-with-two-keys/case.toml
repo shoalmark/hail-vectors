@@ -1,0 +1,3 @@
+rule = "define.signs"
+checks = ["record"]
+about = "Two keys of the member sign the hail: both signatures count."

@@ -1,0 +1,3 @@
+rule = "define.name-of-a-file"
+checks = ["record"]
+about = "A file under events/hails states an edition this reader does not read: not judged, and it counts for nothing. It is no governing file, so the reading goes on."

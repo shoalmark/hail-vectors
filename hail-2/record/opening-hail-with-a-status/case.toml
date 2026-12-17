@@ -1,0 +1,4 @@
+rule = "rule.matter"
+fact = "matter-shape"
+checks = ["record"]
+about = "A hail that opens a matter and says it is closed fits no shape. With open it opens the matter, as without."

@@ -1,0 +1,3 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "The kind of the record is faulted: role, standing, the teams and all else it decides are held to their forms and are not known."

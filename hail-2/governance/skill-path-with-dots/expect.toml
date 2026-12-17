@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "e00f9f4da6ed380ad263da3ad8d40d07f63dc9fc94521c65d4cd3fde5ab15502"
+reports = []
+
+[[faults]]
+code = "h-path-invalid"
+location = "body kinds/planner/skills"

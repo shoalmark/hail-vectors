@@ -1,0 +1,25 @@
+hail/2-draft
+id: 20261209T1002Z-org.coordinator-es4ft5
+from: org.coordinator sess-1
+to: person.bo
+re: none
+marker: QUESTION
+written-at: 2026-12-09T10:02:00Z
+after: 20261209T1001Z-person.morgan-7jx8ky 0d617183ac475656f8403054d2b70593e203b7a8bd6b7731479dc4a4e45884dc
+kind: decide
+why: The owner sets which of two tasks comes first.
+clarify: rust.planner, org.coordinator
+raised-by: rust.planner
+decide-by: 2026-12-10T10:00:00Z
+option-a: Do the small check now.
+option-b: Keep the check queued.
+sources: 0
+Two tasks wait.
+ask: Choose A or B.
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgfc83A9VQgW6rjg1CejJo9XGd2b
+1kCq4O5XC9ThbpwPYAAAAEaGFpbAAAAAAAAAAGc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUx
+OQAAAEDYLP3o76Bh/m4Nxnn5zd1AQjkg1YHbM4mkWSqrBeBd8Bm41cHC1FXstiuGvyd/YX
+ZaPm4m5qdLE92TliJ9FawB
+-----END SSH SIGNATURE-----

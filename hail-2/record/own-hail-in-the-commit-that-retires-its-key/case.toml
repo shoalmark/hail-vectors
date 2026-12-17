@@ -1,0 +1,3 @@
+rule = "define.landing"
+checks = ["record"]
+about = "One commit holds the governing hail that retires a key and a hail signed with it. The governing hail's path comes first in the order of bytes, so it lands first."

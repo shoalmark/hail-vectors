@@ -1,0 +1,4 @@
+rule = "define.grant-scope"
+checks = ["envelope", "vocabulary", "body"]
+about = "A member's grant names a team that is none of the member's."
+carries = ["deciders/042-in-outside-scope"]

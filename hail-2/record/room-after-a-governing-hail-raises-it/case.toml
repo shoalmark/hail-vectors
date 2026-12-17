@@ -1,0 +1,4 @@
+rule = "rule.start"
+fact = "start-room"
+checks = ["record"]
+about = "The entry of a bot states no number of sessions, and one runs: a second START is void. A governing hail states two sessions. A START of a new value stands: the room is that of the governing state where the START lands."

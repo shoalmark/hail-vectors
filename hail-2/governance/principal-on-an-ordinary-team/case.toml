@@ -1,0 +1,4 @@
+rule = "define.team-head"
+checks = ["envelope", "vocabulary", "body"]
+about = "An ordinary team has a lead and no principal."
+carries = ["teams/012-principal-ordinary"]

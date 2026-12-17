@@ -1,0 +1,30 @@
+name = "rust"
+default-branch = "main"
+head = "0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a"
+
+[[commit]]
+id = "0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a"
+parents = []
+tree = "t-h"
+author = "morgan@forge.example.org"
+committer = "morgan@forge.example.org"
+
+[[commit]]
+id = "1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a"
+parents = ["0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a"]
+tree = "t-w"
+author = "builder@bots.example.org"
+committer = "builder@bots.example.org"
+
+[tree."t-h"]
+"src/lib.rs" = { kind = "file", text = "pub fn one() -> u32 { 1 }\n" }
+".hail-record.toml" = { kind = "file", text = "[governance]\nrecord = \"https://forge.example/example-org/org-record\"\nrecord-id = \"b4be208a14665fa6b237e9b318f28ccd0d0e4ed8bb84d017dbc0e030226ddd51\"\nroot-keys = [\"ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9\", \"sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIBitotetTc8KfFMuMhQjbl11nQUC1m2EooUGU6vm1NWOAAAABHNzaDo=\"]\n" }
+"tools/review-skill/SKILL.md" = { kind = "file", text = "Review the change.\n" }
+"tools/review-skill/checks/list.md" = { kind = "file", text = "1. Read it.\n" }
+
+[tree."t-w"]
+"src/lib.rs" = { kind = "file", text = "pub fn one() -> u32 { 2 }\n" }
+".hail-record.toml" = { kind = "file", text = "[governance]\nrecord = \"https://forge.example/example-org/org-record\"\nrecord-id = \"b4be208a14665fa6b237e9b318f28ccd0d0e4ed8bb84d017dbc0e030226ddd51\"\nroot-keys = [\"ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9\", \"sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIBitotetTc8KfFMuMhQjbl11nQUC1m2EooUGU6vm1NWOAAAABHNzaDo=\"]\n" }
+"tools/review-skill/SKILL.md" = { kind = "file", text = "Review the change.\n" }
+"tools/review-skill/checks/list.md" = { kind = "file", text = "1. Read it.\n" }
+"tools/review-skill/checks/more.md" = { kind = "file", text = "2. Run it.\n" }

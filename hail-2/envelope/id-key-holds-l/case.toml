@@ -1,0 +1,4 @@
+rule = "slot.id"
+checks = ["envelope"]
+about = "The key holds l, a character outside its alphabet."
+carries = ["id-key-holds-l"]

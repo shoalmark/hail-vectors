@@ -1,0 +1,3 @@
+rule = "marker.STOP"
+checks = ["envelope", "vocabulary"]
+about = "A stop names one subject."

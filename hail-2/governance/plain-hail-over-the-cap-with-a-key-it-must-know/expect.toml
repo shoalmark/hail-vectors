@@ -1,0 +1,13 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "ed38fd33118353e6ee1fcb22147524d2ad0159cde1fca26a9a6afd6644ae3ccb"
+reports = []
+
+[[faults]]
+code = "h-limit-exceeded"
+location = "body"
+
+[[not-judged]]
+code = "h-must-unknown"
+location = "header must-foo"

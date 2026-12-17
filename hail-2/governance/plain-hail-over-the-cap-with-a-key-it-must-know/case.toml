@@ -1,0 +1,3 @@
+rule = "limit.body-other"
+checks = ["envelope", "vocabulary", "body"]
+about = "An INFORMATION of 65,537 bytes that carries a key beginning with must- which this file does not know. That is a cause and no fault: the limit is asked, the file is refused, and the cause stands beside the fault."

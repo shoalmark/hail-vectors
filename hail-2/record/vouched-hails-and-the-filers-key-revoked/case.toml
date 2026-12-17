@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "A filer vouched for two hails of a bot; then the filer's key is revoked, and the cut names the second. The first falls, the second is kept. After the revocation the old key vouches for nothing, and the filer's new key does."

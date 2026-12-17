@@ -1,0 +1,4 @@
+entry = "define.pointer-form"
+fact = "pointer-form"
+checks = ["code"]
+about = "The key record-id holds the id of the record in capital hex digits. It is written as 64 lower-case hex digits or the file is refused: two spellings of one id would be two files."

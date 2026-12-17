@@ -1,0 +1,4 @@
+entry = "check.filing"
+fact = "filing-one-parent"
+checks = ["tree"]
+about = "A filing of two commits, and the second has the head of the record for its parent, not the first: refused."

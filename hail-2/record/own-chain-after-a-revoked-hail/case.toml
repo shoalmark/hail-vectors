@@ -1,0 +1,3 @@
+rule = "define.falls"
+checks = ["record"]
+about = "The hail signed by the revoked key falls; the hail after it named it and falls with it."

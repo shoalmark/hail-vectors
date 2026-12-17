@@ -1,0 +1,4 @@
+rule = "define.grants"
+checks = ["envelope", "vocabulary", "body"]
+about = "A team the record does not have."
+carries = ["grants/046-in-undeclared"]

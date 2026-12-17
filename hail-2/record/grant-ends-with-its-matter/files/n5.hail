@@ -1,0 +1,14 @@
+hail/2-draft
+id: 20261209T1010Z-rust.planner-6hw7jx
+from: rust.planner sess-1
+to: org.coordinator
+re: none
+marker: INFORMATION
+written-at: 2026-12-09T10:10:00Z
+after: 20261209T1009Z-person.morgan-zan0bp e162299e4bb221efe055ffa69c637196ac178ab3b31c5c36ad127d1dc34668ed
+after: 20261209T1004Z-person.morgan-w7jx8k f682fcc701830905a60e9148078d711ad74ac2570bd08335f32ff1c6eaa4a1b4
+matter: 20261209T1004Z-person.morgan-w7jx8k f682fcc701830905a60e9148078d711ad74ac2570bd08335f32ff1c6eaa4a1b4
+matter-status: closed
+sources: 0
+The lane is open.
+end hail/2-draft

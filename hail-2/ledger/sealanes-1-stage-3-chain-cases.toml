@@ -1,0 +1,211 @@
+# The roster cases on the governing chain and the keys, and where each went. Written by make_record_cases.py.
+
+[case."carried-signatures/107-rev66-c2-07"]
+status = "later"
+why = "hail/2 carries no commit in; that a submission signed before a retirement stays in force is asked where merges are judged."
+
+[case."carried-signatures/108-rev66-c2-08"]
+status = "later"
+why = "As the case before it: asked where merges are judged."
+
+[case."carried-signatures/109-rev66-c2-09"]
+status = "later"
+why = "As the case before it: asked where merges are judged."
+
+[case."carried-signatures/204-historical-retirement"]
+status = "later"
+why = "As the case before it: asked where merges are judged."
+
+[case."carrying-permission/107-rev66-c6-07"]
+status = "later"
+why = "That hail.toml is what replay gives is a rule of the layout of a record."
+
+[case."deciders/059-retirement-person-change"]
+status = "carried"
+to = ["record/retired-person-entry-dropped"]
+changed = "The roster kept the retirement in force and refused every right until it was put back. hail/2 voids the governing hail that drops the entry, and the head before it stays in force."
+
+[case."deciders/060-retirement-to-bot"]
+status = "carried"
+to = ["record/retired-identity-entry-changed"]
+changed = "As for the retired person: the hail that changes the entry is void, and the head before it stays in force."
+
+[case."deciders/063-retired-identity"]
+status = "carried"
+to = ["record/retired-identity-entry-changed"]
+changed = "As for the retired person: the hail that changes the entry is void, and the head before it stays in force."
+
+[case."discovery/028-fork-or-mirror"]
+status = "carried"
+to = ["record/pin-holds"]
+changed = "The roster compared no address of a repository and read a mirror as the original; hail/2 knows a record by the hash of its first hail, wherever the repository lies."
+
+[case."discovery/029-renamed-repository"]
+status = "carried"
+to = ["record/pin-holds"]
+changed = "The roster compared no address of a repository and read a mirror as the original; hail/2 knows a record by the hash of its first hail, wherever the repository lies."
+
+[case."identities/004-retire-before-after"]
+status = "carried"
+to = ["record/own-hail-before-its-key-is-retired"]
+
+[case."identities/006-uncounted-retirement"]
+status = "carried"
+to = ["record/void-hail-is-passed-over"]
+
+[case."identities/007-owner-replacement-new"]
+status = "carried"
+to = ["record/root-key-changed-signed-by-the-new-key-alone"]
+
+[case."identities/008-owner-replacement-old"]
+status = "carried"
+to = ["record/root-key-changed"]
+
+[case."identities/009-key-change-keeps-attribution"]
+status = "carried"
+to = ["record/first-key-changed-listed"]
+
+[case."identities/010-retirement-drop"]
+status = "carried"
+to = ["record/retired-person-entry-dropped"]
+changed = "The roster kept the retirement in force and refused every right until it was put back. hail/2 voids the governing hail that drops the entry, and the head before it stays in force."
+
+[case."identities/011-retirement-drop-and-reuse"]
+status = "carried"
+to = ["record/retired-person-entry-dropped"]
+changed = "The roster kept the retirement in force and refused every right until it was put back. hail/2 voids the governing hail that drops the entry, and the head before it stays in force."
+
+[case."identities/013-retirement-change-bot"]
+status = "carried"
+to = ["record/retired-identity-entry-changed"]
+changed = "As for the retired person: the hail that changes the entry is void, and the head before it stays in force."
+
+[case."identities/014-retirement-remove-bot-keep-entry"]
+status = "carried"
+to = ["record/retired-person-entry-kept"]
+
+[case."identities/015-drop-ordinary-forge-repair"]
+status = "carried"
+to = ["record/retired-person-entry-dropped"]
+changed = "The roster kept the retirement in force and refused every right until it was put back. hail/2 voids the governing hail that drops the entry, and the head before it stays in force."
+
+[case."identities/016-restore-lost-retirement"]
+status = "carried"
+to = ["record/retired-person-entry-dropped"]
+changed = "The roster kept the retirement in force and refused every right until it was put back. hail/2 voids the governing hail that drops the entry, and the head before it stays in force."
+
+[case."identities/017-restore-kept-retirement"]
+status = "carried"
+to = ["record/retired-person-entry-kept"]
+
+[case."merges/046-builder-key-replaced"]
+status = "later"
+why = "Whether a merge may land after the builder's key was replaced is asked where merges are judged; that the key's earlier signatures stand is held here."
+
+[case."merges/047-reviewer-key-replaced"]
+status = "later"
+why = "Whether a verdict counts after the reviewer's key was replaced is asked where merges are judged."
+
+[case."owner-keys/001-first-enrollment"]
+status = "carried"
+to = ["record/first-hail-signed"]
+changed = "The roster verified its first file against the identities and keys it brought; hail/2 asks the first hail to prove each root key."
+
+[case."owner-keys/002-recovery"]
+status = "carried"
+to = ["record/pin-of-another-record"]
+changed = "The roster counted a recovery made in person after every key was lost. hail/2 lets no reader follow a new beginning by itself: the record is another record until a person pins it."
+
+[case."owner-keys/003-unverified-then-recovery"]
+status = "carried"
+to = ["record/pin-of-another-record"]
+changed = "The roster counted a recovery made in person after every key was lost. hail/2 lets no reader follow a new beginning by itself: the record is another record until a person pins it."
+
+[case."owner-keys/004-add-key"]
+status = "carried"
+to = ["record/root-hail"]
+
+[case."owner-keys/005-revoke-key"]
+status = "carried"
+to = ["record/root-key-changed"]
+
+[case."owner-keys/028-revocation-by-order"]
+status = "carried"
+to = ["record/retired-root-key-signs-again"]
+changed = "The roster judged a commit by the key file in force; hail/2 judges a hail by the governing state where it lands, whatever date it claims."
+
+[case."owner-keys/033-removed-key-ordinary-file"]
+status = "carried"
+to = ["record/retired-root-key-signs-again"]
+changed = "The roster judged a commit by the key file in force; hail/2 judges a hail by the governing state where it lands, whatever date it claims."
+
+[case."reading-chain/001-table-row-1"]
+status = "carried"
+to = ["record/void-hail-is-passed-over"]
+
+[case."reading-chain/002-table-row-2"]
+status = "carried"
+to = ["record/root-hail-unsigned"]
+changed = "The roster refused every right while an unverified change stood unhealed. hail/2 voids the hail, passes it over, and keeps the head in force."
+
+[case."reading-chain/003-table-row-3"]
+status = "carried"
+to = ["record/root-hail"]
+
+[case."reading-chain/004-table-row-4"]
+status = "carried"
+to = ["record/later-hail-with-a-fault-of-its-own"]
+changed = "The roster refused every right while an unsound state stood unhealed. hail/2 voids the hail and keeps the head in force."
+
+[case."reading-chain/005-duplicate-identity-repair"]
+status = "carried"
+to = ["record/later-hail-with-a-fault-of-its-own"]
+changed = "The roster refused every right while an unsound state stood unhealed. hail/2 voids the hail and keeps the head in force."
+
+[case."reading-chain/010-restore-newcomer"]
+status = "carried"
+to = ["record/root-hail-unsigned"]
+changed = "The roster refused every right while an unverified change stood unhealed. hail/2 voids the hail, passes it over, and keeps the head in force."
+
+[case."reading-chain/013-unreadable-chain"]
+status = "carried"
+to = ["record/record-not-whole"]
+
+[case."reading-chain/014-first-roster"]
+status = "carried"
+to = ["record/first-hail-signed"]
+changed = "The roster verified its first file against the identities and keys it brought; hail/2 asks the first hail to prove each root key."
+
+[case."reading-chain/017-unknown-act-local"]
+status = "carried"
+to = ["record/later-hail-with-a-fault-of-its-own"]
+changed = "The roster refused every right while an unsound state stood unhealed. hail/2 voids the hail and keeps the head in force."
+
+[case."reading-chain/036-h7-untrusted-key-protected"]
+status = "carried"
+to = ["record/root-key-changed-signed-by-the-new-key-alone"]
+
+[case."reading-chain/037-h7-untrusted-key-ordinary"]
+status = "carried"
+to = ["record/key-of-a-void-hail-governs-nothing"]
+
+[case."reading-chain/042-h11-unreadable"]
+status = "carried"
+to = ["record/record-not-whole"]
+
+[case."trusted-files/015-mismatched-key-repair-protected"]
+status = "carried"
+to = ["record/root-key-changed-signed-by-the-new-key-alone"]
+
+[case."trusted-files/016-mismatched-key-repair-ordinary"]
+status = "carried"
+to = ["record/key-of-a-void-hail-governs-nothing"]
+
+[case."trusted-files/017-old-record-new-act"]
+status = "carried"
+to = ["record/own-hail-before-its-key-is-retired"]
+
+[case."unknowns/024-owner-commit-unknown-value"]
+status = "carried"
+to = ["record/later-hail-with-a-fault-of-its-own"]
+changed = "The roster refused every right while an unsound state stood unhealed. hail/2 voids the hail and keeps the head in force."

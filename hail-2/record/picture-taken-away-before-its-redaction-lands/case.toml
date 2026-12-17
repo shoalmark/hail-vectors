@@ -1,0 +1,3 @@
+rule = "define.tombstone"
+checks = ["record"]
+about = "A commit takes the file of a picture away, and the REDACTION that names the picture lands one commit later. Where the file went no REDACTION stood: the path is named as taken away."

@@ -1,0 +1,3 @@
+rule = "slot.sources"
+checks = ["envelope"]
+about = "A count that is no digit."

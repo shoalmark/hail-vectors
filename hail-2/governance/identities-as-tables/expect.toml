@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "f14eb7a243d4262d37e0eab712f85ec22aeaf56f6a8f6e0fef0de22583ffdf6f"
+reports = []
+
+[[faults]]
+code = "h-gov-value"
+location = "body people/morgan/identities"

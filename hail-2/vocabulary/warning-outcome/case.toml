@@ -1,0 +1,3 @@
+rule = "key.outcome"
+checks = ["envelope", "vocabulary"]
+about = "An act whose outcome is unknown."

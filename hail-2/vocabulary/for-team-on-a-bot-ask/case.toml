@@ -1,0 +1,4 @@
+rule = "define.decision-ask"
+checks = ["envelope", "vocabulary"]
+about = "Only a person's ask names a team."
+carries = ["for-team-on-bot-owner-ask"]

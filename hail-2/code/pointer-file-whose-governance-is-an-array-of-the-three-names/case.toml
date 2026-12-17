@@ -1,0 +1,4 @@
+entry = "define.pointer-form"
+fact = "pointer-form"
+checks = ["code"]
+about = "The key governance holds an array of three texts, the names of the three keys. It is no table: refused."

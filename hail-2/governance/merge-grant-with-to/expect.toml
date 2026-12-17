@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "53f843864b4957026c071712b81c6bc77ae486c4641540172b5d763cd7ed0ee1"
+reports = []
+
+[[faults]]
+code = "h-grant-key-inapplicable"
+location = "body people/alex/grants/1/to"

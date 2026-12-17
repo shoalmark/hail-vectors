@@ -1,0 +1,71 @@
+format = "record-1"
+inputs-sha256 = "0ea1236bab8a5b08045d3f7efe5aaf079e77b9e4723deb86128801cbbfc81322"
+verdict = "read"
+record-id = "ddffa035788fc58fd71a5e6273456a46bd05306e0cf8db6cb955980ffa6d0037"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+asks = 2
+owed = 2
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "ddffa035788fc58fd71a5e6273456a46bd05306e0cf8db6cb955980ffa6d0037"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-rust.planner-es4ft5"
+sha256 = "d3e6fa92d0281539b79af1d5ba77340d66611f98c9b6750a4a4db1652b12356d"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-rust.planner-n0bp1c"
+sha256 = "f678ea23d8cd2808f4a024f9f664749eef7e0497eecce6cedaa68c5046bb9125"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1004Z-rust.planner-w7jx8k"
+sha256 = "f93c5f52331a00da1a17ba547bcc8f623beb3cb268c301706ec394b60d08c17b"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1005Z-rust.planner-3es4ft"
+sha256 = "005a6047b6a3964f3e50de71edcbf219443d9f9116c8f3c79abf779371d597a8"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1006Z-person.morgan-an0bp1"
+sha256 = "770f527f954dd092a014da358c7757a925d508fd370607ea8dc2b17c489fe569"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1007Z-person.morgan-hw7jx8"
+sha256 = "aaeee381748ce2160227e016ee01dd1ad9060e04344cbec880772dfc25fe9726"
+result = "stands"
+cover = "unsigned"
+
+[[due]]
+id = "20261209T1003Z-rust.planner-n0bp1c"
+sha256 = "f678ea23d8cd2808f4a024f9f664749eef7e0497eecce6cedaa68c5046bb9125"
+by = "rust.helper"
+what = "wilco"
+
+[[due]]
+id = "20261209T1005Z-rust.planner-3es4ft"
+sha256 = "005a6047b6a3964f3e50de71edcbf219443d9f9116c8f3c79abf779371d597a8"
+by = "owner"
+what = "decision"
+
+[[ask]]
+id = "20261209T1004Z-rust.planner-w7jx8k"
+sha256 = "f93c5f52331a00da1a17ba547bcc8f623beb3cb268c301706ec394b60d08c17b"
+state = "closed"
+decision = "20261209T1006Z-person.morgan-an0bp1 770f527f954dd092a014da358c7757a925d508fd370607ea8dc2b17c489fe569"
+
+[[ask]]
+id = "20261209T1005Z-rust.planner-3es4ft"
+sha256 = "005a6047b6a3964f3e50de71edcbf219443d9f9116c8f3c79abf779371d597a8"
+state = "open"

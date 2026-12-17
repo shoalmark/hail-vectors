@@ -1,0 +1,3 @@
+rule = "define.verdict-on"
+checks = ["record"]
+about = "The builder submits another head and withdraws the first submission with the same hail. A VERDICT that then names the first is a verdict on no submission: no rule of review asks anything of it, it stands, and it gives nothing to a merge."

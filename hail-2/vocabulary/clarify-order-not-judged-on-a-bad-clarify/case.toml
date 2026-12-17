@@ -1,0 +1,3 @@
+rule = "key.clarify"
+checks = ["envelope", "vocabulary"]
+about = "clarify does not fit its form: its order is not judged."

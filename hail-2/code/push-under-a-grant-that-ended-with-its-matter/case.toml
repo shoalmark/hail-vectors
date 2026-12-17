@@ -1,0 +1,3 @@
+entry = "define.holds-push"
+checks = ["code"]
+about = "The same record, asked at its head: the matter is closed, and the grant is in force no more. Not held."

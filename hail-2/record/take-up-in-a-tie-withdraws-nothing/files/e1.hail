@@ -1,0 +1,11 @@
+hail/2-draft
+id: 20261209T1011Z-person.morgan-dr3es4
+from: person.morgan
+to: person.alex
+re: 20261209T1008Z-person.alex-r3es4f 51149e5eba0b67b91e40cf5d5b25c2915f379bcc8313283807cff1e65805cd15
+marker: DECISION
+written-at: 2026-12-09T10:11:00Z
+after: 20261209T1008Z-person.alex-r3es4f 51149e5eba0b67b91e40cf5d5b25c2915f379bcc8313283807cff1e65805cd15
+answer: option A
+sources: 0
+end hail/2-draft

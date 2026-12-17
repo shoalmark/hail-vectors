@@ -1,0 +1,18 @@
+hail/2-draft
+id: 20261209T1005Z-person.morgan-3es4ft
+from: person.morgan
+to: record
+re: none
+marker: PROFILE
+written-at: 2026-12-09T10:05:00Z
+after: 20261209T1001Z-person.morgan-7jx8ky b762bf80e1827dffbceffaa80a33f4ade615e2ca38fa67878ce25218bd3c84f5
+profile-for: rust
+sources: 0
+display-name = "p2"
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAg6u9GQzqYovRS/HIAcidSGB5lIu
+K1F5RPghHfU8WSmD0AAAAEaGFpbAAAAAAAAAAGc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUx
+OQAAAECdoKq0Nvnk2a5JKpwtZFW0vlfF15dYMbXm9GgOBlTd00tAEanKQXo7iyiasnulCp
+gmfm/SIL73FT8NIY0IyWkG
+-----END SSH SIGNATURE-----

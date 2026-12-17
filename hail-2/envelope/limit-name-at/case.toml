@@ -1,0 +1,3 @@
+rule = "limit.name"
+checks = ["envelope"]
+about = "A name of 48 bytes."

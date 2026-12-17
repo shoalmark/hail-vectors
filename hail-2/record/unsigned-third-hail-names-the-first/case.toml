@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "names-head"
+checks = ["record"]
+about = "The third governing hail names the first, which is no longer the head."

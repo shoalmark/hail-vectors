@@ -1,0 +1,4 @@
+entry = "check.sources"
+fact = "source-path"
+checks = ["tree"]
+about = "The first source names a commit that the reader does not hold; the second names a path that is a link. The fault that can be shown is shown: refused, by the second."

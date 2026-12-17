@@ -1,0 +1,3 @@
+rule = "define.homes"
+checks = ["envelope", "vocabulary", "body"]
+about = "Two mistakes: the home is nobody of the record, and answered-by is neither form of it."

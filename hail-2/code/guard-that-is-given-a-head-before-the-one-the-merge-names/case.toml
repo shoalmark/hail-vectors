@@ -1,0 +1,4 @@
+entry = "define.merge-head"
+fact = "merge-head"
+checks = ["code"]
+about = "The merge names the commit of the record that brought the claim. A guard is given the record one commit short of it: the commit that the merge names is none of the record as it is given. Refused: a guard does not take a merger's word for a head it cannot see."

@@ -1,0 +1,4 @@
+rule = "rule.redaction"
+fact = "redaction-names"
+checks = ["record"]
+about = "A file under events/governance is refused in its own reading, for a source that no line cites; its marker line says GOVERNANCE. A REDACTION names it by its id and the hash of its bytes: void. The marker of a refused file is read from its marker line, and no REDACTION reaches a governing hail, refused or not."

@@ -1,0 +1,3 @@
+entry = "define.holds-push"
+checks = ["code"]
+about = "The builder pushes refs/heads/Lane/topic. The names of branches are compared byte for byte, and lane is not Lane: not held."

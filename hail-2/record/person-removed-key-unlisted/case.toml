@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "leaves-listed"
+checks = ["record"]
+about = "A person leaves and is listed as retired; the person's first key stands in no table."

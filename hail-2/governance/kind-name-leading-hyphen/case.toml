@@ -1,0 +1,4 @@
+rule = "define.role-name"
+checks = ["envelope", "vocabulary", "body"]
+about = "A hyphen first."
+carries = ["names/010-name-leading-hyphen"]

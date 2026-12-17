@@ -1,0 +1,4 @@
+entry = "define.merge-parents"
+fact = "merge-parents"
+checks = ["code"]
+about = "The first parent of the merge commit is W and the second the head of the branch: refused."

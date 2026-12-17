@@ -1,0 +1,4 @@
+rule = "define.sandbox"
+checks = ["envelope", "vocabulary", "body"]
+about = "The host forge.example.org:0443."
+carries = ["syntax/021-host-zero-port"]

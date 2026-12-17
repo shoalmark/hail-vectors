@@ -1,0 +1,4 @@
+rule = "rule.cover"
+checks = ["record"]
+about = "A bot with a signing key signs its own hail."
+carries = ["carried-signatures/001-filer-signed-ordinary"]

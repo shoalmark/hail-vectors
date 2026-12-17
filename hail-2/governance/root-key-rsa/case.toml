@@ -1,0 +1,5 @@
+rule = "define.public-key"
+checks = ["envelope", "vocabulary", "body"]
+about = "A root key of the type RSA."
+carries = ["owner-keys/012-rsa-refused"]
+changed = "The roster judged the key file a later commit brought; hail/2 refuses the governing hail that names the key, with the code of a key's type."

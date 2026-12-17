@@ -1,0 +1,4 @@
+rule = "slot.re"
+checks = ["envelope", "vocabulary"]
+about = "Free text in re is the envelope's fault; the vocabulary is then not checked."
+carries = ["receipt-re-wilco-free-description"]

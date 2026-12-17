@@ -1,0 +1,36 @@
+name = "rust"
+default-branch = "main"
+head = "0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a"
+
+[[commit]]
+id = "0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a"
+parents = []
+tree = "t-h"
+author = "morgan@forge.example.org"
+committer = "morgan@forge.example.org"
+
+[[commit]]
+id = "1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a"
+parents = ["0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a"]
+tree = "t-w"
+author = "builder@bots.example.org"
+committer = "builder@bots.example.org"
+
+[[commit]]
+id = "2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c"
+parents = ["0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a", "1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a"]
+tree = "t-w"
+author = "morgan@forge.example.org"
+committer = "morgan@forge.example.org"
+signed-by = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9"
+trailers = ["Hail-Record: b4be208a14665fa6b237e9b318f28ccd0d0e4ed8bb84d017dbc0e030226ddd51", "Hail-Merge: 20261209T1005Z-person.morgan-3es4ft 4999026239a508fcfcd01679ffe46ea2290d6b599faf19513f8c2b6f67cbaa96", "Hail-Head: c5"]
+
+[tree."t-h"]
+"src/lib.rs" = { kind = "file", text = "pub fn one() -> u32 { 1 }\n" }
+".hail-record.toml" = { kind = "file", text = "[governance]\nrecord = \"https://forge.example/example-org/org-record\"\nrecord-id = \"b4be208a14665fa6b237e9b318f28ccd0d0e4ed8bb84d017dbc0e030226ddd51\"\nroot-keys = [\"ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9\", \"sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIBitotetTc8KfFMuMhQjbl11nQUC1m2EooUGU6vm1NWOAAAABHNzaDo=\"]\n" }
+"tools/review-skill" = { kind = "submodule" }
+
+[tree."t-w"]
+"src/lib.rs" = { kind = "file", text = "pub fn one() -> u32 { 2 }\n" }
+".hail-record.toml" = { kind = "file", text = "[governance]\nrecord = \"https://forge.example/example-org/org-record\"\nrecord-id = \"b4be208a14665fa6b237e9b318f28ccd0d0e4ed8bb84d017dbc0e030226ddd51\"\nroot-keys = [\"ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9\", \"sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIBitotetTc8KfFMuMhQjbl11nQUC1m2EooUGU6vm1NWOAAAABHNzaDo=\"]\n" }
+"tools/review-skill" = { kind = "submodule" }

@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "no-tie"
+checks = ["record"]
+about = "Two hails of the root holder land in one commit and both name the head: neither stands."

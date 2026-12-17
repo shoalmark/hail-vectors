@@ -1,0 +1,4 @@
+rule = "marker.ANSWER"
+checks = ["envelope", "vocabulary"]
+about = "An answer."
+carries = ["edition-3/new-answer-not-owed"]

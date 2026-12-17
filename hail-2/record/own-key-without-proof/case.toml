@@ -1,0 +1,4 @@
+rule = "rule.self"
+fact = "self-keys-proven"
+checks = ["record"]
+about = "The new key does not prove itself."

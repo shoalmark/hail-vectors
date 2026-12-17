@@ -1,0 +1,4 @@
+rule = "define.sandbox"
+checks = ["envelope", "vocabulary", "body"]
+about = "The host 10.0.0.1."
+carries = ["syntax/016-host-ipv4"]

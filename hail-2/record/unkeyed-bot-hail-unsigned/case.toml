@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "A bot without a signing key sends a hail that nobody signed."

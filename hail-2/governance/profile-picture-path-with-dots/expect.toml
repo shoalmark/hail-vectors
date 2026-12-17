@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "8b9d4ae8c78dce5f7418100d66bca59ac711ed743c6f6f18343bc59bf66d006f"
+reports = []
+
+[[faults]]
+code = "h-path-invalid"
+location = "body picture/path"

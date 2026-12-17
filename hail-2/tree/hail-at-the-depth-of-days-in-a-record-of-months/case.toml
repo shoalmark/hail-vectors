@@ -1,0 +1,4 @@
+entry = "check.filing"
+fact = "filing-paths"
+checks = ["tree"]
+about = "The governing state gives the depth of months, and the hail is brought to its path with the depth of days: refused."

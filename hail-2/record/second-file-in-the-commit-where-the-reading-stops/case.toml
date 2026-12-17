@@ -1,0 +1,3 @@
+rule = "define.lands-once"
+checks = ["record"]
+about = "One commit brings a governing hail of rules-version 2 and, at an earlier path, a second file with the bytes of the first hail. A file whose id another file holds stands after every other file of its commit: it stands after the stop, and is not judged."

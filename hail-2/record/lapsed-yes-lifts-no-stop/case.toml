@@ -1,0 +1,3 @@
+rule = "define.stop-does"
+checks = ["record"]
+about = "The owner stops two bots. Each asks to be allowed once, and the owner says yes to each. The first yes is ended unused: it has lapsed, the STOP is in force again, and the bot owes its DONE. The second yes is in force: it lifts its STOP, and nothing is owed for a STOP that is lifted."

@@ -1,0 +1,4 @@
+entry = "check.filing"
+fact = "filing-adds"
+checks = ["tree"]
+about = "A filing of two commits: the first changes a word in the file of a hail of the record, the second puts the bytes back. The first commit breaks the fact, and the whole filing is refused, whatever the second restores."

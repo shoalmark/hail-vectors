@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "The filer signs the bot's frame in the namespace of governing."

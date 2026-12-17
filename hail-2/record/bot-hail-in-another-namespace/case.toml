@@ -1,0 +1,6 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "The bot's key signs in the namespace of governing."
+carries = ["identities/018-signature-wrong-namespace"]
+changed = "The roster read the signature of a commit and refused the whole filing. hail/2 reads the signature in the hail's own file and voids that hail alone."

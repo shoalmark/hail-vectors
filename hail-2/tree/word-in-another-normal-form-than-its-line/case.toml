@@ -1,0 +1,4 @@
+entry = "check.sources"
+fact = "source-label"
+checks = ["tree"]
+about = "Line 2 of the file writes the first letter of a word as a letter and a mark that joins it, two code points. The source names line 2 with that word as a hail writes it, the letter as one code point: refused. The bytes of the word stand in the line, and a letter in another normal form is other bytes. Nothing is brought to one form before the two are compared."

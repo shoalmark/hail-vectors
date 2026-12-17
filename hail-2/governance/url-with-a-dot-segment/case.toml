@@ -1,0 +1,4 @@
+rule = "define.urls"
+checks = ["envelope", "vocabulary", "body"]
+about = "The URL https://forge.example.org/cases/./shoalmark."
+carries = ["syntax/036-url-dot-path"]

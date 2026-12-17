@@ -1,0 +1,26 @@
+by = "person.morgan"
+
+[[commit]]
+id = "f1"
+
+[[commit.adds]]
+path = "events/hails/2026/12/09/20261209T1002Z-person.morgan-es4ft5.txt"
+file = "files/n0.hail"
+
+[[commit]]
+id = "f2"
+
+[[commit.adds]]
+path = "events/governance/2026/12/09/20261209T1003Z-person.morgan-n0bp1c.txt"
+file = "files/g1.hail"
+
+[[commit.changes]]
+path = "hail.toml"
+file = "files/b-54dff6270d30196c"
+
+[[commit]]
+id = "f3"
+
+[[commit.adds]]
+path = "events/hails/2026/12/20261209T1004Z-person.morgan-w7jx8k.txt"
+file = "files/n1.hail"

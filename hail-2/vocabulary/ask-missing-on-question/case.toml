@@ -1,0 +1,4 @@
+rule = "define.marker-ask"
+checks = ["envelope", "vocabulary"]
+about = "A question without its ask."
+carries = ["ask-missing-on-question"]

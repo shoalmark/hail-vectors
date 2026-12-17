@@ -1,0 +1,4 @@
+rule = "rule.session"
+fact = "session-matter"
+checks = ["record"]
+about = "Two sessions of one bot each take a matter of another record, each written with the id of its record: both CLAIMs stand, for they are two matters. The first session's RELEASE of the second's matter is void: it does not hold it. The second session's CLAIM of the first's matter is void: another session of the bot holds it. The first session then gives its own matter back, and holds nothing."

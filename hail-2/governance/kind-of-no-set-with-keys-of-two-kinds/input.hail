@@ -1,0 +1,27 @@
+hail/2-draft
+id: 20261209T1100Z-person.morgan-s8t9v2
+from: person.morgan
+to: record
+re: none
+marker: GOVERNANCE
+written-at: 2026-12-09T11:00:00Z
+after: 20261209T1010Z-person.bob-p5q6r7 5555555555555555555555555555555555555555555555555555555555555555
+sources: 0
+[record]
+spec = "hail/2-draft"
+rules-version = 1
+kind = "bogus"
+name = "Example"
+signing = "enforced"
+date-depth = "day"
+root-keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEB"]
+root-holder = "person.morgan"
+[people.morgan]
+role = "member"
+standing = "host"
+[teams.rust]
+lead = "rust.helper"
+[bots."rust.helper"]
+answered-by = "rust"
+keys = { signing = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC" }
+end hail/2-draft

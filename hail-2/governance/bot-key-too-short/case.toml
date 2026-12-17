@@ -1,0 +1,3 @@
+rule = "define.public-key"
+checks = ["envelope", "vocabulary", "body"]
+about = "A key of 31 bytes, rightly declared."

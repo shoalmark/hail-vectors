@@ -1,0 +1,3 @@
+rule = "define.key-unique"
+checks = ["envelope", "vocabulary", "body"]
+about = "A root key in the table of retired keys is a retired key in use: the fault stands at the root keys."

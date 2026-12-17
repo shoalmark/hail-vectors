@@ -1,0 +1,3 @@
+rule = "define.signature-label"
+checks = ["envelope", "vocabulary"]
+about = "A missing key stands after the sources line, a block after the closing line: the faults come in that order."

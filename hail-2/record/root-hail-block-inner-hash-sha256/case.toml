@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "root-signed"
+checks = ["record"]
+about = "The block names sha256 as its hash. The block does not verify."

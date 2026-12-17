@@ -1,0 +1,3 @@
+rule = "define.sources"
+checks = ["envelope"]
+about = "Three sources are counted and the closing line follows at once: the missing sources stand at the closing line, before what follows the frame."

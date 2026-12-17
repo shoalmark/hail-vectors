@@ -1,0 +1,4 @@
+rule = "define.source-value"
+checks = ["envelope"]
+about = "A commit id in upper case."
+carries = ["pointer-hex-upper-case"]

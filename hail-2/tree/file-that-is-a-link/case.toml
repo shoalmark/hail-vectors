@@ -1,0 +1,4 @@
+entry = "check.sources"
+fact = "source-path"
+checks = ["tree"]
+about = "The source names a whole file at a path where the tree holds a link: refused."

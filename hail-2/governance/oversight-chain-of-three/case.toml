@@ -1,0 +1,3 @@
+rule = "define.member-scope"
+checks = ["envelope", "vocabulary", "body"]
+about = "Three people in a line: the first oversees the third through the second."

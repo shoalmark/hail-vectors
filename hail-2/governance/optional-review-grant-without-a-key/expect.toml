@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "d403168b953ad9337813755cf2438ea0f1e66ed185e27ac2128253b8e826a82f"
+reports = []
+
+[[faults]]
+code = "h-gov-required"
+location = "body bots/rust.helper/keys/signing"

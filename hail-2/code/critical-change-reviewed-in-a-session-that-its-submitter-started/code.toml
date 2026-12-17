@@ -1,0 +1,35 @@
+name = "rust"
+default-branch = "main"
+head = "0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a"
+
+[[commit]]
+id = "0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a"
+parents = []
+tree = "t-h"
+author = "morgan@forge.example.org"
+committer = "morgan@forge.example.org"
+
+[[commit]]
+id = "1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a"
+parents = ["0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a"]
+tree = "t-w"
+author = "pat@nowhere.example"
+committer = "pat@nowhere.example"
+
+[[commit]]
+id = "2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c"
+parents = ["0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a", "1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a"]
+tree = "t-w"
+author = "morgan@forge.example.org"
+committer = "morgan@forge.example.org"
+signed-by = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9"
+trailers = ["Hail-Record: e45947061937e1b63c8ba70fcac5ff584671b6a94d9b09f249e6f93a2f73e8ea", "Hail-Merge: 20261209T1006Z-person.morgan-an0bp1 73128646b0d5d58e5eb4263dec17a9f170c353987af838122a78d90824834a7f", "Hail-Head: c6"]
+
+[tree."t-h"]
+"src/lib.rs" = { kind = "file", text = "pub fn one() -> u32 { 1 }\n" }
+".hail-record.toml" = { kind = "file", text = "[governance]\nrecord = \"https://forge.example/example-org/org-record\"\nrecord-id = \"e45947061937e1b63c8ba70fcac5ff584671b6a94d9b09f249e6f93a2f73e8ea\"\nroot-keys = [\"ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9\", \"sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIBitotetTc8KfFMuMhQjbl11nQUC1m2EooUGU6vm1NWOAAAABHNzaDo=\"]\n" }
+
+[tree."t-w"]
+"src/lib.rs" = { kind = "file", text = "pub fn one() -> u32 { 2 }\n" }
+".hail-record.toml" = { kind = "file", text = "[governance]\nrecord = \"https://forge.example/example-org/org-record\"\nrecord-id = \"e45947061937e1b63c8ba70fcac5ff584671b6a94d9b09f249e6f93a2f73e8ea\"\nroot-keys = [\"ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9\", \"sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIBitotetTc8KfFMuMhQjbl11nQUC1m2EooUGU6vm1NWOAAAABHNzaDo=\"]\n" }
+".github/workflows/ci.yml" = { kind = "file", text = "on: push\n" }

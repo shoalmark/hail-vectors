@@ -1,0 +1,43 @@
+format = "record-1"
+inputs-sha256 = "7698f92726f04a991dcb2f02ab77716ddfec3685de0adafe21a7053a9db42342"
+verdict = "read"
+record-id = "ddffa035788fc58fd71a5e6273456a46bd05306e0cf8db6cb955980ffa6d0037"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+checkpoints = 1
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "ddffa035788fc58fd71a5e6273456a46bd05306e0cf8db6cb955980ffa6d0037"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-rust.builder-es4ft5"
+sha256 = "fc363c0c04bda2ac3f8aaac7c6363d87c7b47b21b81fe6e9fce640655853aa42"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-rust.builder-n0bp1c"
+sha256 = "3207c8e735201bca14d515b2b8cb7c32be22b6e4d767e6d954833b4c3374427b"
+result = "void"
+code = "h-session-tie"
+by = "20261209T1004Z-person.morgan-w7jx8k"
+
+[[hail]]
+id = "20261209T1004Z-person.morgan-w7jx8k"
+sha256 = "7b12e730c7b876889e1667a1ebe301a524d1938d735744acba973230553caab6"
+result = "void"
+code = "h-session-tie"
+by = "20261209T1003Z-rust.builder-n0bp1c"
+
+[[checkpoint]]
+id = "20261209T1002Z-rust.builder-es4ft5"
+sha256 = "fc363c0c04bda2ac3f8aaac7c6363d87c7b47b21b81fe6e9fce640655853aa42"
+bot = "rust.builder"
+session = "sess-b1"
+by = "rust.builder"
+mode = "cumulative"
+re = []
+at = "2026-12-09T10:02:00Z"
+adds = { "model-a" = { input = 1, output = 1 } }
+marks = []

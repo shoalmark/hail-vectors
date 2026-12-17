@@ -1,0 +1,13 @@
+format = 3
+verdict = "refuse"
+fault-count = 2
+file-sha256 = "33b49724dd9f2b848497c480e9249a64ff80fc3e371f4f0713a632297fdcf0e7"
+reports = []
+
+[[faults]]
+code = "h-key-twice"
+location = "header sample"
+
+[[faults]]
+code = "h-header"
+location = "header line 10"

@@ -1,0 +1,4 @@
+rule = "define.vouched"
+fact = "covered"
+checks = ["record"]
+about = "A team names two filers, and each vouches for a hail of a bot without a key. Then a governing hail takes one filer off the list and leaves its key as it is. What that filer vouched for stands: which filers a team names is asked where the hail lands. After it the block of that bot vouches for nothing, and beside the block of the filer that is left it changes nothing."

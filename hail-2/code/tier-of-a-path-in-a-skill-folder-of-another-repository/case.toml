@@ -1,0 +1,3 @@
+entry = "define.tier"
+checks = ["code"]
+about = "The kind builder lists a skill folder of another repository of the record. A file at that path in this repository is an ordinary file: standard."

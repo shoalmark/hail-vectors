@@ -1,0 +1,4 @@
+rule = "rule.matter"
+fact = "matter-team"
+checks = ["record"]
+about = "The lead of the team docs opens a matter, which is of docs. A governing hail takes the team and its lead out of the record. The matter keeps the team it was opened with, and the owner closes it. A new matter for docs is void: the record has no such team where that hail lands."

@@ -1,0 +1,91 @@
+hail/2-draft
+id: 20261209T1002Z-person.morgan-es4ft5
+from: person.morgan
+to: record
+re: none
+marker: GOVERNANCE
+written-at: 2026-12-09T10:02:00Z
+after: 20261209T1001Z-person.morgan-7jx8ky 0d617183ac475656f8403054d2b70593e203b7a8bd6b7731479dc4a4e45884dc
+supersedes: 20261209T1001Z-person.morgan-7jx8ky 0d617183ac475656f8403054d2b70593e203b7a8bd6b7731479dc4a4e45884dc
+sources: 0
+[record]
+spec = "hail/2-draft"
+rules-version = 1
+kind = "org"
+name = "Example org"
+signing = "optional"
+date-depth = "day"
+[repositories]
+org = "https://forge.example.org/example/org"
+rust = "https://forge.example.org/example/rust"
+[people]
+[people.morgan]
+role = "owner"
+identities = ["morgan@forge.example.org"]
+[people.alex]
+role = "member"
+identities = ["alex@forge.example.org"]
+teams = ["rust"]
+grants = [{ act = "forge.merge", in = ["rust"], after = "ready" }]
+[people.bo]
+role = "member"
+[teams]
+[teams.org]
+org = true
+places = ["org"]
+principal = "org.coordinator"
+filers = ["org.coordinator"]
+[teams.rust]
+places = ["rust"]
+lead = "rust.planner"
+filers = ["rust.planner"]
+[teams.docs]
+lead = "docs.lead"
+[kinds]
+[kinds.planner]
+name = "Planner"
+model = "standard"
+effort = "high"
+[kinds.builder]
+name = "Builder"
+[bots]
+[bots."org.coordinator"]
+answered-by = "org"
+role = "principal"
+kind = "planner"
+signing-required = true
+identities = ["coordinator@bots.example.org"]
+grants = [{ act = "hail.file", teams = ["org"] }]
+[bots."rust.planner"]
+answered-by = "rust"
+role = "lead"
+kind = "planner"
+signing-required = true
+grants = [{ act = "hail.file", teams = ["rust"] }, { act = "hail.message", to = ["rust.*"] }]
+[bots."rust.builder"]
+answered-by = "rust"
+kind = "builder"
+grants = [{ act = "forge.push", in = ["rust"], branches = ["lane/*"] }]
+[bots."rust.helper"]
+answered-by = "rust"
+kind = "builder"
+grants = [{ act = "hail.message", to = ["rust.planner"] }]
+[bots."docs.lead"]
+answered-by = "docs"
+role = "lead"
+kind = "planner"
+[bots."docs.writer"]
+answered-by = "docs"
+kind = "builder"
+[bots."alex.helper"]
+answered-by = "person.alex"
+kind = "builder"
+[owner-acts]
+acts = ["release"]
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAg6u9GQzqYovRS/HIAcidSGB5lIu
+K1F5RPghHfU8WSmD0AAAAPaGFpbC1nb3Zlcm5hbmNlAAAAAAAAAAZzaGE1MTIAAABTAAAA
+C3NzaC1lZDI1NTE5AAAAQLEb6yG2gYnpogWivuWhXx+4pm/BuLTo+5uOmbw+oO9Sn7PZWT
+24F2N7OVW00PYWmmAwMyao733fFPlRtuXpjQs=
+-----END SSH SIGNATURE-----

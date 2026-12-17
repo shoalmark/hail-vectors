@@ -1,0 +1,3 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "The identities of a member of a channel are a word and no list: the key may stand there, so it is held to its type and is not refused as a key of another kind of record."

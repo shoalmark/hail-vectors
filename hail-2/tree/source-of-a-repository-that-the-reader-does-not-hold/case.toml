@@ -1,0 +1,3 @@
+entry = "check.sources"
+checks = ["tree"]
+about = "The source names a listed repository of which the reader holds nothing: not judged."

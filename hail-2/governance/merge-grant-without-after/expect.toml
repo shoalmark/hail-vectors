@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "f4410cf5daee8506d2d0589dc541342ae8559fe3bbbe37308c19a669892c5119"
+reports = []
+
+[[faults]]
+code = "h-missing-grant-key"
+location = "body people/alex/grants/1/after"

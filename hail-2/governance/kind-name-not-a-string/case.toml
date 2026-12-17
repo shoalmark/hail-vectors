@@ -1,0 +1,4 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "A name that is a number."
+carries = ["names/007-name-not-string"]

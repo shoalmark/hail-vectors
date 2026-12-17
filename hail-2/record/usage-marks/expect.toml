@@ -1,0 +1,83 @@
+format = "record-1"
+inputs-sha256 = "a6ac0b39501e1d6f575dacdd3ff8fed1697f5507142a273f0079fe8d05e16b28"
+verdict = "read"
+record-id = "ddffa035788fc58fd71a5e6273456a46bd05306e0cf8db6cb955980ffa6d0037"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+checkpoints = 4
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "ddffa035788fc58fd71a5e6273456a46bd05306e0cf8db6cb955980ffa6d0037"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-rust.builder-es4ft5"
+sha256 = "2536a1a452bcefb233ad8273026c07f00133f781021556f6f12e1915a4d84c5b"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-rust.builder-n0bp1c"
+sha256 = "84deba5bd9d57968d5d3ecadfa74ffb9cd080fed4f786e350ce81cd3069d976e"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1004Z-rust.builder-w7jx8k"
+sha256 = "95529b2d68662570fb2f0bf8e6eec1105775aa96ef88f93a5f9d219d726a6536"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1005Z-rust.builder-3es4ft"
+sha256 = "14673b989bbd803438f899f7fe3d25da6d6650baff34a2a912e2c7ef38042511"
+result = "stands"
+cover = "unsigned"
+
+[[checkpoint]]
+id = "20261209T1002Z-rust.builder-es4ft5"
+sha256 = "2536a1a452bcefb233ad8273026c07f00133f781021556f6f12e1915a4d84c5b"
+bot = "rust.builder"
+session = "sess-b1"
+by = "rust.builder"
+mode = "cumulative"
+re = []
+at = "2026-12-09T10:02:00Z"
+adds = { "model-a" = { input = 100, output = 50 } }
+marks = ["mode-mix"]
+
+[[checkpoint]]
+id = "20261209T1003Z-rust.builder-n0bp1c"
+sha256 = "84deba5bd9d57968d5d3ecadfa74ffb9cd080fed4f786e350ce81cd3069d976e"
+bot = "rust.builder"
+session = "sess-b1"
+by = "rust.builder"
+mode = "cumulative"
+re = []
+at = "2026-12-09T10:03:00Z"
+adds = { "model-a" = { input = 80, output = 10 } }
+marks = ["mode-mix", "counter-reset"]
+
+[[checkpoint]]
+id = "20261209T1004Z-rust.builder-w7jx8k"
+sha256 = "95529b2d68662570fb2f0bf8e6eec1105775aa96ef88f93a5f9d219d726a6536"
+bot = "rust.builder"
+session = "sess-b1"
+by = "rust.builder"
+mode = "delta"
+re = []
+at = "2026-12-09T10:04:00Z"
+adds = { "model-a" = { input = 5, output = 5 } }
+marks = ["mode-mix"]
+
+[[checkpoint]]
+id = "20261209T1005Z-rust.builder-3es4ft"
+sha256 = "14673b989bbd803438f899f7fe3d25da6d6650baff34a2a912e2c7ef38042511"
+bot = "rust.builder"
+session = "sess-b2"
+by = "rust.builder"
+mode = "cumulative"
+re = []
+at = "2026-12-09T10:05:00Z"
+adds = { "model-a" = { input = 7, output = 0 } }
+marks = []

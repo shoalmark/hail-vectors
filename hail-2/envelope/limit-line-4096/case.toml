@@ -1,0 +1,4 @@
+rule = "limit.line"
+checks = ["envelope"]
+about = "A line of 4,096 bytes, the limit of hail/1."
+carries = ["limit-line-at"]

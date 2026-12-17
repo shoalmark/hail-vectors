@@ -1,0 +1,3 @@
+rule = "slot.to"
+checks = ["envelope"]
+about = "Addresses joined by a comma alone."

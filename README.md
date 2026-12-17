@@ -1,4 +1,29 @@
-# hail/1 conformance data
+# hail conformance data
+
+Two suites stand here. Each case names the rule it holds and gives the expected result; no implementation is the
+reference.
+
+## The hail/2 draft: `hail-2/`
+
+The cases of `hail/2-draft`, rules-version 1, published as v0.2.0. The contract they hold is in
+[shoalmark/hail](https://github.com/shoalmark/hail), `spec/`. How a case is laid out is in
+[hail-2/README.md](hail-2/README.md). The draft is not locked.
+
+[SHA256SUMS-hail-2](SHA256SUMS-hail-2) gives the sha256 of every file under `hail-2/`, 14,896 files. To check the
+suite, run `sha256sum -c SHA256SUMS-hail-2` from this repository's root (on macOS, `shasum -a 256 -c`).
+
+What has been run against it for v0.2.0:
+- `hail` 0.2.0 gives the expected result on all 786 record cases.
+- The Lean 4 oracle of [shoalmark/hail-proofs](https://github.com/shoalmark/hail-proofs) runs the cases of the rules
+  its list names, and no others. It holds 616 of the 786 record cases. Those are every case of its 88 listed rules
+  but for 9, each named in its README with the reason. 23 rules are not modelled yet. The list, the 9 and the 23 are
+  in that repository, and this suite claims no more for the oracle than the list gives. hail/2 is not locked before
+  the oracle holds the whole suite.
+
+A few files under `hail-2/` still name this repository by its earlier name, `hail-tests`. The cases are kept byte
+for byte as they were checked.
+
+## hail/1, third edition
 
 This branch holds the vectors of hail/1's third edition, signed by the Owner's merge into `main`.
 

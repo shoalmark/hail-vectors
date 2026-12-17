@@ -1,0 +1,3 @@
+entry = "define.commit-tied"
+checks = ["code"]
+about = "A member gave themself a second key in an own hail and retired it in the next. A commit of the change is signed with that key. It is an ended key that the record gives that member: the commit is tied to the member, who neither reviewed nor merged: allowed."

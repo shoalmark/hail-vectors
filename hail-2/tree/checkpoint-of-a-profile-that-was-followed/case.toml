@@ -1,0 +1,4 @@
+entry = "check.checkpoints"
+fact = "checkpoint-profiles"
+checks = ["tree"]
+about = "A person's second profile follows the first, and the tree still holds the body of the first: refused."

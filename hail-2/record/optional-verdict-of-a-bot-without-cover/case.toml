@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "A bot without a key, whose team names no filer, sends a VERDICT without a block. Its other hails stand unsigned; a verdict never does."

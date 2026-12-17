@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "2083c62d845d65cb6b4fc048c02626ec3bd693b02fa2294f1cbad99a8331e730"
+reports = []
+
+[[faults]]
+code = "h-public-key-type"
+location = "body record/root-keys"

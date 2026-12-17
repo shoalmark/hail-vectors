@@ -1,0 +1,3 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "The key filer is no key of a body any more. Beside the list it is faulted, and nothing else is."

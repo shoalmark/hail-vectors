@@ -1,0 +1,4 @@
+format = "code-1"
+inputs-sha256 = "25c74636759c49cfc25d991708920a7d83809280162c8f32d26e70477169de79"
+verdict = "told"
+tier = "critical"

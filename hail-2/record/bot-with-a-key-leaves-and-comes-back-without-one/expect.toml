@@ -1,0 +1,35 @@
+format = "record-1"
+inputs-sha256 = "f0d69f24abf819ee200719495c2f982cc459251ebd47be28cd33186fbb732f12"
+verdict = "read"
+record-id = "36024c3e0c816c936f6ee40871c71e331d9d8afa743fb4f83f70ef552e296e93"
+head = "20261209T1003Z-person.morgan-n0bp1c"
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "36024c3e0c816c936f6ee40871c71e331d9d8afa743fb4f83f70ef552e296e93"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-docs.writer-es4ft5"
+sha256 = "fc5edb1588b9261ca5062d360382ff2e1e09ff161f8a1111ad5fa1486967c86e"
+result = "stands"
+cover = "signed"
+signer = "docs.writer"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDyfCQFLiRAk2ffFf6CSC1y2LhvIcgTBnT5G9zo2QD2j"]
+
+[[hail]]
+id = "20261209T1003Z-person.morgan-n0bp1c"
+sha256 = "4f2c027476b0ea19f75eb41f7c86de97aee36cbb1c8f2a9ef8d075d68898c662"
+result = "stands"
+
+[[hail]]
+id = "20261209T1004Z-person.morgan-w7jx8k"
+sha256 = "1557fcbede133282cf9610afcdcd1711e939ce17f758a49f449651817a81e33a"
+result = "void"
+code = "h-gov-cover-dropped"
+
+[[hail]]
+id = "20261209T1005Z-docs.writer-3es4ft"
+sha256 = "05ff99c92f4abc5a38a1911d400403d134a8e49be104381ecf95076498c71b66"
+result = "void"
+code = "h-address-listed"

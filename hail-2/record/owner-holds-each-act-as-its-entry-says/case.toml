@@ -1,0 +1,3 @@
+rule = "define.holds"
+checks = ["record"]
+about = "An owner holds hail.message toward a bot, for a plain hail; a WARNING and a STOP are not sent by that act, by an owner neither. An owner holds hail.brief toward a bot and toward no person, and hail.warn toward a bot and a person. Nobody holds an act that the entries do not name."

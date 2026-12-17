@@ -1,0 +1,3 @@
+entry = "define.holds-push"
+checks = ["code"]
+about = "The default branch is trunk, and the grant names every branch. The builder pushes refs/heads/main: here main is a branch like any other. Held."

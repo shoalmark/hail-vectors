@@ -1,0 +1,3 @@
+entry = "define.change"
+checks = ["code"]
+about = "The default branch took a file under .github away. The head W is a merge of a commit of the change with an older commit of the branch that still holds that file; its tree is that of its first parent. Against its second parent W takes the file away: a commit of the change is read against each of its parents. Critical."

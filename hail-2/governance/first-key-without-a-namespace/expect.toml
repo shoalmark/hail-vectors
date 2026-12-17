@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "ff3e48efc6b1d1b62ab3010a04473865109d766de647db3ae9bc6188ace662f4"
+reports = []
+
+[[faults]]
+code = "h-gov-value"
+location = "body people/alex/first-key/namespaces"

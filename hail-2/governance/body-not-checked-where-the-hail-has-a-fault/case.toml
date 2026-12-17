@@ -1,0 +1,3 @@
+rule = "define.unknown-key-refused"
+checks = ["envelope", "vocabulary", "body"]
+about = "A key in the header that no file names: the hail has its fault, and its body, which has one too, is not checked."

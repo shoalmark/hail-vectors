@@ -1,0 +1,4 @@
+entry = "define.merge-parents"
+fact = "merge-parents"
+checks = ["code"]
+about = "Both parents are the head of the branch: W is H, and no change is merged. Refused."

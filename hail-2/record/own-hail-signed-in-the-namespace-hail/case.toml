@@ -1,0 +1,4 @@
+rule = "rule.self"
+fact = "self-signed"
+checks = ["record"]
+about = "The first key signs the person's hail in the namespace hail."

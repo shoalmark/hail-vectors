@@ -1,0 +1,3 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "Whether the team may have a principal is not known, so the principal is not known: the bot it names is not held to that role, nor to sign."

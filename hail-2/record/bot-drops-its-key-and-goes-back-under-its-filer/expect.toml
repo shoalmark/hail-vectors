@@ -1,0 +1,37 @@
+format = "record-1"
+inputs-sha256 = "e22c58207da27f39905330fa9d3d127edcc3a66d3a4f1e50ddbc9403ccd0a3c6"
+verdict = "read"
+record-id = "77e30639401fa75fac254f1f8e12707557f8e1ff1c23a1884ffbf1d54e860229"
+head = "20261209T1003Z-person.morgan-n0bp1c"
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "77e30639401fa75fac254f1f8e12707557f8e1ff1c23a1884ffbf1d54e860229"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-rust.helper-es4ft5"
+sha256 = "829e50f5b20200abf53354b6fe75ee0a91d8cd9515182d0fd47d4acc3fdf5f3f"
+result = "stands"
+cover = "signed"
+signer = "rust.helper"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILHVkjmZ/Q6zum0iL0ErhFGImuI5aNYGYwm6WLwMMs/u"]
+
+[[hail]]
+id = "20261209T1003Z-person.morgan-n0bp1c"
+sha256 = "6562356fba112170ba9a5efafc7cd8f91650e226275db6f4c6f9a5f2c8161064"
+result = "stands"
+
+[[hail]]
+id = "20261209T1004Z-rust.helper-w7jx8k"
+sha256 = "ec9594efa32636d5108eb32b9dce3ca46939db06b1b26be989dfb19854e7ed0b"
+result = "stands"
+cover = "vouched"
+signer = "rust.planner"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAPACcXaJ9fQSzKapo7i74aj9TAVIp/lqK1UsEZCc7BD"]
+
+[[hail]]
+id = "20261209T1005Z-rust.helper-3es4ft"
+sha256 = "70831547ef375bab6924e1d0acaf194ebab40781850cd64aa67343dea52f908f"
+result = "void"
+code = "h-signature-required"

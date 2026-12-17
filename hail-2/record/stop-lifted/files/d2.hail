@@ -1,0 +1,12 @@
+hail/2-draft
+id: 20261209T1010Z-person.morgan-6hw7jx
+from: person.morgan
+to: rust.builder
+re: 20261209T1009Z-rust.builder-zan0bp 680453770635b66d5f24ddb5dad2691bbfe102b5e62e860c178ba4f508e237c5
+marker: DECISION
+written-at: 2026-12-09T10:10:00Z
+after: 20261209T1009Z-rust.builder-zan0bp 680453770635b66d5f24ddb5dad2691bbfe102b5e62e860c178ba4f508e237c5
+answer: no
+sources: 0
+The window is closed.
+end hail/2-draft

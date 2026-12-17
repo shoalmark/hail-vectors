@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "15891beff834d4b137f472d5a28af94c9a9efd696848a232b0049133f981389a"
+reports = []
+
+[[faults]]
+code = "h-gov-key"
+location = "body models/model-a/tokens"

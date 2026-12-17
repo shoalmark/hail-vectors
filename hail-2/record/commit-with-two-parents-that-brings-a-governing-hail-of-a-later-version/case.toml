@@ -1,0 +1,3 @@
+rule = "define.merge-in-a-record"
+checks = ["record"]
+about = "One commit has two parents and brings a governing hail of rules-version 2. The reading stops before the commit, so the file is not read for what would stop it: it is not judged for the commit that brought it."

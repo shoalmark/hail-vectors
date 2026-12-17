@@ -1,0 +1,4 @@
+entry = "check.sources"
+fact = "source-label"
+checks = ["tree"]
+about = "The source names lines 1 to 2 with a word that stands in line 2 and not in line 1: refused."

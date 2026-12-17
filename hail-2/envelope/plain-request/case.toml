@@ -1,0 +1,4 @@
+rule = "form.plain"
+checks = ["envelope"]
+about = "A request with one source, one key, an ask and one signature block."
+carries = ["c06-request", "edition-3/sources-one"]

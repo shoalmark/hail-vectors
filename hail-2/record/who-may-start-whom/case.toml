@@ -1,0 +1,3 @@
+rule = "define.wake"
+checks = ["record"]
+about = "An organisation. The lead of a team, the organisation's principal and a member each hold a grant of bot.wake. The lead reaches the other bots of its team. The principal reaches the leads of the other teams and no builder of theirs. The member reaches the bots of the team its grant names. An owner starts every bot, the two principals too, and nobody else starts those. A bot without a grant starts nobody."

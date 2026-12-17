@@ -1,0 +1,3 @@
+rule = "define.covered"
+checks = ["record"]
+about = "The hails of a member without a key carry a block of nobody's key, of another member's and of a root key: each stands unsigned, and no key counts for it."

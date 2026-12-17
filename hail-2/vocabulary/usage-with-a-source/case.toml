@@ -1,0 +1,3 @@
+rule = "define.record-marker"
+checks = ["envelope", "vocabulary"]
+about = "A checkpoint holds no source."

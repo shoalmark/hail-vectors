@@ -1,0 +1,5 @@
+rule = "define.pin"
+checks = ["record"]
+about = "The reader pinned a record with another first hail."
+carries = ["owner-keys/002-recovery", "owner-keys/003-unverified-then-recovery"]
+changed = "The roster counted a recovery made in person after every key was lost. hail/2 lets no reader follow a new beginning by itself: the record is another record until a person pins it."

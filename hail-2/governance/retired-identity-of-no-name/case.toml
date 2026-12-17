@@ -1,0 +1,3 @@
+rule = "define.names"
+checks = ["envelope", "vocabulary", "body"]
+about = "An entry of no name is faulted for its name and read no further."

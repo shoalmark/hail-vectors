@@ -1,0 +1,3 @@
+rule = "define.homes"
+checks = ["envelope", "vocabulary", "body"]
+about = "Who answers for the bot is not known; that its home is nobody of the record is known all the same."

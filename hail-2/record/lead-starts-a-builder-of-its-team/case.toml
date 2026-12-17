@@ -1,0 +1,4 @@
+rule = "rule.start"
+checks = ["record"]
+about = "The lead of a team holds a grant of bot.wake and starts a session of a builder of its own team: the START stands, and the session runs and holds no matter. The team has two bots of that kind; the start is of the one it names."
+carries = ["sessions/007-lead-own-builder", "sessions/023-one-kind-two-bots"]

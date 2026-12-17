@@ -1,0 +1,3 @@
+rule = "define.urls"
+checks = ["envelope", "vocabulary", "body"]
+about = "The repository is faulted and so not known: the store is not held against it."

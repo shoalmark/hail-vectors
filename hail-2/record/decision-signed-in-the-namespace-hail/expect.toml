@@ -1,0 +1,29 @@
+format = "record-1"
+inputs-sha256 = "527b948564a67b16b73352a80f1987267bc22c0f3a6d05a3fbdaa9d34e11f8c5"
+verdict = "read"
+record-id = "b762bf80e1827dffbceffaa80a33f4ade615e2ca38fa67878ce25218bd3c84f5"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "b762bf80e1827dffbceffaa80a33f4ade615e2ca38fa67878ce25218bd3c84f5"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.alex-es4ft5"
+sha256 = "21ecbcb61aad26ff6513ebc8d9550e3f09eabe4541dca56efe3bff74a6958293"
+result = "stands"
+
+[[hail]]
+id = "20261209T1003Z-org.coordinator-n0bp1c"
+sha256 = "94d68d38eb517c17a78b286fc8366a7b6648e58f5f343bf7a41542565ed986c1"
+result = "stands"
+cover = "signed"
+signer = "org.coordinator"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIH3PNwPVUIFuq44NQnoyaPVxndm9ZAquDuVwvU4W6cD2"]
+
+[[hail]]
+id = "20261209T1004Z-person.morgan-w7jx8k"
+sha256 = "f02df43125b864be0bb981b00c90412231e30bfbe20473cc7ec290b30804080f"
+result = "void"
+code = "h-signature-required"

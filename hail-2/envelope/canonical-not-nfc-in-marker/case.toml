@@ -1,0 +1,5 @@
+rule = "define.canonical"
+checks = ["envelope"]
+about = "A marker ending in U+212A KELVIN SIGN, which NFC maps to K."
+carries = ["canonical-nfc-kelvin-sign"]
+changed = "hail/1 read a hail out of a message and rebuilt its canonical form first; a hail/2 file is canonical as filed and holds nothing else."

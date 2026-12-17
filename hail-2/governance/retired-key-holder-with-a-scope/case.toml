@@ -1,0 +1,3 @@
+rule = "define.values"
+checks = ["envelope", "vocabulary", "body"]
+about = "A scope in an address of a body."

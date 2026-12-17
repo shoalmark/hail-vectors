@@ -1,0 +1,3 @@
+rule = "define.public-key"
+checks = ["envelope", "vocabulary", "body"]
+about = "A key whose base64 text is not the one form base64 gives its bytes."

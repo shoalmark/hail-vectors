@@ -1,0 +1,3 @@
+rule = "define.public-key"
+checks = ["envelope", "vocabulary", "body"]
+about = "The application is ssh, a colon and a name."

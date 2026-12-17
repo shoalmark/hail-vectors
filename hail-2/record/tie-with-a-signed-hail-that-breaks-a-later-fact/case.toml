@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "no-tie"
+checks = ["record"]
+about = "Two hails in one commit name the head and are rightly signed; one of them drops an entry of a table. Both are rightly sent and signed, so they tie, and the tie comes first."

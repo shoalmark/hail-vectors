@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "4cc9691265f6f53a5974c1046fd8941b63b270b20dee088c35daa7289fa8ea76"
+reports = []
+
+[[faults]]
+code = "h-url-form"
+location = "body teams/rust/public-destinations"

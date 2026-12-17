@@ -1,0 +1,3 @@
+entry = "check.checkpoints"
+checks = ["tree"]
+about = "A person's second profile follows the first. The tree holds the body of the second: allowed."

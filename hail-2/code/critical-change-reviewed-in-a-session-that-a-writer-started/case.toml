@@ -1,0 +1,4 @@
+entry = "define.session-started-by"
+fact = "merge-independent"
+checks = ["code"]
+about = "The same record. The commit of the change states an identity of the principal of the organisation's team as its author, and that bot started the session of the reviewer: who wrote the change chose what its reviewer was told. Refused."

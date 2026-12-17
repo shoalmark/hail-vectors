@@ -1,0 +1,9 @@
+format = 3
+verdict = "not-judged"
+fault-count = 0
+file-sha256 = "1addc5d3e96050725e0ff71e85db1bd5b6b154555bcd4c9d4e9df6f02a93a409"
+reports = []
+
+[[not-judged]]
+code = "h-option-unknown"
+location = "header option-f"

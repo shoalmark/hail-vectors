@@ -1,0 +1,3 @@
+rule = "define.origins"
+checks = ["envelope", "vocabulary", "body"]
+about = "A store at the origin of a repository of the record, written in another form."

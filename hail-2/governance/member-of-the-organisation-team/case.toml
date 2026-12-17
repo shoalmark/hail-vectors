@@ -1,0 +1,4 @@
+rule = "define.member-scope"
+checks = ["envelope", "vocabulary", "body"]
+about = "A person's teams are not the organisation's team."
+carries = ["deciders/007-scope-org"]

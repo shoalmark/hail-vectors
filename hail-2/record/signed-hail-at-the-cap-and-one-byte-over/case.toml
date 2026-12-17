@@ -1,0 +1,3 @@
+rule = "define.own-reading"
+checks = ["record"]
+about = "Two hails of a member, each signed. The file of the first holds 65,536 bytes, its signature block included: it stands. The file of the second holds one byte more: its own reading refuses it, and it is void where it lands."

@@ -1,0 +1,3 @@
+rule = "rule.usage"
+checks = ["record"]
+about = "A session files two checkpoints of running totals for itself; the record holds no START of it. Both stand. The first adds what it states; the second adds what each counter has grown. The first is of the time it was written at; the second states the end of its window, and is of that time."

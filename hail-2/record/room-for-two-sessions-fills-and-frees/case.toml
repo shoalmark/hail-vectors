@@ -1,0 +1,4 @@
+rule = "rule.start"
+fact = "start-room"
+checks = ["record"]
+about = "The entry of a bot states two sessions. Two STARTs stand; a third is void while both run. One of the two ends itself, and a START of a new value stands: the room is counted on the sessions that run where the START lands."

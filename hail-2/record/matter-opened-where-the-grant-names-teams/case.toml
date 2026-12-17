@@ -1,0 +1,4 @@
+rule = "rule.matter"
+fact = "matter-act"
+checks = ["record"]
+about = "The grant names the team docs in its key in: it reaches docs and no other team, the holder's home neither."

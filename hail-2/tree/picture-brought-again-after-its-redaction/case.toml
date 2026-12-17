@@ -1,0 +1,4 @@
+entry = "check.filing"
+fact = "filing-pictures"
+checks = ["tree"]
+about = "A REDACTION took a picture, and a commit of the record took its file away. A later commit brings the same picture again, which the profile still names: refused. What was taken is not brought again."

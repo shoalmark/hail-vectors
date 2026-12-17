@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "793bf2b06beadd1286495eca8f06cffe75504727f384dd63f728bba20726c3d2"
+reports = []
+
+[[faults]]
+code = "h-role-act"
+location = "body people/alex/grants/2/act"

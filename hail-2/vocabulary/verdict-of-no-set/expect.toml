@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "dd1597c87fe915b25467c5ef93a41bf75cb134a7ad86a3b48362e6f3e3fa8efd"
+reports = []
+
+[[faults]]
+code = "h-keyword-form"
+location = "header verdict"

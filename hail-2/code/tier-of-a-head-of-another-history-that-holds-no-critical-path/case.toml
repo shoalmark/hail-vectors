@@ -1,0 +1,3 @@
+entry = "define.tier"
+checks = ["code"]
+about = "W is the one commit of another history. It holds one file of sources and nothing that fits a critical path, not even the pointer file. It shares no commit with the default branch: a change without a merge base is critical, whatever it holds."

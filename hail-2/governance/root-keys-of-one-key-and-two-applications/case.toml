@@ -1,0 +1,3 @@
+rule = "define.key-unique"
+checks = ["envelope", "vocabulary", "body"]
+about = "The application is no part of what makes two keys the same."

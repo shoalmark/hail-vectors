@@ -1,0 +1,25 @@
+hail/2-draft
+id: 20261209T1003Z-person.bo-n0bp1c
+from: person.bo
+to: record
+re: none
+marker: SELF-GOVERNANCE
+written-at: 2026-12-09T10:03:00Z
+after: 20261209T1001Z-person.morgan-7jx8ky 77219f8340d6fd7d95227d34a03d263acf5e926bb3c9a52701b878510e4e8eb2
+sources: 0
+[self]
+[self.bo]
+keys = { a = { public = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGjMFgVgm/KiZA+qJg8zxFuIjdl7l2zJToKZsb19fN4K", kind = "signing", namespaces = ["hail"], label = "laptop", added = "2026-12-09" } }
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgU7n8HSm93fcrBTkyt+RJsXFRPW
+5jxktYmD4VtkSu4F0AAAAPaGFpbC1nb3Zlcm5hbmNlAAAAAAAAAAZzaGE1MTIAAABTAAAA
+C3NzaC1lZDI1NTE5AAAAQAZT/ciw5YHawTUzByym6EIgsKI9qdqqAk6iq+ORTUyFAuPQeW
+VYr2wrVXwDiX8hvbyzAESZEgmwptzwwLzc+AE=
+-----END SSH SIGNATURE-----
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgaMwWBWCb8qJkD6omDzPEW4iN2X
+uXbMlOgpmxvX183goAAAAPaGFpbC1nb3Zlcm5hbmNlAAAAAAAAAAZzaGE1MTIAAABTAAAA
+C3NzaC1lZDI1NTE5AAAAQCcwA1MZch81Mgt5LWuVcNI3hnPHyn3GX0fRUryz9RoE30PYHo
+nRsLtI15nV8zCqzZIN1cxYkkbuPddA+lg+swc=
+-----END SSH SIGNATURE-----

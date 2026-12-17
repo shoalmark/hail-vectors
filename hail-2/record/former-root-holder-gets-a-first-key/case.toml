@@ -1,0 +1,3 @@
+rule = "rule.governance"
+checks = ["record"]
+about = "The same, and the former root holder gets a first key."

@@ -1,0 +1,3 @@
+rule = "define.name-of-a-file"
+checks = ["record"]
+about = "The file has an id line and no closing line: its reading finds no header."

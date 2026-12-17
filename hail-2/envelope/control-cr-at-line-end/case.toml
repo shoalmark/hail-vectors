@@ -1,0 +1,4 @@
+rule = "charset.frame-text"
+checks = ["envelope"]
+about = "Two carriage returns before the line feed of a body line."
+carries = ["control-cr-at-line-end"]

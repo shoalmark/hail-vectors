@@ -1,0 +1,3 @@
+rule = "define.source-value"
+checks = ["envelope"]
+about = "The form legacy: of revision 4 is no form: every existing hail is archived, and hail/2 names none of them."

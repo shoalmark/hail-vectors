@@ -1,0 +1,4 @@
+rule = "rule.merge-claim"
+fact = "merge-claim-open"
+checks = ["record"]
+about = "The verdict says changes-requested: no merge can be claimed on it."

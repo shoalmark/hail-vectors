@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "Signing is optional and root keys are named. A bot without a key, in a team that names no filer, and a member without a first key each send a STOP without a block: void. Their plain hails stand unsigned as before."

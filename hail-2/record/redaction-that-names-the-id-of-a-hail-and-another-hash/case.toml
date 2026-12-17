@@ -1,0 +1,4 @@
+rule = "rule.redaction"
+fact = "redaction-names"
+checks = ["record"]
+about = "A REDACTION names the id of a hail that stands and a hash that is not the hash of its file. A reference names a file by both: it names no file. Void, and the hail stands."

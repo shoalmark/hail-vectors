@@ -1,0 +1,4 @@
+entry = "check.checkpoints"
+fact = "checkpoint-profiles"
+checks = ["tree"]
+about = "The second profile is redacted, and the tree still holds its body: refused."

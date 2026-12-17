@@ -1,0 +1,3 @@
+rule = "define.source-value"
+checks = ["envelope"]
+about = "A path that begins with two dots, on a file without its sha256: the path has no form, whatever else is missing."

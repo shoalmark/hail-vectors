@@ -1,0 +1,84 @@
+# The roster cases on grants that end with a matter, and where each went. Written by make_record_cases.py.
+
+[case."carrying-filings/106-rev66-c1-06"]
+status = "later"
+why = "Whether a filing may land under a grant that has ended is asked by the tool that files; replay asks nobody's right to file (define.committer). That the grant has ended is held here (define.grant-in-force)."
+
+[case."deciders/035-unreadable-takeups-m1"]
+status = "carried"
+to = ["record/take-up-outside-the-teams"]
+changed = "The roster answered who may decide at a gate, off a grant and a Board, and could meet a take-up it could not read. In hail/2 a record is read whole or not at all; a take-up that is void takes nothing up, and all of it is hails in the record."
+
+[case."deciders/036-unreadable-takeups-o1"]
+status = "carried"
+to = ["record/ask-handed-back"]
+changed = "The roster answered who may decide at a gate, off a grant of tracker.answer and a Board. hail/2 has neither: the owners decide, a member decides what they have taken up, and all of it is hails in the record."
+
+[case."deciders/045-until-in-two-teams"]
+status = "carried"
+to = ["record/grant-until-a-matter-of-another-team"]
+changed = "The roster refused a grant whose until named a tracker outside the teams of its key in. hail/2 reads until where the grant is used, and asks only whether that matter is open."
+
+[case."deciders/073-rev66-c7-03"]
+status = "later"
+why = "As the case before it: asked by the tool that files."
+
+[case."filings/016-until-ended-earlier"]
+status = "later"
+why = "As the case before it: asked by the tool that files."
+
+[case."grants/006-filer-ended"]
+status = "carried"
+to = ["record/filer-whose-grant-ended-still-covers-its-team"]
+changed = "The roster let a filer file no more once its grant had ended. In hail/2 replay asks nobody's right to file: a filer covers the hails of its team while the team names it, and the tool that files asks whether the grant of hail.file is in force."
+
+[case."grants/026-until-closed-reopened"]
+status = "carried"
+to = ["record/grant-ends-with-its-matter"]
+changed = "The roster ended a grant with the closing of a tracker file. hail/2 has no tracker: the grant names a matter of the record, and ends where a hail that stands closes it."
+
+[case."grants/027-until-unreadable"]
+status = "carried"
+to = ["record/grant-until-a-matter-that-is-not-there"]
+changed = "The roster named an unreadable tracker as the cause. A record is whole or replay halts: a grant whose until names no matter of the record is not in force, with the code of an ended grant."
+
+[case."grants/028-until-unknown-prefix"]
+status = "carried"
+to = ["record/grant-until-a-matter-that-is-not-there"]
+changed = "The roster named an unreadable tracker as the cause. A record is whole or replay halts: a grant whose until names no matter of the record is not in force, with the code of an ended grant."
+
+[case."grants/047-until-history-unreadable"]
+status = "carried"
+to = ["record/grant-until-a-matter-that-is-not-there"]
+changed = "The roster named an unreadable tracker as the cause. A record is whole or replay halts: a grant whose until names no matter of the record is not in force, with the code of an ended grant."
+
+[case."grants/048-until-tracker-unreadable"]
+status = "carried"
+to = ["record/grant-until-a-matter-that-is-not-there"]
+changed = "The roster named an unreadable tracker as the cause. A record is whole or replay halts: a grant whose until names no matter of the record is not in force, with the code of an ended grant."
+
+[case."grants/051-until-other-team-prefix"]
+status = "carried"
+to = ["record/grant-until-a-matter-that-is-not-there"]
+changed = "The roster named an unreadable tracker as the cause. A record is whole or replay halts: a grant whose until names no matter of the record is not in force, with the code of an ended grant."
+
+[case."merges/018-until-ended"]
+status = "later"
+why = "Whether a merge may land under a grant that has ended is asked where merges are judged; that the grant has ended is held here."
+
+[case."merges/034-security-tracker-elsewhere"]
+status = "later"
+why = "What the tag security of a matter does to the tier of a change is asked where merges are judged. Who may set the tag is held here."
+
+[case."merges/035-security-tracker-elsewhere-unreadable"]
+status = "later"
+why = "As the case before it: asked where merges are judged."
+
+[case."merges/038-brief-tier-elsewhere"]
+status = "later"
+why = "As the case before it: asked where merges are judged."
+
+[case."reading-chain/038-h8-close-reopen"]
+status = "carried"
+to = ["record/grant-ends-with-its-matter"]
+changed = "The roster ended a grant with the closing of a tracker file. hail/2 has no tracker: the grant names a matter of the record, and ends where a hail that stands closes it."

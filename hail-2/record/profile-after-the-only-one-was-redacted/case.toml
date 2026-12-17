@@ -1,0 +1,3 @@
+rule = "define.profile-does"
+checks = ["record"]
+about = "The one profile of a member is redacted: that person has none. The next profile carries no supersedes and stands."

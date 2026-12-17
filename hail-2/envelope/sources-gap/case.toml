@@ -1,0 +1,4 @@
+rule = "define.sources"
+checks = ["envelope"]
+about = "The second source line carries the label of a third."
+carries = ["edition-3/sources-gap"]

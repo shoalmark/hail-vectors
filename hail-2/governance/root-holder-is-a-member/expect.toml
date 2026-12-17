@@ -1,0 +1,13 @@
+format = 3
+verdict = "refuse"
+fault-count = 2
+file-sha256 = "6af418b1737c4c08c2b8c36dc230bb2d7a00183ced6ffdaf6d4c134b6338f429"
+reports = []
+
+[[faults]]
+code = "h-gov-required"
+location = "body people/morgan/first-key"
+
+[[faults]]
+code = "h-gov-value"
+location = "body record/root-holder"

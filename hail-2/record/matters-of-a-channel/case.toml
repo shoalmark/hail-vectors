@@ -1,0 +1,4 @@
+rule = "rule.matter"
+fact = "matter-team"
+checks = ["record"]
+about = "In a channel a member and the member's bot each open a matter: everybody of the record does. A third opening hail names a team, and a channel has none."

@@ -1,0 +1,4 @@
+rule = "rule.merge-claim"
+fact = "merge-claim-no-tie"
+checks = ["record"]
+about = "One commit brings two claims on one verdict, neither naming the other. Nothing says which came first: both are void, and the merge is unclaimed."

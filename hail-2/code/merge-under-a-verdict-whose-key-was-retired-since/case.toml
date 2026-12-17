@@ -1,0 +1,3 @@
+entry = "define.merge-in-force"
+checks = ["code"]
+about = "The reviewer's key was replaced after the verdict and stands in the table of retired keys. A retirement takes nothing from what the key signed before: the verdict stands and is in force, also at the head of the record as it is. A guard asks: allowed."

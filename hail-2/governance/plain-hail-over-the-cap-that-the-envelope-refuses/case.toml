@@ -1,0 +1,3 @@
+rule = "define.address"
+checks = ["envelope", "vocabulary", "body"]
+about = "An INFORMATION of 65,537 bytes whose from line gives a person a session. The envelope refuses it, and that is its one fault: the limit of a file is asked where the reading of the hail gives no fault and no notice."

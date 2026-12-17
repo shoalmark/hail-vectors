@@ -1,0 +1,13 @@
+hail/2-draft
+id: 20261209T1003Z-person.ana-n0bp1c
+from: person.ana
+to: person.bob
+re: none
+marker: INFORMATION
+written-at: 2026-12-09T10:03:00Z
+after: 20261209T1001Z-person.ana-7jx8ky 1318ac7cbacbe0896279e5411688e5e8bf9078e3d736a371f9ad98352c516352
+after: 20261209T1002Z-person.ana-es4ft5 a1c085069cb9e8ff6e9e653a890db3706591ef431032d8a62a2ff6f94348eb05
+sources: 1
+[src#1] hail:20261209T1002Z-person.ana-es4ft5 a1c085069cb9e8ff6e9e653a890db3706591ef431032d8a62a2ff6f94348eb05
+See [src#1].
+end hail/2-draft

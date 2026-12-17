@@ -1,0 +1,4 @@
+rule = "rule.decision"
+fact = "decision-no-tie"
+checks = ["record"]
+about = "The owner has decided an ask. One commit brings two decisions that each name that decision in supersedes: one says talk, one takes the other option. Each would take the place of the one decision: a tie, and neither stands. The first decision stays in force. The same on a second ask, with the two files in the other order of their paths: the same result."

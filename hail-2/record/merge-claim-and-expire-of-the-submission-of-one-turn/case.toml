@@ -1,0 +1,4 @@
+rule = "rule.merge-claim"
+fact = "merge-claim-no-tie"
+checks = ["record"]
+about = "The submission gives a time by which the reviewer is to answer, and the time has passed. The principal of the audit team called the head ready; the reviewer that the submission is to still owes its answer. One commit brings the owner's claim on the verdict and the builder's EXPIRE of the submission. Both would change the submission, and nothing says which came first: both are void."

@@ -1,0 +1,4 @@
+rule = "rule.redaction"
+fact = "redaction-names"
+checks = ["record"]
+about = "A REDACTION names, with the key of a picture, the path of a hail and the hash of its bytes: void, that is no path of a picture. A later commit takes the file of the hail away: the path is named as taken away, and the hail stands as it stood."

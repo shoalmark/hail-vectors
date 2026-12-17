@@ -1,0 +1,4 @@
+entry = "check.filing"
+fact = "filing-reads"
+checks = ["tree"]
+about = "The hail carries its sender's signature and a second block that verifies against nothing. Replay would let it stand by the one; a filing refuses the block that does not verify."

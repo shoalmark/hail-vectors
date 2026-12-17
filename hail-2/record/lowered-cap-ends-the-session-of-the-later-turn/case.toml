@@ -1,0 +1,3 @@
+rule = "define.session-ends-with"
+checks = ["record"]
+about = "A bot may run two sessions. One commit brings a plain hail and two STARTs of that bot. The second START names the plain hail in after and lies at the earliest path: it lands before the first START and is of the later turn. Both stand. A governing hail then states one session no more. The session whose START is of the later turn ends, though its file landed first."

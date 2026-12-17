@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "may-govern"
+checks = ["record"]
+about = "In a channel a member, not the host, sends a governing hail."

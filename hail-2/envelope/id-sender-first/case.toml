@@ -1,0 +1,3 @@
+rule = "slot.id"
+checks = ["envelope"]
+about = "The sender before the time: the form of hail/1."

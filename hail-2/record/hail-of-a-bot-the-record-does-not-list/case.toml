@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "sender-listed"
+checks = ["record"]
+about = "The sender is a bot the governing state does not hold; the filer of the team it names signs."

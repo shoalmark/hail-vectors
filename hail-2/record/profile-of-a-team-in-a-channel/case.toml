@@ -1,0 +1,4 @@
+rule = "rule.profile"
+fact = "profile-by"
+checks = ["record"]
+about = "A channel has no team. Its host sends a profile for one: void."

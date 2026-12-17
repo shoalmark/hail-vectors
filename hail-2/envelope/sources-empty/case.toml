@@ -1,0 +1,3 @@
+rule = "define.header"
+checks = ["envelope"]
+about = "A sources line with no value."

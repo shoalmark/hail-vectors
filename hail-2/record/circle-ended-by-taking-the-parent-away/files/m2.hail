@@ -1,0 +1,21 @@
+hail/2-draft
+id: 20261209T1004Z-rust.planner-w7jx8k
+from: rust.planner sess-1
+to: org.coordinator
+re: none
+marker: INFORMATION
+written-at: 2026-12-09T10:04:00Z
+after: 20261209T1001Z-person.morgan-7jx8ky 355a7d23778e9f79991e80a2407f7708fdd8e871db331588f2f19a04963c2fbb
+after: 20261209T1003Z-rust.planner-n0bp1c f52314a54f9c263138d292bfe95efd125d2781215d6e6a31813a6b851b644e4f
+matter-name: m2
+matter-title: The lane
+matter-parent: 20261209T1003Z-rust.planner-n0bp1c f52314a54f9c263138d292bfe95efd125d2781215d6e6a31813a6b851b644e4f
+sources: 0
+The lane is open.
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgA8AJxdon19BLMpqmjuLvhqP1MB
+Uin+WorVSwRkJzsEMAAAAEaGFpbAAAAAAAAAAGc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUx
+OQAAAEDdQT3912sWgXmZWo86MMFxed3R3eA0WVZPBZG2jcUlP6AB3OpF/URlYkw8dEJxBm
+6l2zNbPtyCHnJwuZVORWsD
+-----END SSH SIGNATURE-----

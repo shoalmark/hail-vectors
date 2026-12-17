@@ -1,0 +1,3 @@
+rule = "define.own-reading"
+checks = ["record"]
+about = "A personal record's second hail calls the record a channel and keeps the body of a personal record: its own reading fails first, at the role of its person."

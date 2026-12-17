@@ -1,0 +1,6 @@
+format = "code-1"
+inputs-sha256 = "136dab996ba6cdcf23376130f0f399b378886b684a0fbb205c662ecc87bbc7ac"
+verdict = "refused"
+check = "repository"
+fact = "default-known"
+code = "h-default-branch"

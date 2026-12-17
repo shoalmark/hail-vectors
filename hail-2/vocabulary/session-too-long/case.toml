@@ -1,0 +1,3 @@
+rule = "define.value"
+checks = ["envelope", "vocabulary"]
+about = "A session of sixty-five bytes."

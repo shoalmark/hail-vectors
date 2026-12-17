@@ -1,0 +1,4 @@
+rule = "define.body-toml"
+checks = ["envelope", "vocabulary", "body"]
+about = "An array of tables."
+carries = ["syntax/002-array-of-tables"]

@@ -1,0 +1,3 @@
+rule = "block.signature"
+checks = ["envelope"]
+about = "The same, then the last line of its own label: the block ends there, and a line between is not base64."

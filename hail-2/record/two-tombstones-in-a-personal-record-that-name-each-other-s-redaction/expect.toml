@@ -1,0 +1,62 @@
+format = "record-1"
+inputs-sha256 = "2a88558d19a30b9ff255b9e58b23284fee44e2af9fbdfa1cabde56c5cfc28bca"
+verdict = "read"
+record-id = "7557275fb2c25ea7f67ff0dbd4877f59e0ef3fb9ad4112e0a4e667a295777a47"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+changed = 2
+redactions = 2
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "7557275fb2c25ea7f67ff0dbd4877f59e0ef3fb9ad4112e0a4e667a295777a47"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-morgan.helper-es4ft5"
+sha256 = "917ea7ecf472f50519842ffae7fe72e92dcd235b4dfcbb73637c8b3e3a4e5752"
+result = "void"
+code = "h-redacted"
+by = "20261209T1004Z-person.morgan-w7jx8k"
+
+[[hail]]
+id = "20261209T1003Z-morgan.helper-n0bp1c"
+sha256 = "3aae98bbaa11634494f297c741fca4923a5f225913fab154215fe27e8074b9df"
+result = "void"
+code = "h-redacted"
+by = "20261209T1005Z-person.morgan-3es4ft"
+
+[[hail]]
+id = "20261209T1004Z-person.morgan-w7jx8k"
+sha256 = "ac8e54759337e6a89b1065aa30b59abfee83fcf644a32ce0d6bb9e8d8992f7de"
+result = "stands"
+cover = "signed"
+signer = "person.morgan"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9"]
+
+[[hail]]
+id = "20261209T1005Z-person.morgan-3es4ft"
+sha256 = "1aaf3c5f9edda87e7c0b0060c7ea97bba2766e11826f4a7f3524e56c574e9c27"
+result = "stands"
+cover = "signed"
+signer = "person.morgan"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9"]
+
+[[redaction]]
+id = "20261209T1004Z-person.morgan-w7jx8k"
+sha256 = "ac8e54759337e6a89b1065aa30b59abfee83fcf644a32ce0d6bb9e8d8992f7de"
+takes = "20261209T1002Z-morgan.helper-es4ft5 917ea7ecf472f50519842ffae7fe72e92dcd235b4dfcbb73637c8b3e3a4e5752"
+
+[[redaction]]
+id = "20261209T1005Z-person.morgan-3es4ft"
+sha256 = "1aaf3c5f9edda87e7c0b0060c7ea97bba2766e11826f4a7f3524e56c574e9c27"
+takes = "20261209T1003Z-morgan.helper-n0bp1c 3aae98bbaa11634494f297c741fca4923a5f225913fab154215fe27e8074b9df"
+
+[[mutated]]
+path = "events/hails/2026/12/09/20261209T1002Z-morgan.helper-es4ft5.txt"
+commit = "c6"
+what = "changed"
+
+[[mutated]]
+path = "events/hails/2026/12/09/20261209T1003Z-morgan.helper-n0bp1c.txt"
+commit = "c6"
+what = "changed"

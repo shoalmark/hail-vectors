@@ -1,0 +1,3 @@
+rule = "define.pin"
+checks = ["record"]
+about = "The reader pinned other root keys than the record first names."

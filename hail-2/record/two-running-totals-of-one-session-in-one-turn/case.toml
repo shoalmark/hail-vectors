@@ -1,0 +1,3 @@
+rule = "define.close-tie"
+checks = ["record"]
+about = "One commit brings two running totals of one session, and neither names the other in after: one turn. Which of the two came first, nothing but the bytes of their paths could say, and what each adds would hang on it. A tie: neither counts. The next commit brings a running total and beside it a difference for that session: a difference adds what it states, whatever came before, and the two are in no tie. Both stand; the session mixes the two modes, and each is marked."

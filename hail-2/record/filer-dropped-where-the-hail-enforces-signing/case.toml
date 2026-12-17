@@ -1,0 +1,3 @@
+rule = "define.cover-kept"
+checks = ["record"]
+about = "The hail enforces signing and drops the filer of a team. That cover is kept is asked where the hail's signing is optional: under enforced signing nobody is heard unsigned. The bot without a key is covered by nobody from there, as in every record with enforced signing."

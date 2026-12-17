@@ -1,0 +1,19 @@
+hail/2-draft
+id: 20261209T1003Z-person.alex-n0bp1c
+from: person.alex
+to: record
+re: none
+marker: SELF-GOVERNANCE
+written-at: 2026-12-09T10:03:00Z
+after: 20261209T1002Z-person.morgan-es4ft5 cf68dc8951cad8232fbfaa143d2829e855168bac538c496f26344cba602f3e4f
+sources: 0
+[self]
+[self.alex]
+intervals = {  }
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAghjYTv56jkj123kMU1B37PRP5Uq
+fdQs2Uxe/q8A5SkHgAAAAPaGFpbC1nb3Zlcm5hbmNlAAAAAAAAAAZzaGE1MTIAAABTAAAA
+C3NzaC1lZDI1NTE5AAAAQJ/XlYUlwDS6Yu7nzw/o+hvbEceg0OaX7F7/r43zrdyfkfZ5oZ
+LItY2HwX2vcVxevYaMw8EB0YuWO1mZ2y+CaQ4=
+-----END SSH SIGNATURE-----

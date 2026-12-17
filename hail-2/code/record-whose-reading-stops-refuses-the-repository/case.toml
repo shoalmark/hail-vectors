@@ -1,0 +1,4 @@
+entry = "define.record-whole"
+fact = "record-whole"
+checks = ["code"]
+about = "A governing hail of the record states rules-version 2: it is not judged, and the reading stops there. The state at the head of the record is not known. The check does not go by the state before: it refuses."

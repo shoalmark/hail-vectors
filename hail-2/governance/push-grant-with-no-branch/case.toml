@@ -1,0 +1,4 @@
+rule = "define.grants"
+checks = ["envelope", "vocabulary", "body"]
+about = "An empty list where one is needed."
+carries = ["syntax/007-empty-branches"]

@@ -1,0 +1,4 @@
+entry = "check.filing"
+fact = "filing-named-in-after"
+checks = ["tree"]
+about = "A member holds a grant to stop the bots of a team until one matter is closed, and a grant to close matters. One commit brings the member's hail that closes that matter and the member's STOP, and neither names the other in after. The STOP is of no matter and carries no key of one; whether its grant is in force where it lands would hang on the bytes of two paths: refused. Every other hail of a commit leans on a hail that changes a matter."

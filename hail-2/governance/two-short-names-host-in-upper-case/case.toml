@@ -1,0 +1,5 @@
+rule = "define.origins"
+checks = ["envelope", "vocabulary", "body"]
+about = "The host's case is no part of the origin."
+carries = ["syntax/040-url-host-case"]
+changed = "The roster asked whether two URLs have one origin; hail/2 shows it by refusing a second short name for it."

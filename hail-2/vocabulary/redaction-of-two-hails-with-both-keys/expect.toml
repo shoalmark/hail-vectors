@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "afdb741c0cc199f5f49718925bc47ad3da9a3f6a17c0e547dc11ba7eef4eaa20"
+reports = []
+
+[[faults]]
+code = "h-receipt-re"
+location = "header re"

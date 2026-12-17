@@ -1,0 +1,3 @@
+rule = "define.close-tie"
+checks = ["record"]
+about = "A member has taken an ask up. One commit brings the owner's decision and the member's hand-back, neither naming the other, and the member's own decision, which names the hand-back in after. The first two are of one turn and both would change the ask: a tie, and neither stands. The member's decision is of the next turn. It finds the ask open and still in the member's hands, for the hand-back did not stand: it stands and closes the ask. An owner who means otherwise decides again and names that decision in supersedes."

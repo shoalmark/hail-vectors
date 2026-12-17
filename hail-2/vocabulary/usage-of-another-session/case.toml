@@ -1,0 +1,3 @@
+rule = "hail.USAGE"
+checks = ["envelope", "vocabulary"]
+about = "Another bot files the checkpoint of a session."

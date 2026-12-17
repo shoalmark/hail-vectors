@@ -1,0 +1,3 @@
+entry = "define.merge-head"
+checks = ["code"]
+about = "The same record and the same merge, asked later and not by a guard: the facts are asked at the head the merge names, where the grant was in force. Allowed. Whether the matter was closed before the branch moved, a guard holds."

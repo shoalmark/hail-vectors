@@ -1,0 +1,3 @@
+rule = "define.addressees"
+checks = ["record"]
+about = "Hails to a bot name a session of it. Each is read as a hail to the bot: the bot's DONE closes what the request asked; the owner's STOP stands, and so does the AWAY to the principal; the decision, which names two sessions of the bot that asked, is to that bot, and the bot claims it. A request that names two sessions of one bot asks that bot once, and the bot holds hail.answer toward the person who sent it."

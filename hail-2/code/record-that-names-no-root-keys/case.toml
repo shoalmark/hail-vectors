@@ -1,0 +1,4 @@
+entry = "define.pointer-record"
+fact = "pointer-record"
+checks = ["code"]
+about = "The record names no root keys, so no reader pins any. The pointer file names the record by its id and holds a key. The file holds the first root keys of the record, and this record has none: refused. Nothing is reviewed or merged under a record without root keys."

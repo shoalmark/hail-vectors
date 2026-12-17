@@ -1,0 +1,4 @@
+rule = "define.grants"
+checks = ["envelope", "vocabulary", "body"]
+about = "A grant says how it was earned."
+carries = ["merges/022-earned"]

@@ -1,0 +1,4 @@
+rule = "rule.submission"
+fact = "submission-signed"
+checks = ["record"]
+about = "The same commit, in a record whose team names its filer: the REQUEST of the bot without a key is signed by the filer. By the order of landing it pins no head, and stands vouched for as any hail of the bot. By the turns it pins a head. The rule of a submission asks whether its own sender signed it where it landed: a filer did, and it is void."

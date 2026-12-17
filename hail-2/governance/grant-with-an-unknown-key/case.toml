@@ -1,0 +1,5 @@
+rule = "define.grants"
+checks = ["envelope", "vocabulary", "body"]
+about = "A key that is no grant key."
+carries = ["deciders/043-unknown-key", "unknowns/007-grant-key-check", "unknowns/008-grant-key-bot"]
+changed = "The roster let a bot read on where its check refused; hail/2 gives one result for every reader."

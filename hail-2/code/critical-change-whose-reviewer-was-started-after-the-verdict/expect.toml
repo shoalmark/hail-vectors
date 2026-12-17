@@ -1,0 +1,6 @@
+format = "code-1"
+inputs-sha256 = "1272512d11c786916afdf4df0385dda2b8aa77e16db66f4dad86d62842ef2ddc"
+verdict = "refused"
+check = "merge"
+fact = "merge-independent"
+code = "h-verdict-independence"

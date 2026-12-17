@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "The root key signs the hail of a bot without a key: only the filer of its team vouches."

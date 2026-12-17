@@ -1,0 +1,4 @@
+entry = "check.filing"
+fact = "filing-one-parent"
+checks = ["tree"]
+about = "The same commit, with two parents: refused. The facts that ask nothing of what a file holds come first."

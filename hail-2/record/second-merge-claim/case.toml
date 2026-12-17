@@ -1,0 +1,4 @@
+rule = "rule.merge-claim"
+fact = "merge-claim-open"
+checks = ["record"]
+about = "The first claim stands. A second claim on the same verdict is void: the first claim wins."

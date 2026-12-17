@@ -1,0 +1,3 @@
+rule = "define.keys"
+checks = ["envelope", "vocabulary", "body"]
+about = "The key in of the grant is faulted; its act stands, so the bot must sign and has no key."

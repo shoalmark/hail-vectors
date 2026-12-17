@@ -1,0 +1,3 @@
+entry = "define.fold"
+checks = ["code"]
+about = "The record lists a path with the letter U+1F82. That letter comes apart into U+1F02 and U+0345, U+1F02 into U+1F00 and U+0300, and U+1F00 into U+03B1 and U+0313. The change adds the path written with those four code points: the same path. Critical."

@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "ef15c41e336441fa4af746301442e35725cca30d62d4622d1d87934cfc515bc0"
+reports = []
+
+[[faults]]
+code = "h-name-form"
+location = "body kinds/planner/name"

@@ -1,0 +1,3 @@
+rule = "define.value"
+checks = ["envelope", "vocabulary"]
+about = "A person named as a device of Windows."

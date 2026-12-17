@@ -1,0 +1,3 @@
+rule = "define.origins"
+checks = ["envelope", "vocabulary", "body"]
+about = "The host's case is no part of the origin."

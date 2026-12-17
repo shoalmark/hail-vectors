@@ -1,0 +1,3 @@
+entry = "define.holds-push"
+checks = ["code"]
+about = "A bot of the team that holds no grant of forge.push pushes a lane: not held."

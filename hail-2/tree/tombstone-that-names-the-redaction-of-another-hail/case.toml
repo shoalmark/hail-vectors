@@ -1,0 +1,4 @@
+entry = "check.filing"
+fact = "filing-adds"
+checks = ["tree"]
+about = "Two hails are redacted, each by a REDACTION of its own. A commit changes the file of the first into a tombstone that names the REDACTION of the second: refused."

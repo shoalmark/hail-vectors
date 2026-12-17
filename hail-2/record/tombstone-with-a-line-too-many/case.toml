@@ -1,0 +1,4 @@
+rule = "rule.redaction"
+fact = "redaction-names"
+checks = ["record"]
+about = "A file of the form tombstone holds a line that the form does not have. It is no tombstone: refused, and it states no id that a reader takes. The REDACTION after it names a hail that the record does not hold: void."

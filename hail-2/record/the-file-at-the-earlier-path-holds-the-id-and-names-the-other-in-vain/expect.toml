@@ -1,0 +1,24 @@
+format = "record-1"
+inputs-sha256 = "d056af4b567426cdb7953315cc95d9b70e8dbaff343e4fb6dfd735917a8bb28e"
+verdict = "read"
+record-id = "b762bf80e1827dffbceffaa80a33f4ade615e2ca38fa67878ce25218bd3c84f5"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "b762bf80e1827dffbceffaa80a33f4ade615e2ca38fa67878ce25218bd3c84f5"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.alex-es4ft5"
+sha256 = "a903a507cfa66f647b2beb255384c03687bc39645b35c1b6c81318a0888bf29d"
+result = "stands"
+cover = "signed"
+signer = "person.alex"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIIY2E7+eo5I9dt5DFNQd+z0T+VKn3ULNlMXv6vAOUpB4"]
+
+[[hail]]
+id = "20261209T1002Z-person.alex-es4ft5"
+sha256 = "29a4cec971af08af968393f19923f37fcf8f23641984a4c1addd4136385a43b6"
+result = "void"
+code = "h-id-duplicate-path"

@@ -1,0 +1,3 @@
+entry = "check.checkpoints"
+checks = ["tree"]
+about = "A governing hail of rules-version 2 lands, and hail.toml holds its body, as a tool of that version writes it. This reader does not know the state at the head: the check is not judged, with the cause of the stop, and gives no fault."

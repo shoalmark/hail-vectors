@@ -1,0 +1,4 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "A word of no set."
+carries = ["unknowns/003-core-value"]

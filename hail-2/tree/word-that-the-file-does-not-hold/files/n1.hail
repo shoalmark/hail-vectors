@@ -1,0 +1,18 @@
+hail/2-draft
+id: 20261209T1002Z-person.alex-es4ft5
+from: person.alex
+to: org.coordinator
+re: none
+marker: INFORMATION
+written-at: 2026-12-09T10:02:00Z
+after: 20261209T1001Z-person.morgan-7jx8ky d65844f05c79cdd86858bff1485a35c6d358fb9f1661994cc5415f1506bf9b1b
+sources: 1
+[src#1] rust:src/lib.rs@1111111111111111111111111111111111111111:2-2 walk();
+See [src#1].
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAghjYTv56jkj123kMU1B37PRP5Uq
+fdQs2Uxe/q8A5SkHgAAAAEaGFpbAAAAAAAAAAGc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUx
+OQAAAECf1Oqie8n7pgakpBY1JR5zxRhBsL6hKcR11VI5prSE+Q+Ki8r/dVmbt+nQx8u+Af
+j5mBMB0+qsbUR+JU4vR1sF
+-----END SSH SIGNATURE-----

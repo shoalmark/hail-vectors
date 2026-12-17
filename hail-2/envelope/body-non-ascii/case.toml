@@ -1,0 +1,5 @@
+rule = "define.canonical"
+checks = ["envelope"]
+about = "Text other than ASCII, filed in NFC."
+carries = ["canonical-non-ascii-body"]
+changed = "hail/1 composed the text while reading; a hail/2 file is filed in NFC."

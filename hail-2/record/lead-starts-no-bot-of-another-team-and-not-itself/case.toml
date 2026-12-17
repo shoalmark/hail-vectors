@@ -1,0 +1,5 @@
+rule = "rule.start"
+fact = "start-may"
+checks = ["record"]
+about = "A lead with a grant of bot.wake starts a session of another team's builder, and one of itself: each is void. A lead's grant reaches the other bots of its own team."
+carries = ["sessions/008-lead-other-builder", "sessions/009-lead-self"]

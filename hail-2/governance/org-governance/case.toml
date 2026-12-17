@@ -1,0 +1,5 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "The governance of an organisation: two root keys of the two key types, a member who may merge, two teams, and four bots, one of them without a key."
+carries = ["deciders/001-identity-bare", "teams/001-no-required", "teams/004-no-definition", "teams/016-repo-only-place", "teams/018-two-repo-only", "unknowns/020-owner-acts-list", "owner-keys/014-both-ed25519-types", "discovery/027-two-origins"]
+changed = "discovery/027: The roster took the URLs of one origin alone; a record of hail/2 lists repositories of any origin.; teams/004: The roster passed this with a remark; a reader of hail/2 gives no remark, a writing tool may."

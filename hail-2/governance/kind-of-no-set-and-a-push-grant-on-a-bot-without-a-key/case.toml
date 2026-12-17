@@ -1,0 +1,3 @@
+rule = "define.keys"
+checks = ["envelope", "vocabulary", "body"]
+about = "Whatever the kind is, the bot must sign: in a personal record and a channel every bot must, and in an organisation's it holds forge.push."

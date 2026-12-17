@@ -1,0 +1,7 @@
+rule = "pattern.signature-label"
+checks = ["envelope"]
+about = "The label is SSH SIGNATURE: all that stands between the two fixed parts of the line."
+
+[[under-rules-1]]
+code = "h-signature-label"
+location = "signature 1"

@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "207422e447a4202b9beaca23ede4c064113df1931596e7c5330061477da8eb67"
+reports = []
+
+[[faults]]
+code = "h-id"
+location = "header matter-parent"

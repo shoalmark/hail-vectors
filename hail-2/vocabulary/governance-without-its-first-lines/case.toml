@@ -1,0 +1,3 @@
+rule = "define.rules-version"
+checks = ["envelope", "vocabulary"]
+about = "The body does not begin with the three lines."

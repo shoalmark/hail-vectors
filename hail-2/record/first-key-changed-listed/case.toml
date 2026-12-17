@@ -1,0 +1,4 @@
+rule = "rule.governance"
+checks = ["record"]
+about = "The old first key is listed as retired."
+carries = ["identities/009-key-change-keeps-attribution"]

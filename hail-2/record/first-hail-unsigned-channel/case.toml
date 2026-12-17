@@ -1,0 +1,3 @@
+rule = "rule.genesis"
+checks = ["record"]
+about = "A channel that names no root keys begins with a hail of its host."

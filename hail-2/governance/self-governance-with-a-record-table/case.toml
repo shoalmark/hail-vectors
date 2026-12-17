@@ -1,0 +1,3 @@
+rule = "define.boundary"
+checks = ["envelope", "vocabulary", "body"]
+about = "A table of the record's part."

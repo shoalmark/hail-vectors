@@ -1,0 +1,4 @@
+rule = "define.source-value"
+checks = ["envelope"]
+about = "A sha256 on a range."
+carries = ["edition-3/source-range-hash"]

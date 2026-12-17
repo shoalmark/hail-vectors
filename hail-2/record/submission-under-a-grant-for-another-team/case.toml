@@ -1,0 +1,4 @@
+rule = "rule.submission"
+fact = "submission-by"
+checks = ["record"]
+about = "The builder's grant of forge.push names a team that does not name the repository among its places: it gives no right to submit there."

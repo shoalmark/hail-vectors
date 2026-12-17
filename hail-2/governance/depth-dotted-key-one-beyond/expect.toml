@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "8e57c04ebfba0dd3c1aa2309db70a0a1ea6414d708805d3c728d1da5f13fa62b"
+reports = []
+
+[[faults]]
+code = "h-gov-syntax"
+location = "body"

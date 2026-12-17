@@ -1,0 +1,3 @@
+rule = "define.usage-adds"
+checks = ["record"]
+about = "One commit brings a plain hail and two running totals of one session. The second total names the plain hail in after and lies at the earlier path: it lands before the first total and is of the later turn. The totals are taken by turns and not as their files landed: the first adds all it states, the second what each counter has grown, and neither is marked."

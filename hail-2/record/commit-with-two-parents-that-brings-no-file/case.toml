@@ -1,0 +1,3 @@
+rule = "define.merge-in-a-record"
+checks = ["record"]
+about = "A commit with two parents brings no file under events. The reading stops before it all the same: the hail of the next commit is not judged."

@@ -1,0 +1,3 @@
+rule = "define.redaction-target"
+checks = ["envelope", "vocabulary"]
+about = "A redaction names one thing."

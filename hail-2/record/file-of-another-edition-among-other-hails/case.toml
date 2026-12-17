@@ -1,0 +1,3 @@
+rule = "define.later-version"
+checks = ["record"]
+about = "A file of another edition lies among the ordinary hails, not among the governing ones: it is not judged and counts for nothing, and the reading goes on."

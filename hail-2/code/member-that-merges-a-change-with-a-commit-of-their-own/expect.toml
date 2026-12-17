@@ -1,0 +1,6 @@
+format = "code-1"
+inputs-sha256 = "81a6a61dd4b56d8d8bc2afdb7fba1a2a77909091c65ce88b17bdbcb7a0a3b31c"
+verdict = "refused"
+check = "merge"
+fact = "merge-own-commits"
+code = "h-verdict-independence"

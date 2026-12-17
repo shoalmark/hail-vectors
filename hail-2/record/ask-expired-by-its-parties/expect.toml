@@ -1,0 +1,79 @@
+format = "record-1"
+inputs-sha256 = "9bd13d2bd2e2d04c2a752cb636d99a2325ea64d597d628951ef53fb85add523c"
+verdict = "read"
+record-id = "ddffa035788fc58fd71a5e6273456a46bd05306e0cf8db6cb955980ffa6d0037"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+asks = 4
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "ddffa035788fc58fd71a5e6273456a46bd05306e0cf8db6cb955980ffa6d0037"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-rust.planner-es4ft5"
+sha256 = "07ff1b9930a54a62b079fd2b5d2649529ce6224b0453b96ff3429f8b4cb6ff0f"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-org.coordinator-n0bp1c"
+sha256 = "d0b122eeb994cde197a9ad4bf8b0077f1d7fd3cc6d0c3afc28070dd4ea97a8d6"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1004Z-rust.planner-w7jx8k"
+sha256 = "603b24fe8d1a2d9b9ba30ade0cf3ea8c1a240b60a35bd7026aa512c33e0db14a"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1005Z-rust.planner-3es4ft"
+sha256 = "29d66e3d68fc8e70ef25eecbccea3d39f5c1488f2704126d5208e0d62dfbf0e8"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1006Z-person.morgan-an0bp1"
+sha256 = "59a21f630289377633efb1e7a6a8dfaf49e1e01ec38938c62371c4f75d1f346d"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1007Z-rust.planner-hw7jx8"
+sha256 = "c123419ba22f976b97bb65df7ee8889f6e70645aad5dc19f134024a9c1445e06"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1008Z-person.alex-r3es4f"
+sha256 = "2f6ddb92433fa936dbe1c029ed8721232396d82f9e8fbb2dc67c77c02c5f3ddc"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1009Z-rust.planner-zan0bp"
+sha256 = "c30498f24101eac482b2f5245a6a63109f645d9448155087ee9c4b434d1c3af3"
+result = "stands"
+cover = "unsigned"
+
+[[ask]]
+id = "20261209T1002Z-rust.planner-es4ft5"
+sha256 = "07ff1b9930a54a62b079fd2b5d2649529ce6224b0453b96ff3429f8b4cb6ff0f"
+state = "expired"
+
+[[ask]]
+id = "20261209T1003Z-org.coordinator-n0bp1c"
+sha256 = "d0b122eeb994cde197a9ad4bf8b0077f1d7fd3cc6d0c3afc28070dd4ea97a8d6"
+state = "expired"
+
+[[ask]]
+id = "20261209T1004Z-rust.planner-w7jx8k"
+sha256 = "603b24fe8d1a2d9b9ba30ade0cf3ea8c1a240b60a35bd7026aa512c33e0db14a"
+state = "expired"
+
+[[ask]]
+id = "20261209T1005Z-rust.planner-3es4ft"
+sha256 = "29d66e3d68fc8e70ef25eecbccea3d39f5c1488f2704126d5208e0d62dfbf0e8"
+state = "expired"

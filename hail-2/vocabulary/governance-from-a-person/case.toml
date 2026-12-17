@@ -1,0 +1,3 @@
+rule = "marker.GOVERNANCE"
+checks = ["envelope", "vocabulary"]
+about = "A governing hail: to the record, no source, from a person."

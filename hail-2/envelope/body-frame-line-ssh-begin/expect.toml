@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "14b1109d721b47048a3c011e594ee14bdd54dbb7115de54176bdd9ee4bb7b88c"
+reports = []
+
+[[faults]]
+code = "h-body-frame"
+location = "body line 2"

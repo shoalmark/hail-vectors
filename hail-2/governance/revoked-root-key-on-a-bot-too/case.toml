@@ -1,0 +1,3 @@
+rule = "define.key-unique"
+checks = ["envelope", "vocabulary", "body"]
+about = "A root key that is revoked and is a bot's key too: the bot holds the key of another holder, and a revoked key; and a root key is never revoked."

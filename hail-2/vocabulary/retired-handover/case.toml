@@ -1,0 +1,4 @@
+rule = "define.retired"
+checks = ["envelope", "vocabulary"]
+about = "The retired key handover."
+carries = ["retired-handover"]

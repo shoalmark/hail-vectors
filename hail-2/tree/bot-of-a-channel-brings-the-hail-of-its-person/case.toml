@@ -1,0 +1,4 @@
+entry = "check.filing"
+fact = "filing-by"
+checks = ["tree"]
+about = "In a channel a bot brings a hail of the person it answers to: refused, a bot brings what it sends."

@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "4e300234b4f833fee3bc97ddcdf866cf7e3c0fe938e79052ed5378da5cb0119f"
+reports = []
+
+[[faults]]
+code = "h-team-shape"
+location = "body bots/rust.builder/role"

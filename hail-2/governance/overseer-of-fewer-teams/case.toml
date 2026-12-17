@@ -1,0 +1,4 @@
+rule = "define.member-scope"
+checks = ["envelope", "vocabulary", "body"]
+about = "The overseer's teams do not hold the team of the person overseen."
+carries = ["deciders/012-overseer-narrower"]

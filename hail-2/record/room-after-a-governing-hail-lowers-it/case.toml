@@ -1,0 +1,4 @@
+rule = "rule.start"
+fact = "start-room"
+checks = ["record"]
+about = "A bot may run two sessions, and two run. A governing hail states one session no more: the session that started last ends there. A START of a new value is void, for one session runs and the room is one. That session ends itself, and a START of a new value stands."

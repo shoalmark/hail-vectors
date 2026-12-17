@@ -1,0 +1,11 @@
+hail/2-draft
+id: 20261209T1006Z-person.morgan-an0bp1
+from: person.morgan
+to: rust.planner
+re: 20261209T1004Z-rust.planner-w7jx8k 8e7bc57a3221fd5c49060a5c308edc4401cd52fc41bd052a2115e83d690eef59
+marker: DECISION
+written-at: 2026-12-09T10:06:00Z
+after: 20261209T1004Z-rust.planner-w7jx8k 8e7bc57a3221fd5c49060a5c308edc4401cd52fc41bd052a2115e83d690eef59
+answer: yes
+sources: 0
+end hail/2-draft

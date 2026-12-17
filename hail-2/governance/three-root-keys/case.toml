@@ -1,0 +1,3 @@
+rule = "define.keys"
+checks = ["envelope", "vocabulary", "body"]
+about = "A root key and a spare; not three."

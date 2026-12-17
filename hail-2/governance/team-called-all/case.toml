@@ -1,0 +1,3 @@
+rule = "define.names"
+checks = ["envelope", "vocabulary", "body"]
+about = "No team is called all: in to and in copy the word stands for everybody."

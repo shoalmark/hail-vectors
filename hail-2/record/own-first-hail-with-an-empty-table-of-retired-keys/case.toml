@@ -1,0 +1,3 @@
+rule = "rule.self"
+checks = ["record"]
+about = "A first hail with a table of retired keys that holds no entry: it lists no key as retired."

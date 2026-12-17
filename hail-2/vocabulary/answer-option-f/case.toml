@@ -1,0 +1,4 @@
+rule = "use.answer"
+checks = ["envelope", "vocabulary"]
+about = "The value of answer is no word the rules give it."
+carries = ["answer-option-f"]

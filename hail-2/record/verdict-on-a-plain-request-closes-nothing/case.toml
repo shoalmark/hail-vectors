@@ -1,0 +1,3 @@
+rule = "define.owed-closes"
+checks = ["record"]
+about = "A REQUEST that pins no head, and a VERDICT of its addressee that names it. It is a verdict on no submission and closes nothing: the addressee still owes what the REQUEST asks."

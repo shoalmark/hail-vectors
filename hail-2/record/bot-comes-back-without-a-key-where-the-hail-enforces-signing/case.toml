@@ -1,0 +1,3 @@
+rule = "define.cover-kept"
+checks = ["record"]
+about = "The bot that had a key comes back without one in the hail that enforces signing. That cover is kept is asked where the hail's signing is optional: the hail stands, and under enforced signing the bot without a key is heard by nobody."

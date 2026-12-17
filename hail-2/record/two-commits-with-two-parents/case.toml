@@ -1,0 +1,3 @@
+rule = "define.merge-in-a-record"
+checks = ["record"]
+about = "Two commits of the chain have two parents, and each brings a hail. The reading stops before the first of them, and what replay gives names that one."

@@ -1,0 +1,3 @@
+rule = "define.redaction-does"
+checks = ["record"]
+about = "The key that signed a hail is revoked with no cut: the hail has fallen. A REDACTION of it lands after that and stands. The hail keeps the cause it fell by: it had stopped counting before the REDACTION landed."

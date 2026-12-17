@@ -1,0 +1,3 @@
+rule = "hail.USAGE"
+checks = ["envelope", "vocabulary"]
+about = "A checkpoint that names what it was used for, its matter, and an earlier checkpoint it withdraws."

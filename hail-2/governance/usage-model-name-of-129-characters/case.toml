@@ -1,0 +1,3 @@
+rule = "define.usage-models"
+checks = ["envelope", "vocabulary", "body"]
+about = "A name one character too long."

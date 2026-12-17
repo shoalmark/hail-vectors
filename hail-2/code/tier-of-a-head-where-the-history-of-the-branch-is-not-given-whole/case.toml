@@ -1,0 +1,3 @@
+entry = "define.change"
+checks = ["code"]
+about = "The head of the default branch has two parents, and the check is not given one of them. W is whole and shares one commit with the branch that the check can see; what else the two share, the missing commit hides. The change cannot be read: critical."

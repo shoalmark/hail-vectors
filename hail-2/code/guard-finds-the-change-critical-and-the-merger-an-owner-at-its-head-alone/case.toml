@@ -1,0 +1,3 @@
+entry = "define.merge-head"
+checks = ["code"]
+about = "At the head that the merge names the change is standard, and a member who holds forge.merge claimed it. After the claim a governing hail makes that member an owner and lists src/** among the critical paths. At the head the guard is given the change is critical and the claim's sender is an owner. Every fact holds at each head by the state of that head: allowed."

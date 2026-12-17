@@ -1,0 +1,3 @@
+rule = "define.cover-falls"
+checks = ["record"]
+about = "Here the first own hail already gave the phone's key, and the second, signed with the laptop's key alone, kept it. The second falls; the first stands again and gives the phone's key: the hail stands."

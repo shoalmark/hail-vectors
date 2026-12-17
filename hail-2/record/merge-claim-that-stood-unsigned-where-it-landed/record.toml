@@ -1,0 +1,54 @@
+complete = true
+
+[[commit]]
+id = "c1"
+
+[[commit.adds]]
+path = "events/governance/2026/12/09/20261209T1001Z-person.morgan-7jx8ky.txt"
+file = "files/g0.hail"
+
+[[commit]]
+id = "c2"
+
+[[commit.adds]]
+path = "events/hails/2026/12/09/20261209T1002Z-person.morgan-es4ft5.txt"
+file = "files/m1.hail"
+
+[[commit]]
+id = "c3"
+
+[[commit.adds]]
+path = "events/hails/2026/12/09/20261209T1020Z-person.morgan-cq2dr3.txt"
+file = "files/p0.hail"
+
+[[commit.adds]]
+path = "events/governance/2026/12/09/20261209T1021Z-person.morgan-ky9mza.txt"
+file = "files/g1.hail"
+
+[[commit.adds]]
+path = "events/hails/2026/12/09/20261209T1003Z-person.morgan-n0bp1c.txt"
+file = "files/q0.hail"
+
+[[commit.adds]]
+path = "events/hails/2026/12/09/20261209T1004Z-person.morgan-w7jx8k.txt"
+file = "files/q1.hail"
+
+[[commit.adds]]
+path = "events/hails/2026/12/09/20261209T1005Z-person.morgan-3es4ft.txt"
+file = "files/q2.hail"
+
+[[commit.adds]]
+path = "events/hails/2026/12/09/20261209T1006Z-person.morgan-an0bp1.txt"
+file = "files/q3.hail"
+
+[[commit.adds]]
+path = "events/hails/2026/12/09/20261209T1022Z-rust.builder-t5gv6h.txt"
+file = "files/s1.hail"
+
+[[commit.adds]]
+path = "events/hails/2026/12/09/20261209T1023Z-org.reviewer-1cq2dr.txt"
+file = "files/v1.hail"
+
+[[commit.adds]]
+path = "events/hails/2026/12/09/20261209T1007Z-person.morgan-hw7jx8.txt"
+file = "files/c1.hail"

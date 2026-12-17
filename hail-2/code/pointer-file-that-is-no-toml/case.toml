@@ -1,0 +1,4 @@
+entry = "define.pointer-form"
+fact = "pointer-form"
+checks = ["code"]
+about = "The pointer file is no TOML: refused."

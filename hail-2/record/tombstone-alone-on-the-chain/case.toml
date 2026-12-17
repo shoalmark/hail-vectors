@@ -1,0 +1,3 @@
+rule = "define.tombstone"
+checks = ["record"]
+about = "After an erasure the chain holds the tombstone where the hail first landed, and the REDACTION after it. The bytes of the hail are in no commit. The tombstone holds the id and is named by the hash it states: the REDACTION names it so, it counts, and it is void as a redacted hail. A later hail that names the redacted hail in after, by its id and its old hash, stands."

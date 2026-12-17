@@ -1,0 +1,3 @@
+entry = "check.filing"
+checks = ["tree"]
+about = "The record holds a commit with two parents. A hail is brought after it: the check is not judged."

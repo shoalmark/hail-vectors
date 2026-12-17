@@ -1,0 +1,4 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "A place that is no repository of the record."
+carries = ["discovery/025-places-names-private-record"]

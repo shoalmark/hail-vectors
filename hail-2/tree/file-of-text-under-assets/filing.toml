@@ -1,0 +1,12 @@
+by = "person.alex"
+
+[[commit]]
+id = "f1"
+
+[[commit.adds]]
+path = "events/hails/2026/12/09/20261209T1002Z-person.alex-es4ft5.txt"
+file = "files/n1.hail"
+
+[[commit.adds]]
+path = "events/assets/notes.txt"
+file = "files/b-8bcc07e3af596392"

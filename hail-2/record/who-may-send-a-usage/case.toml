@@ -1,0 +1,4 @@
+rule = "rule.usage"
+fact = "usage-sender"
+checks = ["record"]
+about = "Checkpoints for one session of a builder. From the session itself, from the filer of its team, from a member of its team and from an owner each stands. From the lead of another team, from the organisation's principal, which is filer of another team and may not start that bot, and from a member of another team each is void. The organisation's principal holds a grant of bot.wake and may start the lead of that team: its checkpoint for a session of the lead stands."

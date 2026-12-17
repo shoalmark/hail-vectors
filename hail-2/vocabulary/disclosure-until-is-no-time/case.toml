@@ -1,0 +1,3 @@
+rule = "key.disclosure-until"
+checks = ["envelope", "vocabulary"]
+about = "The value of disclosure-until does not fit its form."

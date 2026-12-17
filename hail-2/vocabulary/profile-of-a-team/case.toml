@@ -1,0 +1,3 @@
+rule = "key.profile-for"
+checks = ["envelope", "vocabulary"]
+about = "A profile of a team."

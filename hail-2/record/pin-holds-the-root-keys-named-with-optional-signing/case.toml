@@ -1,0 +1,3 @@
+rule = "define.pin"
+checks = ["record"]
+about = "The first root keys of a record are those of the first standing hail that names root keys, whatever its signing."

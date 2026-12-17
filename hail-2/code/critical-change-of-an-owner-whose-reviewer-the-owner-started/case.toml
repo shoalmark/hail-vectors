@@ -1,0 +1,3 @@
+entry = "define.session-started-by"
+checks = ["code"]
+about = "An owner wrote the change, submitted it, started the session of the reviewer, claimed the merge and made it. The rule on who started the reviewer speaks of sessions of bots: a person who starts a reviewer breaks no fact. The reviewer is a bot that wrote nothing of the change, and its START stands. Allowed."

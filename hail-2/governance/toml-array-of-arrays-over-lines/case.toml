@@ -1,0 +1,3 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "A line inside an array that begins with two brackets is no array of tables; the value is no list of strings."

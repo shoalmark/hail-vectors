@@ -1,0 +1,3 @@
+rule = "define.usage-does"
+checks = ["record"]
+about = "A checkpoint names in re a hail that the record does not have. Replay asks nothing of the re of a USAGE: it stands, and what replay gives names that reference as it is written."

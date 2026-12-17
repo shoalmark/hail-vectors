@@ -1,0 +1,3 @@
+entry = "define.merge-skills"
+checks = ["code"]
+about = "The kind builder lists a folder of this repository among its skills. The tree of W holds it with a regular file SKILL.md and one more regular file in a folder of its own. The change does not touch it: allowed."

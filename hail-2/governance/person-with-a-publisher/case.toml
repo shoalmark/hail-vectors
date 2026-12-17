@@ -1,0 +1,3 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "A person has no publisher: a person signs their own hails, and replay asks nobody who brought one. The key is no key of a body."

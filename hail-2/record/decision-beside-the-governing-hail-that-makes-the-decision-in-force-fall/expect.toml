@@ -1,0 +1,51 @@
+format = "record-1"
+inputs-sha256 = "916112bd827a3c386ed1dae4ac19250f7154a6e8f24703310958be4763a9243d"
+verdict = "read"
+record-id = "a746d0df1c624d7a43c354eb5639ecf1ea39f46a522c4d244b9a8ca08c0130b9"
+head = "20261209T1005Z-person.morgan-3es4ft"
+asks = 1
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "a746d0df1c624d7a43c354eb5639ecf1ea39f46a522c4d244b9a8ca08c0130b9"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-rust.planner-es4ft5"
+sha256 = "959f2cc4ad5e7a1bb59a19ce6b828e4e6efc7fa6b9a38bf72ed674a4292545f5"
+result = "stands"
+cover = "signed"
+signer = "rust.planner"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAPACcXaJ9fQSzKapo7i74aj9TAVIp/lqK1UsEZCc7BD"]
+
+[[hail]]
+id = "20261209T1003Z-person.alex-n0bp1c"
+sha256 = "ea74353b671188181dd63600b16c592e968c829fc3603e51a6e312cbe2c2babd"
+result = "void"
+code = "h-key-revoked"
+by = "20261209T1005Z-person.morgan-3es4ft"
+
+[[hail]]
+id = "20261209T1004Z-person.morgan-w7jx8k"
+sha256 = "bd3131d607f9b88ef5eec08e32c4b4ec3eb62a8b361a00d94f840c984cfc663c"
+result = "stands"
+cover = "signed"
+signer = "person.morgan"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9"]
+
+[[hail]]
+id = "20261209T1005Z-person.morgan-3es4ft"
+sha256 = "daae99d369e903e581ab3802ffe38e320d5103c71bc01a3c3e5d50e8076b49f9"
+result = "stands"
+
+[[hail]]
+id = "20261209T1006Z-person.morgan-an0bp1"
+sha256 = "22d9db1892c004532e4936414ec1f8336e5bd976e41b8724ad1f35afbff9e0b5"
+result = "void"
+code = "h-decision-closed"
+
+[[ask]]
+id = "20261209T1002Z-rust.planner-es4ft5"
+sha256 = "959f2cc4ad5e7a1bb59a19ce6b828e4e6efc7fa6b9a38bf72ed674a4292545f5"
+state = "closed"
+decision = "20261209T1004Z-person.morgan-w7jx8k bd3131d607f9b88ef5eec08e32c4b4ec3eb62a8b361a00d94f840c984cfc663c"

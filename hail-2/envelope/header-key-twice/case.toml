@@ -1,0 +1,4 @@
+rule = "define.repeat"
+checks = ["envelope"]
+about = "to on two lines."
+carries = ["header-key-twice"]

@@ -1,0 +1,4 @@
+rule = "define.marker-ask"
+checks = ["envelope", "vocabulary"]
+about = "An answer with an ask."
+carries = ["ask-on-answer"]

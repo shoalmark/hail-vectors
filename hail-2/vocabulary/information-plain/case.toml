@@ -1,0 +1,4 @@
+rule = "marker.INFORMATION"
+checks = ["envelope", "vocabulary"]
+about = "Information for the record: no ask, no receipt."
+carries = ["edition-3/information-no-receipt", "edition-3/body-sufficiency-not-checkable"]

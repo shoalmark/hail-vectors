@@ -1,0 +1,56 @@
+format = "record-1"
+inputs-sha256 = "d3d0232bb7aa9f0c1794439d5966ecc2e62a1039f37a4f80b0526aa0f1f57615"
+verdict = "read"
+record-id = "d70ad441fe67274efff05429d4f1822d717fd14eaf430a27361e9fb2d528545f"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+submissions = 1
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "d70ad441fe67274efff05429d4f1822d717fd14eaf430a27361e9fb2d528545f"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "a53d458f9d82dfc37b46b099669ad3af78c8d3396665161b1c8cd93c0a202c5c"
+result = "stands"
+cover = "signed"
+signer = "person.morgan"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9"]
+
+[[hail]]
+id = "20261209T1003Z-rust.builder-n0bp1c"
+sha256 = "cf99e97415a5b78fcdfa704d4d4e29e1df6409bebfacab1b7c7b19479bfe619c"
+result = "stands"
+cover = "signed"
+signer = "rust.builder"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKrF/WDxWYILMx3QRo76oSWakfbhAFqdZcmxHeo1+4Ij"]
+
+[[hail]]
+id = "20261209T1004Z-audit.auditor-w7jx8k"
+sha256 = "648b8dc4178541af088f4ed0a5ebd01dec5de2a43fcd881d800b7dfbe478836b"
+result = "stands"
+cover = "signed"
+signer = "audit.auditor"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGXPzBhMFIvtoIxUWXUFHpBO04VnshMq/qNcWQwx+I2U"]
+
+[[hail]]
+id = "20261209T1005Z-person.morgan-3es4ft"
+sha256 = "e0f202b38fad6baf64900768e05c52fc57209cb874e70df3bb8d72998d9aef42"
+result = "void"
+code = "h-close-tie"
+by = "20261209T1006Z-rust.builder-an0bp1"
+
+[[hail]]
+id = "20261209T1006Z-rust.builder-an0bp1"
+sha256 = "792756ee6cb3e5a2787ab29dbd378c870e117113bdee0588d1efac2d4ac7351d"
+result = "void"
+code = "h-close-tie"
+by = "20261209T1005Z-person.morgan-3es4ft"
+
+[[submission]]
+id = "20261209T1003Z-rust.builder-n0bp1c"
+sha256 = "cf99e97415a5b78fcdfa704d4d4e29e1df6409bebfacab1b7c7b19479bfe619c"
+head = "rust@1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a"
+matter = "20261209T1002Z-person.morgan-es4ft5 a53d458f9d82dfc37b46b099669ad3af78c8d3396665161b1c8cd93c0a202c5c"
+ready = ["20261209T1004Z-audit.auditor-w7jx8k 648b8dc4178541af088f4ed0a5ebd01dec5de2a43fcd881d800b7dfbe478836b"]

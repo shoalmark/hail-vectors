@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "root-signed"
+checks = ["record"]
+about = "Two owners; one sends the hail that names the root keys, and names the other as root holder: the sender is not its own root holder."

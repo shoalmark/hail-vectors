@@ -1,0 +1,3 @@
+rule = "define.name-of-a-file"
+checks = ["record"]
+about = "The id line holds a letter where its one space should stand. What follows that letter has the pattern of an id, and names nothing."

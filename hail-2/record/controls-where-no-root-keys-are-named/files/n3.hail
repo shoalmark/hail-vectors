@@ -1,0 +1,11 @@
+hail/2-draft
+id: 20261209T1005Z-rust.helper-3es4ft
+from: rust.helper sess-1
+to: owner
+re: 20261209T1004Z-rust.helper-w7jx8k 719290ab087211f72f044ffa01cf1ea5841162b6255726146ee6ef9c46868b39
+marker: EXPIRE
+written-at: 2026-12-09T10:05:00Z
+after: 20261209T1004Z-rust.helper-w7jx8k 719290ab087211f72f044ffa01cf1ea5841162b6255726146ee6ef9c46868b39
+sources: 0
+The lane is open.
+end hail/2-draft

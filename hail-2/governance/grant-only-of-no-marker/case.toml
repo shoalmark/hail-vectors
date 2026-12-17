@@ -1,0 +1,3 @@
+rule = "define.grants"
+checks = ["envelope", "vocabulary", "body"]
+about = "only names markers of the vocabulary."

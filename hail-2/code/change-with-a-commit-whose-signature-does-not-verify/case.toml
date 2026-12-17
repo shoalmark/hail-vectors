@@ -1,0 +1,4 @@
+entry = "define.commit-signed"
+fact = "merge-commits-tied"
+checks = ["code"]
+about = "The commit of the change carries a signature that does not verify: refused."

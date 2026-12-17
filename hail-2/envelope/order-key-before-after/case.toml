@@ -1,0 +1,3 @@
+rule = "define.order"
+checks = ["envelope"]
+about = "A key that is no envelope key stands before after."

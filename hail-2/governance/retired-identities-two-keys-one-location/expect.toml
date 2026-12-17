@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "e7b92d3d9de599fa7d6b08ce7a298f5600dfe05a0e37a3998158837d9dddf9cc"
+reports = []
+
+[[faults]]
+code = "h-gov-value"
+location = "body retired-identities/x/bot"

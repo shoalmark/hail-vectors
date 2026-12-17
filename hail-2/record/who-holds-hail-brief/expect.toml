@@ -1,0 +1,40 @@
+format = "record-1"
+inputs-sha256 = "d19000e59947458551538eeee1091994745ae5b6d2c85751eef1c0da584d3772"
+verdict = "read"
+record-id = "3dbf9fa4d2ac01519e70201e6999faca9f27d680c11529c1770e49675e203f4f"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "3dbf9fa4d2ac01519e70201e6999faca9f27d680c11529c1770e49675e203f4f"
+result = "stands"
+
+[[holds]]
+who = "rust.planner"
+act = "hail.brief"
+to = "rust.helper"
+holds = true
+
+[[holds]]
+who = "rust.planner"
+act = "hail.brief"
+to = "docs.lead"
+holds = false
+
+[[holds]]
+who = "person.morgan"
+act = "hail.brief"
+to = "rust.helper"
+holds = true
+
+[[holds]]
+who = "docs.lead"
+act = "hail.brief"
+to = "docs.lead"
+holds = false
+
+[[holds]]
+who = "rust.helper"
+act = "hail.brief"
+to = "rust.builder"
+holds = false

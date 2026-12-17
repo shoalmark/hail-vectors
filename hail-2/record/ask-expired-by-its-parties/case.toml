@@ -1,0 +1,3 @@
+rule = "define.expire-may"
+checks = ["record"]
+about = "Four asks whose time has passed. An owner expires the first. The second was relayed by the organisation's principal for a lead: the lead expires it. The third is to a member by name: the member expires it. The sender expires the fourth."

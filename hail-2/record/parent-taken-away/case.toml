@@ -1,0 +1,4 @@
+rule = "rule.matter"
+fact = "matter-act"
+checks = ["record"]
+about = "The matter m2 has the parent m1. A bot without a grant says that m2 is to have none: void, for to take a parent away asks matter.triage. The lead holds it: the parent is gone. The first bot says none again: m2 has none, so the hail changes nothing, asks no right and stands. A matter is opened with the word none and has no parent. A hail that says none where there is none, and also adds a served matter, asks the right for the link and is void."

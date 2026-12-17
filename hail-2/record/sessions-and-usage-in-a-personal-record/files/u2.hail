@@ -1,0 +1,17 @@
+hail/2-draft
+id: 20261209T1006Z-person.morgan-an0bp1
+from: person.morgan
+to: record
+re: none
+marker: USAGE
+written-at: 2026-12-09T10:06:00Z
+after: 20261209T1001Z-person.morgan-7jx8ky bedcc78b5170325daf835395e08d0c04774820cc261864b7af8f3c2ed8e11e44
+bot: morgan.helper
+session: sess-h2
+sources: 0
+[usage]
+mode = "delta"
+[models.model-a]
+input = 1
+output = 1
+end hail/2-draft

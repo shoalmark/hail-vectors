@@ -1,0 +1,3 @@
+rule = "define.copy-asks-nothing"
+checks = ["record"]
+about = "A question to a bot names in copy the owner, a team the record does not have, a person it does not list and a bot of another team. Replay asks none of it: the hail stands as it would without the key. So does a hail that everybody is shown, and a hail to everybody."

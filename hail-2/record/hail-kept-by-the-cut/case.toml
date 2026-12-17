@@ -1,0 +1,3 @@
+rule = "define.cover-falls"
+checks = ["record"]
+about = "The cut names the first of the three hails: it stands by the revoked key's signature. The others fall."

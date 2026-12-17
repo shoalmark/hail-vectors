@@ -1,0 +1,3 @@
+rule = "define.whole-file-hash"
+checks = ["envelope"]
+about = "The expected hash is over every byte of the file, the signature block included; a hash of the frame alone differs."

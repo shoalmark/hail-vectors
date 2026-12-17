@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "8b0593470b8329b1d2ad235203c672195835eaa953252c0c944181c6ea6b4dad"
+reports = []
+
+[[faults]]
+code = "h-rules-version-form"
+location = "header marker"

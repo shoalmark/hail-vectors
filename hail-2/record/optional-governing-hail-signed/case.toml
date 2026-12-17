@@ -1,0 +1,3 @@
+rule = "rule.governance"
+checks = ["record"]
+about = "Signing is optional and the head names root keys: the root holder governs, and signs with a root key."

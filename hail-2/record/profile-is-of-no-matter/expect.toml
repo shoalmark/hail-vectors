@@ -1,0 +1,78 @@
+format = "record-1"
+inputs-sha256 = "da43d2fafd1d92c013962dee805416242f5b4e3e1d46087a88e79e7dfa684844"
+verdict = "read"
+record-id = "4ce92f7e7f6e7b8170609bc9a1f0909390e1ac00d7331b9876e689d26bd2cd52"
+head = "20261209T1004Z-person.ana-w7jx8k"
+matters = 2
+
+[[hail]]
+id = "20261209T1001Z-person.ana-7jx8ky"
+sha256 = "4ce92f7e7f6e7b8170609bc9a1f0909390e1ac00d7331b9876e689d26bd2cd52"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.ana-es4ft5"
+sha256 = "57eb5b4a5e82e91e098550389951cdb03e504caa0442765c06c8ddb0d96016b8"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-person.ana-n0bp1c"
+sha256 = "99bcae7687aac970f752b8ac6999f9ecd12a5d227d57a38f6a1aa177fa9364db"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1004Z-person.ana-w7jx8k"
+sha256 = "323cff4f84af067bcfd6f2a2bae1488ecad006c2894fe1162d09d1c2bed48f82"
+result = "stands"
+
+[[hail]]
+id = "20261209T1005Z-person.carol-3es4ft"
+sha256 = "3b4d2408eaef4e57c38119a3aa0b1343b1cb76904282434bbc24af31e8ade149"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1006Z-person.carol-an0bp1"
+sha256 = "6a1dce0a7ccb01559bd8286bbdab1104d961375f31b697ffe69a81feba2768f7"
+result = "void"
+code = "h-matter-form"
+
+[[hail]]
+id = "20261209T1007Z-person.carol-hw7jx8"
+sha256 = "db0af35f20d959c532af6fa24a988b0abf47b3985a34c1cab7794021271847d5"
+result = "void"
+code = "h-key-not-allowed"
+
+[[hail]]
+id = "20261209T1008Z-person.carol-r3es4f"
+sha256 = "101dae1e30922cea3c00fd1fea15b4289d5a8d266e6823fc44ecae6ab9168bf2"
+result = "void"
+code = "h-key-not-allowed"
+
+[[hail]]
+id = "20261209T1009Z-person.ana-zan0bp"
+sha256 = "f76485b248064f1fdba4446ca88d21ed784a79411da310749cf2562c42d756eb"
+result = "void"
+code = "h-matter-form"
+
+[[hail]]
+id = "20261209T1010Z-person.carol-6hw7jx"
+sha256 = "3f68f615ef13861a69b66a39abf5c9f5303c95dd9154b0066c31c96f490e14a0"
+result = "stands"
+cover = "unsigned"
+
+[[matter]]
+id = "20261209T1002Z-person.ana-es4ft5"
+sha256 = "57eb5b4a5e82e91e098550389951cdb03e504caa0442765c06c8ddb0d96016b8"
+name = "m1"
+title = "The lane"
+status = "open"
+
+[[matter]]
+id = "20261209T1003Z-person.ana-n0bp1c"
+sha256 = "99bcae7687aac970f752b8ac6999f9ecd12a5d227d57a38f6a1aa177fa9364db"
+name = "m2"
+title = "The lane"
+status = "open"

@@ -1,0 +1,55 @@
+format = "record-1"
+inputs-sha256 = "922c7691fee29ac888f7644e4d46cd4bd440a3cb6572be044364bf0de7eded4c"
+verdict = "read"
+record-id = "9533f1059736ea2adc01d80da80f2b0ddde91df634a496047f91c84d29f8299e"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+owed = 1
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "9533f1059736ea2adc01d80da80f2b0ddde91df634a496047f91c84d29f8299e"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "5b55859d8a73118a09879d4f0988cacce226d5fff0ec2e906a4269373e610806"
+result = "stands"
+cover = "unsigned"
+
+[[holds]]
+who = "rust.builder"
+act = "hail.answer"
+to = "person.morgan"
+re = "20261209T1002Z-person.morgan-es4ft5 5b55859d8a73118a09879d4f0988cacce226d5fff0ec2e906a4269373e610806"
+holds = true
+
+[[holds]]
+who = "rust.helper"
+act = "hail.answer"
+to = "person.morgan"
+re = "20261209T1002Z-person.morgan-es4ft5 5b55859d8a73118a09879d4f0988cacce226d5fff0ec2e906a4269373e610806"
+holds = false
+
+[[holds]]
+who = "rust.builder"
+act = "hail.answer"
+to = "person.morgan"
+holds = false
+
+[[holds]]
+who = "rust.helper"
+act = "hail.answer"
+to = "rust.planner"
+holds = true
+
+[[holds]]
+who = "rust.helper"
+act = "hail.answer"
+to = "rust.builder"
+holds = false
+
+[[due]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "5b55859d8a73118a09879d4f0988cacce226d5fff0ec2e906a4269373e610806"
+by = "rust.builder"
+what = "wilco"

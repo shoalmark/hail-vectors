@@ -1,0 +1,21 @@
+hail/2-draft
+id: 20261209T1006Z-org.reviewer-an0bp1
+from: org.reviewer sess-1
+to: rust.builder
+re: 20261209T1005Z-rust.builder-3es4ft 2d28c020d77e0f1e5c17b731af653f2ccfe36729cdd5edeeb765ed8960897bdf
+marker: VERDICT
+written-at: 2026-12-09T10:06:00Z
+after: 20261209T1005Z-rust.builder-3es4ft 2d28c020d77e0f1e5c17b731af653f2ccfe36729cdd5edeeb765ed8960897bdf
+matter: 20261209T1002Z-person.morgan-es4ft5 255647ea6e7d329c1bec348c591f48f999f8c07e034a45121f33a0c4bdd69817
+verdict: ready
+tier: standard
+sources: 1
+[src#1] rust@1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a
+The change is at [src#1].
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAg7gov4N8csMl2OQ54ubcWTziG0D
+HV+ZOrz2F/zblBm60AAAAEaGFpbAAAAAAAAAAGc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUx
+OQAAAEDPmswAlFcgiYvoc+SdFhOmh4azDUMMOhc0kWxWXk3jmAR24W/qDzI5c9D2WWmwAz
+F7qbuS8cwL1AgWEj2gM0MM
+-----END SSH SIGNATURE-----

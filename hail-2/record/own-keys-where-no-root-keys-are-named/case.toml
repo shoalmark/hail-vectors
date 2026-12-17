@@ -1,0 +1,4 @@
+rule = "rule.self"
+fact = "self-keys-with-root-keys"
+checks = ["record"]
+about = "No root keys are named and the person's hail gives a key: a key given so would count on the day root keys are named."

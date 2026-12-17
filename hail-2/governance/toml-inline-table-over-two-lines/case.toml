@@ -1,0 +1,3 @@
+rule = "define.body-toml"
+checks = ["envelope", "vocabulary", "body"]
+about = "An inline table that does not close on its line."

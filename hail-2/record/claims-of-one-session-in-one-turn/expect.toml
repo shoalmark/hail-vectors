@@ -1,0 +1,63 @@
+format = "record-1"
+inputs-sha256 = "93f161aaa0ecfa1c17d1de8e655c6fa61fd8da2643285f65c383e9e0a975f202"
+verdict = "read"
+record-id = "f9aa649f6d1baa4e1567e4ca4ebbb5e9bc24ba1aa6936787062f1f6a02bd214a"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+sessions = 1
+asks = 0
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "f9aa649f6d1baa4e1567e4ca4ebbb5e9bc24ba1aa6936787062f1f6a02bd214a"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "f5702fdfa938fa36d89ffa035600ea4b65bcbbb13b7cbb16b13bfef477403ab8"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-person.morgan-n0bp1c"
+sha256 = "65f53ec70a1f84c36f6116d8a226b6724759e248b0b81163a365fd67e3d180dd"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1004Z-rust.planner-w7jx8k"
+sha256 = "5df812cc6a3e50ae135010de5dbd8af5046a48f1070460b9712a7d336ab53f01"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1005Z-rust.builder-3es4ft"
+sha256 = "57021b89ed96c0011e7e836c2e6f7164b3a585abe042635959cf21a81368ff57"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1006Z-rust.builder-an0bp1"
+sha256 = "f7fcde127c8f5efa93fafa495ebf1233742d5b8ffaa75ebbac0e092714b10c54"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1007Z-rust.builder-hw7jx8"
+sha256 = "cc16f2f4ecf13218282df18213d7b69705292fa5ec2a678bc5a1437ee1b99185"
+result = "void"
+code = "h-session-tie"
+by = "20261209T1008Z-rust.builder-r3es4f"
+
+[[hail]]
+id = "20261209T1008Z-rust.builder-r3es4f"
+sha256 = "ce09c774336d9cef9f48314888bcc98834219e8785a3f471733b583ba6e32973"
+result = "void"
+code = "h-session-tie"
+by = "20261209T1007Z-rust.builder-hw7jx8"
+
+[[session]]
+bot = "rust.builder"
+session = "sess-b1"
+id = "20261209T1004Z-rust.planner-w7jx8k"
+sha256 = "5df812cc6a3e50ae135010de5dbd8af5046a48f1070460b9712a7d336ab53f01"
+holds = ["20261209T1002Z-person.morgan-es4ft5 f5702fdfa938fa36d89ffa035600ea4b65bcbbb13b7cbb16b13bfef477403ab8", "20261209T1003Z-person.morgan-n0bp1c 65f53ec70a1f84c36f6116d8a226b6724759e248b0b81163a365fd67e3d180dd"]

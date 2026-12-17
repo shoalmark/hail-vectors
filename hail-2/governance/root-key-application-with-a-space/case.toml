@@ -1,0 +1,3 @@
+rule = "define.public-key"
+checks = ["envelope", "vocabulary", "body"]
+about = "The application holds a space."

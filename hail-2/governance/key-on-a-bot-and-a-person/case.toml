@@ -1,0 +1,4 @@
+rule = "define.key-unique"
+checks = ["envelope", "vocabulary", "body"]
+about = "One key on a bot and a person."
+carries = ["identities/022-key-shared-bot-decider"]

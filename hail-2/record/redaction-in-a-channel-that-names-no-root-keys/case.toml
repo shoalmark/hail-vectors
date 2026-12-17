@@ -1,0 +1,4 @@
+rule = "rule.redaction"
+fact = "redaction-root"
+checks = ["record"]
+about = "A channel names no root keys. Its host files a REDACTION of a hail of a member's bot. The rule cover lets it stand as every hail of the channel stands, unsigned. It redacts nothing: a REDACTION is signed with a root key, and the channel names none. Void, and the hail it names stands."

@@ -1,0 +1,4 @@
+rule = "rule.forced-end"
+fact = "forced-no-tie"
+checks = ["record"]
+about = "One commit brings a session's CLAIM and an owner's FORCED END of that session, which names no STOP. Each is held against the state before its turn, where the session holds nothing: both hold their rules, and they are in a tie. Neither stands."

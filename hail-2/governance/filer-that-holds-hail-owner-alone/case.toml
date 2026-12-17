@@ -1,0 +1,3 @@
+rule = "define.filer"
+checks = ["envelope", "vocabulary", "body"]
+about = "An act that stands in no grant is not there: the filer is known to hold no hail.file."

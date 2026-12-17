@@ -1,0 +1,35 @@
+hail/2-draft
+id: 20261209T1003Z-person.ana-n0bp1c
+from: person.ana
+to: record
+re: none
+marker: GOVERNANCE
+written-at: 2026-12-09T10:03:00Z
+after: 20261209T1001Z-person.ana-7jx8ky a52ed8c5b82ae0ef5f5405fa48b1efa92edcf11f2db449998b768ca122f94c12
+supersedes: 20261209T1001Z-person.ana-7jx8ky a52ed8c5b82ae0ef5f5405fa48b1efa92edcf11f2db449998b768ca122f94c12
+sources: 0
+[record]
+spec = "hail/2-draft"
+rules-version = 1
+kind = "channel"
+name = "Workbook"
+signing = "optional"
+date-depth = "day"
+[people]
+[people.ana]
+standing = "host"
+identities = ["forge:ana"]
+[people.bob]
+standing = "member"
+origin = "Example org"
+identities = ["forge:bob-2"]
+[people.carol]
+standing = "collaborator"
+matters = ["20261209T1010Z-person.bob-p5q6r7 5555555555555555555555555555555555555555555555555555555555555555"]
+ends = "2026-12-31T00:00:00Z"
+[bots]
+[bots."rust.planner"]
+answered-by = "person.bob"
+[retired-identities]
+"forge:bob" = { person = "person.bob" }
+end hail/2-draft

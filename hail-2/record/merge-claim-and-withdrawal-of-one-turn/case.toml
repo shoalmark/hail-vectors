@@ -1,0 +1,4 @@
+rule = "rule.merge-claim"
+fact = "merge-claim-no-tie"
+checks = ["record"]
+about = "One commit brings a claim on the verdict and a hail of the builder that withdraws the submission. Both would change the submission, and nothing says which came first: both are void."

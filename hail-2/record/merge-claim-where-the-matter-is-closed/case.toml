@@ -1,0 +1,4 @@
+rule = "rule.merge-claim"
+fact = "merge-claim-open"
+checks = ["record"]
+about = "The matter of the submission is closed before the claim lands: void."

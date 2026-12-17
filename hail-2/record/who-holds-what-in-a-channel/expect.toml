@@ -1,0 +1,100 @@
+format = "record-1"
+inputs-sha256 = "018044d49e571487f2450faa8ba5afb57e29df3cff2008a797990b06c7b23774"
+verdict = "read"
+record-id = "5b3ef39848a91f22ea07136e319082db59ca9617bee152f33fc061631231f77d"
+head = "20261209T1001Z-person.ana-7jx8ky"
+
+[[hail]]
+id = "20261209T1001Z-person.ana-7jx8ky"
+sha256 = "5b3ef39848a91f22ea07136e319082db59ca9617bee152f33fc061631231f77d"
+result = "stands"
+
+[[holds]]
+who = "rust.planner"
+act = "hail.message"
+to = "ana.helper"
+holds = true
+
+[[holds]]
+who = "rust.planner"
+act = "hail.message"
+to = "person.ana"
+holds = true
+
+[[holds]]
+who = "rust.planner"
+act = "hail.answer"
+to = "ana.helper"
+holds = true
+
+[[holds]]
+who = "rust.planner"
+act = "hail.warn"
+to = "ana.helper"
+holds = true
+
+[[holds]]
+who = "rust.planner"
+act = "hail.warn"
+to = "person.ana"
+holds = true
+
+[[holds]]
+who = "person.bob"
+act = "hail.warn"
+to = "ana.helper"
+holds = true
+
+[[holds]]
+who = "person.bob"
+act = "hail.warn"
+to = "person.ana"
+holds = true
+
+[[holds]]
+who = "carol.helper"
+act = "hail.warn"
+to = "ana.helper"
+holds = false
+
+[[holds]]
+who = "carol.helper"
+act = "hail.warn"
+to = "person.ana"
+holds = false
+
+[[holds]]
+who = "carol.helper"
+act = "hail.message"
+to = "ana.helper"
+holds = true
+
+[[holds]]
+who = "carol.helper"
+act = "hail.message"
+to = "rust.planner"
+holds = false
+
+[[holds]]
+who = "person.bob"
+act = "hail.stop"
+to = "rust.planner"
+holds = true
+
+[[holds]]
+who = "person.ana"
+act = "hail.stop"
+to = "rust.planner"
+holds = false
+
+[[holds]]
+who = "rust.planner"
+act = "hail.owner"
+to = "owner"
+holds = false
+
+[[holds]]
+who = "person.ana"
+act = "hail.owner"
+to = "owner"
+holds = false

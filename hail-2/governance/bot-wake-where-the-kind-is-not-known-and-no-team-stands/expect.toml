@@ -1,0 +1,13 @@
+format = 3
+verdict = "refuse"
+fault-count = 2
+file-sha256 = "bb6f046038a5d8b6e9db739a5b9e8212f6190d62c94ca0482b5f2a2d7cc95667"
+reports = []
+
+[[faults]]
+code = "h-role-act"
+location = "body bots/morgan.helper/grants/1/act"
+
+[[faults]]
+code = "h-gov-value"
+location = "body record/kind"

@@ -1,0 +1,3 @@
+rule = "limit.name"
+checks = ["envelope"]
+about = "A reference whose id holds a name of 49 bytes."

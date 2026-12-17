@@ -1,0 +1,3 @@
+rule = "define.asks-there"
+checks = ["record"]
+about = "A second owner closes an ask with a decision signed by their first key. A second decision that names nothing is void: the ask is closed. Then that first key is revoked, and the decision falls: the ask is open again from there. The decision that was void stays void. The owner decides anew with the new key, naming nothing, for no decision is in force: that stands and closes the ask."

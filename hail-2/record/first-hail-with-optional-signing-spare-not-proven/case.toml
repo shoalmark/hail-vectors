@@ -1,0 +1,4 @@
+rule = "rule.genesis"
+fact = "genesis-signed"
+checks = ["record"]
+about = "The first hail names two root keys and proves one."

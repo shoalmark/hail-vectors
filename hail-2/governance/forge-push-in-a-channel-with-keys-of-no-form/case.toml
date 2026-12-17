@@ -1,0 +1,3 @@
+rule = "define.holders"
+checks = ["envelope", "vocabulary", "body"]
+about = "A grant whose act may not stand is not there: that is its one fault, whatever its other keys hold."

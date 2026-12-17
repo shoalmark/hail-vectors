@@ -1,0 +1,4 @@
+rule = "rule.expire"
+fact = "expire-open"
+checks = ["record"]
+about = "The ask is decided: an EXPIRE of it is void. So is one that names a plain hail, and one that names nothing of the record."

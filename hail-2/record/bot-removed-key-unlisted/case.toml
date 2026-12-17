@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "leaves-listed"
+checks = ["record"]
+about = "A bot with a signing key is removed, and its key stands in no table."

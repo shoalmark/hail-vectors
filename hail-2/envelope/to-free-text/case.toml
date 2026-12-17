@@ -1,0 +1,4 @@
+rule = "slot.to"
+checks = ["envelope"]
+about = "Free text in to."
+carries = ["to-free-text"]

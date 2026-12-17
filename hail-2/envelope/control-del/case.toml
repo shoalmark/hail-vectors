@@ -1,0 +1,4 @@
+rule = "charset.frame-text"
+checks = ["envelope"]
+about = "U+007F inside a body line."
+carries = ["control-del"]

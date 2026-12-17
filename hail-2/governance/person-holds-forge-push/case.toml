@@ -1,0 +1,4 @@
+rule = "define.holders"
+checks = ["envelope", "vocabulary", "body"]
+about = "A person submits by rule and holds no forge.push."
+carries = ["deciders/016-forge-push"]

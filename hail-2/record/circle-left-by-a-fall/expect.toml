@@ -1,0 +1,124 @@
+format = "record-1"
+inputs-sha256 = "185e16b76e1704d1f0e7983f1810ce69273eb0e987223fc371ec2e72880f93de"
+verdict = "read"
+record-id = "355a7d23778e9f79991e80a2407f7708fdd8e871db331588f2f19a04963c2fbb"
+head = "20261209T1008Z-person.morgan-r3es4f"
+matters = 3
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "355a7d23778e9f79991e80a2407f7708fdd8e871db331588f2f19a04963c2fbb"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.alex-es4ft5"
+sha256 = "974c06ce421f0de97f28e7a51dcbac1938f6e82d19ed84816f4d33bae50aaebe"
+result = "stands"
+
+[[hail]]
+id = "20261209T1003Z-rust.planner-n0bp1c"
+sha256 = "f52314a54f9c263138d292bfe95efd125d2781215d6e6a31813a6b851b644e4f"
+result = "stands"
+cover = "signed"
+signer = "rust.planner"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAPACcXaJ9fQSzKapo7i74aj9TAVIp/lqK1UsEZCc7BD"]
+
+[[hail]]
+id = "20261209T1004Z-rust.planner-w7jx8k"
+sha256 = "1867d0b2ce306d8c096d44c0cdda386e51e598a493042b85c52b1070f5bcbaa6"
+result = "stands"
+cover = "signed"
+signer = "rust.planner"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAPACcXaJ9fQSzKapo7i74aj9TAVIp/lqK1UsEZCc7BD"]
+
+[[hail]]
+id = "20261209T1005Z-person.alex-3es4ft"
+sha256 = "1bc148880c7b35093f6006a082e43120c7303a312b2be6042ca565cf0a1f54ff"
+result = "void"
+code = "h-key-revoked"
+by = "20261209T1008Z-person.morgan-r3es4f"
+
+[[hail]]
+id = "20261209T1006Z-person.alex-an0bp1"
+sha256 = "b5f48b3941f72cbe0c596ab9ee87e90e37e024072dca27ddefe8db9de9ea6756"
+result = "void"
+code = "h-key-revoked"
+by = "20261209T1008Z-person.morgan-r3es4f"
+
+[[hail]]
+id = "20261209T1007Z-rust.planner-hw7jx8"
+sha256 = "d2aaffdda49dfb6890b0a7ffe6d42476e212a390207bb9f0b89e6112a65f7c5b"
+result = "stands"
+cover = "signed"
+signer = "rust.planner"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAPACcXaJ9fQSzKapo7i74aj9TAVIp/lqK1UsEZCc7BD"]
+
+[[hail]]
+id = "20261209T1008Z-person.morgan-r3es4f"
+sha256 = "a7cd35ebf375349ed1138dae99f6b3b7104eed84dea464d919a3c8956964d9bd"
+result = "stands"
+
+[[hail]]
+id = "20261209T1009Z-person.morgan-zan0bp"
+sha256 = "6b9af90bc228fb7b6dd555163aaefa1a15e4aaf09ac4d02b032389eb72d071fc"
+result = "stands"
+cover = "signed"
+signer = "person.morgan"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9"]
+
+[[hail]]
+id = "20261209T1010Z-person.morgan-6hw7jx"
+sha256 = "57ab23829b382d9c309d117ad38ef4132186ed86add3e8d6aa9b17d7d2bb367e"
+result = "stands"
+cover = "signed"
+signer = "person.morgan"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9"]
+
+[[hail]]
+id = "20261209T1011Z-rust.planner-dr3es4"
+sha256 = "ce4a2fed600d24748520538719f27c619c950f8852d66055ffb149ca97237e8a"
+result = "void"
+code = "h-matter-cycle"
+
+[[hail]]
+id = "20261209T1012Z-person.morgan-mzan0b"
+sha256 = "7e936dd21089b7dbe465ff81de91467a4a84b749c5140766d0d9e3e1e1c97edd"
+result = "stands"
+cover = "signed"
+signer = "person.morgan"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9"]
+
+[[hail]]
+id = "20261209T1013Z-rust.planner-v6hw7j"
+sha256 = "ca8d99e5e85a251c003e450d57d1c838d062628dff9de669c045a658cba1c057"
+result = "void"
+code = "h-matter-cycle"
+
+[own]
+alex = "20261209T1002Z-person.alex-es4ft5"
+
+[[matter]]
+id = "20261209T1003Z-rust.planner-n0bp1c"
+sha256 = "f52314a54f9c263138d292bfe95efd125d2781215d6e6a31813a6b851b644e4f"
+name = "m1"
+title = "The lane"
+status = "open"
+team = "rust"
+serves = ["20261209T1004Z-rust.planner-w7jx8k 1867d0b2ce306d8c096d44c0cdda386e51e598a493042b85c52b1070f5bcbaa6"]
+
+[[matter]]
+id = "20261209T1004Z-rust.planner-w7jx8k"
+sha256 = "1867d0b2ce306d8c096d44c0cdda386e51e598a493042b85c52b1070f5bcbaa6"
+name = "m2"
+title = "The lane"
+status = "open"
+team = "rust"
+parent = "20261209T1010Z-person.morgan-6hw7jx 57ab23829b382d9c309d117ad38ef4132186ed86add3e8d6aa9b17d7d2bb367e"
+
+[[matter]]
+id = "20261209T1010Z-person.morgan-6hw7jx"
+sha256 = "57ab23829b382d9c309d117ad38ef4132186ed86add3e8d6aa9b17d7d2bb367e"
+name = "m4"
+title = "The lane"
+status = "open"
+team = "rust"

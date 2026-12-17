@@ -1,0 +1,4 @@
+entry = "define.merge-own-commits"
+fact = "merge-own-commits"
+checks = ["code"]
+about = "The bot that claimed the merge signed the commit of the change. A merger that is no owner merges nothing of its own: refused."

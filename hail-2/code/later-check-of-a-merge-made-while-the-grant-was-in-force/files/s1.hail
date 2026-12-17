@@ -1,0 +1,21 @@
+hail/2-draft
+id: 20261209T1005Z-rust.builder-3es4ft
+from: rust.builder sess-1
+to: org.reviewer
+re: none
+marker: REQUEST
+written-at: 2026-12-09T10:05:00Z
+after: 20261209T1002Z-person.morgan-es4ft5 255647ea6e7d329c1bec348c591f48f999f8c07e034a45121f33a0c4bdd69817
+after: 20261209T1004Z-person.morgan-w7jx8k 1aee1cb76f453abf1b6c12a20dcc98c7665259ca20293b6d687531e8e4a76edd
+matter: 20261209T1002Z-person.morgan-es4ft5 255647ea6e7d329c1bec348c591f48f999f8c07e034a45121f33a0c4bdd69817
+sources: 1
+[src#1] rust@1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a
+The lane is open.
+ask: Review the change at [src#1] and say whether it is ready.
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgqsX9YPFZggszHdBGjvqhJZqR9u
+EAWp1lybEd6jX7giMAAAAEaGFpbAAAAAAAAAAGc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUx
+OQAAAEDw1Z0fcdLsW1Uck+t65B8t/cJCuexYg4ByQyuv6yhQ0FhZbffjlgct3By7oSfqin
+3JgvIBVAvtqOHO+iDrvD4A
+-----END SSH SIGNATURE-----

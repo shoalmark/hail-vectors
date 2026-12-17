@@ -1,0 +1,34 @@
+hail/2-draft
+id: 20261209T1100Z-person.morgan-s8t9v2
+from: person.morgan
+to: record
+re: none
+marker: GOVERNANCE
+written-at: 2026-12-09T11:00:00Z
+after: 20261209T1010Z-person.bob-p5q6r7 5555555555555555555555555555555555555555555555555555555555555555
+sources: 0
+[record]
+spec = "hail/2-draft"
+rules-version = 1
+kind = "org"
+name = "Example"
+signing = "optional"
+date-depth = "day"
+[people.morgan]
+role = "owner"
+[teams.rust]
+lead = "rust.planner"
+[kinds.planner]
+[kinds.reviewer]
+required = true
+[bots."rust.planner"]
+answered-by = "rust"
+role = "lead"
+kind = "planner"
+[bots."rust.builder"]
+answered-by = "rust"
+kind = "planner"
+[bots."rust.helper"]
+answered-by = "rust"
+kind = "ghost"
+end hail/2-draft

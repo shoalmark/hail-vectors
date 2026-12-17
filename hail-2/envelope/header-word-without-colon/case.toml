@@ -1,0 +1,3 @@
+rule = "define.header"
+checks = ["envelope"]
+about = "A word without a colon is a line of no key."

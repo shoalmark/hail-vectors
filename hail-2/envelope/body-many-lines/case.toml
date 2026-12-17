@@ -1,0 +1,5 @@
+rule = "define.body"
+checks = ["envelope"]
+about = "Twelve body lines: a body has no budget of lines."
+carries = ["body-five-lines", "body-six-lines", "edition-3/body-six-lines"]
+changed = "The third edition already took the budget of five lines away."

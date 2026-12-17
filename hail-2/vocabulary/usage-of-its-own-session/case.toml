@@ -1,0 +1,3 @@
+rule = "marker.USAGE"
+checks = ["envelope", "vocabulary"]
+about = "A session files a checkpoint of its own use: the session in its keys is the one in from, and that is no fault here."

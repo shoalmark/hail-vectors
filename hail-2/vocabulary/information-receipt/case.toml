@@ -1,0 +1,4 @@
+rule = "key.receipt"
+checks = ["envelope", "vocabulary"]
+about = "A receipt is asked for."
+carries = ["edition-3/information-receipt"]

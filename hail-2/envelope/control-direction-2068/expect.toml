@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "afff10e81aa469f2cfda495907c2574264d102c3c2456aab0cff52cf48f3208d"
+reports = []
+
+[[faults]]
+code = "h-control-character"
+location = "body line 1"

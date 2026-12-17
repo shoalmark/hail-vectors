@@ -1,0 +1,3 @@
+rule = "define.disclosure"
+checks = ["envelope", "vocabulary"]
+about = "A disclosure names to whom and until when."

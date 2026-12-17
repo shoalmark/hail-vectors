@@ -1,0 +1,83 @@
+format = "record-1"
+inputs-sha256 = "d5180732d4d1782f51fdff953c6a392f24f5013c7c7defcc40ac17267b4bcf7b"
+verdict = "read"
+record-id = "ddffa035788fc58fd71a5e6273456a46bd05306e0cf8db6cb955980ffa6d0037"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+owed = 3
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "ddffa035788fc58fd71a5e6273456a46bd05306e0cf8db6cb955980ffa6d0037"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-rust.planner-es4ft5"
+sha256 = "d3e6fa92d0281539b79af1d5ba77340d66611f98c9b6750a4a4db1652b12356d"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-rust.helper-n0bp1c"
+sha256 = "59c5617957c80f7859db87fef116030aea81f1367acf01407816a97f1504c4d4"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1004Z-rust.builder-w7jx8k"
+sha256 = "94f113ec05dd3aab1e265c13411ce091969ef98fb3fd88ffa1a5486f509d1bfa"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1005Z-rust.planner-3es4ft"
+sha256 = "ce4719185c2c06629a10112356d26259dbcbde1475e48810f6c11e869480e025"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1006Z-rust.helper-an0bp1"
+sha256 = "cdfc9e86b8fd6341c4d0acb59efe30e67fcc69069f2fb526053aba6f07b059a9"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1007Z-docs.lead-hw7jx8"
+sha256 = "355b4087953fe7b3c94bbfc53077cbb4e135d0be00a509e87803f9d20d0f9d25"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1008Z-rust.planner-r3es4f"
+sha256 = "6e7af11132854322400a965be90aa777d783d9fb7db48b50f639d56efbb0f5c1"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1009Z-rust.helper-zan0bp"
+sha256 = "01bfe4758bbdd21b79869ce4393aa9a9de3c186464bfea62f4ebffc04b17b9ad"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1010Z-rust.helper-6hw7jx"
+sha256 = "183d67c47d2c3ac8747c46ba57a0f4cfa20589c5ac339ed0215cd2b422c48af5"
+result = "stands"
+cover = "unsigned"
+
+[[due]]
+id = "20261209T1002Z-rust.planner-es4ft5"
+sha256 = "d3e6fa92d0281539b79af1d5ba77340d66611f98c9b6750a4a4db1652b12356d"
+by = "rust.helper"
+what = "done"
+
+[[due]]
+id = "20261209T1005Z-rust.planner-3es4ft"
+sha256 = "ce4719185c2c06629a10112356d26259dbcbde1475e48810f6c11e869480e025"
+by = "rust.builder"
+what = "answer"
+
+[[due]]
+id = "20261209T1008Z-rust.planner-r3es4f"
+sha256 = "6e7af11132854322400a965be90aa777d783d9fb7db48b50f639d56efbb0f5c1"
+by = "rust.builder"
+what = "wilco"

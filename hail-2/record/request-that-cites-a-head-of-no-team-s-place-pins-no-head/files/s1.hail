@@ -1,0 +1,20 @@
+hail/2-draft
+id: 20261209T1003Z-rust.planner-n0bp1c
+from: rust.planner sess-1
+to: org.reviewer
+re: none
+marker: REQUEST
+written-at: 2026-12-09T10:03:00Z
+after: 20261209T1002Z-person.morgan-es4ft5 a53d458f9d82dfc37b46b099669ad3af78c8d3396665161b1c8cd93c0a202c5c
+matter: 20261209T1002Z-person.morgan-es4ft5 a53d458f9d82dfc37b46b099669ad3af78c8d3396665161b1c8cd93c0a202c5c
+sources: 1
+[src#1] elsewhere@3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c
+The lane is open.
+ask: Review the change at [src#1] and say whether it is ready.
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgA8AJxdon19BLMpqmjuLvhqP1MB
+Uin+WorVSwRkJzsEMAAAAEaGFpbAAAAAAAAAAGc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUx
+OQAAAECnwaK0ZCLh1HlT3RB1ugfhP58iy88DHxql50Ppfx1fUIba7X6AiOdaONOERSALtx
+fACYbD3t3/at1/bcmkTr8E
+-----END SSH SIGNATURE-----

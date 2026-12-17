@@ -1,0 +1,4 @@
+rule = "define.unknown-key"
+checks = ["envelope"]
+about = "Two keys this file does not define: a reader skips them."
+carries = ["header-unknown-key", "header-unknown-key-on-information"]

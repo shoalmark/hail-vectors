@@ -1,0 +1,4 @@
+rule = "define.teams"
+checks = ["envelope", "vocabulary", "body"]
+about = "The principal is a bot of another team; and the team's own principal is then one too many."
+carries = ["teams/009-foreign-principal"]

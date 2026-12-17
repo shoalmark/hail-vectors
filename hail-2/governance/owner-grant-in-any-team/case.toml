@@ -1,0 +1,3 @@
+rule = "define.grant-scope"
+checks = ["envelope", "vocabulary", "body"]
+about = "An owner's grant may name any team."

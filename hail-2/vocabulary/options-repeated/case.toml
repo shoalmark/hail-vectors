@@ -1,0 +1,5 @@
+rule = "define.options"
+checks = ["envelope", "vocabulary"]
+about = "Option a twice and no option b."
+carries = ["options-label-repeated"]
+changed = "hail/1 wrote the options as lines of the body; hail/2 writes them as keys."

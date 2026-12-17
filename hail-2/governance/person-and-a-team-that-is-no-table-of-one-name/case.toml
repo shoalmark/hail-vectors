@@ -1,0 +1,3 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "A team of the name of a person is not known: it may be there, so a bot answered by that name is not held to be the person's."

@@ -1,0 +1,4 @@
+rule = "rule.genesis"
+fact = "genesis-form"
+checks = ["record"]
+about = "The first hail is an INFORMATION; the governing hail comes in the second commit."

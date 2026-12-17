@@ -1,0 +1,3 @@
+entry = "define.holds-push"
+checks = ["code"]
+about = "The act is asked with the name release and not refs/heads/release. The full name of a branch is asked: not held."

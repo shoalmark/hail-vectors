@@ -1,0 +1,3 @@
+rule = "define.tombstone"
+checks = ["record"]
+about = "A channel whose host holds the root key. A hail of a member's bot is redacted, and a later commit puts its tombstone at its path. Replay has read the hail as it landed, and the path is not named among the paths that were changed: the REDACTION allows it."

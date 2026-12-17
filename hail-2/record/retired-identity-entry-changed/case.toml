@@ -1,0 +1,6 @@
+rule = "rule.governance"
+fact = "tables-kept"
+checks = ["record"]
+about = "A retired identity of a bot is listed again as a person's."
+carries = ["deciders/060-retirement-to-bot", "identities/013-retirement-change-bot", "deciders/063-retired-identity"]
+changed = "As for the retired person: the hail that changes the entry is void, and the head before it stays in force."

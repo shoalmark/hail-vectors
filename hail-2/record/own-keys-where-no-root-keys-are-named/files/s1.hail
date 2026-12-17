@@ -1,0 +1,19 @@
+hail/2-draft
+id: 20261209T1002Z-person.morgan-es4ft5
+from: person.morgan
+to: record
+re: none
+marker: SELF-GOVERNANCE
+written-at: 2026-12-09T10:02:00Z
+after: 20261209T1001Z-person.morgan-7jx8ky 30b99828230968137cb7e9100d22c8c9fb3c8a6443d6d548b5de51c5a1d0de55
+sources: 0
+[self]
+[self.morgan]
+keys = { laptop = { public = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEdnilsGSq2lau89BtGXUxF/fO4FZ5+LObQqwlDzRghY", kind = "signing", namespaces = ["hail"], label = "laptop", added = "2026-12-09" } }
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgR2eKWwZKraVq7z0G0ZdTEX987g
+Vnn4s5tCrCUPNGCFgAAAAPaGFpbC1nb3Zlcm5hbmNlAAAAAAAAAAZzaGE1MTIAAABTAAAA
+C3NzaC1lZDI1NTE5AAAAQOtLatA82XGyZoMbX28A2nPgV7Rt4zc3OUqP8vD3w85R6yi6gF
+uMhg6ySad9jApFx2xdvfO8s3NknZGYqsuyngw=
+-----END SSH SIGNATURE-----

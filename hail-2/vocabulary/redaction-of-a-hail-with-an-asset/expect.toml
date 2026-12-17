@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "b6a045c7fe8ad3268e76d8618ce6ed74b26d27fcbbb8eaf774b42eacbde3923d"
+reports = []
+
+[[faults]]
+code = "h-key-not-allowed"
+location = "header redacted-asset"

@@ -1,0 +1,4 @@
+rule = "define.public-key"
+checks = ["envelope", "vocabulary", "body"]
+about = "A bot's key of the type RSA."
+carries = ["syntax/014-rsa-bot-key"]

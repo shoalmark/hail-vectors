@@ -1,0 +1,3 @@
+rule = "define.usage-does"
+checks = ["record"]
+about = "A checkpoint names a matter of another record, written with the id of that record. It stands, and what replay gives names that matter so."

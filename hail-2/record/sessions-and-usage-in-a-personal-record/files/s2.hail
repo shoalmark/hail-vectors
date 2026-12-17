@@ -1,0 +1,15 @@
+hail/2-draft
+id: 20261209T1004Z-morgan.second-w7jx8k
+from: morgan.second sess-1
+to: morgan.helper
+re: none
+marker: START
+written-at: 2026-12-09T10:04:00Z
+after: 20261209T1002Z-person.morgan-es4ft5 d63c5e69d072045149179c369689e565f4c3be8a886d0f8bc80c3f7b4e4481b1
+matter: 20261209T1002Z-person.morgan-es4ft5 d63c5e69d072045149179c369689e565f4c3be8a886d0f8bc80c3f7b4e4481b1
+bot: morgan.helper
+session: sess-h3
+waiting: Lane 4 waits for a builder.
+sources: 0
+Start on lane 4.
+end hail/2-draft

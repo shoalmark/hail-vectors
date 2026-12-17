@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "root-signed"
+checks = ["record"]
+about = "The root key signed these bytes for the namespace hail; the block names the namespace of governing. The namespace is part of what is signed: the block does not verify."

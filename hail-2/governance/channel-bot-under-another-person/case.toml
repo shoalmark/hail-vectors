@@ -1,0 +1,3 @@
+rule = "define.homes"
+checks = ["envelope", "vocabulary", "body"]
+about = "In a channel no bot is named under another person of it."

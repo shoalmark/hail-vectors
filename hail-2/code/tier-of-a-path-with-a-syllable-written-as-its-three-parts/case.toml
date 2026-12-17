@@ -1,0 +1,3 @@
+entry = "define.fold"
+checks = ["code"]
+about = "The record lists a path with the Hangul syllable U+D55C. The change adds the path written with its three parts, U+1112, U+1161 and U+11AB: the same path. Critical."

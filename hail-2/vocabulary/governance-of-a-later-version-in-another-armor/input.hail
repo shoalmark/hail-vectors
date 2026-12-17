@@ -1,0 +1,16 @@
+hail/2-draft
+id: 20261209T1100Z-person.morgan-s8t9v2
+from: person.morgan
+to: record
+re: none
+marker: GOVERNANCE
+written-at: 2026-12-09T11:00:00Z
+after: 20261209T1010Z-person.bob-p5q6r7 5555555555555555555555555555555555555555555555555555555555555555
+sources: 0
+[record]
+spec = "hail/2-draft"
+rules-version = 2
+end hail/2-draft
+-----BEGIN PQ SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgRXhhbXBsZQ==
+-----END PQ SIGNATURE-----

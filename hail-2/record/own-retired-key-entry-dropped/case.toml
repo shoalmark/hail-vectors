@@ -1,0 +1,4 @@
+rule = "rule.self"
+fact = "self-tables-kept"
+checks = ["record"]
+about = "The third hail no longer lists the retired key."

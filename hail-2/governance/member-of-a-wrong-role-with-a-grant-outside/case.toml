@@ -1,0 +1,3 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "The role is not known: the person may be an owner, whose grant may name any team."

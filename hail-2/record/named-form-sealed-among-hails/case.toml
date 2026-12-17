@@ -1,0 +1,3 @@
+rule = "define.at-its-path"
+checks = ["record"]
+about = "A file of the named form sealed lies under events/hails, at the second path of a hail that stands, and states the id of that hail. This reader does not know the form: the file is not judged, and it is named by its path. It is asked nothing of where it lies; it holds no id, so the hail whose id it states stands; and it stops no reading: the hail after it stands."

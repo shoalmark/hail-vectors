@@ -1,0 +1,3 @@
+rule = "rule.governance"
+checks = ["record"]
+about = "The same, and the spare signs with the application it is now written with."

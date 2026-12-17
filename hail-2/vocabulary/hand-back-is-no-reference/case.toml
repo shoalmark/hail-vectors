@@ -1,0 +1,3 @@
+rule = "key.hand-back"
+checks = ["envelope", "vocabulary"]
+about = "The value of hand-back does not fit its form."

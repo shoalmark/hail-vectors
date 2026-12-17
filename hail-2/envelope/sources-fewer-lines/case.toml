@@ -1,0 +1,3 @@
+rule = "define.sources"
+checks = ["envelope"]
+about = "A count of two with one source line: the line in the place of source 2 lacks its label."

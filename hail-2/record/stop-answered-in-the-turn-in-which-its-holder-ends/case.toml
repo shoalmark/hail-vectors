@@ -1,0 +1,3 @@
+rule = "define.owed-closes"
+checks = ["record"]
+about = "Two sessions of a bot run, and the first holds a matter. The owner stops the bot over that matter. One commit brings the END of the first session and a DONE to the STOP from the second, and neither names the other in after: one turn. Both stand. The DONE finds the first session holding the matter, as it did before the turn, and closes nothing: the bot still owes for the STOP, whichever of the two paths comes first."

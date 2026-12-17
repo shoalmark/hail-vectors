@@ -1,0 +1,13 @@
+format = 3
+verdict = "refuse"
+fault-count = 2
+file-sha256 = "86c7dce5e3cb2ba4d39c8f649e2c55c9a9a8fd9548f97ff4d831f17f5c2135ec"
+reports = []
+
+[[faults]]
+code = "h-team-shape"
+location = "body bots/org.helper/role"
+
+[[faults]]
+code = "h-gov-value"
+location = "body teams/org/org"

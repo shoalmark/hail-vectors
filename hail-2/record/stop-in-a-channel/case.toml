@@ -1,0 +1,3 @@
+rule = "define.holds-stop"
+checks = ["record"]
+about = "A channel. A member stops the bot that answers to them. The host does not stop it: it is another person's bot, and no grant says so. That bot does not stop the host's bot. The host stops their own."

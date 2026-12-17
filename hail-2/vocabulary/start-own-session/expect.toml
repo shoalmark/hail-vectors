@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "7650dc52c1dc6ae46359c5cb8bd18879f978abe03bfecdc00f2ff4d89e4925ad"
+reports = []
+
+[[faults]]
+code = "h-session-distinct"
+location = "header session"

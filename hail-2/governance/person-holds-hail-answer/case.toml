@@ -1,0 +1,4 @@
+rule = "define.holders"
+checks = ["envelope", "vocabulary", "body"]
+about = "A person holds no hail.answer."
+carries = ["deciders/018-bot-answer"]

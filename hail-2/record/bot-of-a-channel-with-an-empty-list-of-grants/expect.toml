@@ -1,0 +1,58 @@
+format = "record-1"
+inputs-sha256 = "98e2890eaf1b4869562d5e44a4e16c815f64ef9451ce3e7a38178155d43a9c4f"
+verdict = "read"
+record-id = "e5f918625d88215f14b0dfd659b18dcf4bec74e136d900c2df8afb42b6aa47ad"
+head = "20261209T1001Z-person.ana-7jx8ky"
+
+[[hail]]
+id = "20261209T1001Z-person.ana-7jx8ky"
+sha256 = "e5f918625d88215f14b0dfd659b18dcf4bec74e136d900c2df8afb42b6aa47ad"
+result = "stands"
+
+[[holds]]
+who = "ana.empty"
+act = "hail.message"
+to = "person.bob"
+holds = false
+
+[[holds]]
+who = "ana.empty"
+act = "hail.message"
+to = "rust.planner"
+holds = false
+
+[[holds]]
+who = "ana.empty"
+act = "hail.answer"
+to = "person.bob"
+holds = false
+
+[[holds]]
+who = "ana.empty"
+act = "hail.warn"
+to = "person.bob"
+holds = false
+
+[[holds]]
+who = "ana.empty"
+act = "hail.warn"
+to = "rust.planner"
+holds = false
+
+[[holds]]
+who = "ana.helper"
+act = "hail.message"
+to = "person.bob"
+holds = true
+
+[[holds]]
+who = "ana.helper"
+act = "hail.warn"
+to = "person.bob"
+holds = true
+
+[[holds]]
+who = "person.ana"
+act = "hail.stop"
+to = "ana.empty"
+holds = true

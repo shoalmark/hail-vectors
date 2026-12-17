@@ -1,0 +1,3 @@
+rule = "define.homes"
+checks = ["envelope", "vocabulary", "body"]
+about = "Who answers is not known; the home is the name of another person of the channel all the same."

@@ -1,0 +1,3 @@
+rule = "define.identities"
+checks = ["envelope", "vocabulary", "body"]
+about = "In a personal record the owner's identity stands on the owner's bot too."

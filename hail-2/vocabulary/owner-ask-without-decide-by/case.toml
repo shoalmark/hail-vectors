@@ -1,0 +1,4 @@
+rule = "define.decision-ask"
+checks = ["envelope", "vocabulary"]
+about = "An ask for a decision without decide-by."
+carries = ["owner-ask-without-decide-by"]

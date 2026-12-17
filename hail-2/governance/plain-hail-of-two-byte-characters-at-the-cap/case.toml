@@ -1,0 +1,3 @@
+rule = "limit.body-other"
+checks = ["envelope", "vocabulary", "body"]
+about = "An INFORMATION whose file holds 65,536 bytes and far fewer characters: its body is of a character of two bytes. The limit counts bytes: it is at the cap."

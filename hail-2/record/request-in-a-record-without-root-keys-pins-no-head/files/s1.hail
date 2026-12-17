@@ -1,0 +1,14 @@
+hail/2-draft
+id: 20261209T1003Z-rust.planner-n0bp1c
+from: rust.planner sess-1
+to: org.reviewer
+re: none
+marker: REQUEST
+written-at: 2026-12-09T10:03:00Z
+after: 20261209T1002Z-person.morgan-es4ft5 096b3ecee333b5f8679e76432d0e353ebbb8d42d042a63b391b6b5997e6b74dd
+matter: 20261209T1002Z-person.morgan-es4ft5 096b3ecee333b5f8679e76432d0e353ebbb8d42d042a63b391b6b5997e6b74dd
+sources: 1
+[src#1] rust@1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a
+The lane is open.
+ask: Review the change at [src#1] and say whether it is ready.
+end hail/2-draft

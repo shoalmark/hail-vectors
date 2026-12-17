@@ -1,0 +1,3 @@
+rule = "define.allowed"
+checks = ["envelope", "vocabulary", "body"]
+about = "An INFORMATION of 65,537 bytes that carries the key verdict, which its marker does not allow. The vocabulary refuses it, and that is its one fault: the limit of the file is not asked."

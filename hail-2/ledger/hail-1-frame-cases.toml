@@ -1,0 +1,1171 @@
+# The cases of hail/1 on frames, and where each went. Written by tools/make_cases.py.
+# status: carried (to the cases named), later (the stage that takes it), retired (with the reason).
+source = "shoalmark/hail-tests at 1c259be: the compatibility corpus and edition-3"
+
+[case."ask-empty"]
+status = "carried"
+to = ["envelope/ask-empty"]
+
+[case."ask-missing"]
+status = "later"
+stage = 2
+why = "Which markers take an ask names markers."
+
+[case."ask-missing-on-question"]
+status = "later"
+stage = 2
+why = "Which markers take an ask names markers."
+
+[case."ask-on-answer"]
+status = "later"
+stage = 2
+why = "Which markers take an ask names markers."
+
+[case."ask-then-body"]
+status = "carried"
+to = ["envelope/ask-then-body"]
+
+[case."ask-twice"]
+status = "carried"
+to = ["envelope/ask-twice"]
+
+[case."ask-without-space"]
+status = "carried"
+to = ["envelope/ask-without-space"]
+
+[case."body-arabic-letter-mark"]
+status = "carried"
+to = ["envelope/body-direction-marks"]
+
+[case."body-end-hail-1-ends-the-span"]
+status = "carried"
+to = ["envelope/frame-closing-line-in-body"]
+
+[case."body-five-lines"]
+status = "carried"
+to = ["envelope/body-many-lines"]
+changed = "The third edition already took the budget of five lines away."
+
+[case."body-frame-line-age-begin"]
+status = "carried"
+to = ["envelope/body-frame-line-age-begin"]
+
+[case."body-frame-line-age-end"]
+status = "carried"
+to = ["envelope/body-frame-line-age-end"]
+
+[case."body-frame-line-end-hail-1-sealed"]
+status = "carried"
+to = ["envelope/body-frame-line-end-named-form"]
+
+[case."body-frame-line-end-hail-2"]
+status = "carried"
+to = ["envelope/body-frame-line-end-hail-2"]
+
+[case."body-frame-line-end-hail-2-sealed"]
+status = "carried"
+to = ["envelope/body-frame-line-end-named-form"]
+
+[case."body-frame-line-hail-1"]
+status = "carried"
+to = ["envelope/body-frame-line-hail-1"]
+
+[case."body-frame-line-hail-1-sealed"]
+status = "carried"
+to = ["envelope/body-frame-line-hail-3-sealed"]
+
+[case."body-frame-line-hail-2"]
+status = "carried"
+to = ["envelope/body-frame-line-hail-2-draft"]
+
+[case."body-frame-line-hail-2-sealed"]
+status = "carried"
+to = ["envelope/body-frame-line-hail-3-sealed"]
+
+[case."body-frame-line-in-header"]
+status = "carried"
+to = ["envelope/header-frame-line"]
+
+[case."body-frame-line-ssh-begin"]
+status = "carried"
+to = ["envelope/body-frame-line-ssh-begin"]
+
+[case."body-frame-line-ssh-end"]
+status = "carried"
+to = ["envelope/body-frame-line-ssh-end"]
+
+[case."body-frame-line-trailing-spaces"]
+status = "carried"
+to = ["envelope/body-frame-line-trailing-spaces"]
+changed = "hail/1 read a hail out of a message and rebuilt its canonical form first; a hail/2 file is canonical as filed and holds nothing else."
+
+[case."body-left-to-right-mark"]
+status = "carried"
+to = ["envelope/body-direction-marks"]
+
+[case."body-near-armor-more-text"]
+status = "carried"
+to = ["envelope/body-near-misses"]
+
+[case."body-near-end-hail-1x"]
+status = "carried"
+to = ["envelope/body-near-misses"]
+
+[case."body-near-hail-slash"]
+status = "carried"
+to = ["envelope/body-near-misses"]
+
+[case."body-near-hail-upper-case"]
+status = "carried"
+to = ["envelope/body-near-misses"]
+
+[case."body-right-to-left-mark"]
+status = "carried"
+to = ["envelope/body-direction-marks"]
+
+[case."body-six-lines"]
+status = "carried"
+to = ["envelope/body-many-lines"]
+changed = "The third edition already took the budget of five lines away."
+
+[case."c01-information"]
+status = "carried"
+to = ["envelope/plain-information"]
+
+[case."c06-request"]
+status = "carried"
+to = ["envelope/plain-request"]
+
+[case."canonical-crlf"]
+status = "carried"
+to = ["envelope/control-crlf-line-ends"]
+changed = "hail/1 read a hail out of a message and rebuilt its canonical form first; a hail/2 file is canonical as filed and holds nothing else."
+
+[case."canonical-nfc-kelvin-sign"]
+status = "carried"
+to = ["envelope/canonical-not-nfc-in-marker"]
+changed = "hail/1 read a hail out of a message and rebuilt its canonical form first; a hail/2 file is canonical as filed and holds nothing else."
+
+[case."canonical-nfc-middle-dot"]
+status = "carried"
+to = ["envelope/canonical-not-nfc-in-header"]
+changed = "hail/1 read a hail out of a message and rebuilt its canonical form first; a hail/2 file is canonical as filed and holds nothing else."
+
+[case."canonical-non-ascii-body"]
+status = "carried"
+to = ["envelope/body-non-ascii"]
+changed = "hail/1 composed the text while reading; a hail/2 file is filed in NFC."
+
+[case."canonical-not-utf8"]
+status = "carried"
+to = ["envelope/encoding-not-utf8"]
+
+[case."canonical-trailing-spaces"]
+status = "carried"
+to = ["envelope/canonical-trailing-space"]
+changed = "hail/1 read a hail out of a message and rebuilt its canonical form first; a hail/2 file is canonical as filed and holds nothing else."
+
+[case."control-c1-0085"]
+status = "carried"
+to = ["envelope/control-c1-0085"]
+
+[case."control-cr-at-line-end"]
+status = "carried"
+to = ["envelope/control-cr-at-line-end"]
+
+[case."control-cr-in-body"]
+status = "carried"
+to = ["envelope/control-cr-in-body"]
+
+[case."control-cr-in-header"]
+status = "carried"
+to = ["envelope/control-cr-in-header"]
+
+[case."control-del"]
+status = "carried"
+to = ["envelope/control-del"]
+
+[case."control-direction-202a"]
+status = "carried"
+to = ["envelope/control-direction-202a"]
+
+[case."control-direction-202b"]
+status = "carried"
+to = ["envelope/control-direction-202b"]
+
+[case."control-direction-202c"]
+status = "carried"
+to = ["envelope/control-direction-202c"]
+
+[case."control-direction-202d"]
+status = "carried"
+to = ["envelope/control-direction-202d"]
+
+[case."control-direction-202e"]
+status = "carried"
+to = ["envelope/control-direction-202e"]
+
+[case."control-direction-2066"]
+status = "carried"
+to = ["envelope/control-direction-2066"]
+
+[case."control-direction-2067"]
+status = "carried"
+to = ["envelope/control-direction-2067"]
+
+[case."control-direction-2068"]
+status = "carried"
+to = ["envelope/control-direction-2068"]
+
+[case."control-direction-2069"]
+status = "carried"
+to = ["envelope/control-direction-2069"]
+
+[case."control-escape"]
+status = "carried"
+to = ["envelope/control-escape"]
+
+[case."control-in-sealed-span"]
+status = "retired"
+why = "hail/2 has no sealed span."
+
+[case."control-in-signature-block"]
+status = "carried"
+to = ["envelope/control-in-signature-block"]
+
+[case."control-nul"]
+status = "carried"
+to = ["envelope/control-nul"]
+
+[case."control-tab"]
+status = "carried"
+to = ["envelope/control-tab"]
+
+[case."edition-3/body-six-lines"]
+status = "carried"
+to = ["envelope/body-many-lines"]
+changed = "The third edition already took the budget of five lines away."
+
+[case."edition-3/body-sufficiency-not-checkable"]
+status = "later"
+stage = 2
+why = "Rules of keys, markers and receipts."
+
+[case."edition-3/carried-stop-no-grant"]
+status = "later"
+stage = 3
+why = "Rules of the record: landing, routes, grants, deciders, signing, sessions, settings."
+
+[case."edition-3/decider-publisher"]
+status = "later"
+stage = 3
+why = "Rules of the record: landing, routes, grants, deciders, signing, sessions, settings."
+
+[case."edition-3/decider-publisher-changes"]
+status = "later"
+stage = 3
+why = "Rules of the record: landing, routes, grants, deciders, signing, sessions, settings."
+
+[case."edition-3/direct-granted-route"]
+status = "later"
+stage = 3
+why = "Rules of the record: landing, routes, grants, deciders, signing, sessions, settings."
+
+[case."edition-3/done-no-result-source"]
+status = "later"
+stage = 2
+why = "Rules of keys, markers and receipts."
+
+[case."edition-3/filed-source-unavailable"]
+status = "later"
+stage = 3
+why = "Rules of the record: landing, routes, grants, deciders, signing, sessions, settings."
+
+[case."edition-3/first-edition-pointer-read"]
+status = "retired"
+why = "The Owner's ruling of 8 December 2026: every existing hail is archived; hail/2 reads no earlier edition."
+
+[case."edition-3/forge-after-push"]
+status = "later"
+stage = 3
+why = "Rules of the record: landing, routes, grants, deciders, signing, sessions, settings."
+
+[case."edition-3/information-no-receipt"]
+status = "later"
+stage = 2
+why = "Rules of keys, markers and receipts."
+
+[case."edition-3/information-receipt"]
+status = "later"
+stage = 2
+why = "Rules of keys, markers and receipts."
+
+[case."edition-3/new-answer-not-owed"]
+status = "later"
+stage = 2
+why = "Rules of keys, markers and receipts."
+
+[case."edition-3/notification-generic-only"]
+status = "later"
+stage = 4
+why = "What a notification may carry is a tool duty."
+
+[case."edition-3/notification-reference-only"]
+status = "later"
+stage = 4
+why = "What a notification may carry is a tool duty."
+
+[case."edition-3/notification-with-result"]
+status = "later"
+stage = 4
+why = "What a notification may carry is a tool duty."
+
+[case."edition-3/owner-return-exempt"]
+status = "later"
+stage = 3
+why = "Rules of the record: landing, routes, grants, deciders, signing, sessions, settings."
+
+[case."edition-3/plan-team-present"]
+status = "later"
+stage = 2
+why = "Rules of keys, markers and receipts."
+
+[case."edition-3/plan-team-required"]
+status = "later"
+stage = 2
+why = "Rules of keys, markers and receipts."
+
+[case."edition-3/receipt-no-loop"]
+status = "later"
+stage = 2
+why = "Rules of keys, markers and receipts."
+
+[case."edition-3/record-line-ends"]
+status = "later"
+stage = 3
+why = "Rules of the record: landing, routes, grants, deciders, signing, sessions, settings."
+
+[case."edition-3/record-move-quiet"]
+status = "later"
+stage = 3
+why = "Rules of the record: landing, routes, grants, deciders, signing, sessions, settings."
+
+[case."edition-3/record-move-stop-and-request-open"]
+status = "later"
+stage = 3
+why = "Rules of the record: landing, routes, grants, deciders, signing, sessions, settings."
+
+[case."edition-3/request-answer-no-receipt"]
+status = "later"
+stage = 2
+why = "Rules of keys, markers and receipts."
+
+[case."edition-3/request-no-source-or-subject"]
+status = "carried"
+to = ["envelope/body-empty"]
+
+[case."edition-3/session-catch-up"]
+status = "later"
+stage = 3
+why = "Rules of the record: landing, routes, grants, deciders, signing, sessions, settings."
+
+[case."edition-3/session-unreadable-owed"]
+status = "later"
+stage = 3
+why = "Rules of the record: landing, routes, grants, deciders, signing, sessions, settings."
+
+[case."edition-3/settings-listed-any-path"]
+status = "later"
+stage = 3
+why = "Rules of the record: landing, routes, grants, deciders, signing, sessions, settings."
+
+[case."edition-3/settings-no-roster"]
+status = "later"
+stage = 3
+why = "Rules of the record: landing, routes, grants, deciders, signing, sessions, settings."
+
+[case."edition-3/settings-roster-unreadable"]
+status = "later"
+stage = 3
+why = "Rules of the record: landing, routes, grants, deciders, signing, sessions, settings."
+
+[case."edition-3/settings-roster-wins"]
+status = "later"
+stage = 3
+why = "Rules of the record: landing, routes, grants, deciders, signing, sessions, settings."
+
+[case."edition-3/settings-unknown-bot"]
+status = "later"
+stage = 3
+why = "Rules of the record: landing, routes, grants, deciders, signing, sessions, settings."
+
+[case."edition-3/settings-unlisted-name"]
+status = "later"
+stage = 3
+why = "Rules of the record: landing, routes, grants, deciders, signing, sessions, settings."
+
+[case."edition-3/signing-disable-other-owner"]
+status = "later"
+stage = 3
+why = "Rules of the record: landing, routes, grants, deciders, signing, sessions, settings."
+
+[case."edition-3/signing-disable-owner"]
+status = "later"
+stage = 3
+why = "Rules of the record: landing, routes, grants, deciders, signing, sessions, settings."
+
+[case."edition-3/signing-disable-unsigned"]
+status = "later"
+stage = 3
+why = "Rules of the record: landing, routes, grants, deciders, signing, sessions, settings."
+
+[case."edition-3/signing-missing"]
+status = "later"
+stage = 3
+why = "Rules of the record: landing, routes, grants, deciders, signing, sessions, settings."
+
+[case."edition-3/signing-off"]
+status = "later"
+stage = 3
+why = "Rules of the record: landing, routes, grants, deciders, signing, sessions, settings."
+
+[case."edition-3/signing-old-hail"]
+status = "later"
+stage = 3
+why = "Rules of the record: landing, routes, grants, deciders, signing, sessions, settings."
+
+[case."edition-3/signing-on"]
+status = "later"
+stage = 3
+why = "Rules of the record: landing, routes, grants, deciders, signing, sessions, settings."
+
+[case."edition-3/signing-roster"]
+status = "later"
+stage = 3
+why = "Rules of the record: landing, routes, grants, deciders, signing, sessions, settings."
+
+[case."edition-3/signing-roster-false"]
+status = "later"
+stage = 3
+why = "Rules of the record: landing, routes, grants, deciders, signing, sessions, settings."
+
+[case."edition-3/signing-roster-omitted"]
+status = "later"
+stage = 3
+why = "Rules of the record: landing, routes, grants, deciders, signing, sessions, settings."
+
+[case."edition-3/signing-unchecked"]
+status = "later"
+stage = 3
+why = "Rules of the record: landing, routes, grants, deciders, signing, sessions, settings."
+
+[case."edition-3/source-branch"]
+status = "carried"
+to = ["envelope/source-branch"]
+
+[case."edition-3/source-change-equal"]
+status = "later"
+stage = 3
+why = "Checking a source against git objects reads the repositories of the governance."
+
+[case."edition-3/source-change-graph-unavailable"]
+status = "later"
+stage = 3
+why = "Checking a source against git objects reads the repositories of the governance."
+
+[case."edition-3/source-change-pass"]
+status = "later"
+stage = 3
+why = "Checking a source against git objects reads the repositories of the governance."
+
+[case."edition-3/source-change-unrelated"]
+status = "later"
+stage = 3
+why = "Checking a source against git objects reads the repositories of the governance."
+
+[case."edition-3/source-commit-hash"]
+status = "carried"
+to = ["envelope/source-commit-with-hash"]
+
+[case."edition-3/source-commit-hash-setting"]
+status = "later"
+stage = 3
+why = "Checking a source against git objects reads the repositories of the governance."
+
+[case."edition-3/source-commit-object"]
+status = "later"
+stage = 3
+why = "Checking a source against git objects reads the repositories of the governance."
+
+[case."edition-3/source-commit-only"]
+status = "later"
+stage = 3
+why = "Checking a source against git objects reads the repositories of the governance."
+
+[case."edition-3/source-commit-pass"]
+status = "later"
+stage = 3
+why = "Checking a source against git objects reads the repositories of the governance."
+
+[case."edition-3/source-commit-unavailable"]
+status = "later"
+stage = 3
+why = "Checking a source against git objects reads the repositories of the governance."
+
+[case."edition-3/source-file-absent"]
+status = "later"
+stage = 3
+why = "Checking a source against git objects reads the repositories of the governance."
+
+[case."edition-3/source-file-change-absent"]
+status = "later"
+stage = 3
+why = "Checking a source against git objects reads the repositories of the governance."
+
+[case."edition-3/source-file-change-added"]
+status = "later"
+stage = 3
+why = "Checking a source against git objects reads the repositories of the governance."
+
+[case."edition-3/source-file-change-deleted"]
+status = "later"
+stage = 3
+why = "Checking a source against git objects reads the repositories of the governance."
+
+[case."edition-3/source-file-hash-pass"]
+status = "later"
+stage = 3
+why = "Checking a source against git objects reads the repositories of the governance."
+
+[case."edition-3/source-file-pass"]
+status = "later"
+stage = 3
+why = "Checking a source against git objects reads the repositories of the governance."
+
+[case."edition-3/source-folder"]
+status = "later"
+stage = 3
+why = "Checking a source against git objects reads the repositories of the governance."
+
+[case."edition-3/source-hash-required"]
+status = "carried"
+to = ["envelope/source-file-without-hash"]
+
+[case."edition-3/source-hash-valid"]
+status = "later"
+stage = 3
+why = "Checking a source against git objects reads the repositories of the governance."
+
+[case."edition-3/source-hash-wrong"]
+status = "later"
+stage = 3
+why = "Checking a source against git objects reads the repositories of the governance."
+
+[case."edition-3/source-id-in-body"]
+status = "carried"
+to = ["envelope/source-prose-ids-in-body"]
+
+[case."edition-3/source-label-case"]
+status = "later"
+stage = 3
+why = "Checking a source against git objects reads the repositories of the governance."
+
+[case."edition-3/source-label-later-line"]
+status = "later"
+stage = 3
+why = "Checking a source against git objects reads the repositories of the governance."
+
+[case."edition-3/source-label-pass"]
+status = "later"
+stage = 3
+why = "Checking a source against git objects reads the repositories of the governance."
+
+[case."edition-3/source-malformed"]
+status = "carried"
+to = ["envelope/source-malformed"]
+
+[case."edition-3/source-malformed-escaping"]
+status = "carried"
+to = ["envelope/source-malformed-escaping"]
+
+[case."edition-3/source-malformed-hash"]
+status = "carried"
+to = ["envelope/source-malformed-hash"]
+
+[case."edition-3/source-malformed-path"]
+status = "carried"
+to = ["envelope/source-path-leading-slash"]
+
+[case."edition-3/source-missing-file"]
+status = "later"
+stage = 3
+why = "Checking a source against git objects reads the repositories of the governance."
+
+[case."edition-3/source-mixed-unavailable"]
+status = "later"
+stage = 3
+why = "Checking a source against git objects reads the repositories of the governance."
+
+[case."edition-3/source-no-commit"]
+status = "carried"
+to = ["envelope/source-no-commit"]
+
+[case."edition-3/source-note"]
+status = "carried"
+to = ["envelope/source-branch"]
+
+[case."edition-3/source-range-binary"]
+status = "later"
+stage = 3
+why = "Checking a source against git objects reads the repositories of the governance."
+
+[case."edition-3/source-range-final-no-lf"]
+status = "later"
+stage = 3
+why = "Checking a source against git objects reads the repositories of the governance."
+
+[case."edition-3/source-range-hash"]
+status = "carried"
+to = ["envelope/source-range-with-hash"]
+
+[case."edition-3/source-range-pass"]
+status = "later"
+stage = 3
+why = "Checking a source against git objects reads the repositories of the governance."
+
+[case."edition-3/source-range-past-end"]
+status = "later"
+stage = 3
+why = "Checking a source against git objects reads the repositories of the governance."
+
+[case."edition-3/source-range-reversed"]
+status = "carried"
+to = ["envelope/source-range-reversed"]
+
+[case."edition-3/source-tag"]
+status = "carried"
+to = ["envelope/source-branch"]
+
+[case."edition-3/sources-and-pointer"]
+status = "later"
+stage = 2
+why = "Rules of keys, markers and receipts."
+
+[case."edition-3/sources-ask-citation"]
+status = "carried"
+to = ["envelope/sources-ask-citation"]
+
+[case."edition-3/sources-gap"]
+status = "carried"
+to = ["envelope/sources-gap"]
+
+[case."edition-3/sources-legacy-header"]
+status = "carried"
+to = ["envelope/missing-sources"]
+
+[case."edition-3/sources-nine"]
+status = "carried"
+to = ["envelope/sources-nine"]
+
+[case."edition-3/sources-one"]
+status = "carried"
+to = ["envelope/plain-request"]
+
+[case."edition-3/sources-ten"]
+status = "carried"
+to = ["envelope/sources-ten"]
+
+[case."edition-3/sources-uncited"]
+status = "carried"
+to = ["envelope/sources-uncited"]
+
+[case."edition-3/sources-zero"]
+status = "carried"
+to = ["envelope/plain-information"]
+
+[case."edition-3/sources-zero-citation"]
+status = "carried"
+to = ["envelope/citation-zero"]
+
+[case."edition-3/stop-return-exempt"]
+status = "later"
+stage = 3
+why = "Rules of the record: landing, routes, grants, deciders, signing, sessions, settings."
+
+[case."edition-3/three-independent-faults"]
+status = "carried"
+to = ["envelope/three-independent-faults"]
+
+[case."edition-3/time-colon"]
+status = "carried"
+to = ["envelope/time-offset-colon"]
+
+[case."edition-3/time-compact"]
+status = "carried"
+to = ["envelope/time-offset-compact"]
+
+[case."edition-3/time-offset-invalid"]
+status = "carried"
+to = ["envelope/time-offset-minute-60"]
+
+[case."edition-3/time-z"]
+status = "carried"
+to = ["envelope/plain-request"]
+
+[case."edition-3/unlanded-branch"]
+status = "later"
+stage = 3
+why = "Rules of the record: landing, routes, grants, deciders, signing, sessions, settings."
+
+[case."edition-3/unlanded-chat"]
+status = "later"
+stage = 3
+why = "Rules of the record: landing, routes, grants, deciders, signing, sessions, settings."
+
+[case."edition-3/unlanded-local"]
+status = "later"
+stage = 3
+why = "Rules of the record: landing, routes, grants, deciders, signing, sessions, settings."
+
+[case."frame-in-wrapper"]
+status = "carried"
+to = ["envelope/frame-leading-text"]
+changed = "hail/1 read a hail out of a message and rebuilt its canonical form first; a hail/2 file is canonical as filed and holds nothing else."
+
+[case."frame-no-end"]
+status = "carried"
+to = ["envelope/frame-no-closing-line"]
+changed = "hail/1 read a hail out of a message and rebuilt its canonical form first; a hail/2 file is canonical as filed and holds nothing else. hail/1 gave no verdict; a broken file is refused."
+
+[case."frame-no-span"]
+status = "carried"
+to = ["envelope/frame-empty-file"]
+changed = "hail/1 read a hail out of a message and rebuilt its canonical form first; a hail/2 file is canonical as filed and holds nothing else. hail/1 gave no verdict; an empty file is refused."
+
+[case."frame-second-hail-refused"]
+status = "carried"
+to = ["envelope/frame-two-hails"]
+changed = "hail/1 read a hail out of a message and rebuilt its canonical form first; a hail/2 file is canonical as filed and holds nothing else."
+
+[case."frame-two-hails"]
+status = "carried"
+to = ["envelope/frame-two-hails"]
+changed = "hail/1 read a hail out of a message and rebuilt its canonical form first; a hail/2 file is canonical as filed and holds nothing else."
+
+[case."frame-unknown-form"]
+status = "carried"
+to = ["envelope/frame-other-edition"]
+changed = "hail/1 refused; hail/2 does not judge what it cannot read, and acts on nothing."
+
+[case."frame-unknown-form-sealed"]
+status = "carried"
+to = ["envelope/frame-other-edition-sealed"]
+changed = "hail/1 refused; hail/2 does not judge what it cannot read, and acts on nothing."
+
+[case."frame-unterminated-among-text"]
+status = "carried"
+to = ["envelope/frame-no-closing-line"]
+changed = "hail/1 read a hail out of a message and rebuilt its canonical form first; a hail/2 file is canonical as filed and holds nothing else. hail/1 gave no verdict; a broken file is refused."
+
+[case."from-owner-phone"]
+status = "carried"
+to = ["envelope/from-owner-device"]
+changed = "A person sends as person.<name>; the form owner <device> is retired."
+
+[case."from-without-session"]
+status = "carried"
+to = ["envelope/from-without-session"]
+
+[case."header-body-line-like-a-key"]
+status = "carried"
+to = ["envelope/body-line-like-a-key"]
+
+[case."header-key-twice"]
+status = "carried"
+to = ["envelope/header-key-twice"]
+
+[case."header-key-twice-on-one-line"]
+status = "carried"
+to = ["envelope/header-pairs-on-one-line"]
+changed = "hail/2 has one pair on each line."
+
+[case."header-model-after-pointer"]
+status = "carried"
+to = ["envelope/body-line-like-a-key"]
+
+[case."header-no-space"]
+status = "carried"
+to = ["envelope/header-no-space"]
+
+[case."header-pairs-on-one-line"]
+status = "carried"
+to = ["envelope/header-pairs-on-one-line"]
+changed = "hail/2 has one pair on each line."
+
+[case."header-parentheses-inside-why"]
+status = "carried"
+to = ["envelope/value-with-parentheses"]
+
+[case."header-remark-nested"]
+status = "carried"
+to = ["envelope/header-remark"]
+changed = "hail/2 has no remark."
+
+[case."header-remark-on-pointer"]
+status = "carried"
+to = ["envelope/header-remark"]
+changed = "hail/2 has no remark."
+
+[case."header-two-spaces"]
+status = "carried"
+to = ["envelope/header-two-spaces"]
+
+[case."header-unknown-key"]
+status = "carried"
+to = ["envelope/key-unknown-skipped"]
+
+[case."header-unknown-key-on-away"]
+status = "later"
+stage = 3
+why = "Reserved markers refuse an unknown key; a DECISION names exactly its ask."
+
+[case."header-unknown-key-on-back"]
+status = "later"
+stage = 3
+why = "Reserved markers refuse an unknown key; a DECISION names exactly its ask."
+
+[case."header-unknown-key-on-decision"]
+status = "later"
+stage = 3
+why = "Reserved markers refuse an unknown key; a DECISION names exactly its ask."
+
+[case."header-unknown-key-on-information"]
+status = "carried"
+to = ["envelope/key-unknown-skipped"]
+
+[case."header-wrong-case-key"]
+status = "carried"
+to = ["envelope/header-wrong-case-key"]
+
+[case."id-date-and-counter"]
+status = "carried"
+to = ["envelope/id-counter"]
+
+[case."id-key-holds-l"]
+status = "carried"
+to = ["envelope/id-key-holds-l"]
+
+[case."id-key-upper-case"]
+status = "carried"
+to = ["envelope/id-key-upper-case"]
+
+[case."id-sender-differs"]
+status = "carried"
+to = ["envelope/id-sender-differs"]
+
+[case."id-stamp-invalid-calendar"]
+status = "carried"
+to = ["envelope/id-stamp-not-in-calendar"]
+
+[case."id-stamp-valid-minute-differs"]
+status = "carried"
+to = ["envelope/id-minute-differs"]
+
+[case."limit-line-at"]
+status = "carried"
+to = ["envelope/limit-line-4096"]
+
+[case."limit-line-over"]
+status = "carried"
+to = ["envelope/limit-line-4097"]
+changed = "hail/2 takes a line of 16,384 bytes, so that a longer key of a later rules-version fits on one line; hail/1 took 4,096."
+
+[case."marker-defined-information-case"]
+status = "carried"
+to = ["envelope/marker-not-upper-case"]
+changed = "hail/1 read an unknown word in mixed case as INFORMATION; in hail/2 no marker has a lower-case letter."
+
+[case."marker-defined-stop-case"]
+status = "carried"
+to = ["envelope/marker-not-upper-case"]
+changed = "hail/1 read an unknown word in mixed case as INFORMATION; in hail/2 no marker has a lower-case letter."
+
+[case."marker-reserved-decision-case"]
+status = "carried"
+to = ["envelope/marker-not-upper-case"]
+changed = "hail/1 read an unknown word in mixed case as INFORMATION; in hail/2 no marker has a lower-case letter."
+
+[case."marker-unknown"]
+status = "carried"
+to = ["envelope/marker-unknown-word"]
+
+[case."marker-unknown-mixed-case"]
+status = "carried"
+to = ["envelope/marker-not-upper-case"]
+changed = "hail/1 read an unknown word in mixed case as INFORMATION; in hail/2 no marker has a lower-case letter."
+
+[case."marker-unknown-with-ask"]
+status = "later"
+stage = 2
+why = "Which markers take an ask names markers."
+
+[case."matter-lower-case-tracker"]
+status = "carried"
+to = ["envelope/matter-not-a-reference"]
+changed = "A matter is named by the reference to the hail that opened it."
+
+[case."matter-plan"]
+status = "carried"
+to = ["envelope/matter-not-a-reference"]
+changed = "A matter is named by the reference to the hail that opened it."
+
+[case."matter-thread-not-an-id"]
+status = "carried"
+to = ["envelope/matter-not-a-reference"]
+changed = "A matter is named by the reference to the hail that opened it."
+
+[case."missing-pointer"]
+status = "carried"
+to = ["envelope/missing-sources"]
+
+[case."missing-re"]
+status = "carried"
+to = ["envelope/missing-re"]
+
+[case."missing-written-against"]
+status = "carried"
+to = ["envelope/missing-written-at"]
+
+[case."pointer-commit-6-digits"]
+status = "carried"
+to = ["envelope/source-short-commit"]
+changed = "hail/2 writes every commit in full."
+
+[case."pointer-commit-7-digits"]
+status = "carried"
+to = ["envelope/source-short-commit"]
+changed = "hail/2 writes every commit in full."
+
+[case."pointer-hex-upper-case"]
+status = "carried"
+to = ["envelope/source-upper-case-commit"]
+
+[case."pointer-path-dot"]
+status = "carried"
+to = ["envelope/source-path-dot-dot"]
+
+[case."pointer-path-dot-dot"]
+status = "carried"
+to = ["envelope/source-path-dot-dot"]
+
+[case."pointer-path-leading-slash"]
+status = "carried"
+to = ["envelope/source-path-leading-slash"]
+
+[case."pointer-workbench"]
+status = "carried"
+to = ["envelope/source-workbench"]
+
+[case."pointer-workbench-file"]
+status = "carried"
+to = ["envelope/source-workbench"]
+
+[case."re-decision-two-ids"]
+status = "later"
+stage = 3
+why = "Reserved markers refuse an unknown key; a DECISION names exactly its ask."
+
+[case."re-free-text-with-matter"]
+status = "carried"
+to = ["envelope/re-free-text"]
+changed = "hail/2 takes no free text in re, with or without a matter."
+
+[case."re-free-text-without-matter"]
+status = "carried"
+to = ["envelope/re-free-text"]
+changed = "hail/2 takes no free text in re, with or without a matter."
+
+[case."re-id-and-free-text"]
+status = "carried"
+to = ["envelope/re-free-text"]
+changed = "hail/2 takes no free text in re, with or without a matter."
+
+[case."re-id-stamp-invalid-information"]
+status = "carried"
+to = ["envelope/re-stamp-not-in-calendar"]
+
+[case."re-id-stamp-invalid-information-with-text"]
+status = "carried"
+to = ["envelope/re-stamp-not-in-calendar"]
+
+[case."re-id-stamp-invalid-received"]
+status = "carried"
+to = ["envelope/re-stamp-not-in-calendar"]
+
+[case."re-id-stamp-invalid-received-with-text"]
+status = "carried"
+to = ["envelope/re-stamp-not-in-calendar"]
+
+[case."re-ids-comma-alone"]
+status = "carried"
+to = ["envelope/re-list-on-one-line"]
+
+[case."re-ids-semicolon"]
+status = "carried"
+to = ["envelope/re-list-on-one-line"]
+
+[case."re-none-capitalised"]
+status = "carried"
+to = ["envelope/re-none-capitalised"]
+
+[case."re-two-ids"]
+status = "carried"
+to = ["envelope/re-two-references"]
+changed = "hail/2 writes one reference on each line; hail/1 joined ids by comma and space."
+
+[case."receipt-re-after-id-sender"]
+status = "later"
+stage = 2
+why = "Which markers must name a hail in re names markers."
+
+[case."receipt-re-before-key-not-allowed"]
+status = "later"
+stage = 2
+why = "Which markers must name a hail in re names markers."
+
+[case."receipt-re-declined-free-description"]
+status = "later"
+stage = 2
+why = "Which markers must name a hail in re names markers."
+
+[case."receipt-re-declined-none"]
+status = "later"
+stage = 2
+why = "Which markers must name a hail in re names markers."
+
+[case."receipt-re-done-free-description"]
+status = "later"
+stage = 2
+why = "Which markers must name a hail in re names markers."
+
+[case."receipt-re-done-none"]
+status = "later"
+stage = 2
+why = "Which markers must name a hail in re names markers."
+
+[case."receipt-re-one-id"]
+status = "later"
+stage = 2
+why = "Which markers must name a hail in re names markers."
+
+[case."receipt-re-received-free-description"]
+status = "later"
+stage = 2
+why = "Which markers must name a hail in re names markers."
+
+[case."receipt-re-received-none"]
+status = "later"
+stage = 2
+why = "Which markers must name a hail in re names markers."
+
+[case."receipt-re-two-ids"]
+status = "later"
+stage = 2
+why = "Which markers must name a hail in re names markers."
+
+[case."receipt-re-wilco-free-description"]
+status = "later"
+stage = 2
+why = "Which markers must name a hail in re names markers."
+
+[case."receipt-re-wilco-none"]
+status = "later"
+stage = 2
+why = "Which markers must name a hail in re names markers."
+
+[case."signature-second-block"]
+status = "carried"
+to = ["envelope/signature-two-blocks"]
+changed = "hail/2 takes several blocks: a proof of possession, or several signers."
+
+[case."signature-unclosed"]
+status = "carried"
+to = ["envelope/signature-unclosed"]
+
+[case."time-id-minute-differs"]
+status = "carried"
+to = ["envelope/id-minute-differs"]
+
+[case."time-not-a-date"]
+status = "carried"
+to = ["envelope/time-not-a-date"]
+
+[case."time-offset-last-minute-of-a-day"]
+status = "carried"
+to = ["envelope/time-offset-last-minute"]
+
+[case."time-offset-minute-60"]
+status = "carried"
+to = ["envelope/time-offset-minute-60"]
+
+[case."time-offset-outside-a-day"]
+status = "carried"
+to = ["envelope/time-offset-outside-a-day"]
+
+[case."time-offset-without-colon"]
+status = "carried"
+to = ["envelope/time-offset-compact"]
+
+[case."time-offset-without-colon-outside-a-day"]
+status = "carried"
+to = ["envelope/time-offset-compact-outside-a-day"]
+
+[case."time-reference-a-day-later"]
+status = "later"
+stage = 4
+why = "A check against a clock is a duty of a running tool; replay reads none."
+
+[case."time-reference-committer-a-day-before"]
+status = "later"
+stage = 4
+why = "A check against a clock is a duty of a running tool; replay reads none."
+
+[case."time-reference-other-offset"]
+status = "later"
+stage = 4
+why = "A check against a clock is a duty of a running tool; replay reads none."
+
+[case."time-reference-past-two-minutes"]
+status = "later"
+stage = 4
+why = "A check against a clock is a duty of a running tool; replay reads none."
+
+[case."time-reference-two-minutes-before"]
+status = "later"
+stage = 4
+why = "A check against a clock is a duty of a running tool; replay reads none."
+
+[case."time-twice"]
+status = "carried"
+to = ["envelope/time-twice"]
+
+[case."time-with-fraction"]
+status = "carried"
+to = ["envelope/time-with-fraction"]
+
+[case."time-with-z"]
+status = "carried"
+to = ["envelope/plain-request"]
+changed = "Z is a permitted zone since the third edition."
+
+[case."to-free-text"]
+status = "carried"
+to = ["envelope/to-free-text"]
+
+[case."to-owner-with-a-bot"]
+status = "carried"
+to = ["envelope/to-keyword-beside-address"]
+
+[case."to-with-session"]
+status = "carried"
+to = ["envelope/to-two-addresses"]

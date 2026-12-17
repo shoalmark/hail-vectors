@@ -1,0 +1,3 @@
+rule = "define.covered"
+checks = ["record"]
+about = "An organisation's record that names no root keys: nothing in it is signed, and the owner's AWAY and STOP and a bot's EXPIRE stand unsigned like every hail. The EXPIRE is of the bot's own ask to the owner, whose time has passed."

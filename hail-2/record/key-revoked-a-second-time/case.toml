@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "revoked-once"
+checks = ["record"]
+about = "A key is revoked with a cut that keeps a hail. The next governing hail keeps that entry and adds a second entry for the same key with an empty cut."

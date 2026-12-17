@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "dfcea811658c33dede5100e3af46f7ca4b01682ca0b0ca987091b00e3a242fd5"
+reports = []
+
+[[faults]]
+code = "h-gov-value"
+location = "body record/signing"

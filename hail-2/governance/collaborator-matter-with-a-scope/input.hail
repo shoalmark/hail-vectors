@@ -1,0 +1,30 @@
+hail/2-draft
+id: 20261209T1100Z-person.morgan-s8t9v2
+from: person.morgan
+to: record
+re: none
+marker: GOVERNANCE
+written-at: 2026-12-09T11:00:00Z
+after: 20261209T1010Z-person.bob-p5q6r7 5555555555555555555555555555555555555555555555555555555555555555
+sources: 0
+[record]
+spec = "hail/2-draft"
+rules-version = 1
+kind = "channel"
+name = "Workbook"
+signing = "optional"
+date-depth = "day"
+[people]
+[people.ana]
+standing = "host"
+[people.bob]
+standing = "member"
+origin = "Example org"
+[people.carol]
+standing = "collaborator"
+matters = ["20261209T1010Z-acme~person.bob-p5q6r7 5555555555555555555555555555555555555555555555555555555555555555"]
+ends = "2026-12-31T00:00:00Z"
+[bots]
+[bots."rust.planner"]
+answered-by = "person.bob"
+end hail/2-draft

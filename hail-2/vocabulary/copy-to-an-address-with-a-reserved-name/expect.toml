@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "d08fecf75fbb2a669aec0bba6a87b09e96eb37dacf4a1135c280f889e935aa4d"
+reports = []
+
+[[faults]]
+code = "h-name-reserved"
+location = "header copy"

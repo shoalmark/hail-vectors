@@ -1,0 +1,24 @@
+format = "record-1"
+inputs-sha256 = "07b4e9c5094ae046f036057db99dd05ad016b7822a60d338e17a1ed68fad56ed"
+verdict = "read"
+record-id = "b762bf80e1827dffbceffaa80a33f4ade615e2ca38fa67878ce25218bd3c84f5"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "b762bf80e1827dffbceffaa80a33f4ade615e2ca38fa67878ce25218bd3c84f5"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-rust.planner-es4ft5"
+sha256 = "ef8fd00c8b7ef5f4f23d2c390d2260fc307890e5d0492c869ddd60d71945160c"
+result = "stands"
+cover = "signed"
+signer = "rust.planner"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAPACcXaJ9fQSzKapo7i74aj9TAVIp/lqK1UsEZCc7BD"]
+
+[[hail]]
+id = "20261209T1003Z-rust.helper-n0bp1c"
+sha256 = "9ef6280166e984e214f50ac9509a88b5f039b8da1c580c4f5a508e2569a8c114"
+result = "void"
+code = "h-verdict-independence"

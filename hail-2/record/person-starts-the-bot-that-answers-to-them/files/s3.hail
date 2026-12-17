@@ -1,0 +1,15 @@
+hail/2-draft
+id: 20261209T1005Z-person.ana-3es4ft
+from: person.ana
+to: rust.planner
+re: none
+marker: START
+written-at: 2026-12-09T10:05:00Z
+after: 20261209T1002Z-person.ana-es4ft5 480109afae3699cd161e037f63dc5e35f4e3baa58c67f1162a18016ac32cfe4b
+matter: 20261209T1002Z-person.ana-es4ft5 480109afae3699cd161e037f63dc5e35f4e3baa58c67f1162a18016ac32cfe4b
+bot: rust.planner
+session: sess-r3
+waiting: Lane 4 waits for a builder.
+sources: 0
+Start on lane 4.
+end hail/2-draft

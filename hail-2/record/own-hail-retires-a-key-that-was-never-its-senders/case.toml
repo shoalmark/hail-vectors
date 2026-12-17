@@ -1,0 +1,4 @@
+rule = "rule.self"
+fact = "self-retires-own"
+checks = ["record"]
+about = "A person lists as retired a key that was never a key of their own."

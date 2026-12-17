@@ -1,0 +1,4 @@
+rule = "define.matter-does"
+fact = "matter-act"
+checks = ["record"]
+about = "The lead of rust holds matter.triage. One hail gives a matter another title, another name and a parent, adds a matter it serves and a tag. A second names the same served matter and tag and one tag more: links and tags only grow, and what is there is not added twice. A bot without the grant names a tag the matter has: nothing changes, and the hail stands. With a new tag it is void."

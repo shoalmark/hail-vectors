@@ -1,0 +1,4 @@
+rule = "rule.self"
+fact = "self-signed"
+checks = ["record"]
+about = "A key is revoked; the cut keeps the hail that gave it. A hail that lands after the revocation is signed with that key: from where the revocation lands the key is inactive."

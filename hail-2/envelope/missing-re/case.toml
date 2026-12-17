@@ -1,0 +1,4 @@
+rule = "define.required"
+checks = ["envelope"]
+about = "No re."
+carries = ["missing-re"]

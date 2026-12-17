@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "cut-in-ancestors"
+checks = ["record"]
+about = "The cut names a hail the record does not hold."

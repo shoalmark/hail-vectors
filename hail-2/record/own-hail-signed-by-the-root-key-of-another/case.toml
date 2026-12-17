@@ -1,0 +1,4 @@
+rule = "rule.self"
+fact = "self-signed"
+checks = ["record"]
+about = "The root key signs a hail of a person who is not the root holder."

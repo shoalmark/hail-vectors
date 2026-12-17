@@ -1,0 +1,40 @@
+format = "record-1"
+inputs-sha256 = "f38dd7e7e32ece1dc0fbd96725dbfe2c7fef4dff3190bf0ae974f8bc79fbc43e"
+verdict = "read"
+record-id = "c2e39358d4ecba77ec4bb2807b11d47ebb5401710f2b16160f9b6e4d245cdecf"
+head = "20261209T1004Z-person.ana-w7jx8k"
+
+[[hail]]
+id = "20261209T1001Z-person.ana-7jx8ky"
+sha256 = "c2e39358d4ecba77ec4bb2807b11d47ebb5401710f2b16160f9b6e4d245cdecf"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.ana-es4ft5"
+sha256 = "7f9a8a9f7af7bd27bdf43c3ee12ecaacf71ca9250743493100d94cb55a67991e"
+result = "stands"
+
+[[hail]]
+id = "20261209T1003Z-person.dave-n0bp1c"
+sha256 = "449bcc08141b35cca1b58b1292a23326e5ee58ec8795a7b157449b1ca5ac9d41"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1004Z-person.ana-w7jx8k"
+sha256 = "e065eb94ff562d804f592e8ab31ddc8e1e0edc05e90d4ffcf4af503d078e4c7b"
+result = "stands"
+
+[[hail]]
+id = "20261209T1005Z-person.dave-3es4ft"
+sha256 = "0a33bf9ff6d40f5ac8776e94329ec8521d23ce2509b288c82d92658d499a5d46"
+result = "void"
+code = "h-signature-required"
+
+[[hail]]
+id = "20261209T1006Z-person.dave-an0bp1"
+sha256 = "cddb73f4a36cb761f14d910c4636e9d4486f7a19f209099d4ef6d5d1810e6741"
+result = "stands"
+cover = "signed"
+signer = "person.dave"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIIEfljLyiF2+blU+gUiWmz+vBafGLIzL8GbfdSa5ElUW"]

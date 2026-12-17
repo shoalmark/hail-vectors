@@ -1,0 +1,11 @@
+[[file]]
+path = ".gitattributes"
+file = "files/b-705fd4d6451a31d3"
+
+[[file]]
+path = "hail.toml"
+file = "files/b-635d7c12202f2bf7"
+
+[[file]]
+path = "profiles/people/zoe.toml"
+kind = "link"

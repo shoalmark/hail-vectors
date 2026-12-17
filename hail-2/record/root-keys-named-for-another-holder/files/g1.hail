@@ -1,0 +1,48 @@
+hail/2-draft
+id: 20261209T1002Z-person.morgan-es4ft5
+from: person.morgan
+to: record
+re: none
+marker: GOVERNANCE
+written-at: 2026-12-09T10:02:00Z
+after: 20261209T1001Z-person.morgan-7jx8ky f0b5e2b0fa279e50b17449b9ab0a20486f622d53bf162927c05ddfe646fc572b
+supersedes: 20261209T1001Z-person.morgan-7jx8ky f0b5e2b0fa279e50b17449b9ab0a20486f622d53bf162927c05ddfe646fc572b
+sources: 0
+[record]
+spec = "hail/2-draft"
+rules-version = 1
+kind = "org"
+name = "Example org"
+signing = "enforced"
+date-depth = "day"
+root-keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9", "sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIBitotetTc8KfFMuMhQjbl11nQUC1m2EooUGU6vm1NWOAAAABHNzaDo="]
+root-holder = "person.alex"
+[people]
+[people.morgan]
+role = "owner"
+first-key = { id = "morgan-1", public = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEdnilsGSq2lau89BtGXUxF/fO4FZ5+LObQqwlDzRghY", namespaces = ["hail", "hail-decision", "hail-governance"], label = "laptop", added = "2026-12-01" }
+[people.alex]
+role = "owner"
+[teams]
+[teams.org]
+org = true
+principal = "org.coordinator"
+[bots]
+[bots."org.coordinator"]
+answered-by = "org"
+role = "principal"
+keys = { signing = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIH3PNwPVUIFuq44NQnoyaPVxndm9ZAquDuVwvU4W6cD2" }
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAg6u9GQzqYovRS/HIAcidSGB5lIu
+K1F5RPghHfU8WSmD0AAAAPaGFpbC1nb3Zlcm5hbmNlAAAAAAAAAAZzaGE1MTIAAABTAAAA
+C3NzaC1lZDI1NTE5AAAAQKuM9bZlG/hjf1kmPfBQMF7hEDZGzIdjEZkX412wkrfbQSYd4s
+apH6J/SaMyaNpxbBvyqSqgIO8m6AiK6cfaHw8=
+-----END SSH SIGNATURE-----
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAAEoAAAAac2stc3NoLWVkMjU1MTlAb3BlbnNzaC5jb20AAAAgGK2i16
+1Nzwp8Uy4yFCNuXXWdBQLWbYSihQZTq+bU1Y4AAAAEc3NoOgAAAA9oYWlsLWdvdmVybmFu
+Y2UAAAAAAAAABnNoYTUxMgAAAGcAAAAac2stc3NoLWVkMjU1MTlAb3BlbnNzaC5jb20AAA
+BAfVJ8VOi+AxdlhjN0iXzsdUT+lpb6UeUKnTJQ/zKKMI4u/1nnwvnVwiTPpNkmx1fYGR8H
+AKaoUUAUJdXDfYG+BAEAAAAH
+-----END SSH SIGNATURE-----

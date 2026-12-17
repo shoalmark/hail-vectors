@@ -1,0 +1,3 @@
+entry = "check.filing"
+checks = ["tree"]
+about = "A person who has a profile brings a second one that names no profile in supersedes. It is void by the chain of profiles, which is no rule of sender or signature: it may land, and the checkpoint stays that of the first: allowed."

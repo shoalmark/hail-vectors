@@ -1,0 +1,4 @@
+rule = "rule.merge-claim"
+fact = "merge-claim-no-tie"
+checks = ["record"]
+about = "Two reviewers said ready. One commit brings two claims on the submission, each naming another of the two verdicts. A merge claim changes its submission, whichever verdict it names: the two are in a tie, and both are void."

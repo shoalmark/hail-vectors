@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "58813f230841a90bc36c697589a5414a1e6585411983d714dbee0dcd95502ff0"
+reports = []
+
+[[faults]]
+code = "h-envelope-order"
+location = "header matter"

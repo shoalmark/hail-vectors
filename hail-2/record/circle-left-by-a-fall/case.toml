@@ -1,0 +1,4 @@
+rule = "rule.matter"
+fact = "matter-no-cycle"
+checks = ["record"]
+about = "The matter m2 has the parent m1. A member gives it another parent, m3, with a key of their own, and then the lead lets m1 serve m2: no circle, for m2 hangs on m3. The member's key is revoked. The new parent falls with the hail that gave it, m2 has its first parent again, and m1 and m2 now lead to each other. That circle voids no hail that had no part in it: the owner's plain hail stands, and so does the opening of a matter. A hail that would add a link from m2 to m1 is void, for m1 leads to m2. The owner gives m2 the parent m4, which leads nowhere: that stands, and the circle is gone. A link from m4 to m1 would now close one over m2, and is void."

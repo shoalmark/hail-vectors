@@ -1,0 +1,4 @@
+entry = "check.checkpoints"
+fact = "checkpoint-governance"
+checks = ["tree"]
+about = "A second governing hail stands, and hail.toml still holds the body of the first: refused."

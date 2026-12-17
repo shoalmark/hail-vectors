@@ -1,0 +1,5 @@
+rule = "slot.matter"
+checks = ["envelope"]
+about = "A matter string of hail/1 is no reference."
+carries = ["matter-lower-case-tracker", "matter-plan", "matter-thread-not-an-id"]
+changed = "A matter is named by the reference to the hail that opened it."

@@ -1,0 +1,4 @@
+rule = "define.answers"
+checks = ["envelope", "vocabulary"]
+about = "A DONE that names nothing."
+carries = ["receipt-re-done-none"]

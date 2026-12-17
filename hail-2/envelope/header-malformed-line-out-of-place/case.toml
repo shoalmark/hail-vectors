@@ -1,0 +1,3 @@
+rule = "define.header"
+checks = ["envelope"]
+about = "A malformed line is a line of its key: out of order, and the key again after another."

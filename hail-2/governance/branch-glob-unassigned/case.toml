@@ -1,0 +1,3 @@
+rule = "define.paths"
+checks = ["envelope", "vocabulary", "body"]
+about = "Branches are compared byte for byte: the rule on unassigned code points does not hold for a branch glob."

@@ -1,0 +1,6 @@
+rule = "rule.take-up"
+fact = "take-up-scope"
+checks = ["record"]
+about = "A lead of the team docs asks the owner. A member of the team rust alone cannot take the ask up, and a take-up that is void gives no part in the ask: that member's decision is void. An owner does not take up: an owner decides. A bot takes nothing up. A member asks the owner for their team: they cannot take their own ask up, for nobody oversees themselves; the member who oversees them can. That member's teams hold docs too, and they take the first ask up as well."
+carries = ["deciders/024-wider-decider-decides", "deciders/034-take-up-outside-grant", "deciders/035-unreadable-takeups-m1"]
+changed = "The roster answered who may decide at a gate, off a grant and a Board, and could meet a take-up it could not read. In hail/2 a record is read whole or not at all; a take-up that is void takes nothing up, and all of it is hails in the record."

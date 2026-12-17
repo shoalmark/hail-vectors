@@ -1,0 +1,5 @@
+rule = "define.holds-owner"
+checks = ["record"]
+about = "An organisation's record with an organisation's team. The principal of that team and the principal of the audit team reach the owner, and so do a member and an owner. A lead does not while the organisation's principal is there, and a builder never does. Nobody the record does not list holds anything."
+carries = ["grants/035-owner-coordinator", "grants/036-owner-auditor", "grants/037-owner-lead-present", "grants/054-builder-unasked-owner-hail", "deciders/057-hail-o1"]
+changed = "The roster answered such a question at a gate, for one filing. In hail/2 replay asks it of no ordinary hail: the tool that sends and a reader ask it by the same entry, and a case asks it at the end of its record."

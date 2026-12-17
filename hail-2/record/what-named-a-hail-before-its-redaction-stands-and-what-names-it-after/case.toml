@@ -1,0 +1,3 @@
+rule = "define.redaction-does"
+checks = ["record"]
+about = "A hail names another in after and stands. The other is redacted. The first is not made void for it. A hail that lands after the REDACTION and names the redacted hail in after stands too: a redacted hail keeps its id and its place in the order of landing."

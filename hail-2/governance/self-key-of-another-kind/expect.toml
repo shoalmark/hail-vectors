@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "2dd54ded8dc3c1959cbe527cb7ccdc81a9370ef34b9d4266f7fb05315c8564f7"
+reports = []
+
+[[faults]]
+code = "h-gov-value"
+location = "body self/morgan/keys/laptop/kind"

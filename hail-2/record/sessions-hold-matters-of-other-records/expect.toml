@@ -1,0 +1,73 @@
+format = "record-1"
+inputs-sha256 = "c0a5d77b9133f336a1305f6b0e168ef2db11cac57dfe57faf6a760d482d47d20"
+verdict = "read"
+record-id = "a5978ee6e4bba02633b1306de72458525ae2850c0c6a8028ca4357945a24fc01"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+sessions = 2
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "a5978ee6e4bba02633b1306de72458525ae2850c0c6a8028ca4357945a24fc01"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "fea6f73be7fdf19e15f7b6574cf0706a6862f19b3b0e8d4d63c825e2b4f5d939"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-rust.planner-n0bp1c"
+sha256 = "028ca8f0af4bac7251a3100ba93959603e97859809d6f81471eeba2b2ce5a0d8"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1004Z-rust.planner-w7jx8k"
+sha256 = "504f1c1f4cc8467ece1862b6821fb7250917022139cbad083cee3fbfd2041a53"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1005Z-rust.builder-3es4ft"
+sha256 = "73b17dd2d88963696902d27622e0d9922d56c63f2f485731a190caaaf53bccb2"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1006Z-rust.builder-an0bp1"
+sha256 = "1b47554cb514214a1db8813eb4f1e73b8bb34fbeece3324ea2a1fc0f05581c7f"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1007Z-rust.builder-hw7jx8"
+sha256 = "f08f6399e7761780a54feca4689e0635251d38dbf833bbd70126b287f0a89422"
+result = "void"
+code = "h-session-matter"
+
+[[hail]]
+id = "20261209T1008Z-rust.builder-r3es4f"
+sha256 = "6176e42ed3adbf0a851dd708ee5fe413cae75bbdbf7abb4396b4638a5af3dd78"
+result = "void"
+code = "h-session-matter"
+
+[[hail]]
+id = "20261209T1009Z-rust.builder-zan0bp"
+sha256 = "bd7572ae46b26f4be13a10935880bd218ea8bb83444e514a3c3db9cd2b8e12e5"
+result = "stands"
+cover = "unsigned"
+
+[[session]]
+bot = "rust.builder"
+session = "sess-b1"
+id = "20261209T1003Z-rust.planner-n0bp1c"
+sha256 = "028ca8f0af4bac7251a3100ba93959603e97859809d6f81471eeba2b2ce5a0d8"
+holds = []
+
+[[session]]
+bot = "rust.builder"
+session = "sess-b2"
+id = "20261209T1004Z-rust.planner-w7jx8k"
+sha256 = "504f1c1f4cc8467ece1862b6821fb7250917022139cbad083cee3fbfd2041a53"
+holds = ["8888888888888888888888888888888888888888888888888888888888888888/20261208T0901Z-person.zoe-b2b3c4 6666666666666666666666666666666666666666666666666666666666666666"]

@@ -1,0 +1,3 @@
+rule = "define.later-version"
+checks = ["record"]
+about = "The same with two equal files of another edition. The first is not judged for its edition; the second, after the stop, is not judged with the cause of the governing hail."

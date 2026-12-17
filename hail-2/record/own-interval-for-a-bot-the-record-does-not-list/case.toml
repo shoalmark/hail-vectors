@@ -1,0 +1,4 @@
+rule = "rule.self"
+fact = "self-intervals-own"
+checks = ["record"]
+about = "A person sets an interval for a bot that the record does not have."

@@ -1,0 +1,3 @@
+rule = "define.keys"
+checks = ["envelope", "vocabulary", "body"]
+about = "A personal record with optional signing names a root key and its holder. The owner's bot has no key yet."

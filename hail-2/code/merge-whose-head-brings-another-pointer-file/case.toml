@@ -1,0 +1,4 @@
+entry = "define.tier"
+fact = "merge-tier"
+checks = ["code"]
+about = "The head W changes the pointer file so that it names another record. The check reads the pointer file at the head of the default branch and nothing that the change brings: the trailers of the merge name the record that governs, and that fact holds. The change touches the pointer file, so it is critical, and the verdict states standard: refused."

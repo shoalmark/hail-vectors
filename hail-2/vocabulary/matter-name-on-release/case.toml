@@ -1,0 +1,3 @@
+rule = "define.allowed"
+checks = ["envelope", "vocabulary"]
+about = "The key matter-name stands on no RELEASE: such a hail makes no matter and changes none."

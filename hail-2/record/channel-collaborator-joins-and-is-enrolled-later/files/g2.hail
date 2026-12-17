@@ -1,0 +1,47 @@
+hail/2-draft
+id: 20261209T1004Z-person.ana-w7jx8k
+from: person.ana
+to: record
+re: none
+marker: GOVERNANCE
+written-at: 2026-12-09T10:04:00Z
+after: 20261209T1002Z-person.ana-es4ft5 7f9a8a9f7af7bd27bdf43c3ee12ecaacf71ca9250743493100d94cb55a67991e
+supersedes: 20261209T1002Z-person.ana-es4ft5 7f9a8a9f7af7bd27bdf43c3ee12ecaacf71ca9250743493100d94cb55a67991e
+sources: 0
+[record]
+spec = "hail/2-draft"
+rules-version = 1
+kind = "channel"
+name = "Workbook"
+signing = "optional"
+date-depth = "day"
+root-keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9", "sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIBitotetTc8KfFMuMhQjbl11nQUC1m2EooUGU6vm1NWOAAAABHNzaDo="]
+root-holder = "person.ana"
+[people]
+[people.ana]
+standing = "host"
+[people.bob]
+standing = "member"
+origin = "Example org"
+[people.carol]
+standing = "collaborator"
+matters = ["20261209T1010Z-person.bob-p5q6r7 5555555555555555555555555555555555555555555555555555555555555555"]
+ends = "2026-12-31T00:00:00Z"
+[people.dave]
+standing = "collaborator"
+ends = "2026-12-31T00:00:00Z"
+first-key = { id = "dave-1", public = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIIEfljLyiF2+blU+gUiWmz+vBafGLIzL8GbfdSa5ElUW", namespaces = ["hail", "hail-decision", "hail-governance"], label = "laptop", added = "2026-12-01" }
+[bots]
+[bots."rust.planner"]
+answered-by = "person.bob"
+[bots."ana.helper"]
+answered-by = "person.ana"
+keys = { signing = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILHVkjmZ/Q6zum0iL0ErhFGImuI5aNYGYwm6WLwMMs/u" }
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAAEoAAAAac2stc3NoLWVkMjU1MTlAb3BlbnNzaC5jb20AAAAgGK2i16
+1Nzwp8Uy4yFCNuXXWdBQLWbYSihQZTq+bU1Y4AAAAEc3NoOgAAAA9oYWlsLWdvdmVybmFu
+Y2UAAAAAAAAABnNoYTUxMgAAAGcAAAAac2stc3NoLWVkMjU1MTlAb3BlbnNzaC5jb20AAA
+BAVe44OSFU/kJRjgBUwsoaFt/S0GePqdD3nWzBvnDq97ohZBg5tSPhFi7tGZS5wXEQVjNr
+O4K3rYGxtEiCU43NCgEAAAAH
+-----END SSH SIGNATURE-----

@@ -1,0 +1,4 @@
+entry = "check.sources"
+fact = "source-commit"
+checks = ["tree"]
+about = "The source names a change from a commit which is no object that the reader holds to the id of a tag. Of the first nothing can be asked; the second is no commit, and that can be shown: refused. A source that breaks a fact refuses, whatever of it could not be asked."

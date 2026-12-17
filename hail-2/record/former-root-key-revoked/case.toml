@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "root-not-revoked"
+checks = ["record"]
+about = "A later hail lists the old root key as revoked: that would take away the hails it signed, the chain among them."

@@ -1,0 +1,3 @@
+rule = "define.verdict-in-force"
+checks = ["record"]
+about = "A reviewer says ready; later the audit principal says blocked. Both stand, and the ready is in force no more."

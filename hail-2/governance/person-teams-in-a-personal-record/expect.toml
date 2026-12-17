@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "e1e2a77ecd336d842f2ea434a7f42d39b7af1faf2e86159b09678906e87ebf6b"
+reports = []
+
+[[faults]]
+code = "h-gov-key"
+location = "body people/morgan/teams"

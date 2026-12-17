@@ -1,0 +1,6 @@
+format = "code-1"
+inputs-sha256 = "50e71be33223d32aa785f2fc5bdd646eef578ea066c6f005299f846497393c55"
+verdict = "refused"
+check = "merge"
+fact = "merge-by-in-force"
+code = "h-grant-ended"

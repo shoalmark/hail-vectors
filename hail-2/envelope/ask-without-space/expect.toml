@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "21200ec67a5b2296bbef6d844529c21f7bd80341d2c2088797479218ba2a4b39"
+reports = []
+
+[[faults]]
+code = "h-ask-form"
+location = "ask"

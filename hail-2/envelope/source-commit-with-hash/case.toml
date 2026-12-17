@@ -1,0 +1,4 @@
+rule = "define.source-value"
+checks = ["envelope"]
+about = "A sha256 on a commit."
+carries = ["edition-3/source-commit-hash"]

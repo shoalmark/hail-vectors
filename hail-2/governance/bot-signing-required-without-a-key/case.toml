@@ -1,0 +1,5 @@
+rule = "define.keys"
+checks = ["envelope", "vocabulary", "body"]
+about = "A bot that must sign has no key."
+carries = ["identities/005-signed-no-key"]
+changed = "The roster took the roster and refused what the bot then filed; hail/2 refuses the governing hail itself."

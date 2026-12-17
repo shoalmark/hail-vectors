@@ -1,0 +1,3 @@
+rule = "define.source-value"
+checks = ["envelope"]
+about = "A commit of a repository called asset, with a sha256 that a commit does not take: no form."

@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "5d12952a0b1b844e59482ac10d574e0f83143742ceed278cd73a4961782d800c"
+reports = []
+
+[[faults]]
+code = "h-name-reserved"
+location = "body teams/all"

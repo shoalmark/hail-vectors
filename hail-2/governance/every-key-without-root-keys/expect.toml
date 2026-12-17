@@ -1,0 +1,25 @@
+format = 3
+verdict = "refuse"
+fault-count = 5
+file-sha256 = "c59261c98f9a955c7ec4ef5500acaa89b56a3955d591fa35aafec4871f973ed7"
+reports = []
+
+[[faults]]
+code = "h-gov-key"
+location = "body bots/rust.planner/keys"
+
+[[faults]]
+code = "h-gov-key"
+location = "body people/alex/first-key"
+
+[[faults]]
+code = "h-gov-key"
+location = "body record/root-holder"
+
+[[faults]]
+code = "h-gov-key"
+location = "body retired-keys"
+
+[[faults]]
+code = "h-gov-key"
+location = "body revoked-keys"

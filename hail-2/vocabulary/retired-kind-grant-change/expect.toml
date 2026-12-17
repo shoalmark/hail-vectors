@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "6066f8198297a8468787de7fe1f4527704cead7a832dbfc5ff34f4ed8858523d"
+reports = []
+
+[[faults]]
+code = "h-retired"
+location = "header kind"

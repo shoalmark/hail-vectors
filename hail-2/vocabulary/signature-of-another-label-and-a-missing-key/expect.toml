@@ -1,0 +1,13 @@
+format = 3
+verdict = "refuse"
+fault-count = 2
+file-sha256 = "d5b20e1efecfae672a33d582136af6ea385c2b428fac7444e95d83653e3b4b49"
+reports = []
+
+[[faults]]
+code = "h-key-missing"
+location = "header receipt"
+
+[[faults]]
+code = "h-signature-label"
+location = "signature 1"

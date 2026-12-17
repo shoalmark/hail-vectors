@@ -1,0 +1,3 @@
+rule = "define.landing"
+checks = ["record"]
+about = "The first commit holds the first hail and a hail that names it in after: the governing hail is the first in the order of landing."

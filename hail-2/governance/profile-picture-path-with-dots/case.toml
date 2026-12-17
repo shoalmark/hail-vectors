@@ -1,0 +1,3 @@
+rule = "define.paths"
+checks = ["envelope", "vocabulary", "body"]
+about = "A picture's path with two full stops."

@@ -1,0 +1,5 @@
+rule = "define.options"
+checks = ["envelope", "vocabulary"]
+about = "An ask to allow one act takes no options."
+carries = ["options-on-allow-once"]
+changed = "hail/1 wrote the options as lines of the body; hail/2 writes them as keys."

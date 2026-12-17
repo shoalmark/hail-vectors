@@ -1,0 +1,3 @@
+rule = "define.sessions-there"
+checks = ["record"]
+about = "Two sessions of a builder run. One commit brings a plain hail; a RELEASE of a matter by the first session, which names the plain hail in after and is of the second turn; and that session's CLAIM of the matter, of the first turn, whose file lies after the RELEASE. The CLAIM comes first, by its turn, and the RELEASE gives the matter back. In the next commit the second session claims it: for that hail too the earlier commit is taken turn by turn, so no session holds the matter, and the CLAIM stands."

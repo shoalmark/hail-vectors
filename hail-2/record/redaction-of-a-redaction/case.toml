@@ -1,0 +1,4 @@
+rule = "rule.redaction"
+fact = "redaction-names"
+checks = ["record"]
+about = "A REDACTION names a REDACTION that stands: void. What the first took stays taken."

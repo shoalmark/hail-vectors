@@ -1,0 +1,4 @@
+rule = "define.has-cover"
+fact = "covered"
+checks = ["record"]
+about = "Signing is optional. A team names two filers, and a governing hail takes one off the list. The bot without a key has cover still, for its team names a filer: the governing hail stands, the bot's hail without a block is void, and the filer that is left vouches."

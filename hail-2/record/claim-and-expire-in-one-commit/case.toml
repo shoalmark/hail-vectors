@@ -1,0 +1,4 @@
+rule = "rule.claim"
+fact = "claim-no-tie"
+checks = ["record"]
+about = "One commit brings the bot's claim of a decision and the owner's EXPIRE of it. Each would use the decision up: neither stands. The bot's claim in the next commit stands."

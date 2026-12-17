@@ -1,0 +1,36 @@
+format = "record-1"
+inputs-sha256 = "e69737d4a9e64b194df234c9e1aa9539823772f37729937f3c9c35b91ba6fe71"
+verdict = "read"
+record-id = "30b99828230968137cb7e9100d22c8c9fb3c8a6443d6d548b5de51c5a1d0de55"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+matters = 1
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "30b99828230968137cb7e9100d22c8c9fb3c8a6443d6d548b5de51c5a1d0de55"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-morgan.helper-es4ft5"
+sha256 = "a739284234b4cb6e57fef3355a64018f55ede832819d07945a2093372d904951"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-morgan.helper-n0bp1c"
+sha256 = "dcdaa22f7d477a988b9a53cea5d3f9fb98f044ccaeaf823fb086ed00ff988b31"
+result = "void"
+code = "h-matter-act"
+
+[[hail]]
+id = "20261209T1004Z-person.morgan-w7jx8k"
+sha256 = "7f59550e983383a146d9495cabae9ed0537d169851c208709c186fcb75e2ebfe"
+result = "stands"
+cover = "unsigned"
+
+[[matter]]
+id = "20261209T1002Z-morgan.helper-es4ft5"
+sha256 = "a739284234b4cb6e57fef3355a64018f55ede832819d07945a2093372d904951"
+name = "m1"
+title = "The lane"
+status = "closed"

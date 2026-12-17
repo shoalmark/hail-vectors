@@ -1,0 +1,5 @@
+rule = "define.rules-version"
+checks = ["envelope", "vocabulary", "body"]
+about = "A rules-version this reader holds no file for: not judged, and nothing of the body is checked."
+carries = ["unknowns/001-edition"]
+changed = "The roster refused an edition it did not know; hail/2 does not judge a version it does not know."

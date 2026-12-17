@@ -1,0 +1,21 @@
+format = 3
+verdict = "refuse"
+fault-count = 3
+file-sha256 = "a27f7396dad9d5d828f0ca9f8e96d6a163eefa3fbb5e37f4c5ecd82ac29c1ed7"
+reports = []
+
+[[faults]]
+code = "h-limit-exceeded"
+location = "header id"
+
+[[faults]]
+code = "h-name-reserved"
+location = "header id"
+
+[[faults]]
+code = "h-key-missing"
+location = "header from"
+
+[[not-judged]]
+code = "h-scope-unassigned"
+location = "header id"

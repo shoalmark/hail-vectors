@@ -1,0 +1,3 @@
+rule = "define.needed"
+checks = ["envelope", "vocabulary"]
+about = "Three missing keys: the envelope's key first, then the keys of this file in the order of its table."

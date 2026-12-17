@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "record-fixed"
+checks = ["record"]
+about = "The head names root keys; the next hail, signed with a root key, names none and holds no key. Root keys once named stay named."

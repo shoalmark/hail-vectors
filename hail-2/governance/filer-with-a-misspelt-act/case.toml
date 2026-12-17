@@ -1,0 +1,3 @@
+rule = "define.grants"
+checks = ["envelope", "vocabulary", "body"]
+about = "The act is not known: it may be hail.file, so the filer is not held to hold none."

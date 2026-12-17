@@ -1,0 +1,4 @@
+entry = "check.sources"
+fact = "source-listed"
+checks = ["tree"]
+about = "The source names a repository that the governing state does not list: refused."

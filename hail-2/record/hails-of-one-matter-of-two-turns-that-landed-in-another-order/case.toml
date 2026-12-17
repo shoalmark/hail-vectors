@@ -1,0 +1,3 @@
+rule = "define.turns"
+checks = ["record"]
+about = "A matter of the team rust has a parent of the team docs, and a lead asks the owner about it. One commit brings a plain hail; a hail that names it in after and takes the parent from the matter; a hail that names nothing of the commit and gives the matter that parent again, and lands after the other by its path; and the take-up of the ask by a member of docs, which names the first of the two in after and is of the third turn. Both are there for it. The matters are worked out in the order of landing, not of the turns: the matter has its parent, the member is over it, and the take-up stands."

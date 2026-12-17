@@ -1,0 +1,5 @@
+rule = "define.roles"
+checks = ["envelope", "vocabulary", "body"]
+about = "An organisation's record may have more than one owner."
+carries = ["reading-chain/011-second-owner"]
+changed = "The roster knew one Owner; hail/2 says one owner at least."

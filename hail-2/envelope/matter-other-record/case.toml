@@ -1,0 +1,3 @@
+rule = "slot.matter"
+checks = ["envelope"]
+about = "A matter of another record: the form alone is read here."

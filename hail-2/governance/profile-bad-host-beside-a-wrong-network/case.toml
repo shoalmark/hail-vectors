@@ -1,0 +1,3 @@
+rule = "define.sandbox"
+checks = ["envelope", "vocabulary", "body"]
+about = "Hosts that are not refused are still held to their form."

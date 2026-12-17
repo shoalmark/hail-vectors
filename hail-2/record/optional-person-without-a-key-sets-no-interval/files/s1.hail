@@ -1,0 +1,13 @@
+hail/2-draft
+id: 20261209T1002Z-person.bo-es4ft5
+from: person.bo
+to: record
+re: none
+marker: SELF-GOVERNANCE
+written-at: 2026-12-09T10:02:00Z
+after: 20261209T1001Z-person.morgan-7jx8ky c4b5a5a4a9d3b1f32f4e50f34e10e5b2690bc3dc4a0ef139386a5720c3b5cc61
+sources: 0
+[self]
+[self.bo]
+intervals = { "bo.helper" = { wake-interval = 600 } }
+end hail/2-draft

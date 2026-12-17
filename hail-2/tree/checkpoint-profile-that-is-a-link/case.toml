@@ -1,0 +1,4 @@
+entry = "check.checkpoints"
+fact = "checkpoint-profiles"
+checks = ["tree"]
+about = "The same record. At the path of the profile of the person stands a link: refused."

@@ -1,0 +1,4 @@
+entry = "check.filing"
+fact = "filing-by"
+checks = ["tree"]
+about = "The bot of that member brings the same commit: refused. In a channel a bot brings the hails that it sends and nothing else."

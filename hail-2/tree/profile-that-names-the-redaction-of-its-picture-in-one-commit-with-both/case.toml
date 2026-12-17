@@ -1,0 +1,4 @@
+entry = "check.filing"
+fact = "filing-pictures"
+checks = ["tree"]
+about = "The same commit, and the profile names the REDACTION in after. The REDACTION stands in the record with this commit and takes the picture: refused, what is taken is not brought."

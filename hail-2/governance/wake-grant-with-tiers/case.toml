@@ -1,0 +1,5 @@
+rule = "define.grants"
+checks = ["envelope", "vocabulary", "body"]
+about = "tiers is no grant key."
+carries = ["sessions/021-wake-tiers"]
+changed = "The roster let a bot read on where its check refused; hail/2 gives one result for every reader."

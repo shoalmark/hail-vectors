@@ -1,0 +1,3 @@
+rule = "define.grants"
+checks = ["envelope", "vocabulary", "body"]
+about = "The teams of the grant are faulted: for which teams the filer holds hail.file is not known."

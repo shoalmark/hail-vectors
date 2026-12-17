@@ -1,0 +1,13 @@
+hail/2-draft
+id: 20261209T1002Z-person.morgan-es4ft5
+from: person.morgan
+to: morgan.helper
+re: none
+marker: INFORMATION
+written-at: 2026-12-09T10:02:00Z
+after: 20261209T1001Z-person.morgan-7jx8ky 7bb83f7975455ff0475f22b36f779475ea81c15539dc74398c884356cfa99d35
+sources: 2
+[src#1] rust@1111111111111111111111111111111111111111
+[src#2] rust:src/lib.rs@1111111111111111111111111111111111111111 sha256 4e429d42b4b4fa03c0f6ca98872cde62c219f04d2dd9b7b0a4e2f3f6c27ac528
+See [src#1], [src#2].
+end hail/2-draft

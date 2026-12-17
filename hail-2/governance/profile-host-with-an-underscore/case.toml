@@ -1,0 +1,4 @@
+rule = "define.sandbox"
+checks = ["envelope", "vocabulary", "body"]
+about = "The host forge_internal.example.org."
+carries = ["syntax/019-host-underscore"]

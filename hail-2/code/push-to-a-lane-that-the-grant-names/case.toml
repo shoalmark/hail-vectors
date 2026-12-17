@@ -1,0 +1,3 @@
+entry = "define.holds-push"
+checks = ["code"]
+about = "The builder holds a grant of forge.push in the team rust, which lists the repository among its places, for the branches lane/*. It pushes refs/heads/lane/topic: held."

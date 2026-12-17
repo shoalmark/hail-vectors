@@ -1,0 +1,3 @@
+rule = "define.turns"
+checks = ["record"]
+about = "A second owner has decided an ask with their first key. One commit brings the first owner's decision that names that decision in supersedes; a governing hail that names this new decision in after and revokes the second owner's key; and another decision of the first owner, which names nothing. The governing hail is of the second turn: for both decisions of the first turn the old decision has not fallen yet. The one that names it in supersedes stands. The one that names nothing finds the ask closed and is void by that, in no tie, though its file landed after the governing hail. Then the old decision falls."

@@ -1,0 +1,3 @@
+rule = "define.to-word"
+checks = ["envelope", "vocabulary"]
+about = "A single word in to is a word of the set to-word."

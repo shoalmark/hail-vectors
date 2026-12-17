@@ -1,0 +1,3 @@
+rule = "define.keys"
+checks = ["envelope", "vocabulary", "body"]
+about = "Each filer of a team must sign, the second as the first: it has a signing key of its own."

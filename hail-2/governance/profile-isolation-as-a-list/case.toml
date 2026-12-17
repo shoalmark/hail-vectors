@@ -1,0 +1,3 @@
+rule = "define.sandbox"
+checks = ["envelope", "vocabulary", "body"]
+about = "A list where a word stands."

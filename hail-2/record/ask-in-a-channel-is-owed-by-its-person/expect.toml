@@ -1,0 +1,29 @@
+format = "record-1"
+inputs-sha256 = "2bcac741d348014827b1297a309daac746eb7c7b0e42c255f3002a65e220c5c4"
+verdict = "read"
+record-id = "632636623fb5a59ac7d12bfdacd861cbb81348671f7fbcb4d7843fddc01f4d1a"
+head = "20261209T1001Z-person.ana-7jx8ky"
+asks = 1
+owed = 1
+
+[[hail]]
+id = "20261209T1001Z-person.ana-7jx8ky"
+sha256 = "632636623fb5a59ac7d12bfdacd861cbb81348671f7fbcb4d7843fddc01f4d1a"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-rust.planner-es4ft5"
+sha256 = "e7c7aadffb7201048cc27d1507652f3775b260d17937232329ca7225e33535ab"
+result = "stands"
+cover = "unsigned"
+
+[[due]]
+id = "20261209T1002Z-rust.planner-es4ft5"
+sha256 = "e7c7aadffb7201048cc27d1507652f3775b260d17937232329ca7225e33535ab"
+by = "person.bob"
+what = "decision"
+
+[[ask]]
+id = "20261209T1002Z-rust.planner-es4ft5"
+sha256 = "e7c7aadffb7201048cc27d1507652f3775b260d17937232329ca7225e33535ab"
+state = "open"

@@ -1,0 +1,4 @@
+rule = "rule.claim"
+fact = "claim-by"
+checks = ["record"]
+about = "The owner allows a thing once. Another bot of the team claims the decision with a WILCO: void, for the decision is to the bot that asked. That bot's WILCO claims it."

@@ -1,0 +1,3 @@
+rule = "rule.governance"
+checks = ["record"]
+about = "The next hail writes the two root keys in the other order: no key has left."

@@ -1,0 +1,4 @@
+rule = "define.allowed"
+checks = ["envelope", "vocabulary"]
+about = "The key waiting stands on a START alone."
+carries = ["waiting-on-claim"]

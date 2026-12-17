@@ -1,0 +1,4 @@
+format = "record-1"
+inputs-sha256 = "771fb2e55a44d6da3602fa809cb0ec0c09dc579d6fcaf124a892289400cff82e"
+verdict = "halt"
+halt = "h-history-rewrite"

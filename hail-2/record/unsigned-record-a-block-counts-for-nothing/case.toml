@@ -1,0 +1,3 @@
+rule = "define.covered"
+checks = ["record"]
+about = "No root keys are named and the hail carries a block of some key: unsigned all the same."

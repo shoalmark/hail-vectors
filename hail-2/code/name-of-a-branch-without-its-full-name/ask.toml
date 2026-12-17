@@ -1,0 +1,3 @@
+check = "push"
+who = "rust.builder"
+branch = "release"

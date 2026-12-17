@@ -1,0 +1,4 @@
+rule = "define.ask"
+checks = ["envelope"]
+about = "An ask with no value."
+carries = ["ask-empty"]

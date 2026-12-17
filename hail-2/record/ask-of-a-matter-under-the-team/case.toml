@@ -1,0 +1,3 @@
+rule = "define.ask-teams"
+checks = ["record"]
+about = "A lead of the team docs asks the owner, and the ask is of a matter of docs whose parent is a matter of the team rust. A member of rust is over the parent and so over the ask: the take-up stands. The same lead's ask of no matter is of docs alone, and an ask of a matter that only serves the matter of rust is too: the member takes neither up."

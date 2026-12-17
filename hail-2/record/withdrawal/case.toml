@@ -1,0 +1,3 @@
+rule = "define.withdrawal"
+checks = ["record"]
+about = "A request is withdrawn by a second request of its sender that names it. A STOP is withdrawn by a second STOP of its sender: the second is in force, the first no more."

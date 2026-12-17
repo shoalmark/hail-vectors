@@ -1,0 +1,3 @@
+entry = "check.filing"
+checks = ["tree"]
+about = "A REDACTION that stands names the picture. A commit takes the file of the picture away: allowed."

@@ -1,0 +1,4 @@
+rule = "key.answer"
+checks = ["envelope", "vocabulary"]
+about = "Later, with a time."
+carries = ["answer-later"]

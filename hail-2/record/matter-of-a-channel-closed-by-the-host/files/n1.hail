@@ -1,0 +1,13 @@
+hail/2-draft
+id: 20261209T1003Z-person.bob-n0bp1c
+from: person.bob
+to: person.ana
+re: none
+marker: INFORMATION
+written-at: 2026-12-09T10:03:00Z
+after: 20261209T1002Z-person.bob-es4ft5 e85f7959a310b74dc2049bb7c14024cb3ad79f7186fcba806aaa60d3b85301ed
+matter: 20261209T1002Z-person.bob-es4ft5 e85f7959a310b74dc2049bb7c14024cb3ad79f7186fcba806aaa60d3b85301ed
+matter-status: closed
+sources: 0
+The lane is open.
+end hail/2-draft

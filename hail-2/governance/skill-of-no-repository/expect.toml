@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "488353f39af2be1635c818dca97b3e4489ee1a948a5299730bb0a9272fad8826"
+reports = []
+
+[[faults]]
+code = "h-gov-value"
+location = "body kinds/planner/skills"

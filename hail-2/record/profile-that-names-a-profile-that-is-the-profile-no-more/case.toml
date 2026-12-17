@@ -1,0 +1,4 @@
+rule = "rule.profile"
+fact = "profile-chain"
+checks = ["record"]
+about = "A third profile names the first in supersedes, where the second is the profile of that person: void."

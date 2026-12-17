@@ -1,0 +1,3 @@
+rule = "define.later-version"
+checks = ["record"]
+about = "Among the governing hails lies a file of an edition this reader does not read. It may govern; the reader cannot know. It and every hail after it are not judged."

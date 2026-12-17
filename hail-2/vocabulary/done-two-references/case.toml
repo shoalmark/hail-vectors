@@ -1,0 +1,5 @@
+rule = "define.answers"
+checks = ["envelope", "vocabulary"]
+about = "A receipt that answers two hails."
+carries = ["receipt-re-two-ids"]
+changed = "hail/1 wrote two ids on one line; hail/2 writes one reference a line."

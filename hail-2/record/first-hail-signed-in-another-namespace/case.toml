@@ -1,0 +1,4 @@
+rule = "rule.genesis"
+fact = "genesis-signed"
+checks = ["record"]
+about = "Both keys sign, in the namespace hail: no proof in the namespace of governing."

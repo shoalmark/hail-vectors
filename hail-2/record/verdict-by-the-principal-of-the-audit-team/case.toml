@@ -1,0 +1,3 @@
+rule = "rule.verdict"
+checks = ["record"]
+about = "The principal of the audit team reviews by rule, with no grant."

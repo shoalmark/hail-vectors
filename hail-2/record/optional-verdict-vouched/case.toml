@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "signed-directly"
+checks = ["record"]
+about = "With optional signing too a verdict is never vouched for."

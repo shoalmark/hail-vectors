@@ -1,0 +1,5 @@
+rule = "define.grants"
+checks = ["envelope", "vocabulary", "body"]
+about = "An act this version does not have."
+carries = ["grants/011-merge-unknown", "unknowns/005-act-check", "unknowns/006-act-bot"]
+changed = "unknowns/006: The roster let a bot read on where its check refused; hail/2 gives one result for every reader."

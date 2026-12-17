@@ -1,0 +1,3 @@
+rule = "define.usage-window"
+checks = ["envelope", "vocabulary", "body"]
+about = "A mode of no set, a counter below zero and a window that ends before it begins: three mistakes, three faults."

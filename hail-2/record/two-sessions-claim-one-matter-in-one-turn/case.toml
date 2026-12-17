@@ -1,0 +1,3 @@
+rule = "define.close-tie"
+checks = ["record"]
+about = "Two sessions of one bot run. One commit brings a CLAIM of one matter from each, and neither names the other in after: both would change that bot's hold on the matter. A tie: neither stands, and neither session holds it."

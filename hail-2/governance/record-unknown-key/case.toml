@@ -1,0 +1,4 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "A key no entry names."
+carries = ["unknowns/002-core-key"]

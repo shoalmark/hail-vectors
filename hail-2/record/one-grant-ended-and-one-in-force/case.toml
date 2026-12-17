@@ -1,0 +1,3 @@
+rule = "define.matter-act-in-force"
+checks = ["record"]
+about = "The lead holds matter.close twice: once with no until, once until a matter that is not there. One grant in force is enough."

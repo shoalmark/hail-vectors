@@ -1,0 +1,3 @@
+rule = "define.gate"
+checks = ["envelope", "vocabulary"]
+about = "A bot's question for the owner, urgent, with the time of harm."

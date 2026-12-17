@@ -1,0 +1,3 @@
+rule = "block.signature"
+checks = ["envelope"]
+about = "A line of the block that is not base64."

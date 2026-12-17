@@ -1,0 +1,3 @@
+entry = "check.filing"
+checks = ["tree"]
+about = "The REDACTION stands in the channel. The host brings a commit that changes the file of the hail into its tombstone and brings no hail: allowed."

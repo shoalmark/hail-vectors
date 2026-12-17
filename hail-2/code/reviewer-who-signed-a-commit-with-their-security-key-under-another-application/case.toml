@@ -1,0 +1,4 @@
+entry = "define.commit-tied"
+fact = "merge-independent"
+checks = ["code"]
+about = "An owner whose key is a key of a security key signed a commit of the change with it under another application, and said ready for the change. A commit is tied by the kind and the bytes of a key, whatever application it was used under: the commit is tied to the sender of the verdict: refused. Nobody unties a commit by signing it under another application."

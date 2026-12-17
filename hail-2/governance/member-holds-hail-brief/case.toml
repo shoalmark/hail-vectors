@@ -1,0 +1,5 @@
+rule = "define.holders"
+checks = ["envelope", "vocabulary", "body"]
+about = "A person may issue briefs."
+carries = ["grants/050-hail-brief-decider"]
+changed = "hail.brief was no act of the roster's edition; it is one of hail/2, and a person may hold it."

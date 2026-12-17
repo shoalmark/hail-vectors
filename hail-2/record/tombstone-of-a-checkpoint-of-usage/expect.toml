@@ -1,0 +1,31 @@
+format = "record-1"
+inputs-sha256 = "d87c15747d140268f40779bc018e05baf0413be744de692462d58ecd28ded0b8"
+verdict = "read"
+record-id = "b762bf80e1827dffbceffaa80a33f4ade615e2ca38fa67878ce25218bd3c84f5"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+redactions = 1
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "b762bf80e1827dffbceffaa80a33f4ade615e2ca38fa67878ce25218bd3c84f5"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-rust.builder-es4ft5"
+sha256 = "9052e44c79d7026a5ecaa789f7fa4dfa3ff197912ecc90bdf33228d931bb1b70"
+result = "void"
+code = "h-redacted"
+by = "20261209T1003Z-person.morgan-n0bp1c"
+
+[[hail]]
+id = "20261209T1003Z-person.morgan-n0bp1c"
+sha256 = "dd5457ac64efe84f146a031d680d625698130949e1839863b6d27ec2ef6b58d2"
+result = "stands"
+cover = "signed"
+signer = "person.morgan"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9"]
+
+[[redaction]]
+id = "20261209T1003Z-person.morgan-n0bp1c"
+sha256 = "dd5457ac64efe84f146a031d680d625698130949e1839863b6d27ec2ef6b58d2"
+takes = "20261209T1002Z-rust.builder-es4ft5 a1df92ec83e1457d2294e28198b2f10462871b7c35b281bd4e5eb452dd43e0bc"

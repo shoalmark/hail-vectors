@@ -1,0 +1,14 @@
+hail/2-draft
+id: 20261209T1004Z-person.alex-w7jx8k
+from: person.alex
+to: org.coordinator
+re: 20261209T1003Z-org.coordinator-n0bp1c b07559c688f5d2852c2e7cac4efce1d98f692c2dadfdb1104ebc00181627c292
+marker: DECISION
+written-at: 2026-12-09T10:04:00Z
+after: 20261209T1003Z-org.coordinator-n0bp1c b07559c688f5d2852c2e7cac4efce1d98f692c2dadfdb1104ebc00181627c292
+after: 20261209T1002Z-person.morgan-es4ft5 e7f5eb431b2e3720b3d5d4e05132e19da8a8eda5142fa023903fd71ae2aa3ce1
+matter: 20261209T1002Z-person.morgan-es4ft5 e7f5eb431b2e3720b3d5d4e05132e19da8a8eda5142fa023903fd71ae2aa3ce1
+answer: yes
+matter-status: closed
+sources: 0
+end hail/2-draft

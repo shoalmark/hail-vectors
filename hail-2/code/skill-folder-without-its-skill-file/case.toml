@@ -1,0 +1,4 @@
+entry = "define.merge-skills"
+fact = "merge-tier"
+checks = ["code"]
+about = "The kind builder lists a folder of this repository among its skills. In the tree of W the folder holds a file and no SKILL.md. The change touches the folder, so it is critical, and the verdict says standard: the tier is asked first. Refused."

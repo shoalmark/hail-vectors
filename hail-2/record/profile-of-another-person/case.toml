@@ -1,0 +1,4 @@
+rule = "rule.profile"
+fact = "profile-by"
+checks = ["record"]
+about = "A member sends a profile for the owner: void. Nobody writes another's profile."

@@ -1,0 +1,3 @@
+rule = "define.tombstone"
+checks = ["record"]
+about = "A personal record names root keys. Two hails of the owner's bot are redacted, each by a REDACTION of its own, and one later commit puts the tombstone of each at its path. Each tombstone names its own REDACTION: both count, and neither path is named as changed."

@@ -1,0 +1,4 @@
+rule = "define.merge-in-a-record"
+fact = "merge-in-a-record"
+checks = ["record"]
+about = "The first commit of the record has two parents and brings the first hail, rightly signed. There is no state before that commit: nothing of the record is judged."

@@ -1,0 +1,4 @@
+rule = "rule.forced-end"
+fact = "forced-stop"
+checks = ["record"]
+about = "A session holds a matter, and the owner stops its bot over that matter. The session asks to be allowed once, naming the STOP, and the owner says yes: the STOP is lifted. A FORCED END that names it is void, for the STOP is not in force. The session runs on and holds the matter."

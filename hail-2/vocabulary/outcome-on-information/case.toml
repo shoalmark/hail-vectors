@@ -1,0 +1,4 @@
+rule = "define.allowed"
+checks = ["envelope", "vocabulary"]
+about = "The key outcome stands on a WARNING alone."
+carries = ["outcome-on-information"]

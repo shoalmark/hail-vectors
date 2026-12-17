@@ -1,0 +1,3 @@
+entry = "define.holds-push"
+checks = ["code"]
+about = "The grant names the branch release. The builder pushes refs/heads/release: held."

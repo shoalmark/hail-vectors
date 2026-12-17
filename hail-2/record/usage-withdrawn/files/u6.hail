@@ -1,0 +1,18 @@
+hail/2-draft
+id: 20261209T1007Z-rust.planner-hw7jx8
+from: rust.planner sess-1
+to: record
+re: none
+marker: USAGE
+written-at: 2026-12-09T10:07:00Z
+after: 20261209T1005Z-person.morgan-3es4ft 2f24f49608de0a5a2410caadeeb07de1561d0c153b91f715a6d9608b46c877c5
+supersedes: 20261209T1005Z-person.morgan-3es4ft 2f24f49608de0a5a2410caadeeb07de1561d0c153b91f715a6d9608b46c877c5
+bot: rust.builder
+session: sess-b1
+sources: 0
+[usage]
+mode = "cumulative"
+[models.model-a]
+input = 1
+output = 1
+end hail/2-draft

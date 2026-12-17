@@ -1,0 +1,3 @@
+rule = "define.boundary"
+checks = ["envelope", "vocabulary", "body"]
+about = "The key self holds a word: no table, and a key before any header."

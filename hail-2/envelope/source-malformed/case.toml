@@ -1,0 +1,4 @@
+rule = "define.source-value"
+checks = ["envelope"]
+about = "A value of no form."
+carries = ["edition-3/source-malformed"]

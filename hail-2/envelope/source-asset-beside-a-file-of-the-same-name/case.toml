@@ -1,0 +1,3 @@
+rule = "define.source-value"
+checks = ["envelope"]
+about = "A store and a repository of one short name, and one path in both: the form says which is meant, and no value is of both forms."

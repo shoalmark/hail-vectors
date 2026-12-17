@@ -1,0 +1,4 @@
+entry = "define.holds-push"
+fact = "pointer-file"
+checks = ["code"]
+about = "The repository holds no pointer file. The check repository refuses it, and with it every push: nothing is pushed under this record to a repository that does not name it."

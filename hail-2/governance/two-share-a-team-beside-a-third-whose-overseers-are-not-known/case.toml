@@ -1,0 +1,3 @@
+rule = "define.member-scope"
+checks = ["envelope", "vocabulary", "body"]
+about = "Three share a team. The overseers of the third are not known, so nothing is said of a pair with it; the other two stand as they are."

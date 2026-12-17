@@ -1,0 +1,4 @@
+rule = "define.ask"
+checks = ["envelope"]
+about = "No space after the colon of ask."
+carries = ["ask-without-space"]

@@ -1,0 +1,4 @@
+entry = "define.merge-trailers"
+fact = "merge-trailers"
+checks = ["code"]
+about = "The trailer Hail-Head holds two words. It holds the id of one commit: refused."

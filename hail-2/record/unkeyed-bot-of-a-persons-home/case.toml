@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "In an organisation's record a bot whose home is a person has no signing key. The person signs its hail, and then the filer of the organisation's team does: a person's key covers no bot, and a filer vouches for the bots of its own team. Such a bot is heard only once it has a key."

@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "884ade5de0f1efc6d440f15fc57d9cb9223c0cb03bbf0334b799befa1c19fb96"
+reports = []
+
+[[faults]]
+code = "h-time-offset"
+location = "header written-at"

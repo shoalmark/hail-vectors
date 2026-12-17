@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "bd3aedb1e5265b0072c91be6de4b0693387452c9a3836c00d5b42d7a74226680"
+reports = []
+
+[[faults]]
+code = "h-gov-key"
+location = "body usage/currency"

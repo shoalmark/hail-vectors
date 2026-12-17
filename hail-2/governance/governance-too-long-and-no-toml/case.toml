@@ -1,0 +1,3 @@
+rule = "limit.body-governance"
+checks = ["envelope", "vocabulary", "body"]
+about = "Too long and no TOML: the length is the one fault, and the body is not read."

@@ -1,0 +1,5 @@
+rule = "rule.start"
+fact = "start-may"
+checks = ["record"]
+about = "The lead of a team holds no grant of bot.wake and starts a session of a builder of its team: void. No bot starts a session by its place alone."
+carries = ["sessions/006-lead-no-grant"]

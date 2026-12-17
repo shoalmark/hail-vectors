@@ -1,0 +1,3 @@
+rule = "charset.label"
+checks = ["envelope"]
+about = "A label that holds a no-break space."

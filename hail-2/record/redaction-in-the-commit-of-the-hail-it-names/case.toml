@@ -1,0 +1,3 @@
+rule = "define.redaction-does"
+checks = ["record"]
+about = "One commit brings a hail and a REDACTION that names it in after: the hail lands first and stands where it lands, and the REDACTION takes it from there on."

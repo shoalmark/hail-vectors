@@ -1,0 +1,7 @@
+by = "rust.planner"
+
+[[commit]]
+id = "f1"
+
+[[commit.removes]]
+path = "profiles/people/zoe.toml"

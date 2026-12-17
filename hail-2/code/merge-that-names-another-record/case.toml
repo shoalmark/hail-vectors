@@ -1,0 +1,4 @@
+entry = "define.merge-trailers"
+fact = "merge-trailers"
+checks = ["code"]
+about = "The trailer Hail-Record is not the record-id of the pointer file: refused."

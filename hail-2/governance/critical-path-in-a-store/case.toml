@@ -1,0 +1,3 @@
+rule = "define.paths"
+checks = ["envelope", "vocabulary", "body"]
+about = "A critical path names a repository of the record, not a store."

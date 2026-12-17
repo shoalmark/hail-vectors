@@ -1,0 +1,4 @@
+entry = "check.checkpoints"
+fact = "checkpoint-governance"
+checks = ["tree"]
+about = "The tree holds no hail.toml: refused."

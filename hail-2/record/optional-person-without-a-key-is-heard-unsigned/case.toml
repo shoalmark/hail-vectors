@@ -1,0 +1,3 @@
+rule = "define.covered"
+checks = ["record"]
+about = "A member who has no first key sends a hail without a block: it stands unsigned."

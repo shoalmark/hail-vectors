@@ -1,0 +1,4 @@
+rule = "define.citation"
+checks = ["envelope"]
+about = "There is no citation zero."
+carries = ["edition-3/sources-zero-citation"]

@@ -1,0 +1,9 @@
+format = 3
+verdict = "not-judged"
+fault-count = 0
+file-sha256 = "3a4bf4155a0afd0e7bb8e8d05ae2f4250c3fd9cd119dd0637b73cb8c93659a62"
+reports = []
+
+[[not-judged]]
+code = "h-scope-unassigned"
+location = "source 1"

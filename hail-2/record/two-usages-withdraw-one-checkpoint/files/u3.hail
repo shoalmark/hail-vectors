@@ -1,0 +1,18 @@
+hail/2-draft
+id: 20261209T1004Z-person.morgan-w7jx8k
+from: person.morgan
+to: record
+re: none
+marker: USAGE
+written-at: 2026-12-09T10:04:00Z
+after: 20261209T1002Z-rust.builder-es4ft5 fc363c0c04bda2ac3f8aaac7c6363d87c7b47b21b81fe6e9fce640655853aa42
+supersedes: 20261209T1002Z-rust.builder-es4ft5 fc363c0c04bda2ac3f8aaac7c6363d87c7b47b21b81fe6e9fce640655853aa42
+bot: rust.builder
+session: sess-b1
+sources: 0
+[usage]
+mode = "delta"
+[models.model-a]
+input = 1
+output = 1
+end hail/2-draft

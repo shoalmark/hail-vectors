@@ -1,0 +1,4 @@
+rule = "rule.redaction"
+fact = "redaction-once"
+checks = ["record"]
+about = "A hail is redacted. A second REDACTION names it again: void. The first is the one that took it."

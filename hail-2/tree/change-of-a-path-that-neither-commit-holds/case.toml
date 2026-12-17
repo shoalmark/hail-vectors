@@ -1,0 +1,4 @@
+entry = "check.sources"
+fact = "source-change-path"
+checks = ["tree"]
+about = "The source names the change of a path that neither tree holds: refused."

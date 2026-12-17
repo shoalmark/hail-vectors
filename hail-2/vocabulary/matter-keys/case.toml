@@ -1,0 +1,5 @@
+rule = "key.matter-name"
+checks = ["envelope", "vocabulary"]
+about = "The keys of a matter."
+carries = ["edition-3/plan-team-present"]
+changed = "hail/1 wrote the team into the matter string; hail/2 names it in the key matter-team."

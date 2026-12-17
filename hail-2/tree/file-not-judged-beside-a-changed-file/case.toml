@@ -1,0 +1,3 @@
+entry = "check.filing"
+checks = ["tree"]
+about = "The commit adds a file that is not judged and changes the bytes of a hail of the record. The check is not judged: what the commit may change is asked after the reading of what it adds."

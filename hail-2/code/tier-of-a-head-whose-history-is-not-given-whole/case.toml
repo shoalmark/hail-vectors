@@ -1,0 +1,3 @@
+entry = "define.change"
+checks = ["code"]
+about = "The same head, asked for its tier: a change that cannot be read is critical."

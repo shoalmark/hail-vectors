@@ -1,0 +1,50 @@
+format = "record-1"
+inputs-sha256 = "a997a820e644dd0bfefdc07660960ff93604c58ca4c140a1623cc32660a3e2ef"
+verdict = "read"
+record-id = "ddffa035788fc58fd71a5e6273456a46bd05306e0cf8db6cb955980ffa6d0037"
+head = "20261209T1004Z-person.morgan-w7jx8k"
+matters = 2
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "ddffa035788fc58fd71a5e6273456a46bd05306e0cf8db6cb955980ffa6d0037"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "e7f5eb431b2e3720b3d5d4e05132e19da8a8eda5142fa023903fd71ae2aa3ce1"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-person.morgan-n0bp1c"
+sha256 = "8a67abc1cf3593ea62cc4ea5eedcac233a1f59e5ca5538c101b93cc3e15e47ad"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1004Z-person.morgan-w7jx8k"
+sha256 = "929b94b301dd84fad939650647d6be6ac52e2c69b29df0548cc8ca4943bf7573"
+result = "stands"
+
+[[hail]]
+id = "20261209T1005Z-rust.planner-3es4ft"
+sha256 = "a08860971358154013f566d4aa06208e1de0babc95b89d491c9761acb1957be8"
+result = "void"
+code = "h-grant-ended"
+
+[[matter]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "e7f5eb431b2e3720b3d5d4e05132e19da8a8eda5142fa023903fd71ae2aa3ce1"
+name = "m1"
+title = "The lane"
+status = "open"
+team = "rust"
+
+[[matter]]
+id = "20261209T1003Z-person.morgan-n0bp1c"
+sha256 = "8a67abc1cf3593ea62cc4ea5eedcac233a1f59e5ca5538c101b93cc3e15e47ad"
+name = "m2"
+title = "The lane"
+status = "open"
+team = "rust"

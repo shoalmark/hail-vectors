@@ -1,0 +1,3 @@
+rule = "define.lands-once"
+checks = ["record"]
+about = "A governing hail and a second file of its bytes in one commit. The second file is in no tie: the hail stands and is the head."

@@ -1,0 +1,3 @@
+rule = "key.brief"
+checks = ["envelope", "vocabulary"]
+about = "The form of a brief's id is not fixed here; the rules of briefs fix it."

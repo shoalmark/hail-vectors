@@ -1,0 +1,3 @@
+rule = "define.keys"
+checks = ["envelope", "vocabulary", "body"]
+about = "Optional signing, and the record names its root keys. A member has no first key yet, and a lead that files for nobody has no signing key yet, nor has the helper. The filers and the bot that pushes have theirs."

@@ -1,0 +1,4 @@
+rule = "define.paths"
+checks = ["envelope", "vocabulary", "body"]
+about = "A path with U+1FAE0, which Unicode 13.0.0 leaves unassigned."
+carries = ["syntax/049-unicode-unassigned"]

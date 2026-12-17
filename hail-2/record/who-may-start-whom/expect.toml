@@ -1,0 +1,100 @@
+format = "record-1"
+inputs-sha256 = "c4bcb1a185763aeb36ffec19f22927767c3944c493a8325db62430d0a3d9ebbb"
+verdict = "read"
+record-id = "07a8729a28a33107778034e4ed44785db944e3b1f5f70ee3c2246775fdbda25b"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "07a8729a28a33107778034e4ed44785db944e3b1f5f70ee3c2246775fdbda25b"
+result = "stands"
+
+[[holds]]
+who = "rust.planner"
+act = "bot.wake"
+to = "rust.builder"
+holds = true
+
+[[holds]]
+who = "rust.planner"
+act = "bot.wake"
+to = "rust.helper"
+holds = true
+
+[[holds]]
+who = "rust.planner"
+act = "bot.wake"
+to = "docs.lead"
+holds = false
+
+[[holds]]
+who = "rust.planner"
+act = "bot.wake"
+to = "rust.planner"
+holds = false
+
+[[holds]]
+who = "org.coordinator"
+act = "bot.wake"
+to = "rust.planner"
+holds = true
+
+[[holds]]
+who = "org.coordinator"
+act = "bot.wake"
+to = "docs.lead"
+holds = true
+
+[[holds]]
+who = "org.coordinator"
+act = "bot.wake"
+to = "rust.builder"
+holds = false
+
+[[holds]]
+who = "org.coordinator"
+act = "bot.wake"
+to = "audit.auditor"
+holds = false
+
+[[holds]]
+who = "person.morgan"
+act = "bot.wake"
+to = "org.coordinator"
+holds = true
+
+[[holds]]
+who = "person.morgan"
+act = "bot.wake"
+to = "audit.auditor"
+holds = true
+
+[[holds]]
+who = "person.alex"
+act = "bot.wake"
+to = "rust.planner"
+holds = true
+
+[[holds]]
+who = "person.alex"
+act = "bot.wake"
+to = "rust.builder"
+holds = true
+
+[[holds]]
+who = "person.alex"
+act = "bot.wake"
+to = "docs.lead"
+holds = false
+
+[[holds]]
+who = "rust.helper"
+act = "bot.wake"
+to = "rust.builder"
+holds = false
+
+[[holds]]
+who = "person.morgan"
+act = "bot.wake"
+to = "ghost.bot"
+holds = false

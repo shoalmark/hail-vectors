@@ -1,0 +1,4 @@
+rule = "define.source-value"
+checks = ["envelope"]
+about = "A file with no commit."
+carries = ["edition-3/source-no-commit"]

@@ -1,0 +1,103 @@
+format = "record-1"
+inputs-sha256 = "279c18ed8a8d5ebed6784cc357edcde9867b3d1d5f7915649d5bedd615065795"
+verdict = "read"
+record-id = "bedcc78b5170325daf835395e08d0c04774820cc261864b7af8f3c2ed8e11e44"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+checkpoints = 2
+sessions = 1
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "bedcc78b5170325daf835395e08d0c04774820cc261864b7af8f3c2ed8e11e44"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "d63c5e69d072045149179c369689e565f4c3be8a886d0f8bc80c3f7b4e4481b1"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-person.morgan-n0bp1c"
+sha256 = "5d549e3a08564f48b197768831df235de8b5e4197dc822a8b636b8c7df6a69e6"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1004Z-morgan.second-w7jx8k"
+sha256 = "8ee1b19bba70f127d1e0a993233a09a3f4c7cc85491f0474e0bb0348880a788d"
+result = "void"
+code = "h-wake"
+
+[[hail]]
+id = "20261209T1005Z-morgan.helper-3es4ft"
+sha256 = "72481b507383f2f5e9cb8cfa4c83c7ddf8f4bdc3319f2aca35ac65f737cda9ea"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1006Z-person.morgan-an0bp1"
+sha256 = "11a99725f61a390247d08663a32751e914d637ab045fb7ea43f2a207c868c8d0"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1007Z-morgan.second-hw7jx8"
+sha256 = "0e844ffa2045b92766697ec188d5d9dc1fc322494b1ffb049be0e5cbcb007123"
+result = "void"
+code = "h-usage"
+
+[[holds]]
+who = "person.morgan"
+act = "bot.wake"
+to = "morgan.helper"
+holds = true
+
+[[holds]]
+who = "person.morgan"
+act = "bot.wake"
+to = "morgan.second"
+holds = true
+
+[[holds]]
+who = "morgan.second"
+act = "bot.wake"
+to = "morgan.helper"
+holds = false
+
+[[holds]]
+who = "morgan.helper"
+act = "bot.wake"
+to = "morgan.helper"
+holds = false
+
+[[session]]
+bot = "morgan.helper"
+session = "sess-h2"
+id = "20261209T1003Z-person.morgan-n0bp1c"
+sha256 = "5d549e3a08564f48b197768831df235de8b5e4197dc822a8b636b8c7df6a69e6"
+holds = []
+
+[[checkpoint]]
+id = "20261209T1005Z-morgan.helper-3es4ft"
+sha256 = "72481b507383f2f5e9cb8cfa4c83c7ddf8f4bdc3319f2aca35ac65f737cda9ea"
+bot = "morgan.helper"
+session = "sess-h2"
+by = "morgan.helper"
+mode = "delta"
+re = []
+at = "2026-12-09T10:05:00Z"
+adds = { "model-a" = { input = 1, output = 1 } }
+marks = []
+
+[[checkpoint]]
+id = "20261209T1006Z-person.morgan-an0bp1"
+sha256 = "11a99725f61a390247d08663a32751e914d637ab045fb7ea43f2a207c868c8d0"
+bot = "morgan.helper"
+session = "sess-h2"
+by = "person.morgan"
+mode = "delta"
+re = []
+at = "2026-12-09T10:06:00Z"
+adds = { "model-a" = { input = 1, output = 1 } }
+marks = []

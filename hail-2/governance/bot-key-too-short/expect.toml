@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "a9b34db2e0c682c86c46102db34dd6f76cd4622add08814ace3fc64160542a56"
+reports = []
+
+[[faults]]
+code = "h-public-key-type"
+location = "body bots/rust.planner/keys/signing"

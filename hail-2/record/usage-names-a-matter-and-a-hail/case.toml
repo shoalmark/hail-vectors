@@ -1,0 +1,3 @@
+rule = "define.usage-does"
+checks = ["record"]
+about = "Two bots each file a checkpoint that names one matter and one REQUEST. Neither session has a START or holds the matter: both checkpoints stand, and a reader may add them up by the matter or by the hail. A checkpoint answers nothing: the REQUEST is still owed."

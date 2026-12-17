@@ -1,0 +1,17 @@
+format = 3
+verdict = "refuse"
+fault-count = 3
+file-sha256 = "d6e01ee705fb1a13a5eedf6b1cfd5c4e731a51836fcc5ff1a3028a20af144391"
+reports = []
+
+[[faults]]
+code = "h-receipt-re"
+location = "header re"
+
+[[faults]]
+code = "h-id"
+location = "header original-after"
+
+[[faults]]
+code = "h-value-form"
+location = "header redacted-asset"

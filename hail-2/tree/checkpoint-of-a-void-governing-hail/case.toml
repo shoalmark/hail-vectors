@@ -1,0 +1,4 @@
+entry = "check.checkpoints"
+fact = "checkpoint-governance"
+checks = ["tree"]
+about = "A member sends a governing hail: void. hail.toml holds its body: refused."

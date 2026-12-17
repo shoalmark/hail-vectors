@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "fe61cb90877e13103973671de5dc2c583f584862efe31ddf0d789f65436f354b"
+reports = []
+
+[[faults]]
+code = "h-usage-window"
+location = "body usage/window-end"

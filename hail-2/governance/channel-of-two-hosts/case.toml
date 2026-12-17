@@ -1,0 +1,3 @@
+rule = "define.roles"
+checks = ["envelope", "vocabulary", "body"]
+about = "A channel has one host."

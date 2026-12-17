@@ -1,0 +1,5 @@
+rule = "define.none"
+checks = ["envelope"]
+about = "Two references in re, one a line."
+carries = ["re-two-ids"]
+changed = "hail/2 writes one reference on each line; hail/1 joined ids by comma and space."

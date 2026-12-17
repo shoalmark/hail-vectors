@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "54f372a0131d0f602f1aa9cfe921feb913de62d9f6f22174eeab6aedb74ac938"
+reports = []
+
+[[faults]]
+code = "h-source-form"
+location = "source 1"

@@ -1,0 +1,4 @@
+rule = "rule.submission"
+fact = "submission-by"
+checks = ["record"]
+about = "The lead of the team has a key and no grant of forge.push. Its REQUEST pins a head of the team's repository: it is held to the rule of a submission and is void, where it lands."

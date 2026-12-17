@@ -1,0 +1,3 @@
+rule = "define.usage-adds"
+checks = ["record"]
+about = "A session files running totals, then lower ones for one counter, then a difference. No hail is void. Each of its checkpoints is marked mode-mix. The second is also marked counter-reset: it adds the value the lower counter states, and what the other has grown. A running total of another session of that bot bears no mark and adds all it states: sessions are counted apart."

@@ -1,0 +1,6 @@
+format = "tree-1"
+inputs-sha256 = "8d83e624523ed2311feedef61a07afc62a1eab020aecccb0219999758d778737"
+verdict = "refused"
+check = "filing"
+fact = "filing-by"
+code = "h-filer-scope"

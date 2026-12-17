@@ -1,0 +1,3 @@
+rule = "define.names"
+checks = ["envelope", "vocabulary", "body"]
+about = "A name that is faulted leaves the entry not known: its origin is held against nothing."

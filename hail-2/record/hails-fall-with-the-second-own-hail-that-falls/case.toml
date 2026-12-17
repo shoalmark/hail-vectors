@@ -1,0 +1,3 @@
+rule = "define.cover-falls"
+checks = ["record"]
+about = "Then the first key is revoked, and the first own hail falls too. The two hails fall with it: the hail that made them fall is the first own hail, which gave the phone's key until then, and not the second, which had fallen before."

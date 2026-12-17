@@ -1,0 +1,4 @@
+entry = "define.merge-in-force"
+fact = "merge-in-force"
+checks = ["code"]
+about = "After the claim the builder withdrew the submission and submitted another head. A guard asks at the head of the record as it is: the submission of the claim is withdrawn. A head that its sender took back is not merged: refused."

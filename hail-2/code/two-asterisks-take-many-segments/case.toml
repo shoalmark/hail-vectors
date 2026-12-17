@@ -1,0 +1,3 @@
+entry = "define.pattern-fits"
+checks = ["code"]
+about = "The grant names work/**. The builder pushes refs/heads/work/a/b/c: held."

@@ -1,0 +1,4 @@
+rule = "block.signature"
+checks = ["envelope"]
+about = "A signature block without its last line."
+carries = ["signature-unclosed"]

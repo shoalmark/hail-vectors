@@ -1,0 +1,3 @@
+entry = "check.filing"
+checks = ["tree"]
+about = "The filer of the team rust brings one commit with a hail of another bot of the team, a hail of its own, and a hail of a member of the team, each signed by its sender: allowed."

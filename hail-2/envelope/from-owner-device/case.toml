@@ -1,0 +1,5 @@
+rule = "slot.from"
+checks = ["envelope"]
+about = "The form owner and a device, of hail/1, is no address."
+carries = ["from-owner-phone"]
+changed = "A person sends as person.<name>; the form owner <device> is retired."

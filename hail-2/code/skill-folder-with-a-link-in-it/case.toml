@@ -1,0 +1,4 @@
+entry = "define.merge-skills"
+fact = "merge-skills"
+checks = ["code"]
+about = "The skill folder holds its SKILL.md and, beside it, a link: refused. What a link leads to is not in the tree that was reviewed."

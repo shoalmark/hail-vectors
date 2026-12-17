@@ -1,0 +1,3 @@
+rule = "define.public-key"
+checks = ["envelope", "vocabulary", "body"]
+about = "Optional signing and faulted root keys: the holder is held to no rule that reads the root keys."

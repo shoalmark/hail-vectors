@@ -1,0 +1,4 @@
+rule = "define.grants"
+checks = ["envelope", "vocabulary", "body"]
+about = "A kind the record does not have."
+carries = ["syntax/042-unknown-wake-kind"]

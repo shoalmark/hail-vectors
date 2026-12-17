@@ -1,0 +1,5 @@
+rule = "define.source-value"
+checks = ["envelope"]
+about = "A commit id of seven characters."
+carries = ["pointer-commit-7-digits", "pointer-commit-6-digits"]
+changed = "hail/2 writes every commit in full."

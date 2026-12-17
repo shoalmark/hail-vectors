@@ -1,0 +1,3 @@
+entry = "check.sources"
+checks = ["tree"]
+about = "The source names a file that holds no byte, by the SHA-256 of no bytes: allowed."

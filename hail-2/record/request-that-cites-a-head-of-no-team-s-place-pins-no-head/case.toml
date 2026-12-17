@@ -1,0 +1,3 @@
+rule = "define.pins-a-head"
+checks = ["record"]
+about = "A REQUEST whose first source is a commit of a repository that no team names among its places. It pins no head and stands."

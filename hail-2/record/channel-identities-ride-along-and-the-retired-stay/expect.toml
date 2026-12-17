@@ -1,0 +1,33 @@
+format = "record-1"
+inputs-sha256 = "9afb6683cbff549e8377385b94afa488d4c20fba02ecd4397f0e9a2361a5d0db"
+verdict = "read"
+record-id = "a52ed8c5b82ae0ef5f5405fa48b1efa92edcf11f2db449998b768ca122f94c12"
+head = "20261209T1003Z-person.ana-n0bp1c"
+
+[[hail]]
+id = "20261209T1001Z-person.ana-7jx8ky"
+sha256 = "a52ed8c5b82ae0ef5f5405fa48b1efa92edcf11f2db449998b768ca122f94c12"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.bob-es4ft5"
+sha256 = "620623c8c99a949efb19d11dc320f6fbbb4e70007f9d2ed11a6966a82b3217a4"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-person.ana-n0bp1c"
+sha256 = "bbddd0d167be830575a9d2bf99d854433a3e3f1cbe0c7429b86139e6ea7af01c"
+result = "stands"
+
+[[hail]]
+id = "20261209T1004Z-person.bob-w7jx8k"
+sha256 = "c84cdcb119c87b487b44b3684dc53b699125156cad3d444d0a92dabc75cac837"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1005Z-person.ana-3es4ft"
+sha256 = "f949797f4df4d3ec4dea8afcaea9faaeaa3a69728c3f23d5621651dfd85e16f9"
+result = "void"
+code = "h-gov-monotone-dropped"

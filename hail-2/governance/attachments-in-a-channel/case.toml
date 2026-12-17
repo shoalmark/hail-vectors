@@ -1,0 +1,3 @@
+rule = "define.attachments"
+checks = ["envelope", "vocabulary", "body"]
+about = "A channel lists a store."

@@ -1,0 +1,3 @@
+rule = "define.owed-closes"
+checks = ["record"]
+about = "Two sessions of a bot run, and the first holds a matter. The owner stops the bot over that matter and asks for a receipt. The RECEIVED of the second session stands and closes nothing: the receipt and the DONE are owed still, for the session that holds the matter alone answers."

@@ -1,0 +1,3 @@
+rule = "define.covered"
+checks = ["record"]
+about = "The owner signs an AWAY and a BACK to the organisation's principal, a STOP to a bot, and the START and the FORCED END of a bot's session; a bot with a signing key signs its ask; a member with a first key signs the EXPIRE of that ask, which the bot put to them and whose time has passed. Each stands signed."

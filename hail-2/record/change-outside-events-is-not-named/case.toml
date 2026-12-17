@@ -1,0 +1,3 @@
+rule = "define.never-changes"
+checks = ["record"]
+about = "A later commit changes hail.toml, which is no file under events. Replay reads no such file and names no such path: the record is read as it was."

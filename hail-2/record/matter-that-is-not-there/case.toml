@@ -1,0 +1,4 @@
+rule = "rule.matter"
+fact = "matter-known"
+checks = ["record"]
+about = "A hail names a matter that nobody opened: it is void. So is an opening hail whose parent is no matter of the record, and one that would serve such a matter. An opening hail whose parent is there stands."

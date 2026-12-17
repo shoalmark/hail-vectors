@@ -1,0 +1,67 @@
+format = "record-1"
+inputs-sha256 = "094b84820d1fe67f6b31080c5241f2183f043411b3db0f67bb490e990ed6b215"
+verdict = "read"
+record-id = "a5978ee6e4bba02633b1306de72458525ae2850c0c6a8028ca4357945a24fc01"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+sessions = 2
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "a5978ee6e4bba02633b1306de72458525ae2850c0c6a8028ca4357945a24fc01"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "fea6f73be7fdf19e15f7b6574cf0706a6862f19b3b0e8d4d63c825e2b4f5d939"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-person.morgan-n0bp1c"
+sha256 = "ebbbace8f9d89c82f9632d7f771400bdf8923083c6120ef5abd9849ad7d8a225"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1004Z-rust.planner-w7jx8k"
+sha256 = "084132c4dcba0248802d407b1c14111b3140434e70a31ff7c5d704cf388711ca"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1005Z-rust.planner-3es4ft"
+sha256 = "b415595e5b8e828f962d97a71d7937624f310780dc229e2006ef27a36f2900ef"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1006Z-rust.builder-an0bp1"
+sha256 = "6f08e6be92fdce932f39128a15ab0ea0ed5b3d744dff82fe06e6bb961866115e"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1007Z-rust.builder-hw7jx8"
+sha256 = "8015090fff099565325db6cf7c128f4c811ecb152804913efddf8ef574943ee1"
+result = "void"
+code = "h-session-matter"
+
+[[hail]]
+id = "20261209T1008Z-rust.builder-r3es4f"
+sha256 = "31a4b764edfbec026ad9360b7465d98f745bf61af1a30551b6bdc7af618c98fe"
+result = "stands"
+cover = "unsigned"
+
+[[session]]
+bot = "rust.builder"
+session = "sess-b1"
+id = "20261209T1004Z-rust.planner-w7jx8k"
+sha256 = "084132c4dcba0248802d407b1c14111b3140434e70a31ff7c5d704cf388711ca"
+holds = ["20261209T1002Z-person.morgan-es4ft5 fea6f73be7fdf19e15f7b6574cf0706a6862f19b3b0e8d4d63c825e2b4f5d939"]
+
+[[session]]
+bot = "rust.builder"
+session = "sess-b2"
+id = "20261209T1005Z-rust.planner-3es4ft"
+sha256 = "b415595e5b8e828f962d97a71d7937624f310780dc229e2006ef27a36f2900ef"
+holds = ["20261209T1003Z-person.morgan-n0bp1c ebbbace8f9d89c82f9632d7f771400bdf8923083c6120ef5abd9849ad7d8a225"]

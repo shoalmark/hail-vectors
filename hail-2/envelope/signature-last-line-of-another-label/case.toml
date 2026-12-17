@@ -1,0 +1,3 @@
+rule = "block.signature"
+checks = ["envelope"]
+about = "A block of the label SSH whose last line holds the label PQ: the block has no last line and runs to the end of the file."

@@ -1,0 +1,4 @@
+rule = "define.body"
+checks = ["envelope"]
+about = "The second body line is end hail/2."
+carries = ["body-frame-line-end-hail-2"]

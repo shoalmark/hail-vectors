@@ -1,0 +1,3 @@
+rule = "define.turns"
+checks = ["record"]
+about = "The lead's grant of bot.wake ends with a matter. A second owner closes that matter with a hail signed by their first key: the grant has ended, and the lead's START is void. Then that key is revoked and the closing hail falls: for the hails after it the matter is open again, the grant is in force, and the lead's next START stands."

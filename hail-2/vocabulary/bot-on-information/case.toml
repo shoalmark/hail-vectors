@@ -1,0 +1,4 @@
+rule = "define.allowed"
+checks = ["envelope", "vocabulary"]
+about = "The key bot stands on the session controls and on a checkpoint of use, and on no other hail."
+carries = ["bot-on-information"]

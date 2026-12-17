@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "leaves-listed"
+checks = ["record"]
+about = "The first key is gone and stands in no table: that fault comes first."

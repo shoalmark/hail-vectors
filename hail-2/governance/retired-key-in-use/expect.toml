@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "12c47f3b1751ef5eacfff8c84e81c47fdf15bc29d1a8426d9dc5aac5ddf8d583"
+reports = []
+
+[[faults]]
+code = "h-identity-retired-live"
+location = "body bots/rust.planner/keys/signing"

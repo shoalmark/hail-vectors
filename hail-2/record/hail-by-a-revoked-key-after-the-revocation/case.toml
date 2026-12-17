@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "A hail signed with the revoked key lands after the revocation: the key is no active key there."

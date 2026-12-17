@@ -1,0 +1,4 @@
+entry = "check.filing"
+fact = "filing-sources"
+checks = ["tree"]
+about = "One commit brings a hail whose source names a repository, and a governing hail that lists that repository and names the hail in after. The hail lands before the governing hail, where the repository is not listed: refused."

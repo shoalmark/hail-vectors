@@ -1,0 +1,3 @@
+rule = "define.sources"
+checks = ["envelope"]
+about = "The label #1 of hail/1's third edition."

@@ -1,0 +1,4 @@
+rule = "rule.take-up"
+fact = "take-up-no-tie"
+checks = ["record"]
+about = "One commit brings the take-up of one ask by two members. Neither stands. The take-up in the next commit does."

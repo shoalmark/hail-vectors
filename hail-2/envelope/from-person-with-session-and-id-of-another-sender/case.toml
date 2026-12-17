@@ -1,0 +1,3 @@
+rule = "define.id"
+checks = ["envelope"]
+about = "A person in from with a session, and an id that names another person: both faults stand."

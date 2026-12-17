@@ -1,0 +1,3 @@
+rule = "define.grant-reach"
+checks = ["record"]
+about = "The organisation's principal holds hail.stop for every bot named helper, and for every bot of the team rust whose name begins with builder and a hyphen. It stops rust.helper and rust.builder-2. The bot rust.builder fits neither pattern, and a lead of another team neither."

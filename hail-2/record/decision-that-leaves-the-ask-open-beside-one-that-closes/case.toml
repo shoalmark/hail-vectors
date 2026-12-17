@@ -1,0 +1,3 @@
+rule = "define.close-tie"
+checks = ["record"]
+about = "One commit brings a decision that says talk and one that takes an option, of one ask and of one turn. Both would change the ask: a tie, whichever path comes first, and the ask stays open."

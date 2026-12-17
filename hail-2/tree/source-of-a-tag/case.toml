@@ -1,0 +1,4 @@
+entry = "check.sources"
+fact = "source-commit"
+checks = ["tree"]
+about = "The source names as a commit the id of a tag: refused, no tag is followed."

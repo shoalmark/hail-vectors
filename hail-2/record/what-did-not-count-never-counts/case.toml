@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "The member's second own hail, signed with the phone's key, retires the laptop's key. A hail signed with the laptop's key lands: void. A second hail is signed with both keys and stands by the phone's alone. Then the phone's key is revoked. The second own hail falls, and the first, which gives the laptop's key, stands again. The void hail stays void. The second hail falls: the laptop's signature did not count where it landed, and never does. A hail the laptop's key signs after all this stands."

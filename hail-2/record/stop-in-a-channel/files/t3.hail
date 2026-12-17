@@ -1,0 +1,12 @@
+hail/2-draft
+id: 20261209T1004Z-rust.planner-w7jx8k
+from: rust.planner sess-1
+to: ana.helper
+re: none
+marker: STOP
+written-at: 2026-12-09T10:04:00Z
+after: 20261209T1001Z-person.ana-7jx8ky 24313cc006e7e85f6474dffe00beb4309115644f087bac1f70127d865297d628
+subject: lane-4
+sources: 0
+The lane is open.
+end hail/2-draft

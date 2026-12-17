@@ -1,0 +1,4 @@
+rule = "rule.expire"
+fact = "expire-may"
+checks = ["record"]
+about = "A request with a time by which it is due goes to two bots. One is done; the other is silent. A bot the request was to does not expire it. Its sender does, after the time: nothing is owed for it any more, and a second EXPIRE finds nothing. A request without that time cannot expire. One whose time has not come cannot be expired yet. One for which nothing is owed any more cannot expire either."

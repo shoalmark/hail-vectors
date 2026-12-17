@@ -1,0 +1,4 @@
+rule = "define.marker-ask"
+checks = ["envelope", "vocabulary"]
+about = "A marker read as INFORMATION takes no ask."
+carries = ["marker-unknown-with-ask"]

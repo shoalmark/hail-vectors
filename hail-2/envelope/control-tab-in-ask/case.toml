@@ -1,0 +1,3 @@
+rule = "charset.frame-text"
+checks = ["envelope"]
+about = "A tab inside the ask."

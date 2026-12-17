@@ -1,0 +1,68 @@
+format = "record-1"
+inputs-sha256 = "becff1005e207a71c4fada20e991f6ef1078030150520e705879b13a0a50a748"
+verdict = "read"
+record-id = "ddffa035788fc58fd71a5e6273456a46bd05306e0cf8db6cb955980ffa6d0037"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+checkpoints = 2
+asks = 0
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "ddffa035788fc58fd71a5e6273456a46bd05306e0cf8db6cb955980ffa6d0037"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "1b6e0a7f216561023be577a1aa312db97181d607fe6b72fcd88746d69bb8e4f4"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-rust.builder-n0bp1c"
+sha256 = "8a1caf16cb5530840edc3a096bca25078dd8ab5e1ef78af782dc0099509eec11"
+result = "void"
+code = "h-session-tie"
+by = "20261209T1004Z-rust.builder-w7jx8k"
+
+[[hail]]
+id = "20261209T1004Z-rust.builder-w7jx8k"
+sha256 = "0eca3931afcd19a3b530db7be43b6601de62cf935e0f28d47a76ca170290ae92"
+result = "void"
+code = "h-session-tie"
+by = "20261209T1003Z-rust.builder-n0bp1c"
+
+[[hail]]
+id = "20261209T1005Z-rust.builder-3es4ft"
+sha256 = "6026670573a3e4f78bffd9ad7de1f08bff31f7a8c0ab746f3fc3fdc81df3a361"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1006Z-rust.builder-an0bp1"
+sha256 = "e888424abaa55b9b955b2b8d9e4146e33acb454f469cc63f53d73b929de8b3b0"
+result = "stands"
+cover = "unsigned"
+
+[[checkpoint]]
+id = "20261209T1005Z-rust.builder-3es4ft"
+sha256 = "6026670573a3e4f78bffd9ad7de1f08bff31f7a8c0ab746f3fc3fdc81df3a361"
+bot = "rust.builder"
+session = "sess-b1"
+by = "rust.builder"
+mode = "cumulative"
+re = []
+at = "2026-12-09T10:05:00Z"
+adds = { "model-a" = { input = 200, output = 20 } }
+marks = ["mode-mix"]
+
+[[checkpoint]]
+id = "20261209T1006Z-rust.builder-an0bp1"
+sha256 = "e888424abaa55b9b955b2b8d9e4146e33acb454f469cc63f53d73b929de8b3b0"
+bot = "rust.builder"
+session = "sess-b1"
+by = "rust.builder"
+mode = "delta"
+re = []
+at = "2026-12-09T10:06:00Z"
+adds = { "model-a" = { input = 7, output = 1 } }
+marks = ["mode-mix"]

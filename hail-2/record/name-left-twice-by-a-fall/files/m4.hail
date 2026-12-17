@@ -1,0 +1,19 @@
+hail/2-draft
+id: 20261209T1008Z-rust.planner-r3es4f
+from: rust.planner sess-1
+to: org.coordinator
+re: none
+marker: INFORMATION
+written-at: 2026-12-09T10:08:00Z
+after: 20261209T1007Z-person.alex-hw7jx8 bfe6d1ecf9e320cd387b587bb6f162368a54f817f292a99b09bfc2ab4aac909c
+matter-name: kappa
+matter-title: The lane
+sources: 0
+The lane is open.
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgA8AJxdon19BLMpqmjuLvhqP1MB
+Uin+WorVSwRkJzsEMAAAAEaGFpbAAAAAAAAAAGc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUx
+OQAAAECnYWN/h313NUVe/1FZyMfn6wVNEABcup5owhbas0QJ18o4LV+m3/6SSxwbrg3/v+
+SCT8IHj/JiYBYaRPeLtzEI
+-----END SSH SIGNATURE-----

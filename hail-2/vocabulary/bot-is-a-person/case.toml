@@ -1,0 +1,3 @@
+rule = "use.bot"
+checks = ["envelope", "vocabulary"]
+about = "The subject of a session control is a bot."

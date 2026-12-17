@@ -1,0 +1,4 @@
+rule = "rule.merge-claim"
+fact = "merge-claim-by-in-force"
+checks = ["record"]
+about = "The merger's grant of forge.merge runs until a matter that is closed before the claim lands: the right works no more."

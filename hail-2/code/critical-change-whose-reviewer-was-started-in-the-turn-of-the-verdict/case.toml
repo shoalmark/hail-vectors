@@ -1,0 +1,4 @@
+entry = "define.session-started-by"
+fact = "merge-independent"
+checks = ["code"]
+about = "The same two hails in one commit, and the verdict does not name the START in after: both are of the first turn of their commit. The file of the START lies before the file of the verdict by the bytes of its path, and that decides nothing: a START of the verdict's own turn did not begin the session that sent it. Nobody is known to have started the reviewer of a critical change: refused."

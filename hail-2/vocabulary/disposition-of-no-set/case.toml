@@ -1,0 +1,4 @@
+rule = "use.disposition"
+checks = ["envelope", "vocabulary"]
+about = "The value of disposition is no word the rules give it."
+carries = ["disposition-unknown"]

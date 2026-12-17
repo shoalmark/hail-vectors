@@ -1,0 +1,4 @@
+rule = "rule.self"
+fact = "self-signed"
+checks = ["record"]
+about = "The retired first key signs a hail that lands after its retirement."

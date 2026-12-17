@@ -1,0 +1,4 @@
+rule = "rule.session"
+fact = "session-runs"
+checks = ["record"]
+about = "A CLAIM of a session that was never started is void. The session is started and ends itself; its second END is void, for it runs no more."

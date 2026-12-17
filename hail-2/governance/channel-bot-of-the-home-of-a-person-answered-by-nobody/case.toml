@@ -1,0 +1,3 @@
+rule = "define.homes"
+checks = ["envelope", "vocabulary", "body"]
+about = "Two rules broken: answered-by names no person of the channel, and the home is the name of another."

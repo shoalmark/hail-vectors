@@ -1,0 +1,3 @@
+rule = "rule.genesis"
+checks = ["record"]
+about = "A record with one root key and no spare."

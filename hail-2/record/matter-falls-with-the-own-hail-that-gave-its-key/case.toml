@@ -1,0 +1,3 @@
+rule = "define.matters-there"
+checks = ["record"]
+about = "A member opens a matter with a key that their own hail gave them. Later the member's first key is revoked, and not the key of their own. The own hail falls there, and with it the opening hail, which no signature covers any more: the hail that made it fall is the own hail, which landed long before. The matter is there until the governing hail lands, and not after: the lead's hail of it before that stands, the one after is void, and the name is free. A hail the member signed with the same key and that named no matter of the record was void where it landed, for that; it keeps that code and names no hail that made it void."

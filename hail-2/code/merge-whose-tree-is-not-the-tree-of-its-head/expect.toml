@@ -1,0 +1,6 @@
+format = "code-1"
+inputs-sha256 = "e64ecb820696266832b118bdf8fb647b09cc2cfa2bf784dc8c1b37100c97fddb"
+verdict = "refused"
+check = "merge"
+fact = "merge-tree"
+code = "h-merge-commit"

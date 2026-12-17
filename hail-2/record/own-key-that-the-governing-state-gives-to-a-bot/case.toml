@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "A member's own key signs a hail of the member. Then a governing hail gives that same key to a bot. The governing state decides whose a key is: the member's hail before stands; after, the key covers the bot's hail and no longer the member's."

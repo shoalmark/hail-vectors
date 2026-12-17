@@ -1,0 +1,3 @@
+rule = "define.close-tie"
+checks = ["record"]
+about = "One commit brings two take-ups of one ask and the owner's decision of a second ask, all of one turn. The first take-up also withdraws that second ask, which is its sender's own. It would change two things, and is in a tie over either: with the other take-up over the first ask, and with the decision over the second. None of the three stands, and nothing is withdrawn. The same again with the decision at the earliest path: the same three are void."

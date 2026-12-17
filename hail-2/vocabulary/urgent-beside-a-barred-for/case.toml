@@ -1,0 +1,3 @@
+rule = "define.gate"
+checks = ["envelope", "vocabulary"]
+about = "A barred key does not count as standing: urgent has nothing to stand beside."

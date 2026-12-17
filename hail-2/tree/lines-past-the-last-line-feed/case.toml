@@ -1,0 +1,4 @@
+entry = "check.sources"
+fact = "source-range"
+checks = ["tree"]
+about = "The file holds three lines and ends with a line feed. The source names lines 3 to 4: refused, nothing follows the last line feed."

@@ -1,0 +1,3 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "Which head the team must have is not known, so neither head is known: the team may name the bot that says principal."

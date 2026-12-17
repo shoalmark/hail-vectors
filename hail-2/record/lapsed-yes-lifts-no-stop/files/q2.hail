@@ -1,0 +1,16 @@
+hail/2-draft
+id: 20261209T1007Z-rust.helper-hw7jx8
+from: rust.helper sess-1
+to: owner
+re: 20261209T1006Z-person.morgan-an0bp1 9a5c9b952b1e0a0c1c7eb440df7804d156703ccac0b0a19fba31044ec6917f56
+marker: QUESTION
+written-at: 2026-12-09T10:07:00Z
+after: 20261209T1006Z-person.morgan-an0bp1 9a5c9b952b1e0a0c1c7eb440df7804d156703ccac0b0a19fba31044ec6917f56
+kind: allow-once
+why: Lane 4 is ready.
+clarify: rust.planner
+decide-by: 2026-12-09T10:00:00Z
+sources: 0
+The lane is open.
+ask: May I push lane 4?
+end hail/2-draft

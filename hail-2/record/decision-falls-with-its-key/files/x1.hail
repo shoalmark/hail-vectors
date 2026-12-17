@@ -1,0 +1,17 @@
+hail/2-draft
+id: 20261209T1004Z-person.alex-w7jx8k
+from: person.alex
+to: rust.planner
+re: 20261209T1002Z-rust.planner-es4ft5 959f2cc4ad5e7a1bb59a19ce6b828e4e6efc7fa6b9a38bf72ed674a4292545f5
+marker: DECISION
+written-at: 2026-12-09T10:04:00Z
+after: 20261209T1003Z-person.alex-n0bp1c ea74353b671188181dd63600b16c592e968c829fc3603e51a6e312cbe2c2babd
+answer: option B
+sources: 0
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAghjYTv56jkj123kMU1B37PRP5Uq
+fdQs2Uxe/q8A5SkHgAAAANaGFpbC1kZWNpc2lvbgAAAAAAAAAGc2hhNTEyAAAAUwAAAAtz
+c2gtZWQyNTUxOQAAAEDcgNlDL9+cc1CWsRAZ2qCBaJSsupim+ek5C4mvuJSjln+DsW7eN5
+ubvo8SKFGc4Hv0nExvSwsl8Xmw+cg8dlYG
+-----END SSH SIGNATURE-----

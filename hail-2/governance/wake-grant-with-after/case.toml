@@ -1,0 +1,4 @@
+rule = "define.grants"
+checks = ["envelope", "vocabulary", "body"]
+about = "bot.wake takes no after."
+carries = ["sessions/020-wake-after"]

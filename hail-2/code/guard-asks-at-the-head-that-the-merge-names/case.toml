@@ -1,0 +1,3 @@
+entry = "define.guard"
+checks = ["code"]
+about = "The same merge, asked by a guard before the branch moves. The head of the record is the one the merge names: allowed."

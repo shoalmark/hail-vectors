@@ -1,0 +1,3 @@
+rule = "define.redaction-does"
+checks = ["record"]
+about = "A member's hail carries no signature where signing is enforced: void where it landed. It may hold what must go: the REDACTION of it stands. The hail keeps the result it had."

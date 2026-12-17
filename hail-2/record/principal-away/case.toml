@@ -1,0 +1,4 @@
+rule = "rule.presence"
+fact = "presence-may"
+checks = ["record"]
+about = "An owner says that the organisation's principal is away. A member's BACK is void: only an owner says it. An owner's BACK to a lead is void: the hail is to the principal it speaks of. The principal is away."

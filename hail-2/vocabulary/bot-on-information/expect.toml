@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "0be370e0d297f7550de763831678547fae06100ab9d3c9208fe76854378b5984"
+reports = []
+
+[[faults]]
+code = "h-key-not-allowed"
+location = "header bot"

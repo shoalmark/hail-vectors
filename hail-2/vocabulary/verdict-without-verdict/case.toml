@@ -1,0 +1,3 @@
+rule = "define.needed"
+checks = ["envelope", "vocabulary"]
+about = "A verdict without its verdict."

@@ -1,0 +1,3 @@
+rule = "define.unknown-key"
+checks = ["envelope"]
+about = "The same on two lines that follow one another: not judged, and no fault of form."

@@ -1,0 +1,4 @@
+entry = "check.filing"
+fact = "filing-adds"
+checks = ["tree"]
+about = "The REDACTION takes one hail. A commit puts the tombstone of that hail at the path of another hail: refused, the hash it states is not the hash of the file it replaces."

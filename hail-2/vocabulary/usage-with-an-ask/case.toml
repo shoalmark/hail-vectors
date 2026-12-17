@@ -1,0 +1,3 @@
+rule = "define.marker-ask"
+checks = ["envelope", "vocabulary"]
+about = "A checkpoint asks nothing."

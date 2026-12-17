@@ -1,0 +1,3 @@
+rule = "slot.re"
+checks = ["envelope"]
+about = "A hash of 63 characters."

@@ -1,0 +1,3 @@
+rule = "define.once"
+checks = ["envelope", "vocabulary"]
+about = "The answer twice: no rule reads its value, whichever line comes first."

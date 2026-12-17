@@ -1,0 +1,4 @@
+entry = "define.merge-skills"
+fact = "merge-skills"
+checks = ["code"]
+about = "The skill folder is there and holds one regular file, which is not SKILL.md. The change does not touch it: refused."

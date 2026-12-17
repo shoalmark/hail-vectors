@@ -1,0 +1,20 @@
+hail/2-draft
+id: 20261209T1003Z-person.morgan-n0bp1c
+from: person.morgan
+to: record
+re: none
+marker: PROFILE
+written-at: 2026-12-09T10:03:00Z
+after: 20261209T1001Z-person.morgan-7jx8ky b762bf80e1827dffbceffaa80a33f4ade615e2ca38fa67878ce25218bd3c84f5
+after: 20261209T1002Z-person.morgan-es4ft5 5763611a9e80640a79217dd86b0f32601b5fc588c0b5522dc93eb0c8d82dd1a1
+profile-for: person.morgan
+sources: 0
+display-name = "Morgan"
+picture = { path = "events/assets/902cce0354e207eb9398557f69b78c38818fabf3db2c969bf0e149dc4b430471.png", sha256 = "902cce0354e207eb9398557f69b78c38818fabf3db2c969bf0e149dc4b430471" }
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAg6u9GQzqYovRS/HIAcidSGB5lIu
+K1F5RPghHfU8WSmD0AAAAEaGFpbAAAAAAAAAAGc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUx
+OQAAAEASNr52kjGwPvJ5qrXSjnsfeDj5tf6Ep0KWx1/Q/RZkss4cu48UvjDu+krPjpqF1I
+cLKDp0uFRNzhCftti9K6UB
+-----END SSH SIGNATURE-----

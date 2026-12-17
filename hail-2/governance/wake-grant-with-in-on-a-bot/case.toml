@@ -1,0 +1,4 @@
+rule = "define.holders"
+checks = ["envelope", "vocabulary", "body"]
+about = "The key in of bot.wake is a person's."
+carries = ["sessions/019-wake-in"]

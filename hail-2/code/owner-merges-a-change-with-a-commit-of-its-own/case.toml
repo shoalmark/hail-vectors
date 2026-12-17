@@ -1,0 +1,3 @@
+entry = "define.merge-own-commits"
+checks = ["code"]
+about = "The owner claimed the merge, and the commit of the change states the owner's identity as its author. An owner may merge a change that holds a commit of its own; the reviewer was another. Allowed."

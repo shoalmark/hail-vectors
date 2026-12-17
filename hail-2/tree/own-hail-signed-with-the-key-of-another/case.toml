@@ -1,0 +1,4 @@
+entry = "check.filing"
+fact = "filing-covered"
+checks = ["tree"]
+about = "A person brings an own hail that a bot's key signs in the place of their own. It would be void by the rule self: refused."

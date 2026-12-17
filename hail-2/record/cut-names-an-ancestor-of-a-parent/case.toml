@@ -1,0 +1,3 @@
+rule = "define.ancestors"
+checks = ["record"]
+about = "The cut names a parent of a parent."

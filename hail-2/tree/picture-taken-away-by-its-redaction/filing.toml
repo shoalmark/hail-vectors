@@ -1,0 +1,7 @@
+by = "person.morgan"
+
+[[commit]]
+id = "f1"
+
+[[commit.removes]]
+path = "events/assets/902cce0354e207eb9398557f69b78c38818fabf3db2c969bf0e149dc4b430471.png"

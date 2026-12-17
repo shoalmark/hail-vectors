@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "247dd7b5539129e8dda374649bd39ba95c1b2aedebe001b0e6c347be1b43143b"
+reports = []
+
+[[faults]]
+code = "h-gov-value"
+location = "body bots/docs.lead/signing-required"

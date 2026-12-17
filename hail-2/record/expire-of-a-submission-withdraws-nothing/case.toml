@@ -1,0 +1,3 @@
+rule = "define.submission-does"
+checks = ["record"]
+about = "The submission gives a time by which the reviewer is to answer. The time passes, and the builder files an EXPIRE of it: nothing is owed for it any more. An EXPIRE withdraws nothing. The submission is one still: the reviewer's verdict that comes after is a verdict on it, and the owner claims its merge."

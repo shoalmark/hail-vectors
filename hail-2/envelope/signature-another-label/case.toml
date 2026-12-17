@@ -1,0 +1,7 @@
+rule = "block.signature"
+checks = ["envelope"]
+about = "A complete signature block of another label: the envelope takes any label."
+
+[[under-rules-1]]
+code = "h-signature-label"
+location = "signature 1"

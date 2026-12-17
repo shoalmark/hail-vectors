@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "may-govern"
+checks = ["record"]
+about = "A second owner, who has no key, sends a governing hail where the head names root keys: the root holder alone governs."

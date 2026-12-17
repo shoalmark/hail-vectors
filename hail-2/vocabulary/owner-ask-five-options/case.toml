@@ -1,0 +1,3 @@
+rule = "define.options"
+checks = ["envelope", "vocabulary"]
+about = "Five options, a to e."

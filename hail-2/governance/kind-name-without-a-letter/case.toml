@@ -1,0 +1,4 @@
+rule = "define.role-name"
+checks = ["envelope", "vocabulary", "body"]
+about = "Digits alone."
+carries = ["names/012-name-no-letter"]

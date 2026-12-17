@@ -1,0 +1,24 @@
+format = "record-1"
+inputs-sha256 = "56cb8a7852d94dd23c376cd58f6086ef2b3152c3d0445ed2fb77e738bec3409a"
+verdict = "read"
+record-id = "0d617183ac475656f8403054d2b70593e203b7a8bd6b7731479dc4a4e45884dc"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "0d617183ac475656f8403054d2b70593e203b7a8bd6b7731479dc4a4e45884dc"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "cca9b8fe3fdbd89c10d10498739bb9b8c6d8d55638a190dd415e3df66fd93020"
+result = "void"
+code = "h-signature-required"
+
+[[hail]]
+id = "20261209T1003Z-person.morgan-n0bp1c"
+sha256 = "9d8ff6eb845fe826d9443f728284b5933e492923311f02b0a9be72f981b828f9"
+result = "stands"
+cover = "signed"
+signer = "person.morgan"
+keys = ["sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIBitotetTc8KfFMuMhQjbl11nQUC1m2EooUGU6vm1NWOAAAABHNzaDo="]

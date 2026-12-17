@@ -1,0 +1,4 @@
+rule = "define.member-scope"
+checks = ["envelope", "vocabulary", "body"]
+about = "Nor the audit team."
+carries = ["deciders/008-scope-audit"]

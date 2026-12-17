@@ -1,0 +1,3 @@
+rule = "define.allowed"
+checks = ["envelope", "vocabulary"]
+about = "The key due-by stands on a REQUEST alone. A question that is no ask for a decision carries no deadline."

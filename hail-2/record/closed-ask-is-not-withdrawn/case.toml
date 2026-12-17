@@ -1,0 +1,4 @@
+rule = "rule.withdrawal"
+fact = "withdraws-own"
+checks = ["record"]
+about = "The owner has decided an ask: the hail by which its sender withdraws it is void, for the ask is closed. The owner takes the decision back with talk; the ask is open again, and now its sender withdraws it. An ask that has expired is not withdrawn either."

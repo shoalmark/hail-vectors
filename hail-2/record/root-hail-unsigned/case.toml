@@ -1,0 +1,6 @@
+rule = "rule.governance"
+fact = "root-signed"
+checks = ["record"]
+about = "A governing hail without a signature where the head names root keys."
+carries = ["reading-chain/002-table-row-2", "reading-chain/010-restore-newcomer"]
+changed = "The roster refused every right while an unverified change stood unhealed. hail/2 voids the hail, passes it over, and keeps the head in force."

@@ -1,0 +1,3 @@
+rule = "rule.governance"
+checks = ["record"]
+about = "The new root holder signs the next hail."

@@ -1,0 +1,3 @@
+rule = "define.member-scope"
+checks = ["envelope", "vocabulary", "body"]
+about = "Of two who share a team one is an owner: nothing more is asked."

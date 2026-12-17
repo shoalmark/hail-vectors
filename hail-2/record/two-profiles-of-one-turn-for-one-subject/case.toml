@@ -1,0 +1,4 @@
+rule = "rule.profile"
+fact = "profile-no-tie"
+checks = ["record"]
+about = "One commit brings two profiles of one person, each naming the profile before in supersedes and neither naming the other in after: a tie, and neither stands. The first stays the profile."

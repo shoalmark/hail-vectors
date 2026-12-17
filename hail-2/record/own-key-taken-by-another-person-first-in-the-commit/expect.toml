@@ -1,0 +1,30 @@
+format = "record-1"
+inputs-sha256 = "9ce39ef46d120c3a94abde4940408a1141df9044defff3b33c21f1c5498bde49"
+verdict = "read"
+record-id = "77219f8340d6fd7d95227d34a03d263acf5e926bb3c9a52701b878510e4e8eb2"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "77219f8340d6fd7d95227d34a03d263acf5e926bb3c9a52701b878510e4e8eb2"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.alex-es4ft5"
+sha256 = "1863846d0929a1f426b283b762d79fbb5a14e596697343263bb924f3f3f35059"
+result = "void"
+code = "h-signature-required"
+
+[[hail]]
+id = "20261209T1003Z-person.bo-n0bp1c"
+sha256 = "fc79273cf26bf8e57a06a3c1611fa61b47752f05ee70e1255d50c648064d98fd"
+result = "stands"
+
+[[hail]]
+id = "20261209T1004Z-person.alex-w7jx8k"
+sha256 = "706febeed07e218af7c5c6329705bd9737640861b776002e8fc30326fdcc4ff5"
+result = "void"
+code = "h-identity-duplicate"
+
+[own]
+bo = "20261209T1003Z-person.bo-n0bp1c"

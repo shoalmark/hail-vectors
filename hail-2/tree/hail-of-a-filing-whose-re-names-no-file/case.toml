@@ -1,0 +1,4 @@
+entry = "check.filing"
+fact = "filing-names"
+checks = ["tree"]
+about = "A member brings a WILCO that names in re a hail which the record does not hold: refused. In replay such a receipt stands and claims nothing; a filing does not bring it."

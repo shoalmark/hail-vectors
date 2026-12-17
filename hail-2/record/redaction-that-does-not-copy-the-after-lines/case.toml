@@ -1,0 +1,4 @@
+rule = "rule.redaction"
+fact = "redaction-after"
+checks = ["record"]
+about = "The hail names the first hail in after. The REDACTION says that its after was none: void. What a tombstone will say of the order of landing is checked while the bytes are still there."

@@ -1,0 +1,3 @@
+rule = "charset.frame-text"
+checks = ["envelope"]
+about = "U+2029 inside a body line."

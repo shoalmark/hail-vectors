@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "407938dca9c369511878a6e447764d03392bc4b91a1fc1aaa81580852bb5b085"
+reports = []
+
+[[faults]]
+code = "h-gov-key"
+location = "body bots/morgan.helper/role"

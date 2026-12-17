@@ -1,0 +1,4 @@
+rule = "rule.merge-claim"
+fact = "merge-claim-signed"
+checks = ["record"]
+about = "One commit brings a VERDICT at a late path, and at an earlier path a WILCO of a bot without a key that names it in re, signed by the filer of its team. The WILCO lands first: it names no VERDICT that has landed, and stands vouched for as any hail of the bot. It names in after a chain of two hails of that commit, so by the turns it comes after the verdict and claims the merge. The rule merge-claim asks whether its own sender signed it where it landed: a filer did, and it is void."

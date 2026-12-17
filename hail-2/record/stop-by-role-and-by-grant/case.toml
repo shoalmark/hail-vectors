@@ -1,0 +1,4 @@
+rule = "rule.stop"
+fact = "stop-act"
+checks = ["record"]
+about = "An owner stops any bot. A lead holds hail.stop for every bot of its team: it stops one of them, and two of them with one hail. A bot without the grant stops nobody. The lead's grant does not reach a bot of another team, and no grant reaches a person. A member without the grant stops nobody. Nobody stops a person, an owner neither: a STOP is to bots."

@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "b4fc70370d8ef4f4a51347c4fd1c0a308e57cab8794812de852c0a29e341b1e9"
+reports = []
+
+[[faults]]
+code = "h-reason-required"
+location = "header answer"

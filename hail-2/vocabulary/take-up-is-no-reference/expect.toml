@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "393acb5a547a0a612b7f861c2c34998b5c1e6e309e319d6151990240278f4d17"
+reports = []
+
+[[faults]]
+code = "h-id"
+location = "header take-up"

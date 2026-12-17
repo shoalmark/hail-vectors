@@ -1,0 +1,17 @@
+format = 3
+verdict = "refuse"
+fault-count = 3
+file-sha256 = "c8635a88a17c5615a81b323043ebd073bd77238579a3702c2587a5750696f9fa"
+reports = []
+
+[[faults]]
+code = "h-identity-duplicate"
+location = "body bots/rust.planner/keys/signing"
+
+[[faults]]
+code = "h-identity-retired-live"
+location = "body bots/rust.planner/keys/signing"
+
+[[faults]]
+code = "h-gov-value"
+location = "body revoked-keys/x/public"

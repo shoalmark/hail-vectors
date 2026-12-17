@@ -1,0 +1,4 @@
+rule = "slot.written-at"
+checks = ["envelope"]
+about = "Two times."
+carries = ["time-twice"]

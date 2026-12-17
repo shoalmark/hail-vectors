@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "Signing is optional, and a bot without a key, in a team that names no filer, is heard unsigned: its plain hail stands. Its REQUEST that pins a head needs a signature, whatever the signing of the record: void."

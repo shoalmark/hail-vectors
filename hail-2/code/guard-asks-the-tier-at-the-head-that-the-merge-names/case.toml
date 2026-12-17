@@ -1,0 +1,4 @@
+entry = "define.merge-head"
+fact = "merge-critical-owner"
+checks = ["code"]
+about = "The record lists deploy/** among its critical paths, and the change adds a file there. A bot that may merge claimed the merge. After the claim a governing hail takes the critical path away. The merge names the commit of the claim, where the change is critical and the claim's sender is no owner. A guard asks at both heads: at the head it is given the change is standard, at the head named it is critical. Each head is asked by its own tier: refused."

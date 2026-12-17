@@ -1,0 +1,3 @@
+rule = "define.skills"
+checks = ["envelope", "vocabulary", "body"]
+about = "A skill lies in a repository of the record, not in a store."

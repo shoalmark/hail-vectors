@@ -1,0 +1,3 @@
+rule = "define.picture-not-read"
+checks = ["record"]
+about = "A governing hail of rules-version 2 stops the reading. A picture lands after it, and a hail. The hail is not judged, with the cause of the stop; for the picture no result is given, as before the stop."

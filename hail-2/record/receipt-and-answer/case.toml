@@ -1,0 +1,3 @@
+rule = "define.owed-closes"
+checks = ["record"]
+about = "A question that also asks for a receipt: the RECEIVED closes the receipt, and the answer is owed still. An answer closes both. A warning to the owner asks the owners for a receipt: a member's RECEIVED closes nothing, an owner's closes it."

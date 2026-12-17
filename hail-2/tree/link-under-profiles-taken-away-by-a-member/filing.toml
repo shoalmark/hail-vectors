@@ -1,0 +1,7 @@
+by = "person.alex"
+
+[[commit]]
+id = "f1"
+
+[[commit.removes]]
+path = "profiles/people/zoe.toml"

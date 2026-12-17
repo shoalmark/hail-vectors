@@ -1,0 +1,3 @@
+rule = "define.citation"
+checks = ["envelope"]
+about = "An Arabic-Indic digit after the number sign makes no citation."

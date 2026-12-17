@@ -1,0 +1,3 @@
+entry = "define.fold"
+checks = ["code"]
+about = "The record lists a path with the letter U+00E9 among its critical paths. The change adds a path with the letter e and the accent U+0301 after it. Brought to the form NFD the two are one path: critical."

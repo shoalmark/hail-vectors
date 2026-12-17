@@ -1,0 +1,3 @@
+rule = "define.turns"
+checks = ["record"]
+about = "One commit brings an ask, the owner's yes to it, which names the ask in after, and the WILCO of the bot that asked, which names the ask and the decision in after. Three turns: the WILCO is of the turn after the last of its parents, and each hail finds what the turns before did. All three stand, and the decision is claimed."

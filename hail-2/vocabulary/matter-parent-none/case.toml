@@ -1,0 +1,3 @@
+rule = "key.matter-parent"
+checks = ["envelope", "vocabulary"]
+about = "The word none in matter-parent: the matter is to have no parent."

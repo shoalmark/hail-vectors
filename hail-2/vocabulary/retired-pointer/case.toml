@@ -1,0 +1,4 @@
+rule = "define.retired"
+checks = ["envelope", "vocabulary"]
+about = "The old key pointer."
+carries = ["edition-3/sources-and-pointer"]

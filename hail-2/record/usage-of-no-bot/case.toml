@@ -1,0 +1,4 @@
+rule = "rule.usage"
+fact = "usage-bot"
+checks = ["record"]
+about = "A checkpoint names a bot that the record does not have: void."

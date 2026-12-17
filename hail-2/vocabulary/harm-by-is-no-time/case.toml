@@ -1,0 +1,3 @@
+rule = "key.harm-by"
+checks = ["envelope", "vocabulary"]
+about = "The value of harm-by does not fit its form."

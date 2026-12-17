@@ -1,0 +1,3 @@
+rule = "define.name-of-a-file"
+checks = ["record"]
+about = "A file under events/hails has no line of the key id: void by its own reading, and named by its path. The reading goes on."

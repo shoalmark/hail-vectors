@@ -1,0 +1,73 @@
+format = "record-1"
+inputs-sha256 = "e348b9edcf2d7fba00f682780404f0e9e680f29a738c795a7dc37e1d0666ece7"
+verdict = "read"
+record-id = "24313cc006e7e85f6474dffe00beb4309115644f087bac1f70127d865297d628"
+head = "20261209T1001Z-person.ana-7jx8ky"
+sessions = 2
+
+[[hail]]
+id = "20261209T1001Z-person.ana-7jx8ky"
+sha256 = "24313cc006e7e85f6474dffe00beb4309115644f087bac1f70127d865297d628"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.ana-es4ft5"
+sha256 = "480109afae3699cd161e037f63dc5e35f4e3baa58c67f1162a18016ac32cfe4b"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-person.bob-n0bp1c"
+sha256 = "e5cb09bd5f0a26dfea63ef186a02a5ef6f700a7e2573402962c08fd21d26a084"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1004Z-person.ana-w7jx8k"
+sha256 = "e10515934d05c61d6d0f575de7166d108a1797b0999102214ee4c5eb8a80eef3"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1005Z-person.ana-3es4ft"
+sha256 = "23ae32910e51fe61de91617be5eeb5a7b155d5fff19da77cfe8eff1998a5796a"
+result = "void"
+code = "h-wake"
+
+[[holds]]
+who = "person.bob"
+act = "bot.wake"
+to = "rust.planner"
+holds = true
+
+[[holds]]
+who = "person.ana"
+act = "bot.wake"
+to = "rust.planner"
+holds = false
+
+[[holds]]
+who = "person.ana"
+act = "bot.wake"
+to = "ana.helper"
+holds = true
+
+[[holds]]
+who = "ana.helper"
+act = "bot.wake"
+to = "rust.planner"
+holds = false
+
+[[session]]
+bot = "rust.planner"
+session = "sess-r2"
+id = "20261209T1003Z-person.bob-n0bp1c"
+sha256 = "e5cb09bd5f0a26dfea63ef186a02a5ef6f700a7e2573402962c08fd21d26a084"
+holds = []
+
+[[session]]
+bot = "ana.helper"
+session = "sess-h2"
+id = "20261209T1004Z-person.ana-w7jx8k"
+sha256 = "e10515934d05c61d6d0f575de7166d108a1797b0999102214ee4c5eb8a80eef3"
+holds = []

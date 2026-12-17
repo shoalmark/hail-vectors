@@ -1,0 +1,3 @@
+rule = "key.matter-name"
+checks = ["envelope", "vocabulary"]
+about = "A matter is no person and no team: its name is held to the limit alone."

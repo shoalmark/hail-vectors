@@ -1,0 +1,4 @@
+entry = "define.session-started-by"
+fact = "merge-independent"
+checks = ["code"]
+about = "An owner started the session sess-9 of the reviewer. The verdict comes from its session sess-1, of which the record holds no START: refused."

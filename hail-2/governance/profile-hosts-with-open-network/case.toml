@@ -1,0 +1,4 @@
+rule = "define.sandbox"
+checks = ["envelope", "vocabulary", "body"]
+about = "Hosts beside an open network."
+carries = ["profile/002-open-hosts"]

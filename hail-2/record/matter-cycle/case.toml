@@ -1,0 +1,4 @@
+rule = "rule.matter"
+fact = "matter-no-cycle"
+checks = ["record"]
+about = "m2 has the parent m1, and m3 serves m2. Then m1 is to get the parent m3: m1 would reach itself over m3 and m2. Or m1 is to serve m2, whose parent it is; or to be its own parent. Each is void. That m2 also serves m1, its own parent, is no circle: both steps lead from m2 to m1."

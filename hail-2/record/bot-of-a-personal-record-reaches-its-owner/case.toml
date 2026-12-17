@@ -1,0 +1,3 @@
+rule = "define.holds-owner"
+checks = ["record"]
+about = "A personal record has one person, the owner, and that person's bots. Each of them reaches the owner."

@@ -1,0 +1,3 @@
+rule = "define.repeat"
+checks = ["envelope"]
+about = "A line of no key between two lines of one key: the two do not adjoin."

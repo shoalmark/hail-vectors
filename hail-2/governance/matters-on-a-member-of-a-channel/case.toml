@@ -1,0 +1,3 @@
+rule = "define.collaborator"
+checks = ["envelope", "vocabulary", "body"]
+about = "The matters a person is held to are a collaborator's."

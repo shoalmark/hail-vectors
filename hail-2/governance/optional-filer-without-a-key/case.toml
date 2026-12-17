@@ -1,0 +1,3 @@
+rule = "define.keys"
+checks = ["envelope", "vocabulary", "body"]
+about = "Where root keys are named, a filer answers with its key for the bots it files for: it has one from the start."

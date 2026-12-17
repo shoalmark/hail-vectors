@@ -1,0 +1,3 @@
+entry = "check.sources"
+checks = ["tree"]
+about = "The file of a hail was removed from the history, and its tombstone lies in its place. A source names the hail by the hash that the tombstone states: allowed."

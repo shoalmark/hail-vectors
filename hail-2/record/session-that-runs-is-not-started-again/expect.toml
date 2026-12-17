@@ -1,0 +1,36 @@
+format = "record-1"
+inputs-sha256 = "ca39b720aaef6c55b3ab8b79b7f25d47b652143d3de8881ee019a785e15dc386"
+verdict = "read"
+record-id = "a5978ee6e4bba02633b1306de72458525ae2850c0c6a8028ca4357945a24fc01"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+sessions = 1
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "a5978ee6e4bba02633b1306de72458525ae2850c0c6a8028ca4357945a24fc01"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "fea6f73be7fdf19e15f7b6574cf0706a6862f19b3b0e8d4d63c825e2b4f5d939"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-rust.planner-n0bp1c"
+sha256 = "028ca8f0af4bac7251a3100ba93959603e97859809d6f81471eeba2b2ce5a0d8"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1004Z-rust.planner-w7jx8k"
+sha256 = "084132c4dcba0248802d407b1c14111b3140434e70a31ff7c5d704cf388711ca"
+result = "void"
+code = "h-session-reused"
+
+[[session]]
+bot = "rust.builder"
+session = "sess-b1"
+id = "20261209T1003Z-rust.planner-n0bp1c"
+sha256 = "028ca8f0af4bac7251a3100ba93959603e97859809d6f81471eeba2b2ce5a0d8"
+holds = []

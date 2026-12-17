@@ -1,0 +1,3 @@
+rule = "define.merge-in-a-record"
+checks = ["record"]
+about = "A member's hail stands. The next commit has two parents and brings a hail; a third commit brings another. The reading stops before the commit with two parents: neither hail is judged, and what replay gives names that commit."

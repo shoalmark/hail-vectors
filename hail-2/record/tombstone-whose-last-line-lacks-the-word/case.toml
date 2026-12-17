@@ -1,0 +1,4 @@
+rule = "rule.redaction"
+fact = "redaction-names"
+checks = ["record"]
+about = "A file begins as a tombstone begins, and its last line is the closing line of a hail, without the word tombstone. It is no tombstone: refused, and it states no id that a reader takes. The REDACTION after it names a hail that the record does not hold: void."

@@ -1,0 +1,4 @@
+rule = "define.required"
+checks = ["envelope"]
+about = "No sources line: the header does not end."
+carries = ["missing-pointer", "edition-3/sources-legacy-header"]

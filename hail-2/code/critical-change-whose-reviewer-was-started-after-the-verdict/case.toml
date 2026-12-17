@@ -1,0 +1,4 @@
+entry = "define.session-started-by"
+fact = "merge-independent"
+checks = ["code"]
+about = "The change is critical. The reviewer bot said ready, and a START for a session of that value landed after the verdict. The START that began the session which sent a verdict landed before that verdict; a later one began another: nobody is known to have started the session that reviewed: refused."

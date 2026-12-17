@@ -1,0 +1,3 @@
+entry = "check.filing"
+checks = ["tree"]
+about = "One commit brings an own hail that gives a key, a hail that names the own hail in after, and a hail signed with the new key that names the second and not the own hail. It descends from the own hail through the second: allowed."

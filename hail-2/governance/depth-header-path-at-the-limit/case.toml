@@ -1,0 +1,3 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "A header whose path has thirty-two parts: every part makes a table, the deepest at depth 32, and it is empty. The body is read, and the first part is a key no entry names."

@@ -1,0 +1,4 @@
+rule = "rule.redaction"
+fact = "redaction-names"
+checks = ["record"]
+about = "A REDACTION names a SELF-GOVERNANCE hail: void, and the hail stands."

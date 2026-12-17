@@ -1,0 +1,11 @@
+[[repository]]
+name = "rust"
+
+[[repository.commit]]
+id = "1111111111111111111111111111111111111111"
+parents = []
+tree = "t1"
+
+[repository.tree.t1]
+"src/win.rs" = { kind = "file", text = "fn main() {\r\n    run();\r\n}\r\n" }
+"notes/cr.txt" = { kind = "file", text = "one\rtwo\nthree\n" }

@@ -1,0 +1,4 @@
+rule = "define.hash"
+checks = ["envelope", "vocabulary", "body"]
+about = "A hash in upper case."
+carries = ["syntax/004-uppercase-sha"]

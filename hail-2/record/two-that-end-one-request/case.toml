@@ -1,0 +1,4 @@
+rule = "rule.expire"
+fact = "expire-no-tie"
+checks = ["record"]
+about = "A request whose time has passed. One commit brings two EXPIREs of it, of its sender and of the owner: a tie, and neither stands. On a second request one commit brings an EXPIRE and the hail by which its sender withdraws it: a tie. And one commit brings two hails that each withdraw one plain hail: a tie. What the two requests ask is still owed."

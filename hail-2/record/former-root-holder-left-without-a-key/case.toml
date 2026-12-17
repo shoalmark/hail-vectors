@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "cover-kept"
+checks = ["record"]
+about = "The root holder hands the record over and stays an owner without a first key: who held the root keys had cover, and keeps it or leaves."

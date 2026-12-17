@@ -1,0 +1,3 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "In TOML a full stop in a bare key parts two keys: the model is model-4, and it holds the table 1 and no counter."

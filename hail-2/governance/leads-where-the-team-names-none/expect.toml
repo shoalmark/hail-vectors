@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "e152a7ba8f170d711b02bfe1dca784dde2f65225f2f82a0f079ed3b559749abc"
+reports = []
+
+[[faults]]
+code = "h-gov-required"
+location = "body teams/rust/lead"

@@ -1,0 +1,3 @@
+rule = "define.stop-does"
+checks = ["record"]
+about = "The lead stops a bot and then withdraws the STOP with a hail that names it in supersedes: it is in force no more. The lead stops the builder; the builder asks the owner to be allowed once, naming the STOP, and the owner says yes: that STOP is lifted. A third STOP that nobody withdraws stays in force, and so does a fourth to which the owner says no, and a fifth that an ask of another kind names, whatever the owner answers to it."

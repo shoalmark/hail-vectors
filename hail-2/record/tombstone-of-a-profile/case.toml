@@ -1,0 +1,3 @@
+rule = "define.tombstone"
+checks = ["record"]
+about = "After an erasure the chain holds the tombstone of a PROFILE at the path of that hail, under events/profiles, and the REDACTION after it. The tombstone counts there: void as a redacted hail. The person has no profile."

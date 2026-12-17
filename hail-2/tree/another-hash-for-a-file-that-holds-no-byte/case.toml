@@ -1,0 +1,4 @@
+entry = "check.sources"
+fact = "source-hash"
+checks = ["tree"]
+about = "The source names a file that holds no byte, by the hash of one line feed: refused."

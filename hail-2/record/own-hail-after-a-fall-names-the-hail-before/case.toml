@@ -1,0 +1,3 @@
+rule = "define.governing-state"
+checks = ["record"]
+about = "A person's second hail has fallen to a revoked key. Their next hail lands after the revocation and names the first, which is again their standing hail."

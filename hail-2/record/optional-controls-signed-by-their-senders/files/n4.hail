@@ -1,0 +1,17 @@
+hail/2-draft
+id: 20261209T1008Z-person.alex-r3es4f
+from: person.alex
+to: rust.builder
+re: 20261209T1007Z-rust.builder-hw7jx8 7c0a0e848a3b6715ea6a21566038ed80dd4faefbd90272232f1fa37a4cb0912f
+marker: EXPIRE
+written-at: 2026-12-09T10:08:00Z
+after: 20261209T1007Z-rust.builder-hw7jx8 7c0a0e848a3b6715ea6a21566038ed80dd4faefbd90272232f1fa37a4cb0912f
+sources: 0
+The lane is open.
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAghjYTv56jkj123kMU1B37PRP5Uq
+fdQs2Uxe/q8A5SkHgAAAAEaGFpbAAAAAAAAAAGc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUx
+OQAAAEDfYHdBNt5cczZUudv8Nh5b8C0Qv9Gc15LGiz1u87+8gKIRYXVVtfARfkzB0xMtLm
+FiYtP/CRGX+hB/F+0vHOsH
+-----END SSH SIGNATURE-----

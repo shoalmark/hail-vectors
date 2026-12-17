@@ -1,0 +1,5 @@
+rule = "rule.decision"
+checks = ["record"]
+about = "A lead asks the owner which of two lanes comes first. The owner takes option A: the ask is closed, and that decision is in force."
+carries = ["deciders/025-owner-no-scope", "deciders/029-cross-domain-owner"]
+changed = "The roster answered who may decide at a gate, off a grant of tracker.answer and a Board. hail/2 has neither: the owners decide, a member decides what they have taken up, and all of it is hails in the record."

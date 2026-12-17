@@ -1,0 +1,4 @@
+format = "record-1"
+inputs-sha256 = "4fe2ceffb5a09c066e2d28c1b3e48409269399d2e949a843f3e1a664d5ea0fc0"
+verdict = "halt"
+halt = "h-record-merge"

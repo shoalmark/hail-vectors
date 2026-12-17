@@ -1,0 +1,3 @@
+rule = "define.option-name"
+checks = ["envelope", "vocabulary"]
+about = "A key that begins with option- and is none of the five."

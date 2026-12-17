@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "c54f9677b38c109d8b67d888d5024a7a5ecd15cbdabb465a969d3a6505f051c0"
+reports = []
+
+[[faults]]
+code = "h-identity-retired-live"
+location = "body self/morgan/keys/laptop/public"

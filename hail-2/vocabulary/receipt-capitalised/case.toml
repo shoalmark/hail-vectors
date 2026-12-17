@@ -1,0 +1,3 @@
+rule = "use.receipt"
+checks = ["envelope", "vocabulary"]
+about = "The value of receipt is no word the rules give it."

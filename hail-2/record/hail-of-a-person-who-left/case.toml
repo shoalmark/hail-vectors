@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "sender-listed"
+checks = ["record"]
+about = "A member's hail stands. Then the member leaves and the member's key is retired. The hail before stands as it stood; a hail of the member that lands after is of nobody of the record."

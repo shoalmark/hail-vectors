@@ -1,0 +1,13 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "6f4e36336f867c8e9d3b8a43df36ab042de791daac574469cb9f31a485fda59c"
+reports = []
+
+[[faults]]
+code = "h-name-reserved"
+location = "header to"
+
+[[not-judged]]
+code = "h-scope-unassigned"
+location = "header to"

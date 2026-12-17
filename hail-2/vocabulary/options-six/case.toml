@@ -1,0 +1,5 @@
+rule = "define.option-name"
+checks = ["envelope", "vocabulary"]
+about = "A sixth option is not skipped: the hail is not judged."
+carries = ["options-label-f", "options-six"]
+changed = "hail/1 wrote the options as lines of the body; hail/2 writes them as keys. A sixth is a choice this reader does not know: the hail is not judged, where hail/1 refused it."

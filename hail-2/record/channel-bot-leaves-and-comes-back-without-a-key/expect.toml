@@ -1,0 +1,29 @@
+format = "record-1"
+inputs-sha256 = "84a616a07deb911fce87254d0a1fd32b093f82913aa119323b1dd2f091826d05"
+verdict = "read"
+record-id = "c2e39358d4ecba77ec4bb2807b11d47ebb5401710f2b16160f9b6e4d245cdecf"
+head = "20261209T1003Z-person.ana-n0bp1c"
+
+[[hail]]
+id = "20261209T1001Z-person.ana-7jx8ky"
+sha256 = "c2e39358d4ecba77ec4bb2807b11d47ebb5401710f2b16160f9b6e4d245cdecf"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-ana.helper-es4ft5"
+sha256 = "1b2596668ee230577b6099e9673b492e9bc336673e6c6b9f2b87aa3c3f0e4fe3"
+result = "stands"
+cover = "signed"
+signer = "ana.helper"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILHVkjmZ/Q6zum0iL0ErhFGImuI5aNYGYwm6WLwMMs/u"]
+
+[[hail]]
+id = "20261209T1003Z-person.ana-n0bp1c"
+sha256 = "64214417763aa0664d79ff47afd438f475ef9852a6b3419276dc1390814f4d38"
+result = "stands"
+
+[[hail]]
+id = "20261209T1004Z-person.ana-w7jx8k"
+sha256 = "c4df11e7d1c7dcd6c28fa0682211a3e7519800714523ad98f0b016998bcbfd0d"
+result = "void"
+code = "h-gov-cover-dropped"

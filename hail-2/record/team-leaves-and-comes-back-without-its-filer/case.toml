@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "cover-kept"
+checks = ["record"]
+about = "A team named its lead as filer; the lead had a key and vouched for the team's second bot. The team leaves with both bots and comes back, naming no filer, both bots without a key. Each had cover."

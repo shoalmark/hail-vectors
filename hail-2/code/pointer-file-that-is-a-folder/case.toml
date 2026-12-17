@@ -1,0 +1,4 @@
+entry = "define.pointer-file"
+fact = "pointer-file"
+checks = ["code"]
+about = "The path of the pointer file is a folder that holds a file: refused."

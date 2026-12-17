@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "The member's first key signs the hail in the namespace git, in which commits are signed: such a signature covers no hail."

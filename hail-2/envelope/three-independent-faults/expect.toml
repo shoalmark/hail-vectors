@@ -1,0 +1,17 @@
+format = 3
+verdict = "refuse"
+fault-count = 3
+file-sha256 = "32f81a939c2421ca94ab7b8b4b7c9e0b7bb2b60b53e41573d3bb1b5ff34a8f9f"
+reports = []
+
+[[faults]]
+code = "h-address-form"
+location = "header to"
+
+[[faults]]
+code = "h-time"
+location = "header written-at"
+
+[[faults]]
+code = "h-citation"
+location = "body line 1"

@@ -1,0 +1,3 @@
+rule = "define.cover-falls"
+checks = ["record"]
+about = "A member's own key signs three hails. A later governing hail revokes the key with an empty cut: all three fall."

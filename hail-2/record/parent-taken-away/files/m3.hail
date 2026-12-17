@@ -1,0 +1,15 @@
+hail/2-draft
+id: 20261209T1007Z-person.morgan-hw7jx8
+from: person.morgan
+to: org.coordinator
+re: none
+marker: INFORMATION
+written-at: 2026-12-09T10:07:00Z
+after: 20261209T1001Z-person.morgan-7jx8ky b4749c4d2e8ccef9d688563d9a1ca94055d8ccf6e91b6b70e198bdb0d79a94d6
+matter-name: m3
+matter-title: The lane
+matter-team: rust
+matter-parent: none
+sources: 0
+The lane is open.
+end hail/2-draft

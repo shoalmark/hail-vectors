@@ -1,0 +1,3 @@
+rule = "define.signs"
+checks = ["record"]
+about = "A stranger's block stands before the root key's: another block changes nothing."

@@ -1,0 +1,4 @@
+rule = "rule.self"
+fact = "self-keys-proven"
+checks = ["record"]
+about = "A person writes a security key of their own with another application and does not prove it so."

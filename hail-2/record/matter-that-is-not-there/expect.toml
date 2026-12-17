@@ -1,0 +1,58 @@
+format = "record-1"
+inputs-sha256 = "67f9c94f943d37e2b153d841dbcb7963d5e0236c7560cd2fbe28d4b12b68c4c6"
+verdict = "read"
+record-id = "ddffa035788fc58fd71a5e6273456a46bd05306e0cf8db6cb955980ffa6d0037"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+matters = 2
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "ddffa035788fc58fd71a5e6273456a46bd05306e0cf8db6cb955980ffa6d0037"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "e7f5eb431b2e3720b3d5d4e05132e19da8a8eda5142fa023903fd71ae2aa3ce1"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-rust.helper-n0bp1c"
+sha256 = "39925dc4a8d1016d6da6b0e037a27900be7b4e0928f4345685161a84db722fc5"
+result = "void"
+code = "h-matter-unknown"
+
+[[hail]]
+id = "20261209T1004Z-person.morgan-w7jx8k"
+sha256 = "65227469bbe36eb8f7e0cf62831617c3eef1ccb68c8bd426fa0ebbd62bbad28c"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1005Z-person.morgan-3es4ft"
+sha256 = "0a0260a5c1b5be4595233107d56e34b138e10656e1026601455740d4afaceb4a"
+result = "void"
+code = "h-matter-unknown"
+
+[[hail]]
+id = "20261209T1006Z-person.morgan-an0bp1"
+sha256 = "b5efcd2b12f2a64f4dac1bf3f39c5175452b6ee2a14d1da6499204f1d105ecb3"
+result = "void"
+code = "h-matter-unknown"
+
+[[matter]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "e7f5eb431b2e3720b3d5d4e05132e19da8a8eda5142fa023903fd71ae2aa3ce1"
+name = "m1"
+title = "The lane"
+status = "open"
+team = "rust"
+
+[[matter]]
+id = "20261209T1004Z-person.morgan-w7jx8k"
+sha256 = "65227469bbe36eb8f7e0cf62831617c3eef1ccb68c8bd426fa0ebbd62bbad28c"
+name = "m2"
+title = "The lane"
+status = "open"
+team = "rust"
+parent = "20261209T1002Z-person.morgan-es4ft5 e7f5eb431b2e3720b3d5d4e05132e19da8a8eda5142fa023903fd71ae2aa3ce1"

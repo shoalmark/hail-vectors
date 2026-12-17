@@ -1,0 +1,4 @@
+rule = "rule.self"
+fact = "self-names-own"
+checks = ["record"]
+about = "A second hail of the person names no hail before it."

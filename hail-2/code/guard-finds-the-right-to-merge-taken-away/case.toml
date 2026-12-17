@@ -1,0 +1,4 @@
+entry = "define.merge-by"
+fact = "merge-by"
+checks = ["code"]
+about = "A bot with the grant of forge.merge claimed the merge. Then a governing hail took the grant away. The claim stands: it was judged where it landed. A guard asks at the head of the record as it is as well: there the bot may merge no more. Refused."

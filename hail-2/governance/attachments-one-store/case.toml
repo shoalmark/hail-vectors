@@ -1,0 +1,3 @@
+rule = "define.attachments"
+checks = ["envelope", "vocabulary", "body"]
+about = "An organisation's record lists one store of attachments beside its repositories."

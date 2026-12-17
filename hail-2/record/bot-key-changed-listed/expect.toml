@@ -1,0 +1,45 @@
+format = "record-1"
+inputs-sha256 = "7800764fd9d3f2e923155d9073b1b8b03d32312dbd0fe3300f605ab0637fabce"
+verdict = "read"
+record-id = "b762bf80e1827dffbceffaa80a33f4ade615e2ca38fa67878ce25218bd3c84f5"
+head = "20261209T1002Z-person.morgan-es4ft5"
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "b762bf80e1827dffbceffaa80a33f4ade615e2ca38fa67878ce25218bd3c84f5"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "e00fae8d34a691fc5a16b08749a984497163420eb81db3e532f0a24f77b292d2"
+result = "stands"
+
+[[key]]
+holder = "org.coordinator"
+public = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIH3PNwPVUIFuq44NQnoyaPVxndm9ZAquDuVwvU4W6cD2"
+namespaces = ["hail"]
+
+[[key]]
+holder = "person.alex"
+public = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIIY2E7+eo5I9dt5DFNQd+z0T+VKn3ULNlMXv6vAOUpB4"
+namespaces = ["hail", "hail-decision", "hail-governance"]
+
+[[key]]
+holder = "person.morgan"
+public = "sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIBitotetTc8KfFMuMhQjbl11nQUC1m2EooUGU6vm1NWOAAAABHNzaDo="
+namespaces = ["hail", "hail-decision", "hail-governance"]
+
+[[key]]
+holder = "person.morgan"
+public = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9"
+namespaces = ["hail", "hail-decision", "hail-governance"]
+
+[[key]]
+holder = "rust.builder"
+public = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDyfCQFLiRAk2ffFf6CSC1y2LhvIcgTBnT5G9zo2QD2j"
+namespaces = ["hail"]
+
+[[key]]
+holder = "rust.planner"
+public = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAPACcXaJ9fQSzKapo7i74aj9TAVIp/lqK1UsEZCc7BD"
+namespaces = ["hail"]

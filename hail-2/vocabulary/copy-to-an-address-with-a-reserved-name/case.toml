@@ -1,0 +1,3 @@
+rule = "define.reserved"
+checks = ["envelope", "vocabulary"]
+about = "An address in copy is held as any address."

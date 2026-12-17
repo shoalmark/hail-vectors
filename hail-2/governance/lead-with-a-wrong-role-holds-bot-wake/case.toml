@@ -1,0 +1,3 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "The role is faulted; the team names the bot as its lead, and that decides who holds bot.wake."

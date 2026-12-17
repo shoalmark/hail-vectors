@@ -1,0 +1,3 @@
+rule = "define.none"
+checks = ["envelope"]
+about = "One reference on two lines."

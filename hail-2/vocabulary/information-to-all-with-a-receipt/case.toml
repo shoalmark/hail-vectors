@@ -1,0 +1,3 @@
+rule = "define.to-all"
+checks = ["envelope", "vocabulary"]
+about = "Nobody owes a receipt to a hail to everybody."

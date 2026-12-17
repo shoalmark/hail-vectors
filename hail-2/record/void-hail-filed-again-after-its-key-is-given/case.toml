@@ -1,0 +1,3 @@
+rule = "define.lands-once"
+checks = ["record"]
+about = "A hail is void where it lands: its key is given only later. Its bytes are filed again after the key is given. Judged afresh they would stand; the id is spent, and nothing that was void comes back."

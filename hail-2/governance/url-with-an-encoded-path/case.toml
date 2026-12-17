@@ -1,0 +1,4 @@
+rule = "define.urls"
+checks = ["envelope", "vocabulary", "body"]
+about = "The URL https://forge.example.org/cases/%73hoalmark."
+carries = ["syntax/035-url-encoded-path"]

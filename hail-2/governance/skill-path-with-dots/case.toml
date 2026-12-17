@@ -1,0 +1,3 @@
+rule = "define.skills"
+checks = ["envelope", "vocabulary", "body"]
+about = "A skill's path with two full stops."

@@ -1,0 +1,20 @@
+hail/2-draft
+id: 20261209T1011Z-rust.planner-dr3es4
+from: rust.planner sess-1
+to: org.coordinator
+re: none
+marker: INFORMATION
+written-at: 2026-12-09T10:11:00Z
+after: 20261209T1004Z-rust.planner-w7jx8k a193f46fc2cb6eb035fa7ffcead7d086b773f21afe526fee2aeb237bbc69177e
+after: 20261209T1006Z-rust.planner-an0bp1 94f81dd2b003317a080b8d1bf34cbc5a645fa0dd10f1fda5d2f02ef8724bfac4
+matter: 20261209T1004Z-rust.planner-w7jx8k a193f46fc2cb6eb035fa7ffcead7d086b773f21afe526fee2aeb237bbc69177e
+matter-parent: 20261209T1006Z-rust.planner-an0bp1 94f81dd2b003317a080b8d1bf34cbc5a645fa0dd10f1fda5d2f02ef8724bfac4
+sources: 0
+The lane is open.
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgA8AJxdon19BLMpqmjuLvhqP1MB
+Uin+WorVSwRkJzsEMAAAAEaGFpbAAAAAAAAAAGc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUx
+OQAAAEB/hhljX71G7b+3NSofxgoiobb3J2QRQAED8wDip06RzXG6dDEp1TsbKsZ7Sm8cDw
+yjHmkmYMcMx0B9LKq1wAIG
+-----END SSH SIGNATURE-----

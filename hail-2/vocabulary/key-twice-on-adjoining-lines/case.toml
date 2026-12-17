@@ -1,0 +1,3 @@
+rule = "define.once"
+checks = ["envelope", "vocabulary"]
+about = "A key of this file stands once, unless its entry says adjoining."

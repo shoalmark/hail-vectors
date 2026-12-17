@@ -1,0 +1,3 @@
+rule = "define.scope"
+checks = ["envelope"]
+about = "A scope inside the id of a matter."

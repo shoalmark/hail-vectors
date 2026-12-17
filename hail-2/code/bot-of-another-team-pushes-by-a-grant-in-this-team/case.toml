@@ -1,0 +1,3 @@
+entry = "define.holds-push"
+checks = ["code"]
+about = "The principal of the organisation's team holds a grant of forge.push that names the team rust, for the branches brief/*. It pushes refs/heads/brief/x to the repository of the team rust: held. The grant counts by the teams it names, not by the team of its holder."

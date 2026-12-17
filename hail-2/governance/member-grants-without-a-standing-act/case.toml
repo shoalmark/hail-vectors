@@ -1,0 +1,3 @@
+rule = "define.grants"
+checks = ["envelope", "vocabulary", "body"]
+about = "An act that is not known, and one that may not stand: the other keys of such a grant are not known, so in is not held to the member's teams."

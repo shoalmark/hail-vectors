@@ -1,0 +1,3 @@
+rule = "define.never-changes"
+checks = ["record"]
+about = "One commit takes the file of a hail away, and the next puts the same bytes back at its path. The hail landed once, at the first commit that held it, and stands. Both commits are named: the path was taken away and then changed."

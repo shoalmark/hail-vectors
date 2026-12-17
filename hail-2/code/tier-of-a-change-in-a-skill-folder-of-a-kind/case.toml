@@ -1,0 +1,3 @@
+entry = "define.tier"
+checks = ["code"]
+about = "The kind builder lists a folder of this repository among its skills, and the change adds a file in it: critical."

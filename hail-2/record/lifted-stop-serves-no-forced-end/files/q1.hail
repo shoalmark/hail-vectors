@@ -1,0 +1,16 @@
+hail/2-draft
+id: 20261209T1006Z-rust.builder-an0bp1
+from: rust.builder sess-b1
+to: owner
+re: 20261209T1005Z-person.morgan-3es4ft 7324ce2c79af489a18440125b35cfde439d7bfb3f9ca3e9e946bc9fea8b521e7
+marker: QUESTION
+written-at: 2026-12-09T10:06:00Z
+after: 20261209T1005Z-person.morgan-3es4ft 7324ce2c79af489a18440125b35cfde439d7bfb3f9ca3e9e946bc9fea8b521e7
+kind: allow-once
+why: Two lanes wait for one builder.
+clarify: rust.planner
+decide-by: 2026-12-12T10:00:00Z
+sources: 0
+The lane is open.
+ask: Which lane comes first?
+end hail/2-draft

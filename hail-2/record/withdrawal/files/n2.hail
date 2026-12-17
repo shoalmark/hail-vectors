@@ -1,0 +1,13 @@
+hail/2-draft
+id: 20261209T1003Z-rust.planner-n0bp1c
+from: rust.planner sess-1
+to: org.coordinator
+re: none
+marker: REQUEST
+written-at: 2026-12-09T10:03:00Z
+after: 20261209T1002Z-rust.planner-es4ft5 6c2cb101691893e781e784fbb60971a23f663fe610c21f23e835b3762ff5b454
+supersedes: 20261209T1002Z-rust.planner-es4ft5 6c2cb101691893e781e784fbb60971a23f663fe610c21f23e835b3762ff5b454
+sources: 0
+The lane is open.
+ask: Build lane 5.
+end hail/2-draft

@@ -1,0 +1,3 @@
+entry = "define.filing-names"
+checks = ["tree"]
+about = "After an erasure the record holds the tombstone of a hail and its REDACTION. A member brings a hail whose after names the redacted hail by its id and its old hash, which the tombstone states: allowed."

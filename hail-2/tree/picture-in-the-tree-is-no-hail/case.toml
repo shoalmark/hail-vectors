@@ -1,0 +1,3 @@
+entry = "define.picture-file"
+checks = ["tree"]
+about = "A profile names a picture, and the commit that brings the profile brings the picture under events/assets. Replay does not read the picture; the checkpoints are the body of the governing hail and the body of the profile: allowed."

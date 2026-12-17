@@ -1,0 +1,3 @@
+rule = "define.source-value"
+checks = ["envelope"]
+about = "A repository named hail, a file, no commit: read as a file of a repository."

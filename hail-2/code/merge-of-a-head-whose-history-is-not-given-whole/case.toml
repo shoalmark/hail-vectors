@@ -1,0 +1,4 @@
+entry = "define.change"
+fact = "merge-parents"
+checks = ["code"]
+about = "W has two parents: the head of the branch, and a commit that the check is not given. What that commit brings nobody can read: the change cannot be read, and the merge is refused."

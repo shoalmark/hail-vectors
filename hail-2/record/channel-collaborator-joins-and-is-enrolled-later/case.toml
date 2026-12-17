@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "The host takes a new collaborator into the channel with a governing hail signed with a root key. The collaborator has no key and is heard unsigned. Later the host enrols a first key for them: from there their hail without a block is void, the signed one stands, and what stood unsigned stands."

@@ -1,0 +1,3 @@
+rule = "define.no-tie"
+checks = ["record"]
+about = "One commit holds three signed hails. The first names the second, which is not yet the head where the first lands: void. The second names the head and stands. The third names the second. The first and the third name the same hail, but the first was void where it landed and ties with nobody."

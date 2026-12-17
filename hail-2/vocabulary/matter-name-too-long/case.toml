@@ -1,0 +1,3 @@
+rule = "define.value"
+checks = ["envelope", "vocabulary"]
+about = "A name of forty-nine bytes."

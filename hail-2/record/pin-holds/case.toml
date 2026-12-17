@@ -1,0 +1,5 @@
+rule = "define.record-id"
+checks = ["record"]
+about = "The reader's pin names this first hail and its two root keys, in another order."
+carries = ["discovery/028-fork-or-mirror", "discovery/029-renamed-repository"]
+changed = "The roster compared no address of a repository and read a mirror as the original; hail/2 knows a record by the hash of its first hail, wherever the repository lies."

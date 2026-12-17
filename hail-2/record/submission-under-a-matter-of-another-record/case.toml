@@ -1,0 +1,4 @@
+rule = "rule.submission"
+fact = "submission-matter"
+checks = ["record"]
+about = "A REQUEST that pins a head names a matter of another record. The rule matter lets it stand, for it does nothing to a matter here; the rule of a submission asks for a matter that this record can read."

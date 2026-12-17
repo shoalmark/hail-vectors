@@ -1,0 +1,6 @@
+rule = "define.grant-in-force"
+fact = "matter-act-in-force"
+checks = ["record"]
+about = "The lead holds matter.close until the matter m1 is closed. While m1 is open it closes m2. The owner closes m1: from there the grant is not in force, and the lead's next closing is void. The owner opens m1 again: the grant does not come back."
+carries = ["grants/026-until-closed-reopened", "reading-chain/038-h8-close-reopen"]
+changed = "The roster ended a grant with the closing of a tracker file. hail/2 has no tracker: the grant names a matter of the record, and ends where a hail that stands closes it."

@@ -1,0 +1,3 @@
+entry = "check.checkpoints"
+checks = ["tree"]
+about = "The record of the case of the same name in record/: a record of rules-version 1 that a GOVERNANCE hail of rules-version 2 upgrades. hail.toml holds the body of that hail, as a tool of the later version writes it. A reader of rules-version 1 does not know the state at the head: the check of the checkpoints is not judged, with the cause of the stop, and says nothing of a drift."

@@ -1,0 +1,3 @@
+rule = "define.allowed"
+checks = ["envelope", "vocabulary"]
+about = "Nor does it stand on a hail that asks nothing."

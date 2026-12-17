@@ -1,0 +1,3 @@
+entry = "define.pointer-record"
+checks = ["code"]
+about = "The pointer file names the record and holds its two first root keys, the spare key first. They are the same keys, and the order in which they are written plays no part, as for the pin of a reader: the repository names the record."

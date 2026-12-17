@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "leaves-listed"
+checks = ["record"]
+about = "The old root key is listed as retired, as a key of another person."

@@ -1,0 +1,4 @@
+rule = "rule.verdict"
+fact = "verdict-independent"
+checks = ["record"]
+about = "The owner submits a head and says ready to it. Nobody reviews their own change: the VERDICT is void."

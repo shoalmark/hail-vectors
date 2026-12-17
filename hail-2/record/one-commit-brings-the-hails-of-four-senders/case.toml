@@ -1,0 +1,5 @@
+rule = "define.committer"
+checks = ["record"]
+about = "One commit brings a governing hail of the root holder and the hails of a member, of two bots and of the owner. A case holds no name of a commit: each hail stands by its own signature, whoever brought it."
+carries = ["carried-trees/113-rev66-c3-13", "carrying-filings/105-rev66-c1-05", "deciders/062-default-push", "deciders/069-rev66-direct-brief"]
+changed = "The roster asked who filed a commit, and refused a filing by one without the right to file. Replay in hail/2 reads no name of a commit: a hail stands by its own signature and where it lands. Who may push is the repository's to guard, and a tool's to ask before it files."

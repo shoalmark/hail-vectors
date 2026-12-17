@@ -1,0 +1,20 @@
+hail/2-draft
+id: 20261209T1004Z-person.alex-w7jx8k
+from: person.alex
+to: org.coordinator
+re: none
+marker: INFORMATION
+written-at: 2026-12-09T10:04:00Z
+after: 20261209T1002Z-person.alex-es4ft5 974c06ce421f0de97f28e7a51dcbac1938f6e82d19ed84816f4d33bae50aaebe
+after: 20261209T1003Z-rust.planner-n0bp1c f5b17fafd1d38f6d99fe0044f6622a110b01cce974492b0aa339ccb97379d2cc
+matter: 20261209T1003Z-rust.planner-n0bp1c f5b17fafd1d38f6d99fe0044f6622a110b01cce974492b0aa339ccb97379d2cc
+matter-name: delta
+sources: 0
+The lane is open.
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgIC8Q86jsHhAtyGYfS6ikx7bsFV
+pKb6er3HGutjD7YL0AAAAEaGFpbAAAAAAAAAAGc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUx
+OQAAAED+tW7K+yLjCJHVoNSIj8RNvofU+KzPEd3VTYlABI3KmHkagG2zzvAran99lXDc9g
+yrmoHFxaWqR04RYp5H7pQL
+-----END SSH SIGNATURE-----

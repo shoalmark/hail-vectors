@@ -1,0 +1,4 @@
+entry = "define.merge-critical-owner"
+fact = "merge-critical-owner"
+checks = ["code"]
+about = "The change is critical and its verdict says so. A bot with the grant of forge.merge claimed the merge and made it: a critical change is merged by an owner. Refused."

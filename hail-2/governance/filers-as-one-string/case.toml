@@ -1,0 +1,3 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "The filers of a team are a list, where the team names one filer too. A string is of another type: one fault, and the bot that files is not faulted, for whom the team names is not known."

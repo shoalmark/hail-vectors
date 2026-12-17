@@ -1,0 +1,4 @@
+rule = "slot.written-at"
+checks = ["envelope"]
+about = "29 February of a common year."
+carries = ["time-not-a-date"]

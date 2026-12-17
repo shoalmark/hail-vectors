@@ -1,0 +1,4 @@
+rule = "slot.re"
+checks = ["envelope"]
+about = "None is not none."
+carries = ["re-none-capitalised"]

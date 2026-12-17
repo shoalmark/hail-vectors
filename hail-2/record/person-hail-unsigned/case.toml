@@ -1,0 +1,6 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "A member's hail without a block, where signing is enforced."
+carries = ["carried-signatures/101-rev66-c2-01", "identities/003-unsigned-signed-identity"]
+changed = "The roster read the signature of a commit and refused the whole filing. hail/2 reads the signature in the hail's own file and voids that hail alone."

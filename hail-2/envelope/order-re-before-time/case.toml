@@ -1,0 +1,3 @@
+rule = "define.none"
+checks = ["envelope"]
+about = "A fault of the re lines stands before a fault of the written-at line."

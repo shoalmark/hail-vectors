@@ -1,0 +1,3 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "A table that is not of this kind of record gives one fault: nothing in it is read."

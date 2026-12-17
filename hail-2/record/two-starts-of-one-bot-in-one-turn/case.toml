@@ -1,0 +1,4 @@
+rule = "rule.start"
+fact = "start-no-tie"
+checks = ["record"]
+about = "A bot has room for two sessions. One commit brings two STARTs of it, and neither names the other in after: one turn. A tie, and neither stands, whatever room the bot has: which of the two started first, nothing but the bytes of their paths could say. The next commit brings two STARTs of it again, and the second names the first in after: it is of the next turn, and both stand. A START of another bot in that commit is in no tie with them."

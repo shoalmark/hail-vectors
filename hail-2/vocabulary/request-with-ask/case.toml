@@ -1,0 +1,4 @@
+rule = "marker.REQUEST"
+checks = ["envelope", "vocabulary"]
+about = "A request."
+carries = ["edition-3/request-answer-no-receipt"]

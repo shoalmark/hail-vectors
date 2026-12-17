@@ -1,0 +1,4 @@
+entry = "check.sources"
+fact = "source-hail"
+checks = ["tree"]
+about = "One commit brings two hails, and the one whose path comes first names the other as a source. A source of the form hail names a file that landed before the hail: refused."

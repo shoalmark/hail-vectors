@@ -1,0 +1,3 @@
+rule = "limit.body-governance"
+checks = ["envelope", "vocabulary", "body"]
+about = "A governing hail of more than 262,144 bytes."

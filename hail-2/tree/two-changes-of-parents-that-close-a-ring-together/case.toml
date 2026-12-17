@@ -1,0 +1,4 @@
+entry = "check.filing"
+fact = "filing-named-in-after"
+checks = ["tree"]
+about = "Four matters: the second lies under the third, the fourth under the first. One commit brings a hail that puts the first under the second and a hail that puts the third under the fourth. Either alone is good; together they close a ring, and the one that lands second is void. Neither names a matter that the other changes, and neither names the other in after: refused. A hail leans on every hail of its commit that changes a matter."

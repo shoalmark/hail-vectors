@@ -1,0 +1,5 @@
+rule = "define.options"
+checks = ["envelope", "vocabulary"]
+about = "Options a and c: b is missing."
+carries = ["options-not-sequential"]
+changed = "hail/1 wrote the options as lines of the body; hail/2 writes them as keys."

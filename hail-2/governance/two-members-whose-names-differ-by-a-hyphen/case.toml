@@ -1,0 +1,3 @@
+rule = "define.member-scope"
+checks = ["envelope", "vocabulary", "body"]
+about = "The whole paths are compared: people/alex-2/teams stands before people/alex/teams."

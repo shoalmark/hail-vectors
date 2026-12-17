@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "A bot without a key, whose team names a filer and which holds a grant to stop the builder, sends a STOP, and a FORCED END of a session of the builder that the owner started, each signed by the filer: each stands, vouched for. The set always-covered asks a signature, not the sender's own; only a verdict is signed directly. Without a block the STOP is void."

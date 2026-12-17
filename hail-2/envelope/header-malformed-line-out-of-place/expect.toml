@@ -1,0 +1,17 @@
+format = 3
+verdict = "refuse"
+fault-count = 3
+file-sha256 = "5e4c52a32b9104eb29bf39295abef2451c5d05952e4c629925f9fb3447995f08"
+reports = []
+
+[[faults]]
+code = "h-header"
+location = "header re"
+
+[[faults]]
+code = "h-envelope-order"
+location = "header re"
+
+[[faults]]
+code = "h-key-twice"
+location = "header re"

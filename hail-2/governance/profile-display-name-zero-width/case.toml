@@ -1,0 +1,4 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "A display name with a zero-width space: the envelope does not bar it."
+carries = ["names/044-display-name-zero-width"]

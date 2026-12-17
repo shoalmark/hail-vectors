@@ -1,0 +1,3 @@
+rule = "define.canonical"
+checks = ["envelope"]
+about = "The closing line stands and has no line feed."

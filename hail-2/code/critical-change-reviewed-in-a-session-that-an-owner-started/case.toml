@@ -1,0 +1,3 @@
+entry = "define.session-started-by"
+checks = ["code"]
+about = "The change is critical. The builder submitted it and wrote it. An owner started the session of the reviewer, and the START stands; the reviewer said ready for the critical tier; an owner claimed the merge and made it. Allowed."

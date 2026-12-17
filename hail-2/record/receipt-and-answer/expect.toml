@@ -1,0 +1,71 @@
+format = "record-1"
+inputs-sha256 = "9a183c45e6c9cca5c063073aa84077d9f9b277dc467cf0e1dc1dc2d71341f796"
+verdict = "read"
+record-id = "ddffa035788fc58fd71a5e6273456a46bd05306e0cf8db6cb955980ffa6d0037"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+owed = 2
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "ddffa035788fc58fd71a5e6273456a46bd05306e0cf8db6cb955980ffa6d0037"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-rust.planner-es4ft5"
+sha256 = "a2be2807a5695b5145ac3ed670ce29938787e43e818428592dd5dad11cbcedd9"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-rust.helper-n0bp1c"
+sha256 = "bf2739b8bfa2cc98dbb7a313745bbfd1a7bcbfe82eb8bf3f10308100802a9432"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1004Z-rust.planner-w7jx8k"
+sha256 = "54a1cb2548937707c5f4aa8e080247fe036f635efc4ca307617711339b951566"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1005Z-rust.helper-3es4ft"
+sha256 = "cc01050ba025aa3c9fabef702019c7328614e77addb1fc30e2daa6766ba0155b"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1006Z-rust.planner-an0bp1"
+sha256 = "22ad4f5a61f1b0b59388992cceb35b80d9a72a22dc835f0004810e7e1ac08257"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1007Z-person.alex-hw7jx8"
+sha256 = "ed8bb2fd32dd6e59209e877e3606ba65109a2cadcded979d63075210f664674f"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1008Z-rust.planner-r3es4f"
+sha256 = "3f156687ea8f3a48650afba6c5e34008ee00e0956b1a3179c9ca71e1bc08c9a5"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1009Z-person.morgan-zan0bp"
+sha256 = "e4cd312339031e5c3e76a0bd98e6fdf79834dd14462ae9fa2413463f7e3db063"
+result = "stands"
+cover = "unsigned"
+
+[[due]]
+id = "20261209T1002Z-rust.planner-es4ft5"
+sha256 = "a2be2807a5695b5145ac3ed670ce29938787e43e818428592dd5dad11cbcedd9"
+by = "rust.helper"
+what = "answer"
+
+[[due]]
+id = "20261209T1006Z-rust.planner-an0bp1"
+sha256 = "22ad4f5a61f1b0b59388992cceb35b80d9a72a22dc835f0004810e7e1ac08257"
+by = "owner"
+what = "received"

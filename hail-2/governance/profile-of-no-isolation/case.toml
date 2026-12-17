@@ -1,0 +1,4 @@
+rule = "define.sandbox"
+checks = ["envelope", "vocabulary", "body"]
+about = "A word of no set."
+carries = ["profile/001-unknown-value"]

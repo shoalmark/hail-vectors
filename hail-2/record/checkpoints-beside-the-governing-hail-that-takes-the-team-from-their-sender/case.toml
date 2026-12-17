@@ -1,0 +1,4 @@
+rule = "define.turns"
+fact = "usage-sender"
+checks = ["record"]
+about = "A member whose teams hold the home of a builder sends two checkpoints for a session of it, in the commit whose governing hail, of the second turn, takes that team from the member. The checkpoint that names nothing of the commit is of the first turn: it finds the member over the team, and stands. The one that names the governing hail in after finds the team gone, and is void."

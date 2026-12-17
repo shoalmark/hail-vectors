@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "names-head"
+checks = ["record"]
+about = "A signed hail of the root holder names the first hail, not the head: no hail is taken out of the chain again."

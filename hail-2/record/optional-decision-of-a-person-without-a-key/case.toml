@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "A member without a key is asked to decide and answers with a DECISION without a block. A decision never stands unsigned where root keys are named: who decides has a key."

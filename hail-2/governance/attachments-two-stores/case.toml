@@ -1,0 +1,3 @@
+rule = "define.attachments"
+checks = ["envelope", "vocabulary", "body"]
+about = "Two stores, each of its own origin."

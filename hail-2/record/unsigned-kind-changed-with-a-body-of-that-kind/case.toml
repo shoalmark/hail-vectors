@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "record-fixed"
+checks = ["record"]
+about = "The second hail is a sound body of a channel: the kind of a record does not change."

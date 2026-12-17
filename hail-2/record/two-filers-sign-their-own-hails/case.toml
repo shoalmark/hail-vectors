@@ -1,0 +1,3 @@
+rule = "define.signer"
+checks = ["record"]
+about = "A team names two filers, each with a key of its own. Each sends a hail and signs it itself, each in a commit of its own: each is the signer of its own hail."

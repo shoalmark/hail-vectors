@@ -1,0 +1,3 @@
+entry = "check.filing"
+checks = ["tree"]
+about = "The commit adds a file of the named form sealed under events/hails. This reader does not know the form: the check is not judged, with the code of that reading, and makes no fault of the layout of it."

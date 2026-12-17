@@ -1,0 +1,3 @@
+rule = "define.id"
+checks = ["envelope"]
+about = "A bot in from without its session, and an id that names another sender. The from line fits its slot, so the id is compared with it: both faults stand."

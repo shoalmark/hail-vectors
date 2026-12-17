@@ -1,0 +1,4 @@
+rule = "define.key-unique"
+checks = ["envelope", "vocabulary", "body"]
+about = "A root key as a bot's key."
+carries = ["identities/023-key-shared-bot-owner-file"]

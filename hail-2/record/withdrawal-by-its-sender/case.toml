@@ -1,0 +1,4 @@
+rule = "rule.withdrawal"
+fact = "withdraws-own"
+checks = ["record"]
+about = "Another bot cannot withdraw a bot's hail. The bot withdraws it itself, with a hail that names it in supersedes, and nobody withdraws it twice. The bot asks the owner and then puts the ask anew, naming the first: the first is withdrawn, and the owner's decision of it is void; the owner decides the second. Nobody withdraws a decision so, its own sender neither, and nothing is withdrawn that is not there."

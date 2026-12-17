@@ -1,0 +1,5 @@
+rule = "limit.line"
+checks = ["envelope"]
+about = "A line of 4,097 bytes, one more than hail/1 took."
+carries = ["limit-line-over"]
+changed = "hail/2 takes a line of 16,384 bytes, so that a longer key of a later rules-version fits on one line; hail/1 took 4,096."

@@ -1,0 +1,4 @@
+entry = "define.merge-signed"
+fact = "merge-signed"
+checks = ["code"]
+about = "The merge commit carries a signature that does not verify: it is signed by nobody. Refused."

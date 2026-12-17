@@ -1,0 +1,4 @@
+rule = "rule.profile"
+fact = "profile-chain"
+checks = ["record"]
+about = "A member has a profile and sends another that carries no supersedes: void. One chain for each subject: the first stays the profile."

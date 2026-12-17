@@ -1,0 +1,4 @@
+rule = "marker.DONE"
+checks = ["envelope", "vocabulary"]
+about = "Finished; no result source is asked."
+carries = ["receipt-re-one-id", "edition-3/done-no-result-source"]

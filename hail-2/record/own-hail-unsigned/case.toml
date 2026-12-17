@@ -1,0 +1,4 @@
+rule = "rule.self"
+fact = "self-signed"
+checks = ["record"]
+about = "Root keys are named and the person's hail carries no block."

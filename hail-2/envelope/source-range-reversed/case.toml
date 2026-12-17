@@ -1,0 +1,4 @@
+rule = "define.source-value"
+checks = ["envelope"]
+about = "A range from line 3 to line 2."
+carries = ["edition-3/source-range-reversed"]

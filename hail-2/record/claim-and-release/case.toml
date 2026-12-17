@@ -1,0 +1,3 @@
+rule = "define.session-does"
+checks = ["record"]
+about = "A session takes a matter. Its RELEASE of a matter it does not hold is void. It gives the first matter back and takes the second: it holds the second alone. Its second CLAIM of that matter stands and changes nothing."

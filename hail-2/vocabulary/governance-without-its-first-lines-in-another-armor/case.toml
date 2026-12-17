@@ -1,0 +1,3 @@
+rule = "define.rules-version"
+checks = ["envelope", "vocabulary"]
+about = "No rule of a rules file is applied where the three lines do not stand: the block's label gives no fault."

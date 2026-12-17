@@ -1,0 +1,3 @@
+rule = "marker.REDACTION"
+checks = ["envelope", "vocabulary"]
+about = "A redaction of a hail: its reference, and what the hail's after lines held."

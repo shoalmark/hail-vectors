@@ -1,0 +1,4 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "An identity given as a table."
+carries = ["syntax/009-missing-signed", "deciders/002-identity-unsigned"]

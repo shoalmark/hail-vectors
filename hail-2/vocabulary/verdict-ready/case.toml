@@ -1,0 +1,3 @@
+rule = "marker.VERDICT"
+checks = ["envelope", "vocabulary"]
+about = "Ready, with its tier."

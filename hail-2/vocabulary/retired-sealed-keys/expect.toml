@@ -1,0 +1,13 @@
+format = 3
+verdict = "refuse"
+fault-count = 2
+file-sha256 = "d2fbf0ea8ec53fdeb15bea0e0dbf8fcef9874c6e107b061355c33df9fc6746db"
+reports = []
+
+[[faults]]
+code = "h-retired"
+location = "header sealed-to"
+
+[[faults]]
+code = "h-retired"
+location = "header min-class"

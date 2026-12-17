@@ -1,0 +1,3 @@
+rule = "define.own-reading"
+checks = ["record"]
+about = "A signed INFORMATION carries an ask: void by its own reading, with that code. The next hail is read as ever."

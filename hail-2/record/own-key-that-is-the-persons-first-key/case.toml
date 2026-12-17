@@ -1,0 +1,4 @@
+rule = "rule.self"
+fact = "self-keys-new"
+checks = ["record"]
+about = "A person gives themself, as a key of their own, the first key they already have."

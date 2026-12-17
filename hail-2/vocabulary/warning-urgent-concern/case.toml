@@ -1,0 +1,3 @@
+rule = "key.raised-by"
+checks = ["envelope", "vocabulary"]
+about = "An urgent concern, relayed."

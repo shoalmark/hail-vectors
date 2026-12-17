@@ -1,0 +1,3 @@
+rule = "define.usage-window"
+checks = ["envelope", "vocabulary", "body"]
+about = "As text the end comes last; as instants the window begins at 15:00 and ends at 10:00."

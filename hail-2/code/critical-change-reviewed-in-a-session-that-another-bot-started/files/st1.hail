@@ -1,0 +1,21 @@
+hail/2-draft
+id: 20261209T1004Z-org.coordinator-w7jx8k
+from: org.coordinator sess-2
+to: org.reviewer
+re: none
+marker: START
+written-at: 2026-12-09T10:04:00Z
+after: 20261209T1002Z-person.morgan-es4ft5 1e23d36c766c99e1a9fff30d1e435dc6e12700c1bfa82411599aacd760e4172d
+matter: 20261209T1002Z-person.morgan-es4ft5 1e23d36c766c99e1a9fff30d1e435dc6e12700c1bfa82411599aacd760e4172d
+bot: org.reviewer
+session: sess-1
+waiting: Lane 4 waits for a builder.
+sources: 0
+Start on lane 4.
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgfc83A9VQgW6rjg1CejJo9XGd2b
+1kCq4O5XC9ThbpwPYAAAAEaGFpbAAAAAAAAAAGc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUx
+OQAAAED44GKsT5Lsh0wYayf9SISFSMX9UrV7alPV/oeD7zVoAtWcFiNLJniFlr1fsi2quM
+K7sCO7ywEnPmCR3+0dYZUA
+-----END SSH SIGNATURE-----

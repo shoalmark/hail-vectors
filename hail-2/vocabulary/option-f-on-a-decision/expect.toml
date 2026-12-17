@@ -1,0 +1,13 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "75d59ca6fd7929ab6e131bba9255bd3560218af83545868e49e20ba099a70922"
+reports = []
+
+[[faults]]
+code = "h-key-not-allowed"
+location = "header option-f"
+
+[[not-judged]]
+code = "h-option-unknown"
+location = "header option-f"

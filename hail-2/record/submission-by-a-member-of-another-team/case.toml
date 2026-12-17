@@ -1,0 +1,4 @@
+rule = "rule.submission"
+fact = "submission-by"
+checks = ["record"]
+about = "A member whose one team does not name the repository among its places submits a head to it: void."

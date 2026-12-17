@@ -1,0 +1,4 @@
+rule = "define.id"
+checks = ["envelope"]
+about = "The id names rust.builder; from names rust.planner."
+carries = ["id-sender-differs"]

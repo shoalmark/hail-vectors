@@ -1,0 +1,3 @@
+rule = "define.file"
+checks = ["envelope"]
+about = "A label in small letters is no label: no block begins."

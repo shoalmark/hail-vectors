@@ -1,0 +1,13 @@
+format = 3
+verdict = "refuse"
+fault-count = 2
+file-sha256 = "2264298cd354747759e3e9ca4390ca6c542f2431de579ee163fc7758271b8036"
+reports = []
+
+[[faults]]
+code = "h-gov-value"
+location = "body bots/morgan.helper/signing-required"
+
+[[faults]]
+code = "h-gov-value"
+location = "body record/signing"

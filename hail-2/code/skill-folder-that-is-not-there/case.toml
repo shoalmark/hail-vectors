@@ -1,0 +1,4 @@
+entry = "define.merge-skills"
+fact = "merge-skills"
+checks = ["code"]
+about = "The kind builder lists a folder of this repository among its skills, and the tree of W does not hold it. The change does not touch it and is standard; every other fact holds. Refused."

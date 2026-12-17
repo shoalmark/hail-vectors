@@ -1,0 +1,16 @@
+by = "person.alex"
+
+[[commit]]
+id = "f1"
+
+[[commit.adds]]
+path = "events/profiles/2026/12/09/20261209T1002Z-person.alex-es4ft5.txt"
+file = "files/p1.hail"
+
+[[commit.adds]]
+path = "events/assets/5cdec907b45c71f1751c595a27b2f23b58ee3793b7500fcada1af13c2088071d.png"
+file = "files/b-5cdec907b45c71f1"
+
+[[commit.adds]]
+path = "profiles/people/alex.toml"
+file = "files/b-0fb70d3ca83de054"

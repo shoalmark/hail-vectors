@@ -1,0 +1,4 @@
+rule = "rule.expire"
+fact = "expire-may"
+checks = ["record"]
+about = "The ask gives a time by which it is to be decided. Its sender files an EXPIRE that is written before that time: void. A bot that has no part in the ask files one, before the time and after it: void both. Then the sender files one that is written after the time: the ask has expired. The owner's decision comes too late and is void, and a second EXPIRE finds nothing open."

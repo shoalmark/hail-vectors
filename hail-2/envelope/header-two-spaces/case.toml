@@ -1,0 +1,4 @@
+rule = "define.header"
+checks = ["envelope"]
+about = "Two spaces after the colon."
+carries = ["header-two-spaces"]

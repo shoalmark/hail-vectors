@@ -1,0 +1,4 @@
+rule = "rule.forced-end"
+fact = "forced-runs"
+checks = ["record"]
+about = "A FORCED END names a session that was never started: void."

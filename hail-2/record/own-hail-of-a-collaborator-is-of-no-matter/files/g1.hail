@@ -1,0 +1,43 @@
+hail/2-draft
+id: 20261209T1003Z-person.ana-n0bp1c
+from: person.ana
+to: record
+re: none
+marker: GOVERNANCE
+written-at: 2026-12-09T10:03:00Z
+after: 20261209T1001Z-person.ana-7jx8ky d7b21110208f42c0e5aa2ad93d6d2951527917e6559caf1b2e035cb835fcf86d
+after: 20261209T1002Z-person.ana-es4ft5 f0b25335ea163bf894f2787cc6a73cd3181204eecc8c2846529e7825bc489990
+supersedes: 20261209T1001Z-person.ana-7jx8ky d7b21110208f42c0e5aa2ad93d6d2951527917e6559caf1b2e035cb835fcf86d
+sources: 0
+[record]
+spec = "hail/2-draft"
+rules-version = 1
+kind = "channel"
+name = "Workbook"
+signing = "enforced"
+date-depth = "day"
+root-keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9", "sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIBitotetTc8KfFMuMhQjbl11nQUC1m2EooUGU6vm1NWOAAAABHNzaDo="]
+root-holder = "person.ana"
+[people]
+[people.ana]
+standing = "host"
+[people.bob]
+standing = "member"
+origin = "Example org"
+first-key = { id = "bob-1", public = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIFO5/B0pvd33KwU5MrfkSbFxUT1uY8ZLWJg+FbZEruBd", namespaces = ["hail", "hail-decision", "hail-governance"], label = "laptop", added = "2026-12-01" }
+[people.carol]
+standing = "collaborator"
+ends = "2026-12-31T00:00:00Z"
+first-key = { id = "carol-1", public = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIIEfljLyiF2+blU+gUiWmz+vBafGLIzL8GbfdSa5ElUW", namespaces = ["hail", "hail-decision", "hail-governance"], label = "laptop", added = "2026-12-01" }
+matters = ["20261209T1002Z-person.ana-es4ft5 f0b25335ea163bf894f2787cc6a73cd3181204eecc8c2846529e7825bc489990"]
+[bots]
+[bots."rust.planner"]
+answered-by = "person.bob"
+keys = { signing = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAPACcXaJ9fQSzKapo7i74aj9TAVIp/lqK1UsEZCc7BD" }
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAg6u9GQzqYovRS/HIAcidSGB5lIu
+K1F5RPghHfU8WSmD0AAAAPaGFpbC1nb3Zlcm5hbmNlAAAAAAAAAAZzaGE1MTIAAABTAAAA
+C3NzaC1lZDI1NTE5AAAAQGVANw6+3wZsjNlttleF4gr+8hrgO8GXJqGdiazF9eExQs7iPb
+zbeQh/p3DS4KlCzwNRehZBY8ho2+h9PxuywAc=
+-----END SSH SIGNATURE-----

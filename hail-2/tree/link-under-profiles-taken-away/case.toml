@@ -1,0 +1,3 @@
+entry = "check.filing"
+checks = ["tree"]
+about = "The tree at the head holds a link under profiles, which no guard let in. An owner brings a commit that takes it away and brings nothing else: allowed. With the link the checkpoints were not what replay gives; without it they are."

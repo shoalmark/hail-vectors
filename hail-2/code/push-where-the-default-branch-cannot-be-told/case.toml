@@ -1,0 +1,4 @@
+entry = "define.holds-push"
+fact = "default-known"
+checks = ["code"]
+about = "The repository names no default branch. Which branch no grant may name, nobody can say: every push is refused."

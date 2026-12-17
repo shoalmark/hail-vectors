@@ -1,0 +1,4 @@
+rule = "charset.frame-text"
+checks = ["envelope"]
+about = "A carriage return inside a header value."
+carries = ["control-cr-in-header"]

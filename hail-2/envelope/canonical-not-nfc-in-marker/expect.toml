@@ -1,0 +1,13 @@
+format = 3
+verdict = "refuse"
+fault-count = 2
+file-sha256 = "60f4a880d8175626faf4abe8d13b67ef1b9dad8f22665942f8d220f3b5f725aa"
+reports = []
+
+[[faults]]
+code = "h-canonical"
+location = "header marker"
+
+[[faults]]
+code = "h-marker"
+location = "header marker"

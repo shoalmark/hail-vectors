@@ -1,0 +1,3 @@
+entry = "define.merge-in-force"
+checks = ["code"]
+about = "The same record and the same merge, asked later and not by a guard: the facts are asked at the head the merge names, where the ready was in force. Allowed. Whether the block landed before the branch moved, the record and the repository cannot say between them: a guard holds that, and the merge keeps what its maker named."

@@ -1,0 +1,3 @@
+rule = "define.canonical"
+checks = ["envelope"]
+about = "U+1FAE0 is unassigned in Unicode 13.0.0 and passes through unchanged."

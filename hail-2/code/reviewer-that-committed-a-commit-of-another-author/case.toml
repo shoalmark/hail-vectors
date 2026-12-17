@@ -1,0 +1,4 @@
+entry = "define.commit-tied"
+fact = "merge-independent"
+checks = ["code"]
+about = "The commit of the change states an identity of nobody as its author and an identity of the reviewer as its committer. A commit is tied by either: the reviewer reviewed work it committed. Refused."

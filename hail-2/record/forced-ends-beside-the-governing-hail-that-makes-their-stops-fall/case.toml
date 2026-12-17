@@ -1,0 +1,4 @@
+rule = "define.turns"
+fact = "forced-stop"
+checks = ["record"]
+about = "Two sessions of a builder hold a matter each, and a second owner has stopped the bot over each matter with a STOP signed by their first key. One commit brings a plain hail; a governing hail that names it in after and revokes that key; and two FORCED ENDs from the first owner, each naming the STOP over the matter its session holds. The one that names nothing else of the commit finds its STOP in force: it stands, and that session is ended. The one that names the governing hail in after finds that its STOP has fallen: it is void, and that session runs on and holds its matter. No STOP is in force at the end."

@@ -1,0 +1,3 @@
+rule = "use.matter-status"
+checks = ["envelope", "vocabulary"]
+about = "A decision of a matter that closes it."

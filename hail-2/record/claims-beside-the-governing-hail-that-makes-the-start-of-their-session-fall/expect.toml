@@ -1,0 +1,61 @@
+format = "record-1"
+inputs-sha256 = "82cc5fb74e863fd75cf4a4a8dcdbe2b77e1b6cc29da53523f0cc2464df3d2bac"
+verdict = "read"
+record-id = "a746d0df1c624d7a43c354eb5639ecf1ea39f46a522c4d244b9a8ca08c0130b9"
+head = "20261209T1006Z-person.morgan-an0bp1"
+sessions = 0
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "a746d0df1c624d7a43c354eb5639ecf1ea39f46a522c4d244b9a8ca08c0130b9"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "9c4dea4fdeae30030e5c016807ff20a6ab158f7465f94d836cf7dbb17891eefa"
+result = "stands"
+cover = "signed"
+signer = "person.morgan"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9"]
+
+[[hail]]
+id = "20261209T1003Z-person.morgan-n0bp1c"
+sha256 = "6842f2949ace6a86335573e719db6867eecaf338585745b310d05579940da5bb"
+result = "stands"
+cover = "signed"
+signer = "person.morgan"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9"]
+
+[[hail]]
+id = "20261209T1004Z-person.alex-w7jx8k"
+sha256 = "f4848beb1f03866fe9f58e86db646f8a72cd034685bbde9e13151f5132e41380"
+result = "void"
+code = "h-key-revoked"
+by = "20261209T1006Z-person.morgan-an0bp1"
+
+[[hail]]
+id = "20261209T1005Z-rust.planner-3es4ft"
+sha256 = "0f64fc3b135a41d538d42820f298334d49efc258207fed02049c20a5f1d0062e"
+result = "stands"
+cover = "signed"
+signer = "rust.planner"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAPACcXaJ9fQSzKapo7i74aj9TAVIp/lqK1UsEZCc7BD"]
+
+[[hail]]
+id = "20261209T1006Z-person.morgan-an0bp1"
+sha256 = "0be18985f38162a3759c0343831a1bf388ab839586475f31f1a934d7b129a7b5"
+result = "stands"
+
+[[hail]]
+id = "20261209T1007Z-rust.builder-hw7jx8"
+sha256 = "50afd8678b5a4f96bad8c51b2a0cc9d913dc7b94253f19645957d0c62887953a"
+result = "stands"
+cover = "signed"
+signer = "rust.builder"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKrF/WDxWYILMx3QRo76oSWakfbhAFqdZcmxHeo1+4Ij"]
+
+[[hail]]
+id = "20261209T1008Z-rust.builder-r3es4f"
+sha256 = "5bc22d58f36de684f5d49ad8ccab79f4041b91fb27cdfb7deaa2b180d1e37c8e"
+result = "void"
+code = "h-session-ended"

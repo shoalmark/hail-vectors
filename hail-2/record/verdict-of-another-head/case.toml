@@ -1,0 +1,6 @@
+rule = "rule.verdict"
+fact = "verdict-fits"
+checks = ["record"]
+about = "The VERDICT names the submission, and its first source is another commit: void."
+carries = ["merges/011-tag-other-commit"]
+changed = "The roster read a READY off a signed tag on the reviewed head. In hail/2 a ready is a VERDICT of the record on a submission that pins the head, with the same first source."

@@ -1,0 +1,3 @@
+rule = "key.redacted-asset"
+checks = ["envelope", "vocabulary"]
+about = "The value of redacted-asset does not fit its form."

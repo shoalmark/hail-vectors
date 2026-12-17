@@ -1,0 +1,4 @@
+entry = "check.filing"
+fact = "filing-adds"
+checks = ["tree"]
+about = "The REDACTION stands in the record. A commit changes the file of the hail into a file of the form tombstone with the id, the hash and the REDACTION right and the word none in after, where the hail names the first hail. It is not the tombstone of that hail: refused. Kept through an erasure it would make its own REDACTION void."

@@ -1,0 +1,5 @@
+rule = "define.decider"
+checks = ["record"]
+about = "A member of the team rust takes an ask of that team up. A governing hail moves the member to another team: their decision is void, for no team of the ask is among their teams there. A governing hail moves them back: the ask is in their hands still, and their decision stands."
+carries = ["deciders/037-take-up-expired", "deciders/038-take-up-narrowed-restored", "deciders/039-decider-expired-next", "deciders/040-decider-expired-owner"]
+changed = "The roster ended a decider's part with the until of a grant. hail/2 has no grant for deciding: a member's part hangs on their teams, which a governing hail changes, and an owner decides in any case."

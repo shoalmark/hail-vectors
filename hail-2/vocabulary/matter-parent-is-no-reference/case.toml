@@ -1,0 +1,3 @@
+rule = "key.matter-parent"
+checks = ["envelope", "vocabulary"]
+about = "The value of matter-parent does not fit its form."

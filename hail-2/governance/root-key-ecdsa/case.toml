@@ -1,0 +1,5 @@
+rule = "define.public-key"
+checks = ["envelope", "vocabulary", "body"]
+about = "A root key of the type ECDSA."
+carries = ["owner-keys/013-ecdsa-refused"]
+changed = "The roster judged the key file a later commit brought; hail/2 refuses the governing hail that names the key, with the code of a key's type."

@@ -1,0 +1,3 @@
+entry = "define.holds-push"
+checks = ["code"]
+about = "The builder's grant of forge.push runs until a matter that the record does not hold. Where that matter is not there the grant is not in force: not held."

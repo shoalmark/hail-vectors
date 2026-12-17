@@ -1,0 +1,3 @@
+rule = "charset.frame-text"
+checks = ["envelope"]
+about = "U+FEFF inside a body line."

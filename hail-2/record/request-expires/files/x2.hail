@@ -1,0 +1,11 @@
+hail/2-draft
+id: 20261209T1005Z-rust.planner-3es4ft
+from: rust.planner sess-1
+to: rust.helper, rust.builder
+re: 20261209T1002Z-rust.planner-es4ft5 8979ddbf204eca41b8904a0462e58e734a5c4dcd44dbdb69636b1b2a48bc85bc
+marker: EXPIRE
+written-at: 2026-12-09T10:05:00Z
+after: 20261209T1002Z-rust.planner-es4ft5 8979ddbf204eca41b8904a0462e58e734a5c4dcd44dbdb69636b1b2a48bc85bc
+sources: 0
+Nobody acted in time.
+end hail/2-draft

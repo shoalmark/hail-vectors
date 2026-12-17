@@ -1,0 +1,3 @@
+rule = "limit.after"
+checks = ["envelope"]
+about = "Sixty-four good lines of after and one malformed: a malformed line is a line of its key, so the limit is passed."

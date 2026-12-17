@@ -1,0 +1,3 @@
+rule = "define.rules-version"
+checks = ["envelope", "vocabulary"]
+about = "A governing hail of a later rules-version, signed in another armor: the envelope takes the block, and the hail is not judged, not refused."

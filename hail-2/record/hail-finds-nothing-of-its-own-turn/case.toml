@@ -1,0 +1,3 @@
+rule = "define.turns"
+checks = ["record"]
+about = "One commit brings an ask and the owner's decision of it. The decision names the ask in re and not in after: the two are of one turn, and the ask is not there for the decision, though its file comes first by path. The decision is void. So with a REQUEST and the WILCO of the bot it is to: the WILCO stands, as every answer does, and closes nothing, so the bot still owes it. A third commit brings an ask and a decision that names it in after: that decision is of the second turn, finds the ask and closes it."

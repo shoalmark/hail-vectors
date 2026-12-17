@@ -1,0 +1,3 @@
+rule = "define.options"
+checks = ["envelope", "vocabulary"]
+about = "An ask to allow one act: no options."

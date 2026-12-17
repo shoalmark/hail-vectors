@@ -1,0 +1,4 @@
+rule = "rule.forced-end"
+fact = "forced-may"
+checks = ["record"]
+about = "A FORCED END names a bot that the record does not have: void."

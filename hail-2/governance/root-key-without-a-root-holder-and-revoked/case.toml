@@ -1,0 +1,3 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "Optional signing and a root key: its holder is needed, and the key is a root key, so it stands in no table of revoked keys."

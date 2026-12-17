@@ -1,0 +1,3 @@
+entry = "define.tier"
+checks = ["code"]
+about = "The change adds a file under skills, a critical path that is built in, whether or not a kind lists the folder: critical."

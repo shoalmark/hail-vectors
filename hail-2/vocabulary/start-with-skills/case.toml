@@ -1,0 +1,3 @@
+rule = "key.skills"
+checks = ["envelope", "vocabulary"]
+about = "A start that names the skills it supplies."

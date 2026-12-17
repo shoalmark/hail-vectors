@@ -1,0 +1,4 @@
+rule = "define.body-toml"
+checks = ["envelope", "vocabulary", "body"]
+about = "The table of one bot twice."
+carries = ["grants/012-bot-duplicate"]

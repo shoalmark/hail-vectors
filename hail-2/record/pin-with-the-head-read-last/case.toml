@@ -1,0 +1,3 @@
+rule = "define.pin-head"
+checks = ["record"]
+about = "The pin holds the commit at which its reader last read the record, and the branch still holds that commit: the record is read."

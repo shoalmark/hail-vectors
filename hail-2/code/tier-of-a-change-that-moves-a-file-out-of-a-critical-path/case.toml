@@ -1,0 +1,3 @@
+entry = "define.tier"
+checks = ["code"]
+about = "The change moves a file from .github to docs. Under its old name the file lay in a critical path, and the change takes that name away: critical."

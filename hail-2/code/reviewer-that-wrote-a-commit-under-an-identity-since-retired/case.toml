@@ -1,0 +1,4 @@
+entry = "define.commit-tied"
+fact = "merge-independent"
+checks = ["code"]
+about = "The commit of the change states as its author an identity that the record lists as retired, and names the reviewer as the one whose it was. A retired identity ties a commit to its holder as a live one does: refused."

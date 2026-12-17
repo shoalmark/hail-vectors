@@ -1,0 +1,3 @@
+rule = "limit.body-depth"
+checks = ["envelope", "vocabulary", "body"]
+about = "A header of thirty-one parts and in its table an array in an array: the inner one lies at depth 33."

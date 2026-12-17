@@ -1,0 +1,3 @@
+rule = "define.owed"
+checks = ["record"]
+about = "In a channel a member's bot puts an ask to the member: that person owes the decision."

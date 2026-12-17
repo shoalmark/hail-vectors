@@ -1,0 +1,4 @@
+entry = "define.merge-own-commits"
+fact = "merge-own-commits"
+checks = ["code"]
+about = "The commit of the change states an identity of the member as its author, and the member claimed the merge and made it. A merger that is no owner merges nothing of its own: refused."

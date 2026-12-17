@@ -1,0 +1,17 @@
+hail/2-draft
+id: 20261209T1003Z-person.alex-n0bp1c
+from: person.alex
+to: org.coordinator
+re: 20261209T1002Z-person.morgan-es4ft5 85347ddd5aa1e04f456782e63668f55593e2ab5bd29cc31d19b3c2f274146aac
+marker: WILCO
+written-at: 2026-12-09T10:03:00Z
+after: 20261209T1001Z-person.morgan-7jx8ky b762bf80e1827dffbceffaa80a33f4ade615e2ca38fa67878ce25218bd3c84f5
+sources: 0
+The lane is open.
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAghjYTv56jkj123kMU1B37PRP5Uq
+fdQs2Uxe/q8A5SkHgAAAAEaGFpbAAAAAAAAAAGc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUx
+OQAAAEACQIKErpbiizushi81zuJQpbqw0i+mhbeIjGK1jnCJ0e5MoP2Eed3DcyBBcwbit/
+djW7kXHBoIn3I2KuwqmiIB
+-----END SSH SIGNATURE-----

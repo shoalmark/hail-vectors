@@ -1,0 +1,3 @@
+entry = "check.sources"
+checks = ["tree"]
+about = "A hail was redacted, and its file still holds its bytes: no commit has put the tombstone in its place. A later hail names it as a source, by the hash of those bytes: allowed. A source of the form hail names a file of the record; what that file is worth is not asked."

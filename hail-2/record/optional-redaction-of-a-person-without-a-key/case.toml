@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "A REDACTION is of the namespace of governing. From a member without a key it is void: it never stands unsigned."

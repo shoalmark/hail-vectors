@@ -1,0 +1,4 @@
+entry = "define.pointer-record"
+fact = "pointer-record"
+checks = ["code"]
+about = "The pointer file holds one of the two first root keys: refused."

@@ -1,0 +1,4 @@
+rule = "define.header"
+checks = ["envelope"]
+about = "A key with an upper-case letter is no key; from is then missing."
+carries = ["header-wrong-case-key"]

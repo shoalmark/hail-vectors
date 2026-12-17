@@ -1,0 +1,4 @@
+entry = "define.session-started-by"
+fact = "merge-independent"
+checks = ["code"]
+about = "The principal of the organisation's team holds no grant of bot.wake and sends a START of the reviewer's session: the START is void. No START that stands names the session that sent the verdict: nobody is known to have started it. Refused."

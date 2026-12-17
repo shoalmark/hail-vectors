@@ -1,0 +1,4 @@
+rule = "define.ask"
+checks = ["envelope"]
+about = "A second ask."
+carries = ["ask-twice"]

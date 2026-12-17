@@ -1,0 +1,3 @@
+rule = "define.verdict-in-force"
+checks = ["record"]
+about = "Two reviewers say ready, one after the other: both verdicts are in force."

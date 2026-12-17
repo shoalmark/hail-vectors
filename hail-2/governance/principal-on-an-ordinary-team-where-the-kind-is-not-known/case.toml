@@ -1,0 +1,3 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "Within a table that is neither refused nor asked for, the keys org and audit decide nothing."

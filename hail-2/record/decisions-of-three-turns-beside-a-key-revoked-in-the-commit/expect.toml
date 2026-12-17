@@ -1,0 +1,59 @@
+format = "record-1"
+inputs-sha256 = "35e2019a7aaa6d524e36f68025bff504b9a4150bd8bb2df55b54b4eececa91e3"
+verdict = "read"
+record-id = "a746d0df1c624d7a43c354eb5639ecf1ea39f46a522c4d244b9a8ca08c0130b9"
+head = "20261209T1006Z-person.morgan-an0bp1"
+asks = 1
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "a746d0df1c624d7a43c354eb5639ecf1ea39f46a522c4d244b9a8ca08c0130b9"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-rust.planner-es4ft5"
+sha256 = "959f2cc4ad5e7a1bb59a19ce6b828e4e6efc7fa6b9a38bf72ed674a4292545f5"
+result = "stands"
+cover = "signed"
+signer = "rust.planner"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAPACcXaJ9fQSzKapo7i74aj9TAVIp/lqK1UsEZCc7BD"]
+
+[[hail]]
+id = "20261209T1003Z-person.alex-n0bp1c"
+sha256 = "ea74353b671188181dd63600b16c592e968c829fc3603e51a6e312cbe2c2babd"
+result = "void"
+code = "h-key-revoked"
+by = "20261209T1006Z-person.morgan-an0bp1"
+
+[[hail]]
+id = "20261209T1004Z-rust.planner-w7jx8k"
+sha256 = "3769feb0c87a695b14908485630a7a54fdaf5c0a7e2450ad89f5b150eb8da4ea"
+result = "stands"
+cover = "signed"
+signer = "rust.planner"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAPACcXaJ9fQSzKapo7i74aj9TAVIp/lqK1UsEZCc7BD"]
+
+[[hail]]
+id = "20261209T1005Z-person.morgan-3es4ft"
+sha256 = "1cab2c6b1f4a5598c196c9febee7b8bf65c7619688568606948b2886d4de92d9"
+result = "stands"
+cover = "signed"
+signer = "person.morgan"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9"]
+
+[[hail]]
+id = "20261209T1006Z-person.morgan-an0bp1"
+sha256 = "12e48f8ef90e896f64b93a6b72b5eade254204ddea8ab39a4d1f9a2e1612ccdf"
+result = "stands"
+
+[[hail]]
+id = "20261209T1007Z-person.morgan-hw7jx8"
+sha256 = "03e14195a0401fc047fdc7b960816e406cfd014bf0811a180e4b03014970b756"
+result = "void"
+code = "h-decision-closed"
+
+[[ask]]
+id = "20261209T1002Z-rust.planner-es4ft5"
+sha256 = "959f2cc4ad5e7a1bb59a19ce6b828e4e6efc7fa6b9a38bf72ed674a4292545f5"
+state = "closed"
+decision = "20261209T1005Z-person.morgan-3es4ft 1cab2c6b1f4a5598c196c9febee7b8bf65c7619688568606948b2886d4de92d9"

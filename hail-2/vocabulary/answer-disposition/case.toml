@@ -1,0 +1,3 @@
+rule = "key.disposition"
+checks = ["envelope", "vocabulary"]
+about = "A gate's answer."

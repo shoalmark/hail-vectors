@@ -1,0 +1,3 @@
+entry = "define.session-started-by"
+checks = ["code"]
+about = "The change is critical. The START for the reviewer's session and the verdict of that session land in one commit, and the verdict names the START in after: the START is of the turn before the verdict's. It landed before the verdict and began the session; an owner sent it: allowed."

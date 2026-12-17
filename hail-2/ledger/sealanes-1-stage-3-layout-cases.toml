@@ -1,0 +1,243 @@
+# The roster cases on the tree of a record, and where each went. Written by make_tree_cases.py.
+
+[case."carried-sequences/201-two-independent-hail-additions"]
+status = "carried"
+to = ["tree/two-commits-each-against-the-record-before-it", "tree/member-files-their-own-hail"]
+changed = "The roster carried each hail in by an update of its own. hail/2 carries nothing in: hails are filed in commits of one parent, each asked against the record as it stands with the commits before it."
+
+[case."carried-trees/109-rev66-c3-09"]
+status = "carried"
+to = ["tree/checkpoint-changed-into-a-link", "tree/link-under-events"]
+changed = "The roster carried the change in. hail/2 asks the commit of a filing."
+
+[case."carried-trees/110-rev66-c3-10"]
+status = "carried"
+to = ["tree/submodule-under-events"]
+changed = "The roster carried the change in. hail/2 asks the commit of a filing."
+
+[case."carried-trees/114-rev66-c3-14"]
+status = "carried"
+to = ["tree/file-at-the-top-of-the-tree", "tree/folder-beside-events", "tree/file-under-profiles-that-is-no-checkpoint"]
+changed = "The roster let a filing add files inside the folders of a grant and refused one that touched a listed file or a tracker with a security tag. The tree of a record of hail/2 holds hails, pictures and checkpoints and nothing else: a filing that adds, changes or takes away anything else is refused, wherever it lies. Critical paths are of code repositories (define.tier)."
+
+[case."carried-trees/115-rev66-c3-15"]
+status = "carried"
+to = ["tree/file-at-the-top-of-the-tree", "tree/folder-beside-events", "tree/file-under-profiles-that-is-no-checkpoint"]
+changed = "The roster let a filing add files inside the folders of a grant and refused one that touched a listed file or a tracker with a security tag. The tree of a record of hail/2 holds hails, pictures and checkpoints and nothing else: a filing that adds, changes or takes away anything else is refused, wherever it lies. Critical paths are of code repositories (define.tier)."
+
+[case."carried-trees/116-rev66-c3-16"]
+status = "carried"
+to = ["tree/file-at-the-top-of-the-tree", "tree/folder-beside-events", "tree/file-under-profiles-that-is-no-checkpoint"]
+changed = "The roster let a filing add files inside the folders of a grant and refused one that touched a listed file or a tracker with a security tag. The tree of a record of hail/2 holds hails, pictures and checkpoints and nothing else: a filing that adds, changes or takes away anything else is refused, wherever it lies. Critical paths are of code repositories (define.tier)."
+
+[case."carried-trees/117-rev66-c3-17"]
+status = "carried"
+to = ["tree/hail-under-the-folder-of-another-day", "tree/folder-beside-events"]
+changed = "The roster refused a path with a part of two dots. hail/2 asks more: every file under events lies at the one path of its hail, and nothing is added elsewhere. A path with such a part is neither."
+
+[case."carried-trees/120-rev66-c3-20"]
+status = "carried"
+to = ["tree/checkpoint-profile-that-is-a-link", "tree/link-under-profiles-taken-away"]
+changed = "TURNED ROUND. The roster refused the filing that deletes a link which the tree held. hail/2 refuses the tree that holds it, for the checkpoints are then not what replay gives, and lets a filing take it away."
+
+[case."carrying-filings/106-rev66-c1-06"]
+status = "carried"
+to = ["tree/filer-whose-grant-has-ended", "tree/filer-whose-grant-is-in-force"]
+changed = "The roster carried the filing in under a grant that had ended by its tracker. hail/2 asks the grant of the filer where the commit is brought: ended, the bot brings nothing (define.filing-by)."
+
+[case."carrying-permission/105-rev66-c6-05"]
+status = "carried"
+to = ["tree/folder-beside-events", "tree/gitattributes-taken-away"]
+changed = "The roster let a filing add files inside the folders of a grant and refused one that touched a listed file or a tracker with a security tag. The tree of a record of hail/2 holds hails, pictures and checkpoints and nothing else: a filing that adds, changes or takes away anything else is refused, wherever it lies. Critical paths are of code repositories (define.tier). What a commit takes away is held to the same places as what it adds."
+
+[case."carrying-permission/107-rev66-c6-07"]
+status = "carried"
+to = ["tree/checkpoint-changed-by-a-commit-that-brings-no-governing-hail"]
+changed = "The roster refused a filing that wrote its roster file. hail/2 has no file that governs beside the hails: hail.toml is a copy, and a commit that changes it without the governing hail that would make it so is refused, for the checkpoint is then not what replay gives."
+
+[case."carrying-permission/202-authority-fixed-then-deleted"]
+status = "carried"
+to = ["tree/hail-taken-away", "record/file-that-a-later-commit-takes-away-stands"]
+changed = "TURNED ROUND. The roster let the filer of a record delete a hail file that had landed, and kept for the file the authority it had where it landed. hail/2 refuses the filing, and where such a commit has landed all the same, replay reads the file as it first landed and names the path."
+
+[case."carrying-permission/203-no-event-then-edited"]
+status = "carried"
+to = ["tree/hail-changed-after-it-landed", "record/file-that-a-later-commit-changes-is-read-as-it-landed"]
+changed = "TURNED ROUND. The roster let the filer of a record edit a hail file that had landed, and kept for the file the authority it had where it landed. hail/2 refuses the filing, and where such a commit has landed all the same, replay reads the file as it first landed and names the path."
+
+[case."carrying-permission/204-decider-answer-rewritten"]
+status = "carried"
+to = ["tree/hail-changed-after-it-landed", "record/file-that-a-later-commit-changes-is-read-as-it-landed"]
+changed = "TURNED ROUND. The roster let the filer of a record write again a hail file that had landed, and kept for the file the authority it had where it landed. hail/2 refuses the filing, and where such a commit has landed all the same, replay reads the file as it first landed and names the path."
+
+[case."filings/001-single-parent-fast-forward"]
+status = "carried"
+to = ["tree/member-files-their-own-hail"]
+changed = "The roster asked that a filing stay inside the folders of a grant. hail/2 has no such folders: a filing brings hails at their paths, and who brings them is asked (define.filing-by)."
+
+[case."filings/004-touch-revert-protected"]
+status = "carried"
+to = ["tree/file-changed-and-put-back"]
+changed = "The roster named protected and trusted files. In a record of hail/2 every file under events is one that never changes: a filing whose first commit changes one is refused, whatever a later commit puts back."
+
+[case."filings/005-touch-revert-trusted"]
+status = "carried"
+to = ["tree/file-changed-and-put-back"]
+changed = "The roster named protected and trusted files. In a record of hail/2 every file under events is one that never changes: a filing whose first commit changes one is refused, whatever a later commit puts back."
+
+[case."filings/006-touch-revert-listed"]
+status = "carried"
+to = ["tree/file-at-the-top-of-the-tree", "tree/folder-beside-events", "tree/file-under-profiles-that-is-no-checkpoint"]
+changed = "The roster let a filing add files inside the folders of a grant and refused one that touched a listed file or a tracker with a security tag. The tree of a record of hail/2 holds hails, pictures and checkpoints and nothing else: a filing that adds, changes or takes away anything else is refused, wherever it lies. Critical paths are of code repositories (define.tier)."
+
+[case."filings/007-touch-revert-tagged"]
+status = "carried"
+to = ["tree/file-at-the-top-of-the-tree", "tree/folder-beside-events", "tree/file-under-profiles-that-is-no-checkpoint"]
+changed = "The roster let a filing add files inside the folders of a grant and refused one that touched a listed file or a tracker with a security tag. The tree of a record of hail/2 holds hails, pictures and checkpoints and nothing else: a filing that adds, changes or takes away anything else is refused, wherever it lies. Critical paths are of code repositories (define.tier)."
+
+[case."filings/008-merge-commit"]
+status = "carried"
+to = ["tree/commit-with-two-parents"]
+
+[case."filings/009-not-fast-forward"]
+status = "carried"
+to = ["tree/filing-that-does-not-follow-the-head"]
+
+[case."filings/010-folded-listed-case"]
+status = "carried"
+to = ["tree/file-at-the-top-of-the-tree", "tree/folder-beside-events", "tree/file-under-profiles-that-is-no-checkpoint"]
+changed = "The roster let a filing add files inside the folders of a grant and refused one that touched a listed file or a tracker with a security tag. The tree of a record of hail/2 holds hails, pictures and checkpoints and nothing else: a filing that adds, changes or takes away anything else is refused, wherever it lies. Critical paths are of code repositories (define.tier)."
+
+[case."filings/011-folded-listed-unicode"]
+status = "carried"
+to = ["tree/file-at-the-top-of-the-tree", "tree/folder-beside-events", "tree/file-under-profiles-that-is-no-checkpoint"]
+changed = "The roster let a filing add files inside the folders of a grant and refused one that touched a listed file or a tracker with a security tag. The tree of a record of hail/2 holds hails, pictures and checkpoints and nothing else: a filing that adds, changes or takes away anything else is refused, wherever it lies. Critical paths are of code repositories (define.tier)."
+
+[case."filings/012-nested-claude-skills"]
+status = "carried"
+to = ["tree/file-at-the-top-of-the-tree", "tree/folder-beside-events", "tree/file-under-profiles-that-is-no-checkpoint"]
+changed = "The roster let a filing add files inside the folders of a grant and refused one that touched a listed file or a tracker with a security tag. The tree of a record of hail/2 holds hails, pictures and checkpoints and nothing else: a filing that adds, changes or takes away anything else is refused, wherever it lies. Critical paths are of code repositories (define.tier)."
+
+[case."filings/013-rename-into-folder"]
+status = "carried"
+to = ["tree/folder-beside-events", "tree/gitattributes-taken-away"]
+changed = "The roster let a filing add files inside the folders of a grant and refused one that touched a listed file or a tracker with a security tag. The tree of a record of hail/2 holds hails, pictures and checkpoints and nothing else: a filing that adds, changes or takes away anything else is refused, wherever it lies. Critical paths are of code repositories (define.tier). What a commit takes away is held to the same places as what it adds."
+
+[case."filings/014-symbolic-link"]
+status = "carried"
+to = ["tree/link-under-events"]
+
+[case."filings/015-dotdot-path"]
+status = "carried"
+to = ["tree/hail-under-the-folder-of-another-day", "tree/folder-beside-events"]
+changed = "The roster refused a path with a part of two dots. hail/2 asks more: every file under events lies at the one path of its hail, and nothing is added elsewhere. A path with such a part is neither."
+
+[case."filings/017-tag-then-edit"]
+status = "carried"
+to = ["tree/file-at-the-top-of-the-tree", "tree/folder-beside-events", "tree/file-under-profiles-that-is-no-checkpoint"]
+changed = "The roster let a filing add files inside the folders of a grant and refused one that touched a listed file or a tracker with a security tag. The tree of a record of hail/2 holds hails, pictures and checkpoints and nothing else: a filing that adds, changes or takes away anything else is refused, wherever it lies. Critical paths are of code repositories (define.tier)."
+
+[case."filings/018-tagged-trailer-only"]
+status = "later"
+why = "hail/2 reads no message of a commit of a record, and a record holds no tracker: nothing of this case is left to ask."
+
+[case."filings/021-adds-security-tag"]
+status = "carried"
+to = ["tree/file-at-the-top-of-the-tree", "tree/folder-beside-events", "tree/file-under-profiles-that-is-no-checkpoint"]
+changed = "The roster let a filing add files inside the folders of a grant and refused one that touched a listed file or a tracker with a security tag. The tree of a record of hail/2 holds hails, pictures and checkpoints and nothing else: a filing that adds, changes or takes away anything else is refused, wherever it lies. Critical paths are of code repositories (define.tier)."
+
+[case."filings/022-two-grants"]
+status = "carried"
+to = ["tree/filer-brings-the-hails-of-its-team", "tree/filer-brings-the-hails-of-another-team"]
+changed = "The roster let one bot hold several grants of folders and asked each commit against one of them. In hail/2 a filer files for the one team that is its home (define.filer): every commit that it brings is asked by that grant, and one with hails of another team is refused."
+
+[case."grants/001-folder-not-declared"]
+status = "carried"
+to = ["tree/filer-brings-the-hails-of-another-team", "tree/filer-brings-the-hails-of-its-team"]
+changed = "The roster gave a filer folders. hail/2 gives a filer a team: it brings the hails of the senders of that team, wherever under events their paths lie (define.filing-by)."
+
+[case."grants/025-filing-outside"]
+status = "carried"
+to = ["tree/filer-brings-the-hails-of-another-team", "tree/filer-brings-the-hails-of-its-team"]
+changed = "The roster gave a filer folders. hail/2 gives a filer a team: it brings the hails of the senders of that team, wherever under events their paths lie (define.filing-by)."
+
+[case."merges/024-record-folder-here"]
+status = "carried"
+to = ["tree/member-files-their-own-hail"]
+changed = "The roster knew a tier records for a change to the files of a record and asked a verdict for it. hail/2 knows no such tier: the branch of a record moves by filings alone, and a filing asks no verdict and no merge claim (define.filing)."
+
+[case."merges/044-records-builder-tag"]
+status = "carried"
+to = ["tree/member-files-their-own-hail"]
+changed = "The roster knew a tier records for a change to the files of a record and asked a verdict for it. hail/2 knows no such tier: the branch of a record moves by filings alone, and a filing asks no verdict and no merge claim (define.filing)."
+
+[case."reading-chain/007-remove-unverified"]
+status = "carried"
+to = ["record/file-that-a-later-commit-takes-away-stands", "record/governing-hail-that-a-later-commit-changes-is-the-head-as-it-landed"]
+changed = "The roster read the removal of its roster file by its table of rows. hail/2 has no file that governs beside the hails: a governing hail that a later commit changes or takes away governs as it landed."
+
+[case."reading-chain/012-merge-first-parent"]
+status = "carried"
+to = ["record/commit-with-two-parents-stops-the-reading"]
+changed = "TURNED ROUND. The roster read a signed merge of the Owner against its first parent and let it count. hail/2 reads no commit with two parents on the branch of a record, whoever made it: the reading stops before it (define.merge-in-a-record)."
+
+[case."reading-chain/023-h1-single-parent-fast-forward"]
+status = "carried"
+to = ["tree/member-files-their-own-hail"]
+changed = "The roster asked that a filing stay inside the folders of a grant. hail/2 has no such folders: a filing brings hails at their paths, and who brings them is asked (define.filing-by)."
+
+[case."reading-chain/024-h2-touch-revert-protected"]
+status = "carried"
+to = ["tree/file-changed-and-put-back"]
+changed = "The roster named protected and trusted files. In a record of hail/2 every file under events is one that never changes: a filing whose first commit changes one is refused, whatever a later commit puts back."
+
+[case."reading-chain/025-h2-touch-revert-trusted"]
+status = "carried"
+to = ["tree/file-changed-and-put-back"]
+changed = "The roster named protected and trusted files. In a record of hail/2 every file under events is one that never changes: a filing whose first commit changes one is refused, whatever a later commit puts back."
+
+[case."reading-chain/026-h2-touch-revert-listed"]
+status = "carried"
+to = ["tree/file-at-the-top-of-the-tree", "tree/folder-beside-events", "tree/file-under-profiles-that-is-no-checkpoint"]
+changed = "The roster let a filing add files inside the folders of a grant and refused one that touched a listed file or a tracker with a security tag. The tree of a record of hail/2 holds hails, pictures and checkpoints and nothing else: a filing that adds, changes or takes away anything else is refused, wherever it lies. Critical paths are of code repositories (define.tier)."
+
+[case."reading-chain/027-h2-touch-revert-tagged"]
+status = "carried"
+to = ["tree/file-at-the-top-of-the-tree", "tree/folder-beside-events", "tree/file-under-profiles-that-is-no-checkpoint"]
+changed = "The roster let a filing add files inside the folders of a grant and refused one that touched a listed file or a tracker with a security tag. The tree of a record of hail/2 holds hails, pictures and checkpoints and nothing else: a filing that adds, changes or takes away anything else is refused, wherever it lies. Critical paths are of code repositories (define.tier)."
+
+[case."reading-chain/028-h3-merge-commit"]
+status = "carried"
+to = ["tree/commit-with-two-parents"]
+
+[case."reading-chain/029-h3-not-fast-forward"]
+status = "carried"
+to = ["tree/filing-that-does-not-follow-the-head"]
+
+[case."reading-chain/039-h9-force-push"]
+status = "carried"
+to = ["record/pin-whose-head-is-gone", "record/pin-made-again-after-a-rewrite"]
+changed = "The roster let a reader go on after the Owner had pushed by force or purged the history, and said that it cannot tell what the old chain held. hail/2 halts every reader whose pin holds a commit of the branch as it was, until a person pins the record again (define.pin-head)."
+
+[case."reading-chain/040-h9-history-purge"]
+status = "carried"
+to = ["record/pin-whose-head-is-gone", "record/pin-made-again-after-a-rewrite"]
+changed = "The roster let a reader go on after the Owner had pushed by force or purged the history, and said that it cannot tell what the old chain held. hail/2 halts every reader whose pin holds a commit of the branch as it was, until a person pins the record again (define.pin-head)."
+
+[case."reading-chain/045-forge-button-merge"]
+status = "carried"
+to = ["record/commit-with-two-parents-stops-the-reading", "tree/filing-after-a-commit-with-two-parents-is-not-judged"]
+changed = "The roster gave the merge to no identity, kept the state and refused the filing on it. hail/2 stops the reading before the merge and keeps the state before it; a filing after it is not judged, for the guard cannot read the record past the merge. The way out is the rewrite (define.pin-head)."
+
+[case."skills/026-organisation-unreadable"]
+status = "later"
+why = "What the tool that starts a session reads before it starts one, and what the hook of a harness lets a session load, are duties of tools: stage 4. Replay and the checks beside it start no session and load no skill."
+
+[case."skills/027-load-unlisted"]
+status = "later"
+why = "What the tool that starts a session reads before it starts one, and what the hook of a harness lets a session load, are duties of tools: stage 4. Replay and the checks beside it start no session and load no skill."
+
+[case."tiers/019-tracker-only"]
+status = "carried"
+to = ["tree/member-files-their-own-hail"]
+changed = "The roster knew a tier records for a change to the files of a record and asked a verdict for it. hail/2 knows no such tier: the branch of a record moves by filings alone, and a filing asks no verdict and no merge claim (define.filing)."

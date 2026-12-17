@@ -1,0 +1,3 @@
+rule = "use.copy"
+checks = ["envelope", "vocabulary"]
+about = "A question to a bot that the owner is shown. It is no ask for a decision: it carries none of the keys of one, and needs none."

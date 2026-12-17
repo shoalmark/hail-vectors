@@ -1,0 +1,29 @@
+format = "record-1"
+inputs-sha256 = "057d1c10208677ebffb845c500e8bee526ef84a2d7207bc979429d80e04a03e7"
+verdict = "read"
+record-id = "b762bf80e1827dffbceffaa80a33f4ade615e2ca38fa67878ce25218bd3c84f5"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "b762bf80e1827dffbceffaa80a33f4ade615e2ca38fa67878ce25218bd3c84f5"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.alex-es4ft5"
+sha256 = "c9bcd7349f1191d7813e6dddb0e3279a55e66ceaf7e7334fe11ab449023ffab4"
+result = "stands"
+
+[[hail]]
+id = "20261209T1003Z-person.alex-n0bp1c"
+sha256 = "4aa20e4f08a94ba7c3328b583fd2db3cbca0825abe530985c23023e170dce9ce"
+result = "stands"
+
+[[hail]]
+id = "20261209T1004Z-person.alex-w7jx8k"
+sha256 = "713e9d37f66a172c9df50ac1bb1a9a3a482fc1bdc1881ac6104236872372841a"
+result = "void"
+code = "h-gov-monotone-dropped"
+
+[own]
+alex = "20261209T1003Z-person.alex-n0bp1c"

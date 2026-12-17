@@ -1,0 +1,3 @@
+rule = "define.record-marker"
+checks = ["envelope", "vocabulary"]
+about = "A checkpoint goes to the record and to nobody else."

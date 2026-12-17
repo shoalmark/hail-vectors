@@ -1,0 +1,4 @@
+rule = "rule.claim"
+fact = "claim-open"
+checks = ["record"]
+about = "A decision is used once: the second WILCO that claims it is void, and it can lapse no more. A decision that says no allows nothing to claim. A decision that its owner took back is in force no more, and a claim of it is void."

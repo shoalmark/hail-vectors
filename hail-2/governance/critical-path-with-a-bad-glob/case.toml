@@ -1,0 +1,4 @@
+rule = "define.paths"
+checks = ["envelope", "vocabulary", "body"]
+about = "Two asterisks inside a segment."
+carries = ["syntax/043-embedded-double-star"]

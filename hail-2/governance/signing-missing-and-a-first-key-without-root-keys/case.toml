@@ -1,0 +1,3 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "Signing is missing and no root keys are written. Enforced, it would ask for them; optional, it would refuse the first key. Neither is known: the first key is neither refused nor asked for."

@@ -1,0 +1,3 @@
+rule = "define.header"
+checks = ["envelope"]
+about = "A malformed line of an unknown key that begins with must-: it is a line of that key, so the cause is given beside the fault."

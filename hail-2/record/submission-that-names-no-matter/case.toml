@@ -1,0 +1,4 @@
+rule = "rule.submission"
+fact = "submission-matter"
+checks = ["record"]
+about = "A REQUEST that pins a head names no matter: void."

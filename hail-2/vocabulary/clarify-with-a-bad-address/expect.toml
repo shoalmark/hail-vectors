@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "09123230ce185e93d033a53c14fd89586a5a091e6c8b03fa9bf2a55d73411e21"
+reports = []
+
+[[faults]]
+code = "h-address-form"
+location = "header clarify"

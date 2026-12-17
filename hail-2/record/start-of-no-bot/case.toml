@@ -1,0 +1,4 @@
+rule = "rule.start"
+fact = "start-bot"
+checks = ["record"]
+about = "A START names a bot that the record does not have: void, an owner's too."

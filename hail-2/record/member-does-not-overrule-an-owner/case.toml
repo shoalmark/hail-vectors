@@ -1,0 +1,4 @@
+rule = "rule.decision"
+fact = "decision-decider"
+checks = ["record"]
+about = "A member takes an ask up and decides it. The owner decides otherwise, and names the member's decision in supersedes: that ends the take-up. The member's next decision, which names the owner's in supersedes, is void: the ask is in their hands no more, and it is closed, so they cannot take it up again."

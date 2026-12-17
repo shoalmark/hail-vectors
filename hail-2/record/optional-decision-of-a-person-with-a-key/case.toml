@@ -1,0 +1,3 @@
+rule = "define.namespace-of-a-marker"
+checks = ["record"]
+about = "An owner with a first key signs the DECISION in its namespace."

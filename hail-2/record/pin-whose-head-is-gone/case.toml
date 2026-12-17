@@ -1,0 +1,3 @@
+rule = "define.pin-head"
+checks = ["record"]
+about = "A commit with two parents had landed, and an owner set the branch back and added the hails again, byte for byte, in commits of one parent. The pin of a reader still holds a commit of the branch as it was: nothing of the record is judged, until a person pins it again."

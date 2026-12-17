@@ -1,0 +1,4 @@
+entry = "define.merge-claim-named"
+fact = "merge-claim-named"
+checks = ["code"]
+about = "A bot with the grant claimed the merge. Then a governing hail revoked the key that signed the claim, with no cut: the claim has fallen. The merge names the commit of the record that brought the claim, and a guard asks at the head of the record as it is as well: there no claim stands under that name. Refused."

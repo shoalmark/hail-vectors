@@ -1,0 +1,4 @@
+entry = "define.session-started-by"
+fact = "merge-independent"
+checks = ["code"]
+about = "An owner started a session of the builder with the value sess-1. The verdict comes from the session sess-1 of the reviewer: the sessions of two bots may bear one value, and a START of the one starts nothing of the other. Nobody is known to have started the reviewer: refused."

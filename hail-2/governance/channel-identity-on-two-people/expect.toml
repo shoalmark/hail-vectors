@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "a7c0ef99680fd24cd11a99245b858e16710cc3b39b8b30429a8e0622af092f49"
+reports = []
+
+[[faults]]
+code = "h-identity-duplicate"
+location = "body people/carol/identities"

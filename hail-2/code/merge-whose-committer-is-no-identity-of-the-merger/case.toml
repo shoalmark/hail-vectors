@@ -1,0 +1,4 @@
+entry = "define.merge-signed"
+fact = "merge-signed"
+checks = ["code"]
+about = "The owner's key signed the merge commit, and its committer states an identity that the record does not give the owner: refused."

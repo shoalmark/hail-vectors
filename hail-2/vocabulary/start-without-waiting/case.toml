@@ -1,0 +1,4 @@
+rule = "define.needed"
+checks = ["envelope", "vocabulary"]
+about = "A start says what waits."
+carries = ["start-without-waiting"]

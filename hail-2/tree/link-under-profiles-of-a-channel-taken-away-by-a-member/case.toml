@@ -1,0 +1,4 @@
+entry = "check.filing"
+fact = "filing-by"
+checks = ["tree"]
+about = "A member of the channel brings the same commit: refused, a member is no host."

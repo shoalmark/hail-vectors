@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "f039d69d60f63cb5dc1a35091af7a4281639411e7095cd8654912c0514f9fe17"
+reports = []
+
+[[faults]]
+code = "h-options"
+location = "header option-a"

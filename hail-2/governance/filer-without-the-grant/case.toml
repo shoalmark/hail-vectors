@@ -1,0 +1,4 @@
+rule = "define.filer"
+checks = ["envelope", "vocabulary", "body"]
+about = "The filer holds no hail.file."
+carries = ["grants/017-filer-no-grant"]

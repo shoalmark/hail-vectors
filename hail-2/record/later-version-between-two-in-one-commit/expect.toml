@@ -1,0 +1,27 @@
+format = "record-1"
+inputs-sha256 = "ee9d4f6cbdf4f797dcd17cd59842e5fcf2802b89024a684b368a908f738dced2"
+verdict = "read"
+record-id = "b762bf80e1827dffbceffaa80a33f4ade615e2ca38fa67878ce25218bd3c84f5"
+head = "20261209T1002Z-person.morgan-es4ft5"
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "b762bf80e1827dffbceffaa80a33f4ade615e2ca38fa67878ce25218bd3c84f5"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "6994e087ef530bbd2c1afee8f98e14917c8e27bcd9e39e4fdc986535efc9e55c"
+result = "stands"
+
+[[hail]]
+id = "20261209T1003Z-person.morgan-n0bp1c"
+sha256 = "cf355ba254893d819cd8e8a4282cc4d052b740108b769cbab5c8be52e1ddef62"
+result = "not-judged"
+code = "h-rules-version-unknown"
+
+[[hail]]
+id = "20261209T1004Z-person.morgan-w7jx8k"
+sha256 = "da4727570a5cd863a3b0e8906c188bc3fd7a095b1d220ed646971bfafbe6d569"
+result = "not-judged"
+code = "h-rules-version-unknown"

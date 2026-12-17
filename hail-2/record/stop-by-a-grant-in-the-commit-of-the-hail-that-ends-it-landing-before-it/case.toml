@@ -1,0 +1,3 @@
+rule = "define.stop-act-in-force"
+checks = ["record"]
+about = "The same two hails in one commit, and the STOP lands first; the hail that closes the matter names it in after. Where the STOP lands the matter is open and the grant in force: the STOP stands, and stays in force after the matter is closed."

@@ -1,0 +1,5 @@
+rule = "slot.re"
+checks = ["envelope"]
+about = "Free text in re."
+carries = ["re-free-text-with-matter", "re-free-text-without-matter", "re-id-and-free-text"]
+changed = "hail/2 takes no free text in re, with or without a matter."

@@ -1,0 +1,3 @@
+rule = "define.tombstone"
+checks = ["record"]
+about = "After an erasure the chain holds the tombstone of a hail where that hail first landed. Two REDACTIONs stand: one names this hail, the other names another hail, and the tombstone names the other in redacted-by. The REDACTION that takes its hail is not the one it names, and the one it names takes another: it does not count. Refused, with the code of a tombstone that no redaction allows."

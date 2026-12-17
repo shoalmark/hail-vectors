@@ -1,0 +1,19 @@
+hail/2-draft
+id: 20261209T1003Z-person.morgan-n0bp1c
+from: person.morgan
+to: record
+re: none
+marker: REDACTION
+written-at: 2026-12-09T10:03:00Z
+after: 20261209T1002Z-person.alex-es4ft5 4114842a7c54994eec3903247d3679c72d36b1c3acb03a29f5cee5fef8628b19
+reason: legal-erasure
+redacted-asset: events/hails/2026/12/09/20261209T1002Z-person.alex-es4ft5.txt 4114842a7c54994eec3903247d3679c72d36b1c3acb03a29f5cee5fef8628b19
+sources: 0
+The picture shows a person who asked for it to go.
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAg6u9GQzqYovRS/HIAcidSGB5lIu
+K1F5RPghHfU8WSmD0AAAAPaGFpbC1nb3Zlcm5hbmNlAAAAAAAAAAZzaGE1MTIAAABTAAAA
+C3NzaC1lZDI1NTE5AAAAQNhQGHCg2h0RFfPSKH0wKe93sQbmmL1Z5KjOm8HYEnVfO79FwB
+k22z4JfN91IsoIEmILEeKuTP/DKEA3wfUylAQ=
+-----END SSH SIGNATURE-----

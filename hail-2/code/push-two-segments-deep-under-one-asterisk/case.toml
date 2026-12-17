@@ -1,0 +1,3 @@
+entry = "define.pattern-fits"
+checks = ["code"]
+about = "The builder pushes refs/heads/lane/a/b. An asterisk takes a run of characters of one segment and no slash: lane/* does not fit. Not held."

@@ -1,0 +1,21 @@
+hail/2-draft
+id: 20261209T1006Z-person.alex-an0bp1
+from: person.alex
+to: org.coordinator
+re: none
+marker: INFORMATION
+written-at: 2026-12-09T10:06:00Z
+after: 20261209T1002Z-person.alex-es4ft5 974c06ce421f0de97f28e7a51dcbac1938f6e82d19ed84816f4d33bae50aaebe
+after: 20261209T1004Z-rust.planner-w7jx8k 1867d0b2ce306d8c096d44c0cdda386e51e598a493042b85c52b1070f5bcbaa6
+after: 20261209T1005Z-person.alex-3es4ft 1bc148880c7b35093f6006a082e43120c7303a312b2be6042ca565cf0a1f54ff
+matter: 20261209T1004Z-rust.planner-w7jx8k 1867d0b2ce306d8c096d44c0cdda386e51e598a493042b85c52b1070f5bcbaa6
+matter-parent: 20261209T1005Z-person.alex-3es4ft 1bc148880c7b35093f6006a082e43120c7303a312b2be6042ca565cf0a1f54ff
+sources: 0
+The lane is open.
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgIC8Q86jsHhAtyGYfS6ikx7bsFV
+pKb6er3HGutjD7YL0AAAAEaGFpbAAAAAAAAAAGc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUx
+OQAAAED4UXu/8KAH3VZlfxst4EWiLPiQYkT9EY4L28AqMnNUlsMfiNHyOy31HFDJL7XBTj
+hi0T0Q4C2xr361WqXgtNkG
+-----END SSH SIGNATURE-----

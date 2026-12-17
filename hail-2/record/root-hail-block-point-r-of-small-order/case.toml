@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "root-signed"
+checks = ["record"]
+about = "The signature's point R is the neutral point, and its number S is the one that then fits the equation for this key. A point of small order is refused."

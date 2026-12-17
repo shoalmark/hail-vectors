@@ -1,0 +1,4 @@
+rule = "define.grants"
+checks = ["envelope", "vocabulary", "body"]
+about = "forge.merge needs after."
+carries = ["merges/019-no-after"]

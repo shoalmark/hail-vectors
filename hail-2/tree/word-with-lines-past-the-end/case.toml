@@ -1,0 +1,4 @@
+entry = "check.sources"
+fact = "source-range"
+checks = ["tree"]
+about = "The source names lines past the end, with a word: refused for the lines, which are asked first."

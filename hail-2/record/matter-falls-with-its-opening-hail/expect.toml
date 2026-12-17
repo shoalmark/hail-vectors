@@ -1,0 +1,88 @@
+format = "record-1"
+inputs-sha256 = "51ad6da136c774285f3856899e2bf67b6fb8c5696bdc4cbabb73022cb197778f"
+verdict = "read"
+record-id = "f8ea7803922d741da05a74c1bd4a68e866b38163709b52cda20b4a56079a429b"
+head = "20261209T1008Z-person.morgan-r3es4f"
+matters = 2
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "f8ea7803922d741da05a74c1bd4a68e866b38163709b52cda20b4a56079a429b"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.alex-es4ft5"
+sha256 = "5444efeb5a2ebfd5e60764d7f7e9e0fc84db3fcaad14ee1200953b203ed14c05"
+result = "stands"
+
+[[hail]]
+id = "20261209T1003Z-person.alex-n0bp1c"
+sha256 = "e508c535181e6880e73eb6d72a911290f35d9126e3387422044d7c109e5ea1e9"
+result = "void"
+code = "h-key-revoked"
+by = "20261209T1008Z-person.morgan-r3es4f"
+
+[[hail]]
+id = "20261209T1004Z-person.alex-w7jx8k"
+sha256 = "e0fbcfe9dab4ef91ddd646fd9cf05ea223947db205765780b59cdb33be906ad2"
+result = "stands"
+cover = "signed"
+signer = "person.alex"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIIY2E7+eo5I9dt5DFNQd+z0T+VKn3ULNlMXv6vAOUpB4"]
+
+[[hail]]
+id = "20261209T1005Z-person.alex-3es4ft"
+sha256 = "526b56fc51b7c59f0c7681498aac20a1a6266ab8e01e5aa6268513aef637258f"
+result = "void"
+code = "h-key-revoked"
+by = "20261209T1008Z-person.morgan-r3es4f"
+
+[[hail]]
+id = "20261209T1006Z-rust.planner-an0bp1"
+sha256 = "5de549414406279ac4bbe7f97555e70493d9598738151adbca29c1163b5fc03d"
+result = "void"
+code = "h-matter-duplicate"
+
+[[hail]]
+id = "20261209T1007Z-person.alex-hw7jx8"
+sha256 = "0f9c225efe99d1ff8f75ba6c80bc111debb1a98db2f2dd66dd32bd90e0ff3c38"
+result = "void"
+code = "h-matter-unknown"
+
+[[hail]]
+id = "20261209T1008Z-person.morgan-r3es4f"
+sha256 = "85e29aceac4c0c61d5c106692204e7ff6e35d9d226a8d91dc20831bdab1cba7a"
+result = "stands"
+
+[[hail]]
+id = "20261209T1009Z-rust.planner-zan0bp"
+sha256 = "a44361e13d1225c2458a422c83e0252ae8aaae4d166800ad959f3b6f01cc877e"
+result = "stands"
+cover = "signed"
+signer = "rust.planner"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAPACcXaJ9fQSzKapo7i74aj9TAVIp/lqK1UsEZCc7BD"]
+
+[[hail]]
+id = "20261209T1010Z-rust.planner-6hw7jx"
+sha256 = "a2ea08d82dd53417513163729bd9ae10985aecd46ae4d22180b29ee32f346c23"
+result = "void"
+code = "h-matter-unknown"
+
+[own]
+alex = "20261209T1002Z-person.alex-es4ft5"
+
+[[matter]]
+id = "20261209T1004Z-person.alex-w7jx8k"
+sha256 = "e0fbcfe9dab4ef91ddd646fd9cf05ea223947db205765780b59cdb33be906ad2"
+name = "m2"
+title = "The lane"
+status = "open"
+team = "rust"
+
+[[matter]]
+id = "20261209T1009Z-rust.planner-zan0bp"
+sha256 = "a44361e13d1225c2458a422c83e0252ae8aaae4d166800ad959f3b6f01cc877e"
+name = "m1"
+title = "The lane"
+status = "open"
+team = "rust"

@@ -1,0 +1,3 @@
+rule = "define.owed"
+checks = ["record"]
+about = "A person answers a bot's question with a hail signed by their first key. The key is revoked and the answer falls: the answer is owed again."

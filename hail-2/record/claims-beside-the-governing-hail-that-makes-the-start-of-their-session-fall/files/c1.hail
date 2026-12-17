@@ -1,0 +1,20 @@
+hail/2-draft
+id: 20261209T1007Z-rust.builder-hw7jx8
+from: rust.builder sess-b1
+to: org.coordinator
+re: none
+marker: CLAIM
+written-at: 2026-12-09T10:07:00Z
+after: 20261209T1002Z-person.morgan-es4ft5 9c4dea4fdeae30030e5c016807ff20a6ab158f7465f94d836cf7dbb17891eefa
+matter: 20261209T1002Z-person.morgan-es4ft5 9c4dea4fdeae30030e5c016807ff20a6ab158f7465f94d836cf7dbb17891eefa
+bot: rust.builder
+session: sess-b1
+sources: 0
+Noted.
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgqsX9YPFZggszHdBGjvqhJZqR9u
+EAWp1lybEd6jX7giMAAAAEaGFpbAAAAAAAAAAGc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUx
+OQAAAEBPWdA8Hm/VcvNmCx4LZAi7Ah0umSHRAFrpg2WqV/Zbq81PHgDH2wQ9Co6p6TLRmw
+jfY6AYtO7l1CGpgnXWqYQE
+-----END SSH SIGNATURE-----

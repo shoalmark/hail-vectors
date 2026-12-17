@@ -1,0 +1,4 @@
+rule = "rule.stop"
+fact = "stop-act-in-force"
+checks = ["record"]
+about = "The lead holds hail.stop until a matter is closed. While it is open the lead's STOP stands. The owner closes the matter: the grant is not in force, and the lead's next STOP is void. The first stays in force."

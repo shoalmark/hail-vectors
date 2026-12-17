@@ -1,0 +1,24 @@
+format = "record-1"
+inputs-sha256 = "dcf1c25c7b5f95a730e92eadf1d9c90ffdc7716b4ec2836d2ed9972b8259ea8b"
+verdict = "read"
+record-id = "a746d0df1c624d7a43c354eb5639ecf1ea39f46a522c4d244b9a8ca08c0130b9"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "a746d0df1c624d7a43c354eb5639ecf1ea39f46a522c4d244b9a8ca08c0130b9"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-rust.planner-es4ft5"
+sha256 = "378afd4cd12485a65b15d2cfb30ab80d2e4756dac020042c31d18e62eb71a41b"
+result = "stands"
+cover = "signed"
+signer = "rust.planner"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAPACcXaJ9fQSzKapo7i74aj9TAVIp/lqK1UsEZCc7BD"]
+
+[[hail]]
+id = "20261209T1003Z-person.alex-n0bp1c"
+sha256 = "02f422627f07d9847c6aa92f12e1db2d8ebe320c7cd1b6c2c322f4a99d38822f"
+result = "void"
+code = "h-root-protected"

@@ -1,0 +1,4 @@
+rule = "rule.matter"
+fact = "matter-team"
+checks = ["record"]
+about = "In an organisation's record a bot whose home is a person opens a matter and names no team: its home is no team, so the hail is void. With matter-team, and a grant that names that team, it opens the matter."

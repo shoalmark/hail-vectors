@@ -1,0 +1,11 @@
+hail/2-draft
+id: 20261209T1006Z-morgan.helper-an0bp1
+from: morgan.helper sess-1
+to: person.morgan
+re: none
+marker: INFORMATION
+written-at: 2026-12-09T10:06:00Z
+after: 20261209T1003Z-person.morgan-n0bp1c 15a6c3a7be392cc1c8a374fc0b2e6ae2c7c102b7afb07e3ecfecea24a7fb980f
+sources: 0
+The lane is open.
+end hail/2-draft

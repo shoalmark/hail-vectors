@@ -1,0 +1,3 @@
+rule = "define.tombstone"
+checks = ["record"]
+about = "One commit brings the REDACTION of a hail and turns the file of that hail into its tombstone. The REDACTION stands by that commit: the path is not named among the paths that were changed. Replay has read the hail as it landed."

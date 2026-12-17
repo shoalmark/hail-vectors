@@ -1,0 +1,4 @@
+rule = "rule.self"
+fact = "self-keys-not-ended"
+checks = ["record"]
+about = "The person gives themself a key that the record lists as retired."

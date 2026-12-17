@@ -1,0 +1,3 @@
+entry = "check.checkpoints"
+checks = ["tree"]
+about = "A record of one hail. hail.toml holds the body of that hail, byte for byte, and the tree holds no profile: allowed."

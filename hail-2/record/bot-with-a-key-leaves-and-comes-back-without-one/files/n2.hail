@@ -1,0 +1,11 @@
+hail/2-draft
+id: 20261209T1005Z-docs.writer-3es4ft
+from: docs.writer sess-1
+to: org.coordinator
+re: none
+marker: INFORMATION
+written-at: 2026-12-09T10:05:00Z
+after: 20261209T1003Z-person.morgan-n0bp1c 4f2c027476b0ea19f75eb41f7c86de97aee36cbb1c8f2a9ef8d075d68898c662
+sources: 0
+The lane is open.
+end hail/2-draft

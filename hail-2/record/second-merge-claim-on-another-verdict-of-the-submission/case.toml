@@ -1,0 +1,4 @@
+rule = "rule.merge-claim"
+fact = "merge-claim-open"
+checks = ["record"]
+about = "Two reviewers said ready. A claim on the first verdict stands; a claim on the second is void. Claims are counted by the submission: a head is merged once."

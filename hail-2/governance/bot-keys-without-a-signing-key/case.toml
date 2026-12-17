@@ -1,0 +1,3 @@
+rule = "define.keys"
+checks = ["envelope", "vocabulary", "body"]
+about = "The table of keys stands and holds no signing key: the fault stands at the key that is missing."

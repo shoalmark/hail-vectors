@@ -1,0 +1,3 @@
+rule = "define.allowed"
+checks = ["envelope", "vocabulary"]
+about = "A key that may not stand gives one fault: its value is not looked at."

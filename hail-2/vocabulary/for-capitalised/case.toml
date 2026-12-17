@@ -1,0 +1,4 @@
+rule = "use.for"
+checks = ["envelope", "vocabulary"]
+about = "The value of for is no word the rules give it."
+carries = ["for-capitalised"]

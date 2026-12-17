@@ -1,0 +1,4 @@
+rule = "define.time"
+checks = ["envelope"]
+about = "written-at with the offset +23:59."
+carries = ["time-offset-last-minute-of-a-day"]

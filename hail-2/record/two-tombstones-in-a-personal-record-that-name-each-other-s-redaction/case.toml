@@ -1,0 +1,3 @@
+rule = "define.tombstone"
+checks = ["record"]
+about = "The same record. One later commit puts at the path of each hail a tombstone that names the REDACTION of the other. Neither REDACTION names the hail whose tombstone names it: neither tombstone is allowed, and both paths are named as changed. Both hails stay redacted, each by its own REDACTION."

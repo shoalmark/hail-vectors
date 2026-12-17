@@ -1,0 +1,5 @@
+rule = "define.holds-brief"
+checks = ["record"]
+about = "A lead holds hail.brief for the bots of its team, and for no other. An owner needs no grant. A grant that ends with a matter which is not there is not in force."
+carries = ["deciders/071-rev66-c7-01", "deciders/072-rev66-c7-02", "deciders/078-rev66-c7-08"]
+changed = "The roster carried a brief in with a merge and judged its issuer there. In hail/2 a brief rides on a hail, and who may send that hail is asked by the tool that sends, by this entry."

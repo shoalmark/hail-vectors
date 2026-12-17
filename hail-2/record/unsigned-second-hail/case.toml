@@ -1,0 +1,3 @@
+rule = "rule.governance"
+checks = ["record"]
+about = "The owner changes the name of the record; the hail names the head."

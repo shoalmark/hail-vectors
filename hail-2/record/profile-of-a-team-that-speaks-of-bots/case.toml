@@ -1,0 +1,4 @@
+rule = "rule.profile"
+fact = "profile-by"
+checks = ["record"]
+about = "An owner sends the profile of a team, and it speaks of a bot that answers to that team: it stands. A second one speaks of a bot of another team: void."

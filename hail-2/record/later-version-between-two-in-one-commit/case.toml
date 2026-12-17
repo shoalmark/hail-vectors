@@ -1,0 +1,3 @@
+rule = "define.later-version"
+checks = ["record"]
+about = "One commit holds a hail that names the head, a hail of a later rules-version, and a second hail that names the head. The first lands before the reading stops and stands; the third is not judged and so ties with nobody."

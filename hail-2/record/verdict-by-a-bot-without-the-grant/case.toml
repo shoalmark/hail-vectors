@@ -1,0 +1,4 @@
+rule = "rule.verdict"
+fact = "verdict-by"
+checks = ["record"]
+about = "The lead of the team has no grant of forge.review and is no principal of the audit team: void."

@@ -1,0 +1,69 @@
+# The roster cases on who may start a session of which bot, and where each went. Written by make_record_cases.py.
+
+[case."deciders/020-wake-tool-planner"]
+status = "carried"
+to = ["record/member-starts-the-bots-of-its-teams"]
+
+[case."deciders/021-wake-org-coordinator"]
+status = "carried"
+to = ["record/member-starts-the-bots-of-its-teams"]
+
+[case."deciders/022-wake-brand-builder"]
+status = "carried"
+to = ["record/member-starts-the-bots-of-its-teams"]
+
+[case."sessions/006-lead-no-grant"]
+status = "carried"
+to = ["record/start-without-a-grant"]
+
+[case."sessions/007-lead-own-builder"]
+status = "carried"
+to = ["record/lead-starts-a-builder-of-its-team"]
+
+[case."sessions/008-lead-other-builder"]
+status = "carried"
+to = ["record/lead-starts-no-bot-of-another-team-and-not-itself"]
+
+[case."sessions/009-lead-self"]
+status = "carried"
+to = ["record/lead-starts-no-bot-of-another-team-and-not-itself"]
+
+[case."sessions/010-kinds-restrict"]
+status = "carried"
+to = ["record/grant-to-wake-names-kinds"]
+
+[case."sessions/011-coordinator-lead"]
+status = "carried"
+to = ["record/organisation-s-principal-starts-a-lead"]
+
+[case."sessions/012-coordinator-builder"]
+status = "carried"
+to = ["record/organisation-s-principal-starts-a-lead"]
+
+[case."sessions/014-principal-org"]
+status = "carried"
+to = ["record/principals-are-an-owner-s-to-start"]
+
+[case."sessions/015-principal-audit"]
+status = "carried"
+to = ["record/principals-are-an-owner-s-to-start"]
+
+[case."sessions/016-owner-in-person"]
+status = "carried"
+to = ["record/principals-are-an-owner-s-to-start"]
+
+[case."sessions/023-one-kind-two-bots"]
+status = "carried"
+to = ["record/lead-starts-a-builder-of-its-team"]
+
+[case."sessions/024-two-sessions-two-acts"]
+status = "carried"
+to = ["record/two-sessions-of-one-bot"]
+
+[case."sessions/025-start-carries-brief"]
+status = "later"
+why = "The roster let a START carry a brief that counted for nothing. In hail/2 the key brief stands on no session hail (use.brief): the rules of one hail refuse it, and nothing is left for replay."
+
+[case."skills/054-skill-from-state-in-force"]
+status = "carried"
+to = ["record/start-names-the-skills-of-its-kind"]

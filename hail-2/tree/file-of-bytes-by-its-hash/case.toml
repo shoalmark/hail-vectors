@@ -1,0 +1,3 @@
+entry = "check.sources"
+checks = ["tree"]
+about = "The source names a whole file whose bytes are no text, by the hash of those bytes: allowed. Only lines ask for text."

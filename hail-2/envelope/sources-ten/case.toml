@@ -1,0 +1,4 @@
+rule = "slot.sources"
+checks = ["envelope"]
+about = "A count of ten."
+carries = ["edition-3/sources-ten"]

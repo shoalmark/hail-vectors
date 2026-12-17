@@ -1,0 +1,3 @@
+rule = "define.usage-models"
+checks = ["envelope", "vocabulary", "body"]
+about = "A name with a space: that one fault, and nothing within the table is read."

@@ -1,0 +1,4 @@
+rule = "define.team-head"
+checks = ["envelope", "vocabulary", "body"]
+about = "A team names no lead: the key that is missing is the one fault. The bot that says lead is not held against a key that is not known."
+carries = ["teams/015-no-role"]

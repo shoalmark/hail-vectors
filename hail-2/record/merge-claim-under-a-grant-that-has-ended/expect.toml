@@ -1,0 +1,69 @@
+format = "record-1"
+inputs-sha256 = "0edf50b3f72dd7539b1247dc0491769099b418c0ca49316bf82d91495e9c234b"
+verdict = "read"
+record-id = "d70ad441fe67274efff05429d4f1822d717fd14eaf430a27361e9fb2d528545f"
+head = "20261209T1004Z-person.morgan-w7jx8k"
+submissions = 1
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "d70ad441fe67274efff05429d4f1822d717fd14eaf430a27361e9fb2d528545f"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "a53d458f9d82dfc37b46b099669ad3af78c8d3396665161b1c8cd93c0a202c5c"
+result = "stands"
+cover = "signed"
+signer = "person.morgan"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9"]
+
+[[hail]]
+id = "20261209T1003Z-person.morgan-n0bp1c"
+sha256 = "576ec3a65200845368a35ac4f26746ef757cbaf8eff443f25ce2bdd28d91cb48"
+result = "stands"
+cover = "signed"
+signer = "person.morgan"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9"]
+
+[[hail]]
+id = "20261209T1004Z-person.morgan-w7jx8k"
+sha256 = "59f845b4d6a9b3945675c21f9a578fc2cd357708064f90a8895d8cca2828c73d"
+result = "stands"
+
+[[hail]]
+id = "20261209T1005Z-rust.builder-3es4ft"
+sha256 = "ec99df983bb37d1eada9cb4232a2ccf7623c759f7e3a0c42c8967faac8b76443"
+result = "stands"
+cover = "signed"
+signer = "rust.builder"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKrF/WDxWYILMx3QRo76oSWakfbhAFqdZcmxHeo1+4Ij"]
+
+[[hail]]
+id = "20261209T1006Z-org.reviewer-an0bp1"
+sha256 = "928a595e07a86a2032bc51295e81269c04e6da3ac3e9377c1744b70f73f0ad17"
+result = "stands"
+cover = "signed"
+signer = "org.reviewer"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIO4KL+DfHLDJdjkOeLm3Fk84htAx1fmTq89hf825QZut"]
+
+[[hail]]
+id = "20261209T1007Z-person.morgan-hw7jx8"
+sha256 = "b91a196e96df83018b13bdae8ff303f29a45872c4d96f4209e67925a85a3509d"
+result = "stands"
+cover = "signed"
+signer = "person.morgan"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9"]
+
+[[hail]]
+id = "20261209T1008Z-rust.merger-r3es4f"
+sha256 = "1dc1a43a8e2239a522f707c5252eee6ff7cfb6866af96e2bd46cadf43687b1d9"
+result = "void"
+code = "h-grant-ended"
+
+[[submission]]
+id = "20261209T1005Z-rust.builder-3es4ft"
+sha256 = "ec99df983bb37d1eada9cb4232a2ccf7623c759f7e3a0c42c8967faac8b76443"
+head = "rust@1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a"
+matter = "20261209T1002Z-person.morgan-es4ft5 a53d458f9d82dfc37b46b099669ad3af78c8d3396665161b1c8cd93c0a202c5c"
+ready = ["20261209T1006Z-org.reviewer-an0bp1 928a595e07a86a2032bc51295e81269c04e6da3ac3e9377c1744b70f73f0ad17"]

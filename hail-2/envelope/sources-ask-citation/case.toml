@@ -1,0 +1,4 @@
+rule = "define.citation"
+checks = ["envelope"]
+about = "The one citation stands in the ask."
+carries = ["edition-3/sources-ask-citation"]

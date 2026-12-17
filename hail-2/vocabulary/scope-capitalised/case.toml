@@ -1,0 +1,4 @@
+rule = "use.scope"
+checks = ["envelope", "vocabulary"]
+about = "The value of scope is no word the rules give it."
+carries = ["scope-capitalised"]

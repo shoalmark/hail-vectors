@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "a90948234ba0f57cdedd16810b30970a8227d0b09e787a449a1b97d6dfab2009"
+reports = []
+
+[[faults]]
+code = "h-written-against-form"
+location = "header written-against"

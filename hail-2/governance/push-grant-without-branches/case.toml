@@ -1,0 +1,4 @@
+rule = "define.grants"
+checks = ["envelope", "vocabulary", "body"]
+about = "forge.push needs branches."
+carries = ["grants/018-push-no-branches"]

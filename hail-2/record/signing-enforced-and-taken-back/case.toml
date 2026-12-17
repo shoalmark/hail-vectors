@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "record-fixed"
+checks = ["record"]
+about = "Signing was enforced; the next hail names no root keys and makes signing optional."

@@ -1,0 +1,4 @@
+entry = "check.checkpoints"
+fact = "checkpoint-governance"
+checks = ["tree"]
+about = "hail.toml holds the body of the governing hail and one line feed more: refused, the bytes are the body's."

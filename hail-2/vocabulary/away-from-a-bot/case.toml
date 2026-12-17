@@ -1,0 +1,4 @@
+rule = "define.reserved-marker"
+checks = ["envelope", "vocabulary"]
+about = "Only a person says that the principal is away."
+carries = ["away-from-a-bot"]

@@ -1,0 +1,4 @@
+rule = "define.lead-acts"
+checks = ["envelope", "vocabulary", "body"]
+about = "Of the bots, a principal or a lead starts sessions."
+carries = ["sessions/013-builder-wake"]

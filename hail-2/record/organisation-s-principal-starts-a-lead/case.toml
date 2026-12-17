@@ -1,0 +1,5 @@
+rule = "rule.start"
+fact = "start-may"
+checks = ["record"]
+about = "The principal of the organisation's team holds a grant of bot.wake. It starts a session of another team's lead: the START stands. It starts one of that team's builder: void. Its grant reaches the leads of the other teams and the other bots of its own."
+carries = ["sessions/011-coordinator-lead", "sessions/012-coordinator-builder"]

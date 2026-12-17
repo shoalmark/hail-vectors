@@ -1,0 +1,4 @@
+rule = "key.clarify"
+checks = ["envelope", "vocabulary"]
+about = "The value of clarify does not fit its form."
+carries = ["clarify-bad-address"]

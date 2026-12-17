@@ -1,0 +1,6 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "The hail of one person carries a good signature of another person's key."
+carries = ["carried-signatures/104-rev66-c2-04"]
+changed = "The roster read the signature of a commit and refused the whole filing. hail/2 reads the signature in the hail's own file and voids that hail alone."

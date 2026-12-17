@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "Two filers vouched for hails of the bots of their team. The key of one filer is revoked, and the cut names one hail that filer vouched for. What that filer vouched for falls, but for the hail the cut names; what the other filer vouched for stands. After the revocation the old key vouches for nothing, and the filer's new key does."

@@ -1,0 +1,3 @@
+rule = "define.usage-window"
+checks = ["envelope", "vocabulary", "body"]
+about = "The window ends one second before it begins."

@@ -1,0 +1,17 @@
+hail/2-draft
+id: 20261209T1006Z-person.carol-an0bp1
+from: person.carol
+to: person.ana
+re: none
+marker: INFORMATION
+written-at: 2026-12-09T10:06:00Z
+after: 20261209T1004Z-person.carol-w7jx8k d5fda7010c667ab7643f00ce5843114171152003e22a34ba876b3bb8ecab63af
+sources: 0
+The lane is open.
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgaMwWBWCb8qJkD6omDzPEW4iN2X
+uXbMlOgpmxvX183goAAAAEaGFpbAAAAAAAAAAGc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUx
+OQAAAEAhDENsh1UHzSNVm+NbcK2SqPahZRmnktwA+Jj5r7Wbv6y7bzF9g7OHEfDheqVHNR
+W5yIsdLiDRFn2VWUj9eSYE
+-----END SSH SIGNATURE-----

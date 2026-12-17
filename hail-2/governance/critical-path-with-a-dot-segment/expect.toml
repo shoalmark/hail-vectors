@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "5fdcb954e74036194660c54b280eb345b5613505d41d6b228c15899192ecf6b1"
+reports = []
+
+[[faults]]
+code = "h-path-invalid"
+location = "body record/critical-paths"

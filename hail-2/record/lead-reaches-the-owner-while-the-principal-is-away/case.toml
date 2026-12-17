@@ -1,0 +1,3 @@
+rule = "define.holds-owner"
+checks = ["record"]
+about = "An owner says that the organisation's principal is away. From there a lead reaches the owner itself; a bot that is no lead still does not."

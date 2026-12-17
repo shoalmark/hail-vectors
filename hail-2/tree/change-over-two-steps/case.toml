@@ -1,0 +1,3 @@
+entry = "check.sources"
+checks = ["tree"]
+about = "The source names a change from a commit to the child of its child: allowed, the first is an ancestor of the second."

@@ -1,0 +1,4 @@
+rule = "rule.decision"
+fact = "decision-fits"
+checks = ["record"]
+about = "An ask to be allowed once carries no options. A decision that takes an option of it is void, and so is a standing one: only a choice between options makes a standing rule. A decision that is to another bot than the one that asked is void. A plain yes, once, stands. The second ask carries options a and b: option C is void; option B as a standing rule stands."

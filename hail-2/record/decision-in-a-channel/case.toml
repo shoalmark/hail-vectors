@@ -1,0 +1,3 @@
+rule = "define.decider"
+checks = ["record"]
+about = "A channel. A member's bot asks the member, and asks the host. The host does not decide the ask to the member: void. The member decides it. The ask to the host comes from a bot that does not answer to the host: nobody decides it, the host's decision is void, and the member's too, for the ask is not to the member."

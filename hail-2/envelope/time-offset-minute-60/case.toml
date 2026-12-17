@@ -1,0 +1,4 @@
+rule = "define.time"
+checks = ["envelope"]
+about = "An offset whose minute is 60."
+carries = ["time-offset-minute-60", "edition-3/time-offset-invalid"]

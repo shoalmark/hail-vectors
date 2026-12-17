@@ -1,0 +1,3 @@
+rule = "define.source-value"
+checks = ["envelope"]
+about = "A repository called asset-1 and a commit of seven characters: the commit is not written in full."

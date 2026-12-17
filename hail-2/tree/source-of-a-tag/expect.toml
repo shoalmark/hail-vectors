@@ -1,0 +1,7 @@
+format = "tree-1"
+inputs-sha256 = "4b4fab73056fe5c986a8f222649c48901760a1fc94e175858c46e5ed65a8f483"
+verdict = "refused"
+check = "sources"
+fact = "source-commit"
+code = "h-source-kind"
+source = 1

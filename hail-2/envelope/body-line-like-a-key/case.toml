@@ -1,0 +1,4 @@
+rule = "define.header"
+checks = ["envelope"]
+about = "After the sources line, a line of the form key: value is body text."
+carries = ["header-body-line-like-a-key", "header-model-after-pointer"]

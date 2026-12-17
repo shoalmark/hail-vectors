@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "f678c60e5d3c6337619d8ecac705c39cf31f000b65ab4762d0a57df2e7fb7271"
+reports = []
+
+[[faults]]
+code = "h-team-shape"
+location = "body teams/rust"

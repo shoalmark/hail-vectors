@@ -1,0 +1,5 @@
+rule = "define.stop-subject"
+checks = ["envelope", "vocabulary"]
+about = "A stop names one subject."
+carries = ["stop-two-subjects"]
+changed = "hail/1 wrote two items on one line; hail/2 writes one a line, and a STOP takes one line."

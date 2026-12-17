@@ -1,0 +1,3 @@
+entry = "check.sources"
+checks = ["tree"]
+about = "The repository names its commits by ids of 64 digits, and the source names a change between two of them: allowed."

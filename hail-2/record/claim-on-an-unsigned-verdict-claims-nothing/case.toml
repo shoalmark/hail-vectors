@@ -1,0 +1,5 @@
+rule = "define.names-void"
+checks = ["record"]
+about = "The VERDICT carries no block and is void by the rule cover. A WILCO that names it names no verdict on a submission: it claims no merge, and stands as any receipt. No hail is marked for naming a void one."
+carries = ["grants/031-ready-false", "merges/025-tag-unsigned"]
+changed = "The roster refused the merge for want of a READY. In hail/2 a WILCO that names no verdict on a submission claims no merge, so that no merge can lean on it; that a merge without a standing claim is refused is asked where merges are checked."

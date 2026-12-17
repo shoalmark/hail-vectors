@@ -1,0 +1,3 @@
+rule = "define.close-tie"
+checks = ["record"]
+about = "Two owners. One commit brings the first owner's decision, a governing hail that names that decision in after and makes the second owner a member, and the decision of that member, which names the governing hail in after. The first decision is an ancestor of the second, through the governing hail: the two are in no tie. The first stands. Where the second lands its sender decides nothing: void."

@@ -1,0 +1,4 @@
+rule = "rule.self"
+fact = "self-keys-new"
+checks = ["record"]
+about = "In one commit two people take the same new key, each with its proof; an unsigned hail of the second person stands before them. The hail that lands first has the key."

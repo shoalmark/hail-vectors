@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "tables-kept"
+checks = ["record"]
+about = "A revoked key is listed as retired in the next hail, and no longer as revoked."

@@ -1,0 +1,4 @@
+entry = "define.merge-claim-named"
+fact = "merge-claim-named"
+checks = ["code"]
+about = "The trailer Hail-Merge names the verdict. A verdict that says ready is no leave to merge: refused."

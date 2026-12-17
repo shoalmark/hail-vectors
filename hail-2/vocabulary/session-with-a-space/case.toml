@@ -1,0 +1,3 @@
+rule = "key.session"
+checks = ["envelope", "vocabulary"]
+about = "The value of session does not fit its form."

@@ -1,0 +1,4 @@
+rule = "slot.to"
+checks = ["envelope"]
+about = "A keyword stands alone."
+carries = ["to-owner-with-a-bot"]

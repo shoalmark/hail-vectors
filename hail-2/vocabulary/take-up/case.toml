@@ -1,0 +1,3 @@
+rule = "key.take-up"
+checks = ["envelope", "vocabulary"]
+about = "A person takes up an ask."

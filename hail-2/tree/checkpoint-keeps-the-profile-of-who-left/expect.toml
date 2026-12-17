@@ -1,0 +1,6 @@
+format = "tree-1"
+inputs-sha256 = "a53cdae699532e1567a44928c9e8759edf0f6f63709acc655f4e3c825e637709"
+verdict = "refused"
+check = "checkpoints"
+fact = "checkpoint-profiles"
+code = "h-checkpoint-drift"

@@ -1,0 +1,11 @@
+hail/2-draft
+id: 20261209T1005Z-docs.writer-3es4ft
+from: docs.writer sess-1
+to: org.coordinator
+re: 20261209T1002Z-person.bo-es4ft5 531c3fb9764e19e1f30c8ea0637dac0dd4c6a2265e8bd333470ab606e73c12e6
+marker: EXPIRE
+written-at: 2026-12-09T10:05:00Z
+after: 20261209T1002Z-person.bo-es4ft5 531c3fb9764e19e1f30c8ea0637dac0dd4c6a2265e8bd333470ab606e73c12e6
+sources: 0
+The lane is open.
+end hail/2-draft

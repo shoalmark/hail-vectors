@@ -1,0 +1,3 @@
+rule = "limit.body-other"
+checks = ["envelope", "vocabulary", "body"]
+about = "A bot's INFORMATION of 70,000 bytes."

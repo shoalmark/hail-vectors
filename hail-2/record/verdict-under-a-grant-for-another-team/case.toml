@@ -1,0 +1,4 @@
+rule = "rule.verdict"
+fact = "verdict-by"
+checks = ["record"]
+about = "The reviewer's grant of forge.review names a team that does not name the repository among its places: void."

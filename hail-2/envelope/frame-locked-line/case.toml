@@ -1,0 +1,3 @@
+rule = "define.dispatch"
+checks = ["envelope"]
+about = "The line of the locked edition, met by a reader of the draft."

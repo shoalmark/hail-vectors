@@ -1,0 +1,37 @@
+format = "record-1"
+inputs-sha256 = "1596d466ac0ba76a777fa4393280ff2efe9974b935cbeae21490dd0ef0b463ab"
+verdict = "read"
+record-id = "a746d0df1c624d7a43c354eb5639ecf1ea39f46a522c4d244b9a8ca08c0130b9"
+head = "20261209T1004Z-person.morgan-w7jx8k"
+owed = 1
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "a746d0df1c624d7a43c354eb5639ecf1ea39f46a522c4d244b9a8ca08c0130b9"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-rust.planner-es4ft5"
+sha256 = "d3d326ba775dbc38e957fdfc97102987ca8667709c7fdcbc22c7f4fa0de36250"
+result = "stands"
+cover = "signed"
+signer = "rust.planner"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAPACcXaJ9fQSzKapo7i74aj9TAVIp/lqK1UsEZCc7BD"]
+
+[[hail]]
+id = "20261209T1003Z-person.alex-n0bp1c"
+sha256 = "4cd877e20a25b0d7e2fa02eb0c2a2b05cee83757ce6bfa9cb720383c06adf056"
+result = "void"
+code = "h-key-revoked"
+by = "20261209T1004Z-person.morgan-w7jx8k"
+
+[[hail]]
+id = "20261209T1004Z-person.morgan-w7jx8k"
+sha256 = "fbf2d5f32f5c9a34a1e33de22605c4b8ec02620b3878ee5c9d9997693d8492fe"
+result = "stands"
+
+[[due]]
+id = "20261209T1002Z-rust.planner-es4ft5"
+sha256 = "d3d326ba775dbc38e957fdfc97102987ca8667709c7fdcbc22c7f4fa0de36250"
+by = "person.alex"
+what = "answer"

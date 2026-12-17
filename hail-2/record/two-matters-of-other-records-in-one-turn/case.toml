@@ -1,0 +1,3 @@
+rule = "define.close-tie"
+checks = ["record"]
+about = "One commit brings two CLAIMs of two sessions of one bot, each of another matter of another record, and neither names the other in after: they are two matters and two sessions, no tie, and both stand. A second commit brings the first session's RELEASE of its matter and the second session's CLAIM of that same matter. The CLAIM finds the matter held by the other session, as it was before the turn: it is void by that fact and so in no tie, and the RELEASE stands."

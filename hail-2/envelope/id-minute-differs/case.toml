@@ -1,0 +1,4 @@
+rule = "define.id"
+checks = ["envelope"]
+about = "The id's minute, on a leap day, differs from the minute of written-at: both are real, and nothing compares them."
+carries = ["time-id-minute-differs", "id-stamp-valid-minute-differs"]

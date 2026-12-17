@@ -1,0 +1,3 @@
+rule = "define.needed"
+checks = ["envelope", "vocabulary"]
+about = "A DECLINED gives its reason."

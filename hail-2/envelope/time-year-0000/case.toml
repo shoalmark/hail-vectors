@@ -1,0 +1,3 @@
+rule = "slot.written-at"
+checks = ["envelope"]
+about = "Year 0000."

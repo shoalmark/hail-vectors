@@ -1,0 +1,3 @@
+rule = "define.merge-in-a-record"
+checks = ["record"]
+about = "A governing hail of rules-version 2 stops the reading. A later commit has two parents. The reading stays stopped where it stopped first, with that cause: the hail of the later commit is not judged for the rules-version, and replay names no commit with two parents."

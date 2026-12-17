@@ -1,0 +1,3 @@
+rule = "rule.submission"
+checks = ["record"]
+about = "A member submits a head to the repository that one of the member's teams names among its places."

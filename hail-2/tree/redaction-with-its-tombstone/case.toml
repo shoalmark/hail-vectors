@@ -1,0 +1,3 @@
+entry = "check.filing"
+checks = ["tree"]
+about = "The root holder brings a REDACTION of a hail of the record and, in the same commit, changes the file of that hail into its tombstone: allowed."

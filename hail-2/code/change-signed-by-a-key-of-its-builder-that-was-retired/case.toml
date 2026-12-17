@@ -1,0 +1,3 @@
+entry = "define.commit-tied"
+checks = ["code"]
+about = "The builder's key was replaced after the submission and stands in the table of retired keys. The commit of the change is signed by it. The record gives the key to the builder as an ended key: the commit is tied to the builder, who submitted it. Allowed."

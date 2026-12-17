@@ -1,0 +1,3 @@
+entry = "check.filing"
+checks = ["tree"]
+about = "A person's profile names a picture for the bot that answers to them. The commit brings the picture: allowed."

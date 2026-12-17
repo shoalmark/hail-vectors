@@ -1,0 +1,3 @@
+rule = "define.taken-up"
+checks = ["record"]
+about = "A member has taken two asks up. One expires and one is withdrawn by its sender: each is in nobody's hands from there."

@@ -1,0 +1,4 @@
+rule = "rule.self"
+fact = "self-signed"
+checks = ["record"]
+about = "A member who has no key sends a SELF-GOVERNANCE hail that gives a key and proves it. No active key of the sender signs it: nobody gives themselves a first key."

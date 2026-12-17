@@ -1,0 +1,4 @@
+entry = "define.pointer-form"
+fact = "pointer-form"
+checks = ["code"]
+about = "The key root-keys holds a text, and an empty one, where an array of keys is asked: refused."

@@ -1,0 +1,3 @@
+rule = "rule.self"
+checks = ["record"]
+about = "No root keys are named; a person sets an interval for a bot of theirs, unsigned."

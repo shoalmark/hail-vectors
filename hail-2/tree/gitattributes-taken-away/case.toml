@@ -1,0 +1,4 @@
+entry = "check.filing"
+fact = "filing-places"
+checks = ["tree"]
+about = "The commit takes .gitattributes away: refused."

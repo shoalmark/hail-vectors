@@ -1,0 +1,3 @@
+rule = "define.signature-label"
+checks = ["envelope", "vocabulary"]
+about = "A complete signature block of another label: the envelope takes it, this rules-version does not."

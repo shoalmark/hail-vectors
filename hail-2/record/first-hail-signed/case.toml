@@ -1,0 +1,5 @@
+rule = "rule.genesis"
+checks = ["record"]
+about = "An organisation's record begins with a governing hail that proves both of its root keys."
+carries = ["reading-chain/014-first-roster", "owner-keys/001-first-enrollment"]
+changed = "The roster verified its first file against the identities and keys it brought; hail/2 asks the first hail to prove each root key."

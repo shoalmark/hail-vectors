@@ -1,0 +1,3 @@
+rule = "define.ask"
+checks = ["envelope"]
+about = "Two lines after the ask: each is refused at its own place."

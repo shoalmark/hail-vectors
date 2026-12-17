@@ -1,0 +1,5 @@
+rule = "slot.from"
+checks = ["envelope", "vocabulary"]
+about = "The old sender owner pair fits no form of from."
+carries = ["retired-owner-pair"]
+changed = "hail/1 named the retired form; in hail/2 the envelope's form of from leaves no room for it."

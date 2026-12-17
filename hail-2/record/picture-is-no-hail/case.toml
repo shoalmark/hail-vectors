@@ -1,0 +1,3 @@
+rule = "define.picture-not-read"
+checks = ["record"]
+about = "A commit brings a profile that names a picture, and the picture. Replay gives a result for the profile and none for the picture; the hail after them stands."

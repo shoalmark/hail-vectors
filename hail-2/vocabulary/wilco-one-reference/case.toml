@@ -1,0 +1,3 @@
+rule = "marker.WILCO"
+checks = ["envelope", "vocabulary"]
+about = "Will comply."

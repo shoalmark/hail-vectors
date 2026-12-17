@@ -1,0 +1,18 @@
+hail/2-draft
+id: 20261209T1008Z-person.alex-r3es4f
+from: person.alex
+to: rust.builder
+re: none
+marker: STOP
+written-at: 2026-12-09T10:08:00Z
+after: 20261209T1002Z-person.morgan-es4ft5 9bc89bdf492ad628cf878a5fd69922cc14c074a7c36e6a460cc9f2cd3f1bc0c8
+subject: 20261209T1002Z-person.morgan-es4ft5 9bc89bdf492ad628cf878a5fd69922cc14c074a7c36e6a460cc9f2cd3f1bc0c8
+sources: 0
+The lane is open.
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAghjYTv56jkj123kMU1B37PRP5Uq
+fdQs2Uxe/q8A5SkHgAAAAEaGFpbAAAAAAAAAAGc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUx
+OQAAAEB6cV1tDMPPhbruJe3K/gYp+TPQOcemx6vvaaR6Vn8qEs2VmS23dlrVbBjCNTwl6b
+O3768HJcdtR4+8TBbENTUH
+-----END SSH SIGNATURE-----

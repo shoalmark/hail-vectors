@@ -1,0 +1,4 @@
+entry = "check.filing"
+fact = "filing-adds"
+checks = ["tree"]
+about = "A member brings a REDACTION, which no root key signs, and changes the file of the hail into its tombstone. The REDACTION does not stand: refused."

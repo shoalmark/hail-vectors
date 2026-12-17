@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "An INFORMATION signed in the namespace hail-decision: its marker asks the namespace hail."

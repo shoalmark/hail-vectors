@@ -1,0 +1,4 @@
+rule = "form.plain"
+checks = ["envelope"]
+about = "The least a hail holds: the required keys, sources: 0, one body line."
+carries = ["c01-information", "edition-3/sources-zero"]

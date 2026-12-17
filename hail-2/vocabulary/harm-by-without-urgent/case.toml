@@ -1,0 +1,4 @@
+rule = "define.gate"
+checks = ["envelope", "vocabulary"]
+about = "The time of harm stands beside urgent alone."
+carries = ["harm-by-without-urgent"]

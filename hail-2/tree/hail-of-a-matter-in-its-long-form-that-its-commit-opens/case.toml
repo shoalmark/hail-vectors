@@ -1,0 +1,4 @@
+entry = "check.filing"
+fact = "filing-named-in-after"
+checks = ["tree"]
+about = "One commit brings a hail that opens a matter, and a hail of that matter which names it in its long form, the id of this record before the reference, and does not name the opening in after. It is the same matter by either form: refused."

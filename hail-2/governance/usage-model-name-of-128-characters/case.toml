@@ -1,0 +1,3 @@
+rule = "pattern.model-id"
+checks = ["envelope", "vocabulary", "body"]
+about = "The name of a model at its limit."

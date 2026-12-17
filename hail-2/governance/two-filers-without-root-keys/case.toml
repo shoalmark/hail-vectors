@@ -1,0 +1,3 @@
+rule = "define.keys"
+checks = ["envelope", "vocabulary", "body"]
+about = "Optional signing and no root keys: the record holds no key at all, and nothing is asked of its filers yet, however many a team names."

@@ -1,0 +1,3 @@
+rule = "define.gate"
+checks = ["envelope", "vocabulary"]
+about = "A person asks the owner directly."

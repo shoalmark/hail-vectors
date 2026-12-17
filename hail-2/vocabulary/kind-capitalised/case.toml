@@ -1,0 +1,4 @@
+rule = "use.kind"
+checks = ["envelope", "vocabulary"]
+about = "The value of kind is no word the rules give it."
+carries = ["owner-ask-kind-capitalised"]

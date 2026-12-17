@@ -1,0 +1,3 @@
+rule = "define.public-key"
+checks = ["envelope", "vocabulary", "body"]
+about = "Optional signing and faulted root keys. Were no root keys named, the two keys would not be there: that they are one key is no fault that stands either way."

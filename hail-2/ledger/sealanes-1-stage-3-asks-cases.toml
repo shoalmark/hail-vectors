@@ -1,0 +1,206 @@
+# The roster cases on asks, decisions and who holds an act of hailing, and where each went. Written by make_record_cases.py.
+
+[case."carrying-filings/104-rev66-c1-04"]
+status = "later"
+why = "That the head moved between the check and the push is met by the tool that files: it checks again on the head it lands on. Stage 4."
+
+[case."carrying-permission/111-rev66-c6-11"]
+status = "later"
+why = "A hail is judged where it lands; nothing is carried in by a merge. The rules of review and merge, the fourth area, say what a merge brings."
+
+[case."carrying-permission/201-brief-withdrawn-at-landing"]
+status = "later"
+why = "The check of a brief at sending is the act check of the sending tool (revision 4, 8a). Stage 4."
+
+[case."deciders/023-team-decider-decides"]
+status = "carried"
+to = ["record/ask-taken-up-by-a-member"]
+changed = "The roster answered who may decide at a gate, off a grant of tracker.answer and a Board. hail/2 has neither: the owners decide, a member decides what they have taken up, and all of it is hails in the record."
+
+[case."deciders/024-wider-decider-decides"]
+status = "carried"
+to = ["record/take-up-outside-the-teams"]
+changed = "The roster answered who may decide at a gate, off a grant and a Board, and could meet a take-up it could not read. In hail/2 a record is read whole or not at all; a take-up that is void takes nothing up, and all of it is hails in the record."
+
+[case."deciders/025-owner-no-scope"]
+status = "carried"
+to = ["record/decision-of-an-owner-closes-the-ask"]
+changed = "The roster answered who may decide at a gate, off a grant of tracker.answer and a Board. hail/2 has neither: the owners decide, a member decides what they have taken up, and all of it is hails in the record."
+
+[case."deciders/026-second-answer-decider"]
+status = "carried"
+to = ["record/second-decision-names-the-first"]
+changed = "The roster answered who may decide at a gate, off a grant of tracker.answer and a Board. hail/2 has neither: the owners decide, a member decides what they have taken up, and all of it is hails in the record."
+
+[case."deciders/027-second-answer-owner"]
+status = "carried"
+to = ["record/second-decision-names-the-first"]
+changed = "The roster answered who may decide at a gate, off a grant of tracker.answer and a Board. hail/2 has neither: the owners decide, a member decides what they have taken up, and all of it is hails in the record."
+
+[case."deciders/028-owner-mark"]
+status = "later"
+why = "The roster let the Owner mark one deciding person for a matter. hail/2 has no such mark: a member takes an ask up, and an owner always decides. Nothing of the mark is left to carry."
+
+[case."deciders/029-cross-domain-owner"]
+status = "carried"
+to = ["record/decision-of-an-owner-closes-the-ask"]
+changed = "The roster answered who may decide at a gate, off a grant of tracker.answer and a Board. hail/2 has neither: the owners decide, a member decides what they have taken up, and all of it is hails in the record."
+
+[case."deciders/030-taken-up-answer-m1"]
+status = "carried"
+to = ["record/taken-up-ask-is-decided-by-its-taker"]
+changed = "The roster answered who may decide at a gate, off a grant of tracker.answer and a Board. hail/2 has neither: the owners decide, a member decides what they have taken up, and all of it is hails in the record."
+
+[case."deciders/031-taken-up-answer-m2"]
+status = "carried"
+to = ["record/taken-up-ask-is-decided-by-its-taker"]
+changed = "The roster answered who may decide at a gate, off a grant of tracker.answer and a Board. hail/2 has neither: the owners decide, a member decides what they have taken up, and all of it is hails in the record."
+
+[case."deciders/032-handed-back"]
+status = "carried"
+to = ["record/ask-handed-back"]
+changed = "The roster answered who may decide at a gate, off a grant of tracker.answer and a Board. hail/2 has neither: the owners decide, a member decides what they have taken up, and all of it is hails in the record."
+
+[case."deciders/033-take-up-after-answer"]
+status = "carried"
+to = ["record/take-up-of-an-ask-that-is-closed"]
+changed = "The roster answered who may decide at a gate, off a grant of tracker.answer and a Board. hail/2 has neither: the owners decide, a member decides what they have taken up, and all of it is hails in the record."
+
+[case."deciders/034-take-up-outside-grant"]
+status = "carried"
+to = ["record/take-up-outside-the-teams"]
+changed = "The roster answered who may decide at a gate, off a grant and a Board, and could meet a take-up it could not read. In hail/2 a record is read whole or not at all; a take-up that is void takes nothing up, and all of it is hails in the record."
+
+[case."deciders/037-take-up-expired"]
+status = "carried"
+to = ["record/taker-who-left-the-team"]
+changed = "The roster ended a decider's part with the until of a grant. hail/2 has no grant for deciding: a member's part hangs on their teams, which a governing hail changes, and an owner decides in any case."
+
+[case."deciders/038-take-up-narrowed-restored"]
+status = "carried"
+to = ["record/taker-who-left-the-team"]
+changed = "The roster ended a decider's part with the until of a grant. hail/2 has no grant for deciding: a member's part hangs on their teams, which a governing hail changes, and an owner decides in any case."
+
+[case."deciders/039-decider-expired-next"]
+status = "carried"
+to = ["record/taker-who-left-the-team"]
+changed = "The roster ended a decider's part with the until of a grant. hail/2 has no grant for deciding: a member's part hangs on their teams, which a governing hail changes, and an owner decides in any case."
+
+[case."deciders/040-decider-expired-owner"]
+status = "carried"
+to = ["record/taker-who-left-the-team"]
+changed = "The roster ended a decider's part with the until of a grant. hail/2 has no grant for deciding: a member's part hangs on their teams, which a governing hail changes, and an owner decides in any case."
+
+[case."deciders/041-in-one-team"]
+status = "carried"
+to = ["record/who-holds-hail-message"]
+changed = "The roster answered such a question at a gate, for one filing. In hail/2 replay asks it of no ordinary hail: the tool that sends and a reader ask it by the same entry, and a case asks it at the end of its record."
+
+[case."deciders/056-hail-org"]
+status = "carried"
+to = ["record/who-holds-hail-message"]
+changed = "The roster answered such a question at a gate, for one filing. In hail/2 replay asks it of no ordinary hail: the tool that sends and a reader ask it by the same entry, and a case asks it at the end of its record."
+
+[case."deciders/057-hail-o1"]
+status = "carried"
+to = ["record/who-reaches-the-owner"]
+changed = "The roster answered such a question at a gate, for one filing. In hail/2 replay asks it of no ordinary hail: the tool that sends and a reader ask it by the same entry, and a case asks it at the end of its record."
+
+[case."deciders/058-removed-disclosure-signer"]
+status = "later"
+why = "A disclosure and who signed it are read by the tool that shares, at the time it shares (revision 4, 6.9); replay asks nothing of a disclosure."
+
+[case."deciders/071-rev66-c7-01"]
+status = "carried"
+to = ["record/who-holds-hail-brief"]
+changed = "The roster carried a brief in with a merge and judged its issuer there. In hail/2 a brief rides on a hail, and who may send that hail is asked by the tool that sends, by this entry."
+
+[case."deciders/072-rev66-c7-02"]
+status = "carried"
+to = ["record/who-holds-hail-brief"]
+changed = "The roster carried a brief in with a merge and judged its issuer there. In hail/2 a brief rides on a hail, and who may send that hail is asked by the tool that sends, by this entry."
+
+[case."deciders/076-rev66-c7-06"]
+status = "later"
+why = "A brief that a merge would carry in: a brief is not carried, its hail is judged where it lands; what a merge brings is the fourth area's."
+
+[case."deciders/077-rev66-c7-07"]
+status = "later"
+why = "A brief that a merge would carry in: a brief is not carried, its hail is judged where it lands; what a merge brings is the fourth area's."
+
+[case."deciders/078-rev66-c7-08"]
+status = "carried"
+to = ["record/who-holds-hail-brief"]
+changed = "The roster carried a brief in with a merge and judged its issuer there. In hail/2 a brief rides on a hail, and who may send that hail is asked by the tool that sends, by this entry."
+
+[case."deciders/201-rev66-owner-merged-answer"]
+status = "later"
+why = "Whether a decision that came in by a merge counts is a rule of review and merge, the fourth area."
+
+[case."filings/002-head-moved-descendant"]
+status = "later"
+why = "That the head moved between the check and the push is met by the tool that files: it checks again on the head it lands on. Stage 4."
+
+[case."grants/032-marker-outside-only"]
+status = "carried"
+to = ["record/who-holds-hail-message"]
+changed = "The roster answered such a question at a gate, for one filing. In hail/2 replay asks it of no ordinary hail: the tool that sends and a reader ask it by the same entry, and a case asks it at the end of its record."
+
+[case."grants/035-owner-coordinator"]
+status = "carried"
+to = ["record/who-reaches-the-owner"]
+changed = "The roster answered such a question at a gate, for one filing. In hail/2 replay asks it of no ordinary hail: the tool that sends and a reader ask it by the same entry, and a case asks it at the end of its record."
+
+[case."grants/036-owner-auditor"]
+status = "carried"
+to = ["record/who-reaches-the-owner"]
+changed = "The roster answered such a question at a gate, for one filing. In hail/2 replay asks it of no ordinary hail: the tool that sends and a reader ask it by the same entry, and a case asks it at the end of its record."
+
+[case."grants/037-owner-lead-present"]
+status = "carried"
+to = ["record/who-reaches-the-owner"]
+changed = "The roster answered such a question at a gate, for one filing. In hail/2 replay asks it of no ordinary hail: the tool that sends and a reader ask it by the same entry, and a case asks it at the end of its record."
+
+[case."grants/039-owner-lead-no-org"]
+status = "carried"
+to = ["record/lead-reaches-the-owner-where-no-organisation-team-is"]
+changed = "The roster answered such a question at a gate, for one filing. In hail/2 replay asks it of no ordinary hail: the tool that sends and a reader ask it by the same entry, and a case asks it at the end of its record."
+
+[case."grants/042-warn-own-team"]
+status = "carried"
+to = ["record/who-holds-hail-warn"]
+changed = "The roster answered such a question at a gate, for one filing. In hail/2 replay asks it of no ordinary hail: the tool that sends and a reader ask it by the same entry, and a case asks it at the end of its record."
+
+[case."grants/043-warn-no-to"]
+status = "carried"
+to = ["record/who-holds-hail-warn"]
+changed = "The roster answered such a question at a gate, for one filing. In hail/2 replay asks it of no ordinary hail: the tool that sends and a reader ask it by the same entry, and a case asks it at the end of its record."
+
+[case."grants/044-warn-every-planner"]
+status = "carried"
+to = ["record/who-holds-hail-warn"]
+changed = "The roster answered such a question at a gate, for one filing. In hail/2 replay asks it of no ordinary hail: the tool that sends and a reader ask it by the same entry, and a case asks it at the end of its record."
+
+[case."grants/045-message-warning"]
+status = "carried"
+to = ["record/who-holds-hail-message"]
+changed = "The roster answered such a question at a gate, for one filing. In hail/2 replay asks it of no ordinary hail: the tool that sends and a reader ask it by the same entry, and a case asks it at the end of its record."
+
+[case."grants/052-lead-hail-owner-no-org"]
+status = "carried"
+to = ["record/lead-reaches-the-owner-where-no-organisation-team-is"]
+changed = "The roster answered such a question at a gate, for one filing. In hail/2 replay asks it of no ordinary hail: the tool that sends and a reader ask it by the same entry, and a case asks it at the end of its record."
+
+[case."grants/053-builder-answers-owner-request"]
+status = "carried"
+to = ["record/who-holds-hail-answer"]
+changed = "The roster answered such a question at a gate, for one filing. In hail/2 replay asks it of no ordinary hail: the tool that sends and a reader ask it by the same entry, and a case asks it at the end of its record."
+
+[case."grants/054-builder-unasked-owner-hail"]
+status = "carried"
+to = ["record/who-reaches-the-owner"]
+changed = "The roster answered such a question at a gate, for one filing. In hail/2 replay asks it of no ordinary hail: the tool that sends and a reader ask it by the same entry, and a case asks it at the end of its record."
+
+[case."reading-chain/030-h4-head-moved-descendant"]
+status = "later"
+why = "That the head moved between the check and the push is met by the tool that files: it checks again on the head it lands on. Stage 4."

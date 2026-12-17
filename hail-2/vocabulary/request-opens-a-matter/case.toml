@@ -1,0 +1,3 @@
+rule = "use.matter-name"
+checks = ["envelope", "vocabulary"]
+about = "A request that opens a matter: the keys of a matter stand on a hail of the work."

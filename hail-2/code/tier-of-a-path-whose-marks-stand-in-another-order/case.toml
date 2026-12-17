@@ -1,0 +1,3 @@
+entry = "define.fold"
+checks = ["code"]
+about = "The record lists a path with the letter U+1F80, an alpha with the marks U+0313 and U+0345. The change adds the path written with the alpha and the two marks the other way round. The form NFD puts marks in one order, and it is taken before the case folding turns U+0345 into a letter: the same path. Critical."

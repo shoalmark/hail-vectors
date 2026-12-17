@@ -1,0 +1,4 @@
+rule = "rule.matter"
+fact = "matter-act"
+checks = ["record"]
+about = "A bot without a grant says that one matter serves another: void. The owner says it, and it is so. Then the bot says it again: nothing changes, and the hail stands."

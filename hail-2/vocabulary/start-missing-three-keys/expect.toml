@@ -1,0 +1,17 @@
+format = 3
+verdict = "refuse"
+fault-count = 3
+file-sha256 = "ffccccc50b2c14a773a4a589da159414c236013baddefb8ba6ae9c9431203a25"
+reports = []
+
+[[faults]]
+code = "h-key-missing"
+location = "header matter"
+
+[[faults]]
+code = "h-key-missing"
+location = "header session"
+
+[[faults]]
+code = "h-key-missing"
+location = "header waiting"

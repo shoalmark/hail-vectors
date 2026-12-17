@@ -1,0 +1,4 @@
+rule = "rule.self"
+fact = "self-keys-not-ended"
+checks = ["record"]
+about = "The record lists a key as revoked that no hail ever gave; a person gives it to themself."

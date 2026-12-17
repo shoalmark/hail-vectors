@@ -1,0 +1,3 @@
+entry = "define.holds-push"
+checks = ["code"]
+about = "The builder's grant names the team rust. It pushes a lane to the repository of the organisation's team, which the team rust does not list: the grant reaches the places of the teams it names and no other. Not held."

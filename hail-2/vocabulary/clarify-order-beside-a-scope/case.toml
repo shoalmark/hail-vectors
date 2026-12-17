@@ -1,0 +1,3 @@
+rule = "define.clarify-order"
+checks = ["envelope", "vocabulary"]
+about = "A scope in clarify gives its cause and no fault: both values fit their form, so the order is judged."

@@ -1,0 +1,4 @@
+entry = "check.checkpoints"
+fact = "checkpoint-governance"
+checks = ["tree"]
+about = "hail.toml lacks the own hail of a person, and the tree holds no file for that person's profile. The governing checkpoint is asked first: the answer names its fact."

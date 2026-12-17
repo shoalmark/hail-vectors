@@ -1,0 +1,3 @@
+rule = "define.source-value"
+checks = ["envelope"]
+about = "The word alone. For another name this is a repository with no commit; no repository bears this one, and the value has no form."

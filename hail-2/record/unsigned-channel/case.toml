@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "sender-listed"
+checks = ["record"]
+about = "A channel that names no root keys. A member's hail and a bot's stand unsigned. A hail in the name of a person the channel does not list is void."

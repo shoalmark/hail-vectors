@@ -1,0 +1,3 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "Enforced signing asks for the root keys. The record is held to name them: its holder and its keys stand."

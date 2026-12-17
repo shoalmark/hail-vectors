@@ -1,0 +1,3 @@
+rule = "define.lands-once"
+checks = ["record"]
+about = "A file states an id and is refused in its own reading, for a source no line cites. The hail as it was meant lands after it with the same id: the first file holds the id, and the second is void."

@@ -1,0 +1,4 @@
+entry = "check.checkpoints"
+fact = "checkpoint-governance"
+checks = ["tree"]
+about = "The same record. hail.toml holds the own hail of morgan before that of alex: refused, the order is that of the bytes of the names."

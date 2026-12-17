@@ -1,0 +1,4 @@
+entry = "check.filing"
+fact = "filing-paths"
+checks = ["tree"]
+about = "A PROFILE is brought under events/hails: refused."

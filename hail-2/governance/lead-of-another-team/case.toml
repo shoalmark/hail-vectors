@@ -1,0 +1,4 @@
+rule = "define.teams"
+checks = ["envelope", "vocabulary", "body"]
+about = "The lead is a bot of another team."
+carries = ["teams/010-foreign-lead"]

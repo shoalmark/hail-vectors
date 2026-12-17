@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "8c244a7f891eb1565bc48ad0b78d51dc5e14c92f0e4d909388e1b3a1f9c176a7"
+reports = []
+
+[[faults]]
+code = "h-gov-key"
+location = "body kinds/planner/profile/color"

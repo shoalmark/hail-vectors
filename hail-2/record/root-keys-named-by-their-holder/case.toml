@@ -1,0 +1,3 @@
+rule = "rule.governance"
+checks = ["record"]
+about = "The other owner sends it, and is its root holder."

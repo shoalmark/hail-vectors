@@ -1,0 +1,3 @@
+rule = "define.options"
+checks = ["envelope", "vocabulary"]
+about = "Options b, c, a: a steps back."

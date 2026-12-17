@@ -1,0 +1,3 @@
+rule = "block.signature"
+checks = ["envelope"]
+about = "Two blocks, neither complete: each is named."

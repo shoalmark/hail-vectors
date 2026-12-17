@@ -1,0 +1,4 @@
+rule = "define.receipt"
+checks = ["envelope", "vocabulary"]
+about = "A receipt is not receipted."
+carries = ["edition-3/receipt-no-loop"]

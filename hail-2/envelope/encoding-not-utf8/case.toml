@@ -1,0 +1,4 @@
+rule = "define.utf8"
+checks = ["envelope"]
+about = "A byte that is not UTF-8."
+carries = ["canonical-not-utf8"]

@@ -1,0 +1,4 @@
+entry = "check.filing"
+fact = "filing-places"
+checks = ["tree"]
+about = "The commit adds a file of notes under profiles: refused, it is at the path of no checkpoint."

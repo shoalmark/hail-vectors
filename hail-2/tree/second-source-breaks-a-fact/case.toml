@@ -1,0 +1,4 @@
+entry = "check.sources"
+fact = "source-listed"
+checks = ["tree"]
+about = "The first source holds, the second names a repository that is not listed: refused, and the answer names the second."

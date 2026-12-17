@@ -1,0 +1,3 @@
+rule = "define.identities"
+checks = ["envelope", "vocabulary", "body"]
+about = "The host's identity stands on a collaborator too: in a channel, as in an organisation's record, one identity is of one holder."

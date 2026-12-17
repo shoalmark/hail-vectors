@@ -1,0 +1,3 @@
+rule = "define.covered"
+checks = ["record"]
+about = "A file with the marker VERDICT carries no key verdict: it is void by its own reading. A WILCO of a bot without a key names it in re, and the filer of its team signs the WILCO. A WILCO must be signed by its own sender where it names a VERDICT whose own reading passed; a file whose own reading did not pass is no VERDICT. The WILCO is covered as any hail of the bot, stands vouched for, and claims nothing."

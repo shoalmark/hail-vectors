@@ -1,0 +1,3 @@
+rule = "define.never-changes"
+checks = ["record"]
+about = "A governing hail of rules-version 2 stops the reading. A later commit changes the file of a hail that stood. Nothing after the stop is judged: replay names no path as changed."

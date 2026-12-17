@@ -1,0 +1,4 @@
+rule = "rule.governance"
+checks = ["record"]
+about = "The root holder changes the name of the record and signs with the root key."
+carries = ["reading-chain/003-table-row-3", "owner-keys/004-add-key"]

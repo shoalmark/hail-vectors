@@ -1,0 +1,3 @@
+rule = "define.signature"
+checks = ["record"]
+about = "No root keys are named; the hail carries a block that verifies nothing: it counts for nothing."

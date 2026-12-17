@@ -1,0 +1,4 @@
+rule = "rule.usage"
+fact = "usage-no-tie"
+checks = ["record"]
+about = "One commit brings two checkpoints, each a difference, that each name one earlier checkpoint in supersedes, and neither names the other in after. A tie: neither stands, and the earlier checkpoint counts on."

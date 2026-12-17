@@ -1,0 +1,3 @@
+entry = "define.filing-names"
+checks = ["tree"]
+about = "A member brings a hail whose matter is written with the id of another record before its reference: allowed. Of a matter of another record nothing is asked."

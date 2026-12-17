@@ -1,0 +1,3 @@
+rule = "use.copy"
+checks = ["envelope", "vocabulary"]
+about = "A marker read as INFORMATION takes the key as that does."
