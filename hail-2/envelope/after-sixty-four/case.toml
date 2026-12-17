@@ -1,0 +1,3 @@
+rule = "limit.after"
+checks = ["envelope"]
+about = "Sixty-four lines of after: the limit itself."

@@ -1,0 +1,5 @@
+rule = "rule.verdict"
+checks = ["record"]
+about = "A bot that holds a grant of forge.review for the team of the repository says ready to a submission, with its matter and its first source."
+carries = ["grants/030-ready-true"]
+changed = "The roster read a READY off a signed tag on the reviewed head. In hail/2 a ready is a VERDICT of the record on a submission that pins the head, with the same first source."

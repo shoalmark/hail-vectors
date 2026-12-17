@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "root-signed"
+checks = ["record"]
+about = "The spare signs with a byte of flags in which presence is not set."

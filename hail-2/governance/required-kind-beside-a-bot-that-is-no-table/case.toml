@@ -1,0 +1,3 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "A bot of the team is not known: it may be of the kind that is required."

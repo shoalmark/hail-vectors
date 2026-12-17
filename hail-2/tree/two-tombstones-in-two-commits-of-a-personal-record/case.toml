@@ -1,0 +1,3 @@
+entry = "check.filing"
+checks = ["tree"]
+about = "The same two tombstones, brought by the owner in two commits, one after the other: allowed. The second commit is held to the record with the first, which holds a tombstone already."

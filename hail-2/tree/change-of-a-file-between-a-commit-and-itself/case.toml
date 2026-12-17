@@ -1,0 +1,3 @@
+entry = "check.sources"
+checks = ["tree"]
+about = "The source names the change of one file from a commit to the same commit. The first is the second, and the path is a regular file in its tree: allowed."

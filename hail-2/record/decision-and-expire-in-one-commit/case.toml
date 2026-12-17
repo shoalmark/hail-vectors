@@ -1,0 +1,4 @@
+rule = "rule.expire"
+fact = "expire-no-tie"
+checks = ["record"]
+about = "One commit brings the owner's decision of an ask and the sender's EXPIRE of it, after its time. Each would close the ask: neither stands, and the ask is open. The sender's EXPIRE in the next commit closes it."

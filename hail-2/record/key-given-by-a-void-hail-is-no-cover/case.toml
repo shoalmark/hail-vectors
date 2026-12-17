@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "root-signed"
+checks = ["record"]
+about = "A governing hail that gives a bot a key carries no block and is void. The next governing hail leaves the bot without a key. Cover is read off the governing hails that stood: the bot never had it."

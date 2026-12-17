@@ -1,0 +1,4 @@
+rule = "rule.decision"
+fact = "decision-no-tie"
+checks = ["record"]
+about = "One commit brings three decisions of one ask: one for each option, and one that says later. None names another in after, so they are of one turn, and each would change the ask: all three are in a tie, the one that says later too, and none stands. A decision in the next commit finds the ask open and closes it."

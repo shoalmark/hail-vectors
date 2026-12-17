@@ -1,0 +1,4 @@
+rule = "define.header"
+checks = ["envelope"]
+about = "Parentheses are text of the value; hail/2 has no remark."
+carries = ["header-parentheses-inside-why"]

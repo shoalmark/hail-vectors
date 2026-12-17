@@ -1,0 +1,4 @@
+rule = "rule.merge-claim"
+fact = "merge-claim-by"
+checks = ["record"]
+about = "The lead of the team holds no grant of forge.merge: its claim is void."

@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "fb297d3b34287648a045d2ac5a0b981388ba4b2d4016bd07c0149175c9c0d82f"
+reports = []
+
+[[faults]]
+code = "h-role-act"
+location = "body bots/rust.planner/grants/1/act"

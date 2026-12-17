@@ -1,0 +1,4 @@
+rule = "rule.governance"
+checks = ["record"]
+about = "The third hail keeps the entry as it stood."
+carries = ["identities/014-retirement-remove-bot-keep-entry", "identities/017-restore-kept-retirement"]

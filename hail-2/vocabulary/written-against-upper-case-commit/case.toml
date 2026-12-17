@@ -1,0 +1,4 @@
+rule = "use.written-against"
+checks = ["envelope", "vocabulary"]
+about = "The value of written-against is no word the rules give it."
+carries = ["written-against-upper-case-commit"]

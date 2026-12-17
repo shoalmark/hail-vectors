@@ -1,0 +1,3 @@
+entry = "check.sources"
+checks = ["tree"]
+about = "One hail names eight sources, one of each form: a commit, a change, the change of a file, a whole file, lines, lines with a word, a hail of the record, a file of a store. The reader holds the repository, and each is what it says: allowed."

@@ -1,0 +1,4 @@
+rule = "define.allowed"
+checks = ["envelope", "vocabulary"]
+about = "The key scope stands on a DECISION alone."
+carries = ["scope-on-question"]

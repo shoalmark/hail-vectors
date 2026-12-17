@@ -1,0 +1,4 @@
+entry = "check.filing"
+fact = "filing-names"
+checks = ["tree"]
+about = "A member brings a hail whose after names the first hail and a hail that the record does not hold: refused."

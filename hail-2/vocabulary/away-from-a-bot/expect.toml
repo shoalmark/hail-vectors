@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "b1352c9e5f64777c5286faaa2dda42ee6d7d8c12b6a0a96f35c53e09af345304"
+reports = []
+
+[[faults]]
+code = "h-reserved-marker"
+location = "header marker"

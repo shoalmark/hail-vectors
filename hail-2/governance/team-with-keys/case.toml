@@ -1,0 +1,4 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "A team holds no key: a key belongs to one bot."
+carries = ["teams/040-team-keys"]

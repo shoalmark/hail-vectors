@@ -1,0 +1,3 @@
+rule = "define.profile-does"
+checks = ["record"]
+about = "The second profile of a member is redacted. The first counts again and is the profile of that person: nothing else speaks for them."

@@ -1,0 +1,3 @@
+rule = "define.owed-closes"
+checks = ["record"]
+about = "A request that its sender withdraws asks nothing of anybody; the request that takes its place does. An ask that the owner decides is owed no decision; one to which the owner says later is."

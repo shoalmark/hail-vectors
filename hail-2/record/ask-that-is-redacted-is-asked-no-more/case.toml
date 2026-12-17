@@ -1,0 +1,3 @@
+rule = "define.redaction-does"
+checks = ["record"]
+about = "A bot asks the owner for a decision, and the ask is redacted. From where the REDACTION lands the ask is as a hail that has fallen: the record holds no ask, and nothing is owed for it."

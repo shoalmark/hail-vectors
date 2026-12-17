@@ -1,0 +1,3 @@
+rule = "define.signature-label"
+checks = ["envelope", "vocabulary"]
+about = "Two signature blocks of the label SSH."

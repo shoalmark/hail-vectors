@@ -1,0 +1,3 @@
+rule = "define.values"
+checks = ["envelope", "vocabulary", "body"]
+about = "A date that is no day."

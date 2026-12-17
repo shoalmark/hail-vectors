@@ -1,0 +1,3 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "A key the table usage does not have."

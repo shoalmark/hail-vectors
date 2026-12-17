@@ -1,0 +1,3 @@
+rule = "key.decision"
+checks = ["envelope", "vocabulary"]
+about = "The value of decision does not fit its form."

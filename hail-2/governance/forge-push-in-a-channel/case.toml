@@ -1,0 +1,3 @@
+rule = "define.holders"
+checks = ["envelope", "vocabulary", "body"]
+about = "A channel has no code review of its own: the forge acts stand in an organisation's record alone. An act that may not stand asks for no key."

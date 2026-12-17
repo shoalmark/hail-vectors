@@ -1,0 +1,3 @@
+rule = "define.rules-version"
+checks = ["envelope", "vocabulary"]
+about = "A rules-version this reader holds no file for: the hail is not judged."

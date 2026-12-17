@@ -1,0 +1,3 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "Signing is faulted. Only enforced signing asks every person for a first key: nothing is asked."

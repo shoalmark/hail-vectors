@@ -1,0 +1,3 @@
+rule = "define.body"
+checks = ["envelope"]
+about = "The second body line is -----BEGIN ML DSA 87 SIGNATURE-----."

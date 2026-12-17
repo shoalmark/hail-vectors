@@ -1,0 +1,19 @@
+hail/2-draft
+id: 20261209T1004Z-person.alex-w7jx8k
+from: person.alex
+to: org.coordinator
+re: none
+marker: INFORMATION
+written-at: 2026-12-09T10:04:00Z
+after: 20261209T1001Z-person.morgan-7jx8ky d65844f05c79cdd86858bff1485a35c6d358fb9f1661994cc5415f1506bf9b1b
+after: 20261209T1003Z-person.morgan-n0bp1c 6103769dea90908157950dc263401af7aee4bd5bae2bf238fa9a65994bd6b920
+sources: 1
+[src#1] hail:20261209T1002Z-person.alex-es4ft5 222658aee7378604ac4e019afaa04e215c67d6c9aa019bf0c058efc70c00bff0
+See [src#1].
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAghjYTv56jkj123kMU1B37PRP5Uq
+fdQs2Uxe/q8A5SkHgAAAAEaGFpbAAAAAAAAAAGc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUx
+OQAAAEBkZ71SxjDu2Q450PEZoHz2hN0Nci4zJdDjuDUrX14VONeaFxYGqpQ0ePmPkR9X3e
+46PcFb/PVVl2lfi9aK4OAD
+-----END SSH SIGNATURE-----

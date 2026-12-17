@@ -1,0 +1,4 @@
+rule = "define.source-value"
+checks = ["envelope"]
+about = "A double quote and a backslash in the value."
+carries = ["edition-3/source-malformed-escaping"]

@@ -1,0 +1,3 @@
+rule = "define.lands-once"
+checks = ["record"]
+about = "One commit brings two files that state one id, and a third hail. The file at the earlier path names the third hail in after and so is read after it; the other file waits for nothing. Who holds an id is read off the paths, not off the order in which the files of a commit are read: the file at the earlier path holds it and stands, and the other is void."

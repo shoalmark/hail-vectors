@@ -1,0 +1,4 @@
+rule = "rule.matter"
+fact = "matter-act"
+checks = ["record"]
+about = "The owner's bot opens a matter and may not close it; the owner closes it."

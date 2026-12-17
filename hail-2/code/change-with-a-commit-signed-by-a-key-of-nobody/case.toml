@@ -1,0 +1,4 @@
+entry = "define.merge-commits-tied"
+fact = "merge-commits-tied"
+checks = ["code"]
+about = "The commit of the change is signed by a key that the record gives no holder: refused."

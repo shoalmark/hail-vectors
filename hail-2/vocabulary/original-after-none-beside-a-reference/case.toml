@@ -1,0 +1,3 @@
+rule = "define.original-after"
+checks = ["envelope", "vocabulary"]
+about = "The word none stands alone."

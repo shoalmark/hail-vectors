@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "f81c5a53208e629ca2649034fa3a33345c32823169b99adc8dc83be3de37b8f0"
+reports = []
+
+[[faults]]
+code = "h-gov-key"
+location = "body teams"

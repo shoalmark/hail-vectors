@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "ce06ddfc789ba103bb4e9911ac665df8fc66e294e6bd53ab10e14d1d087b5bdb"
+reports = []
+
+[[faults]]
+code = "h-address-form"
+location = "header bot"

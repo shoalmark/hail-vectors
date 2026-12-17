@@ -1,0 +1,3 @@
+entry = "check.checkpoints"
+checks = ["tree"]
+about = "A channel: its governing hail, a hail of a member's bot and the profile of the host. hail.toml holds the body of the governing hail, byte for byte, and under profiles lies the body of the profile: allowed."

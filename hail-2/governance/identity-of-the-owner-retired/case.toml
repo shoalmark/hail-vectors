@@ -1,0 +1,4 @@
+rule = "define.identities"
+checks = ["envelope", "vocabulary", "body"]
+about = "The owner's identity in use and retired."
+carries = ["teams/021-owner-retired"]

@@ -1,0 +1,4 @@
+entry = "define.merge-trailers"
+fact = "merge-trailers"
+checks = ["code"]
+about = "The merge commit carries a fourth trailer whose name begins with Hail-: refused."

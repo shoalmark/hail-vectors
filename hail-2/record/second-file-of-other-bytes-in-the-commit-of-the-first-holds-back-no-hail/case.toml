@@ -1,0 +1,4 @@
+rule = "define.landing"
+fact = "names-head"
+checks = ["record"]
+about = "The same in one commit. Of the two files with one id the one at the earlier path holds it, before any file of the commit is read; the other holds nothing, and the hail that names it waits for nothing."

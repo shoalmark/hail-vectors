@@ -1,0 +1,3 @@
+entry = "define.merge-independent"
+checks = ["code"]
+about = "Two reviewers said ready: the bot that reviews for the team, and the principal of the audit team. The commit of the change states an identity of the first as its author. The claim names the verdict of the second, who wrote nothing of the change: that verdict is the one the merge rests on, and it is independent. Allowed."

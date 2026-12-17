@@ -1,0 +1,15 @@
+hail/2-draft
+id: 20261209T1003Z-org.coordinator-n0bp1c
+from: org.coordinator sess-1
+to: rust.planner
+re: none
+marker: START
+written-at: 2026-12-09T10:03:00Z
+after: 20261209T1002Z-person.morgan-es4ft5 31cfc4e22f446b4673be42ffbd8922b02bc6cce9c096e105831441729777eb1a
+matter: 20261209T1002Z-person.morgan-es4ft5 31cfc4e22f446b4673be42ffbd8922b02bc6cce9c096e105831441729777eb1a
+bot: rust.planner
+session: sess-p2
+waiting: Lane 4 waits for a builder.
+sources: 0
+Start on lane 4.
+end hail/2-draft

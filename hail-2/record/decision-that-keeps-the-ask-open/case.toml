@@ -1,0 +1,3 @@
+rule = "define.decision-does"
+checks = ["record"]
+about = "The owner answers later, with a time, and then talk: each stands, and the ask stays open; neither names the other, for neither is in force. Then the owner answers words: that closes the ask. The owner's no closes the second ask."

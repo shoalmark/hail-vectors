@@ -1,0 +1,4 @@
+rule = "define.needed"
+checks = ["envelope", "vocabulary"]
+about = "A claim names its matter."
+carries = ["claim-without-matter"]

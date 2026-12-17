@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "names-head"
+checks = ["record"]
+about = "Of two hails in one commit that name the head, the second is unsigned: it ties with nobody. The first stands; where the second lands it names a hail that is no longer the head."

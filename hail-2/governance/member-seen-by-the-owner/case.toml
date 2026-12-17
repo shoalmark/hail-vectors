@@ -1,0 +1,3 @@
+rule = "define.member-scope"
+checks = ["envelope", "vocabulary", "body"]
+about = "An owner oversees any person."

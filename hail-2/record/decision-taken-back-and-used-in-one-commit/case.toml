@@ -1,0 +1,4 @@
+rule = "rule.claim"
+fact = "claim-no-tie"
+checks = ["record"]
+about = "The owner has said yes. One commit brings the owner's no, which names that yes in supersedes, and the bot's WILCO, which claims it: each would do to the one decision what the other forbids. A tie: neither stands, and the yes is in force, unclaimed. On a second ask one commit brings such a no and an EXPIRE of the yes, the EXPIRE at the earlier path: a tie too."

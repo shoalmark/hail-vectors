@@ -1,0 +1,3 @@
+entry = "check.checkpoints"
+checks = ["tree"]
+about = "A second governing hail stands. hail.toml holds its body: allowed."

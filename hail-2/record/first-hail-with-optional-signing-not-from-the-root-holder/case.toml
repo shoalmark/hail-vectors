@@ -1,0 +1,4 @@
+rule = "rule.genesis"
+fact = "genesis-form"
+checks = ["record"]
+about = "Signing is optional and the first hail names root keys. Its sender is a second owner: where root keys are named the first hail is of the root holder it names, and of no other owner."

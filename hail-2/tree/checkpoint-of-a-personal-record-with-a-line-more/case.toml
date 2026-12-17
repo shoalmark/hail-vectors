@@ -1,0 +1,4 @@
+entry = "check.checkpoints"
+fact = "checkpoint-governance"
+checks = ["tree"]
+about = "The same record. hail.toml holds one line more than the body of the governing hail: refused."

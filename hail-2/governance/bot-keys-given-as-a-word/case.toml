@@ -1,0 +1,4 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "Keys given as the word team: that is the one fault; what was faulted is read by no other rule."
+carries = ["grants/016-team-keys-absent"]

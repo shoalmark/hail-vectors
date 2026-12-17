@@ -1,0 +1,3 @@
+entry = "check.filing"
+checks = ["tree"]
+about = "A channel names one root key, and its host holds it. The host brings a REDACTION of a hail of a member's bot, signed with the root key, and in the same commit changes the file of that hail into its tombstone: allowed. In a channel the host brings a commit that changes a path under events."

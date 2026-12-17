@@ -1,0 +1,69 @@
+format = "record-1"
+inputs-sha256 = "854598bcf561fe3877087cc586114dc8ba81f3172041da2699f46abfcd9f1fee"
+verdict = "read"
+record-id = "ddffa035788fc58fd71a5e6273456a46bd05306e0cf8db6cb955980ffa6d0037"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+asks = 2
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "ddffa035788fc58fd71a5e6273456a46bd05306e0cf8db6cb955980ffa6d0037"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-rust.planner-es4ft5"
+sha256 = "2c9ad806c97afabe0b5006aeb124438a0fa601d221edd824db625dddda3a2d40"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-person.morgan-n0bp1c"
+sha256 = "7bffe890d6c1e2c44d7120eb097d9417371e192eac684956b06eb16c39641115"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1004Z-rust.planner-w7jx8k"
+sha256 = "84210b67cd51eda06757ec6dc6737c795a0ecc09e6eeeb874c2191d12a079003"
+result = "void"
+code = "h-withdrawal"
+
+[[hail]]
+id = "20261209T1005Z-person.morgan-3es4ft"
+sha256 = "6bed20d57c573f38082de7060f8f222f2476a44fcf096305819cc5b3d469cb89"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1006Z-rust.planner-an0bp1"
+sha256 = "93fc9bc10c7f8c9fa0edbb3cbb053d28cea1af0b777f42d8131e7b44f0fd4641"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1007Z-rust.planner-hw7jx8"
+sha256 = "86b84836fc37cb1a35c9b95657b2fc4cbdb60691a00cbdf73aa87f10ffac2104"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1008Z-rust.planner-r3es4f"
+sha256 = "95d6e6a6e8b6422cd0a051e43a6fd0ee19b535ac6909604fa7e81638ededb64c"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1009Z-rust.planner-zan0bp"
+sha256 = "afff42e000f6d8a534d3348d266b15ca2acd319ffae858176f6851244756a294"
+result = "void"
+code = "h-withdrawal"
+
+[[ask]]
+id = "20261209T1002Z-rust.planner-es4ft5"
+sha256 = "2c9ad806c97afabe0b5006aeb124438a0fa601d221edd824db625dddda3a2d40"
+state = "withdrawn"
+
+[[ask]]
+id = "20261209T1007Z-rust.planner-hw7jx8"
+sha256 = "86b84836fc37cb1a35c9b95657b2fc4cbdb60691a00cbdf73aa87f10ffac2104"
+state = "expired"

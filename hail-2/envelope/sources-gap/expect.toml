@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "a89734afcca2894d03811c33d68b2f3cdc0c5b22ae40e4a829f35d68841d98b9"
+reports = ["source-labels-not-checked"]
+
+[[faults]]
+code = "h-source-label"
+location = "source 2"

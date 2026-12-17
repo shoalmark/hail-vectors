@@ -1,0 +1,5 @@
+rule = "define.grants"
+checks = ["envelope", "vocabulary", "body"]
+about = "A pattern names addresses, never a display name."
+carries = ["names/031-pattern-by-name"]
+changed = "The roster asked whether the pattern matched; in hail/2 a word that is no address and no pattern is no value of to."

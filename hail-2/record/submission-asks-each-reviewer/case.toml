@@ -1,0 +1,3 @@
+rule = "define.submission-does"
+checks = ["record"]
+about = "A submission to two reviewers asks of each what every REQUEST asks."

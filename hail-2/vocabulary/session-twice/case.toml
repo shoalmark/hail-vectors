@@ -1,0 +1,3 @@
+rule = "define.once"
+checks = ["envelope", "vocabulary"]
+about = "The session twice: it is not compared with the sender's."

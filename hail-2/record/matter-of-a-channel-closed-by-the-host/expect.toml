@@ -1,0 +1,36 @@
+format = "record-1"
+inputs-sha256 = "cff14a215e125ac8bd1e23d5614097696eab4fcd02f85ca70b2e828b564ffec7"
+verdict = "read"
+record-id = "1318ac7cbacbe0896279e5411688e5e8bf9078e3d736a371f9ad98352c516352"
+head = "20261209T1001Z-person.ana-7jx8ky"
+matters = 1
+
+[[hail]]
+id = "20261209T1001Z-person.ana-7jx8ky"
+sha256 = "1318ac7cbacbe0896279e5411688e5e8bf9078e3d736a371f9ad98352c516352"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.bob-es4ft5"
+sha256 = "e85f7959a310b74dc2049bb7c14024cb3ad79f7186fcba806aaa60d3b85301ed"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-person.bob-n0bp1c"
+sha256 = "f3b22899231520ee89a596abc98207a49bf3d767c61937974172f574581ac042"
+result = "void"
+code = "h-matter-act"
+
+[[hail]]
+id = "20261209T1004Z-person.ana-w7jx8k"
+sha256 = "43a0a39be2f4dbaca11e9f22e2f65a085df4ef4a369dcabad89878e8be48e024"
+result = "stands"
+cover = "unsigned"
+
+[[matter]]
+id = "20261209T1002Z-person.bob-es4ft5"
+sha256 = "e85f7959a310b74dc2049bb7c14024cb3ad79f7186fcba806aaa60d3b85301ed"
+name = "m1"
+title = "The lane"
+status = "closed"

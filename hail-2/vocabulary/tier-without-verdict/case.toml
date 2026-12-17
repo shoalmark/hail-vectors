@@ -1,0 +1,3 @@
+rule = "define.needed"
+checks = ["envelope", "vocabulary"]
+about = "No verdict: that is the fault, and the tier is not judged."

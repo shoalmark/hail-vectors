@@ -1,0 +1,3 @@
+rule = "define.urls"
+checks = ["envelope", "vocabulary", "body"]
+about = "A store is named by a URL of one of the three forms."

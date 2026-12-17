@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "names-head"
+checks = ["record"]
+about = "Two hails in a tie, and a third in the same commit that names one of them: that one does not stand, so the third names no head."

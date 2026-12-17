@@ -1,0 +1,4 @@
+entry = "define.merge-parents"
+fact = "merge-parents"
+checks = ["code"]
+about = "The merge commit has three parents: refused."

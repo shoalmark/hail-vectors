@@ -1,0 +1,3 @@
+rule = "define.key-unique"
+checks = ["envelope", "vocabulary", "body"]
+about = "The whole paths are compared: keys/a-b/public stands before keys/a/public."

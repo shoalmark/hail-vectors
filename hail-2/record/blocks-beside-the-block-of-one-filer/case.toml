@@ -1,0 +1,3 @@
+rule = "define.vouched"
+checks = ["record"]
+about = "Beside the block of one filer a hail carries: a block of the other filer in the namespace of governing; a block of the other filer that does not verify; a block of the filer of another team and a block of a key of nobody. None of these is a block of a second filer of the team in the namespace of the hail: one filer vouches, and the other blocks change nothing."

@@ -1,0 +1,4 @@
+rule = "define.role-name"
+checks = ["envelope", "vocabulary", "body"]
+about = "Two spaces in a row."
+carries = ["names/009-name-double-space"]

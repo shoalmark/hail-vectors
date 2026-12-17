@@ -1,0 +1,17 @@
+hail/2-draft
+id: 20261209T1003Z-rust.helper-n0bp1c
+from: rust.helper sess-1
+to: record
+re: none
+marker: USAGE
+written-at: 2026-12-09T10:03:00Z
+after: 20261209T1001Z-person.morgan-7jx8ky 64a540dcf1e3515b2cecee6ff51f963c4b0c40d56e46c8c88b43c78a97b27e27
+bot: rust.builder
+session: sess-b1
+sources: 0
+[usage]
+mode = "delta"
+[models.model-a]
+input = 1
+output = 1
+end hail/2-draft

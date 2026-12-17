@@ -1,0 +1,5 @@
+rule = "define.dispatch"
+checks = ["envelope"]
+about = "The first line names another edition and a word."
+carries = ["frame-unknown-form-sealed"]
+changed = "hail/1 refused; hail/2 does not judge what it cannot read, and acts on nothing."

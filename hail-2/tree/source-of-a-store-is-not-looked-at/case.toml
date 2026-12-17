@@ -1,0 +1,3 @@
+entry = "check.sources"
+checks = ["tree"]
+about = "The source names a file of a listed store, with a path of dots and an ending of its own. The reader holds nothing of the store, and nothing of it is asked: no path, no ending and no byte: allowed."

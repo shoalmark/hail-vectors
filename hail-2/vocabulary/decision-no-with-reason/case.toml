@@ -1,0 +1,3 @@
+rule = "define.decision-reason"
+checks = ["envelope", "vocabulary"]
+about = "A no with its reason in the body."

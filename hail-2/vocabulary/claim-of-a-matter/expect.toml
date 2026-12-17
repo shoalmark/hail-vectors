@@ -1,0 +1,5 @@
+format = 3
+verdict = "pass"
+fault-count = 0
+file-sha256 = "66fa4165aa5269b2cdddcd06086b9f3861a2609ac4270779bee9482cbd2a5ba9"
+reports = []

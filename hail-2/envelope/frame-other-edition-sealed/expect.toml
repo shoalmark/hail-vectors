@@ -1,0 +1,9 @@
+format = 3
+verdict = "not-judged"
+fault-count = 0
+file-sha256 = "5b6379a45d7c493dd799822ff796176afbd2504ed2b77470091bd3d8945aa9dc"
+reports = ["frame-not-checked"]
+
+[[not-judged]]
+code = "h-unknown-form"
+location = "frame"

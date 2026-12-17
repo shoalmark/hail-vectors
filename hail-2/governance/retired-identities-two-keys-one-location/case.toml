@@ -1,0 +1,3 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "A slash in a name is written as it stands: two keys give one location, and the code is given there once."

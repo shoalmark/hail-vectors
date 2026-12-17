@@ -1,0 +1,4 @@
+rule = "define.source-value"
+checks = ["envelope"]
+about = "A sha256 of three characters."
+carries = ["edition-3/source-malformed-hash"]

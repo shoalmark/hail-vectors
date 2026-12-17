@@ -1,0 +1,3 @@
+entry = "check.filing"
+checks = ["tree"]
+about = "One commit brings a governing hail that changes the depth to months, and a second one that names the first in after. The first lands where the depth is of days, the second where it is of months: each lies at the path of the state where it lands: allowed."

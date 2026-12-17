@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "root-signed"
+checks = ["record"]
+about = "The spare is a security key written with one application; the block holds the same 32 bytes with another application, and its signature fits that other one."

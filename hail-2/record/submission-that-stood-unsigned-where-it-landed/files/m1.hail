@@ -1,0 +1,20 @@
+hail/2-draft
+id: 20261209T1002Z-person.morgan-es4ft5
+from: person.morgan
+to: org.coordinator
+re: none
+marker: INFORMATION
+written-at: 2026-12-09T10:02:00Z
+after: 20261209T1001Z-person.morgan-7jx8ky 48fe7e03d51e44fae7c245d60bb508ba50fe811731dbc12cc5c72521e11dd56c
+matter-name: m1
+matter-title: The lane
+matter-team: rust
+sources: 0
+The lane is open.
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAg6u9GQzqYovRS/HIAcidSGB5lIu
+K1F5RPghHfU8WSmD0AAAAEaGFpbAAAAAAAAAAGc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUx
+OQAAAECd9SQFeCPAFviW5tis2+6RRYAYZ4WYeIkV7i+o4wwNkqOqC/G1b2F2s+6T6nOkSU
+H5xbsdM6yds+77HCkeLw0I
+-----END SSH SIGNATURE-----

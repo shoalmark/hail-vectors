@@ -1,0 +1,4 @@
+entry = "check.filing"
+fact = "filing-pictures"
+checks = ["tree"]
+about = "The picture is brought under the name that the profile gives, and its bytes are others: refused."

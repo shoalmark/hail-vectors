@@ -1,0 +1,3 @@
+rule = "define.keys"
+checks = ["envelope", "vocabulary", "body"]
+about = "The root holder is an owner or the host, with optional signing too."

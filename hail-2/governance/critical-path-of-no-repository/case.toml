@@ -1,0 +1,5 @@
+rule = "define.paths"
+checks = ["envelope", "vocabulary", "body"]
+about = "A repository the record does not name."
+carries = ["tiers/013-foreign-critical-repo"]
+changed = "The roster refused a repository other than its own; hail/2 refuses one the record does not list."

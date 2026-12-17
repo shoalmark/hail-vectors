@@ -1,0 +1,4 @@
+rule = "define.merge-claim-open"
+fact = "merge-claim-open"
+checks = ["record"]
+about = "Two reviewers said ready, and the owner claimed the merge on the first verdict. Then that reviewer's key is revoked and the first verdict falls. The claim stood where it landed and stays the merge claim on the submission. A second claim, on the other ready, finds a claim there: void, for claims are counted by the submission."

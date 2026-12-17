@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "d60f6df2aefca0f16870d3d0a18ee623cd22599f5ed8824da2e07890321c010d"
+reports = []
+
+[[faults]]
+code = "h-identity-duplicate"
+location = "body people/alex/first-key/public"

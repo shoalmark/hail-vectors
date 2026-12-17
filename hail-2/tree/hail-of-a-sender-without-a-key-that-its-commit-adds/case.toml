@@ -1,0 +1,4 @@
+entry = "check.filing"
+fact = "filing-named-in-after"
+checks = ["tree"]
+about = "Where signing is optional, one commit brings a governing hail that adds a person who has no key, and a hail of that person that no key signs and that does not name the governing hail in after: refused. It leans on the hail that adds its sender, key or no key."

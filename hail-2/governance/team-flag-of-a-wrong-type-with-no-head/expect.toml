@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "127a363ec6d29be74ee529c265287df37346eba64e56b112910964fae8d3446d"
+reports = []
+
+[[faults]]
+code = "h-gov-value"
+location = "body teams/org/org"

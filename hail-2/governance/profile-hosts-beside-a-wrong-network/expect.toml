@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "0addcc35596fc856c0db262e8486bb04919c6b13f05ca0857c21faad922451d2"
+reports = []
+
+[[faults]]
+code = "h-gov-value"
+location = "body kinds/planner/profile/network"

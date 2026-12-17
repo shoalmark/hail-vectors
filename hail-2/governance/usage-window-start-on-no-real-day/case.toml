@@ -1,0 +1,3 @@
+rule = "define.values"
+checks = ["envelope", "vocabulary", "body"]
+about = "A window that begins on 30 February: that one fault, and the window is not put in order."

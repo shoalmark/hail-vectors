@@ -1,0 +1,5 @@
+rule = "rule.genesis"
+fact = "whole-chain"
+checks = ["record"]
+about = "The reader's copy does not reach back to the first commit."
+carries = ["reading-chain/013-unreadable-chain", "reading-chain/042-h11-unreadable"]

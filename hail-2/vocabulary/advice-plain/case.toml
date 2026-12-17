@@ -1,0 +1,3 @@
+rule = "marker.ADVICE"
+checks = ["envelope", "vocabulary"]
+about = "A recommendation."

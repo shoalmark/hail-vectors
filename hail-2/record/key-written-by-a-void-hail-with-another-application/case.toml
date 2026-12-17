@@ -1,0 +1,3 @@
+rule = "define.key-of-a-block"
+checks = ["record"]
+about = "An unsigned hail, void, gives a bot a security key with one application; the hail that stands gives the same 32 bytes with another. The key in force is the one the standing hail writes."

@@ -1,0 +1,3 @@
+rule = "rule.verdict"
+checks = ["record"]
+about = "An owner reviews by rule."

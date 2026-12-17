@@ -1,0 +1,4 @@
+rule = "define.body-toml"
+checks = ["envelope", "vocabulary", "body"]
+about = "A date that is no string."
+carries = ["syntax/003-date-value"]

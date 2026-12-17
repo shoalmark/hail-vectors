@@ -1,0 +1,7 @@
+rule = "block.signature"
+checks = ["envelope"]
+about = "A block of the label SSH, then one of a label of three words."
+
+[[under-rules-1]]
+code = "h-signature-label"
+location = "signature 2"

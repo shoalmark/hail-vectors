@@ -1,0 +1,3 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "A bot's key takes the namespace hail and no other (set.bot-namespace). So no filer has a key that takes another namespace: the first review asked what such a second filer would count for."

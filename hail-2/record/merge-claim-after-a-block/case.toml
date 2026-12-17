@@ -1,0 +1,4 @@
+rule = "rule.merge-claim"
+fact = "merge-claim-open"
+checks = ["record"]
+about = "A ready, then a block by another reviewer, then a claim on the ready: the ready is in force no more."

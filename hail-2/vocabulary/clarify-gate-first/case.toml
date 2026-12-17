@@ -1,0 +1,4 @@
+rule = "define.clarify-order"
+checks = ["envelope", "vocabulary"]
+about = "The bot that raised the need stands first in clarify."
+carries = ["clarify-gate-first"]

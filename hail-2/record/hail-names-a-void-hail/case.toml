@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "names-head"
+checks = ["record"]
+about = "The next hail names the void hail as its head."

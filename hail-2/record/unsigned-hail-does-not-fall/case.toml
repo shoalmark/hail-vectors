@@ -1,0 +1,3 @@
+rule = "define.cover-falls"
+checks = ["record"]
+about = "A member's hail stands unsigned. The member gets a key and signs a second hail; then the key is revoked. The signed hail falls. The unsigned one leans on no signature and stands."

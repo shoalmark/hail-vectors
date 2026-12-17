@@ -1,0 +1,3 @@
+rule = "define.falls"
+checks = ["record"]
+about = "A person's second hail names no hail before it and is void. Later the key that signed the first is revoked and the first falls. The second was void where it landed and stays void."

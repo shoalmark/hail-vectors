@@ -1,0 +1,3 @@
+rule = "define.address"
+checks = ["envelope"]
+about = "One keyword alone in to. What the word means is the vocabulary's."

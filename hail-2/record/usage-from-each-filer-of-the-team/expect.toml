@@ -1,0 +1,76 @@
+format = "record-1"
+inputs-sha256 = "e461cede6410e70bcead0463983710ca0e1ece4b3bd6c3a7eb56309e6fb04c9d"
+verdict = "read"
+record-id = "64a540dcf1e3515b2cecee6ff51f963c4b0c40d56e46c8c88b43c78a97b27e27"
+head = "20261209T1004Z-person.morgan-w7jx8k"
+checkpoints = 3
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "64a540dcf1e3515b2cecee6ff51f963c4b0c40d56e46c8c88b43c78a97b27e27"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-rust.planner-es4ft5"
+sha256 = "54ebdbf46a422733ecaa6c44c16338cdf8449f4137c185384cff54785ab18ef5"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-rust.helper-n0bp1c"
+sha256 = "bff2e3c364fd0f86cf312f140e626f4a9ea355463b82d5b82eea3b087c73ff72"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1004Z-person.morgan-w7jx8k"
+sha256 = "5f28aca519f89e5877df9971254465d4febac15265e177cb54b29bc91b16199e"
+result = "stands"
+
+[[hail]]
+id = "20261209T1005Z-rust.helper-3es4ft"
+sha256 = "eb71b3a4c55b3627ef41a8fdb9cb1ec7146242970805e5cb1ae5d16a7d2d800f"
+result = "void"
+code = "h-usage"
+
+[[hail]]
+id = "20261209T1006Z-rust.planner-an0bp1"
+sha256 = "b273663ca9a13059838d7e229ab7478a26a9268fe74d5a612e98d2940975cde9"
+result = "stands"
+cover = "unsigned"
+
+[[checkpoint]]
+id = "20261209T1002Z-rust.planner-es4ft5"
+sha256 = "54ebdbf46a422733ecaa6c44c16338cdf8449f4137c185384cff54785ab18ef5"
+bot = "rust.builder"
+session = "sess-b1"
+by = "rust.planner"
+mode = "delta"
+re = []
+at = "2026-12-09T10:02:00Z"
+adds = { "model-a" = { input = 1, output = 1 } }
+marks = []
+
+[[checkpoint]]
+id = "20261209T1003Z-rust.helper-n0bp1c"
+sha256 = "bff2e3c364fd0f86cf312f140e626f4a9ea355463b82d5b82eea3b087c73ff72"
+bot = "rust.builder"
+session = "sess-b1"
+by = "rust.helper"
+mode = "delta"
+re = []
+at = "2026-12-09T10:03:00Z"
+adds = { "model-a" = { input = 1, output = 1 } }
+marks = []
+
+[[checkpoint]]
+id = "20261209T1006Z-rust.planner-an0bp1"
+sha256 = "b273663ca9a13059838d7e229ab7478a26a9268fe74d5a612e98d2940975cde9"
+bot = "rust.builder"
+session = "sess-b1"
+by = "rust.planner"
+mode = "delta"
+re = []
+at = "2026-12-09T10:06:00Z"
+adds = { "model-a" = { input = 1, output = 1 } }
+marks = []

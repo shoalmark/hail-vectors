@@ -1,0 +1,27 @@
+complete = true
+
+[pin]
+record-id = "b762bf80e1827dffbceffaa80a33f4ade615e2ca38fa67878ce25218bd3c84f5"
+root-keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9", "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIIY2E7+eo5I9dt5DFNQd+z0T+VKn3ULNlMXv6vAOUpB4"]
+last-head = "m7"
+
+[[commit]]
+id = "c1"
+
+[[commit.adds]]
+path = "events/governance/2026/12/09/20261209T1001Z-person.morgan-7jx8ky.txt"
+file = "files/g0.hail"
+
+[[commit]]
+id = "c2"
+
+[[commit.adds]]
+path = "events/hails/2026/12/09/20261209T1002Z-person.alex-es4ft5.txt"
+file = "files/n1.hail"
+
+[[commit]]
+id = "c3"
+
+[[commit.adds]]
+path = "events/hails/2026/12/09/20261209T1003Z-person.alex-n0bp1c.txt"
+file = "files/n2.hail"

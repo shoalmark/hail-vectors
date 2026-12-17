@@ -1,0 +1,3 @@
+check = "push"
+who = "person.alex"
+branch = "refs/heads/fix/a"

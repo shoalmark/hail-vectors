@@ -1,0 +1,3 @@
+rule = "key.copy"
+checks = ["envelope", "vocabulary"]
+about = "The value of copy is the word all alone, or addresses and names."

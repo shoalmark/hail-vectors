@@ -1,0 +1,3 @@
+rule = "define.key-unique"
+checks = ["envelope", "vocabulary", "body"]
+about = "One key under two names in a person's own part."

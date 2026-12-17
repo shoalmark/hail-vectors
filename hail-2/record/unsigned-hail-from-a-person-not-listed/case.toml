@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "may-govern"
+checks = ["record"]
+about = "The sender is no person of the record."

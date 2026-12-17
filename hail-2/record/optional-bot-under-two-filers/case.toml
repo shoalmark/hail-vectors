@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "Signing is optional and root keys are named. A bot without a key whose team names two filers has cover: its hail without a block is void, one filer vouches, and with good blocks of both filers nobody covers it."

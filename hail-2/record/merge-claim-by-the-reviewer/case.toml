@@ -1,0 +1,4 @@
+rule = "rule.merge-claim"
+fact = "merge-claim-independent"
+checks = ["record"]
+about = "The owner says ready and then claims the merge. Who reviewed does not merge: void."

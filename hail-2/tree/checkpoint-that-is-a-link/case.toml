@@ -1,0 +1,4 @@
+entry = "check.checkpoints"
+fact = "checkpoint-governance"
+checks = ["tree"]
+about = "At the path hail.toml stands a link: refused."

@@ -1,0 +1,3 @@
+rule = "form.named"
+checks = ["envelope"]
+about = "A named form, and no line feed in the file."

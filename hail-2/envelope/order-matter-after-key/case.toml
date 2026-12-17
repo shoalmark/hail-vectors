@@ -1,0 +1,3 @@
+rule = "define.order"
+checks = ["envelope"]
+about = "matter stands after a key of the slot *."

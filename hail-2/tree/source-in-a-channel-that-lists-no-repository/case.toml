@@ -1,0 +1,4 @@
+entry = "check.sources"
+fact = "source-listed"
+checks = ["tree"]
+about = "A channel lists no repository, and a hail of its host names a commit of one: refused."

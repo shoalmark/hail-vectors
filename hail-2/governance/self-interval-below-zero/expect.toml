@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "f8737d56681101358af71434b925edf22254ffb53dda4584e8eacdd1e3c67da1"
+reports = []
+
+[[faults]]
+code = "h-gov-value"
+location = "body self/morgan/intervals/morgan.helper/wake-interval"

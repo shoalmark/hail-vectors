@@ -1,0 +1,3 @@
+rule = "define.cover-falls"
+checks = ["record"]
+about = "The laptop's key is revoked. The own hail it signed falls, and with it the phone's key that hail gave: the hail the phone's key signed falls too, though nobody revoked the phone's key."

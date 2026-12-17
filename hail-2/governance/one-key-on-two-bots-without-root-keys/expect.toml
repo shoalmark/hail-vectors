@@ -1,0 +1,13 @@
+format = 3
+verdict = "refuse"
+fault-count = 2
+file-sha256 = "c2aabcdfa40142f620f08ef4524ae8b3ff54c000da3d20f87d6c30532b533271"
+reports = []
+
+[[faults]]
+code = "h-gov-key"
+location = "body bots/rust.builder/keys"
+
+[[faults]]
+code = "h-gov-key"
+location = "body bots/rust.planner/keys"

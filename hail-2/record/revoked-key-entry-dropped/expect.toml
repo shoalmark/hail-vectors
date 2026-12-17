@@ -1,0 +1,21 @@
+format = "record-1"
+inputs-sha256 = "cda9445c06158e9e698158ab6f16e69438a8c4541d4ae0a750c1b022c2953abf"
+verdict = "read"
+record-id = "b762bf80e1827dffbceffaa80a33f4ade615e2ca38fa67878ce25218bd3c84f5"
+head = "20261209T1002Z-person.morgan-es4ft5"
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "b762bf80e1827dffbceffaa80a33f4ade615e2ca38fa67878ce25218bd3c84f5"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "bc3dadbecb3648dd2927997aecccb8a14401cc64e082768616901557df999764"
+result = "stands"
+
+[[hail]]
+id = "20261209T1003Z-person.morgan-n0bp1c"
+sha256 = "588297692cd3939eb79e434f566d541a304ee133f747d21b4a476557ea28cc7e"
+result = "void"
+code = "h-gov-monotone-dropped"

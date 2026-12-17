@@ -1,0 +1,4 @@
+rule = "define.identities"
+checks = ["envelope", "vocabulary", "body"]
+about = "Two identities that differ in the case of a letter are two identities."
+carries = ["syntax/010-identity-case-sensitive"]

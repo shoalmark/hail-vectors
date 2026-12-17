@@ -1,0 +1,3 @@
+rule = "rule.governance"
+checks = ["record"]
+about = "The owner names the root keys and enforces signing in one hail, which proves both keys. The hail before it stands as it stood."

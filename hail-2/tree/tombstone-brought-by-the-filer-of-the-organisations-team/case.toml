@@ -1,0 +1,3 @@
+entry = "check.filing"
+checks = ["tree"]
+about = "The filer of the organisation's team brings the same commit: allowed."

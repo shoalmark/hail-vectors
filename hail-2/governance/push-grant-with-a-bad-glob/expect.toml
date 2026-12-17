@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "b48b02bf23f11918371ae4864c68fe3c2feaecb229085de612193dc7ad1f39d4"
+reports = []
+
+[[faults]]
+code = "h-path-invalid"
+location = "body bots/rust.builder/grants/1/branches"

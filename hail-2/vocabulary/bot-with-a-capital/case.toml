@@ -1,0 +1,4 @@
+rule = "key.bot"
+checks = ["envelope", "vocabulary"]
+about = "The value of bot does not fit its form."
+carries = ["start-bot-upper-case"]

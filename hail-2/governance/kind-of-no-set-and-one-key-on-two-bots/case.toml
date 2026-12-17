@@ -1,0 +1,3 @@
+rule = "define.key-unique"
+checks = ["envelope", "vocabulary", "body"]
+about = "The kind is faulted; that one key belongs to one holder does not hang on it."

@@ -1,0 +1,77 @@
+format = "record-1"
+inputs-sha256 = "44646fea33a70260b31d3e765403e2a7b2a140a711195350aa96e1fa4805350b"
+verdict = "read"
+record-id = "a5978ee6e4bba02633b1306de72458525ae2850c0c6a8028ca4357945a24fc01"
+head = "20261209T1008Z-person.morgan-r3es4f"
+sessions = 1
+stops = 1
+owed = 0
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "a5978ee6e4bba02633b1306de72458525ae2850c0c6a8028ca4357945a24fc01"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "fea6f73be7fdf19e15f7b6574cf0706a6862f19b3b0e8d4d63c825e2b4f5d939"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-person.morgan-n0bp1c"
+sha256 = "72af0d9504409fc21584987e58ba065d72552c8beec0cde91a9daa64c080f5c7"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1004Z-person.morgan-w7jx8k"
+sha256 = "b90eb11fc2d2d33133b47d81e609f7b1d36391c2eeaf2bb07bed887eb5a26f3b"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1005Z-rust.builder-3es4ft"
+sha256 = "25cef6eca67147db9963fd982ce9e833b5396f98ab0abb43f031e7b77e38fe5d"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1006Z-person.morgan-an0bp1"
+sha256 = "44f4b66e99751d9d3f68f43289f9c254c0048e0b535f9ca7ade8eae54691b6fa"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1007Z-rust.planner-hw7jx8"
+sha256 = "dd3787062eed816d3ec8547bd9ee15b872f3f9e536b2075f288e3e09dea4cc42"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1008Z-person.morgan-r3es4f"
+sha256 = "3d9c9c333ffdc43aa2683c7fcf2d4b8e724d9110494ea055ef5ef80a62f783e5"
+result = "stands"
+
+[[hail]]
+id = "20261209T1009Z-rust.builder-zan0bp"
+sha256 = "f7fd1ab81d7c0f53a2224b20256d147140609c0321e685a7d36e59af0f814dbc"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1010Z-rust.builder-6hw7jx"
+sha256 = "3a04fde435b239844081a720cdb73a205ba5d121fe15330c56dbbc226ba18aff"
+result = "stands"
+cover = "unsigned"
+
+[[stop]]
+id = "20261209T1006Z-person.morgan-an0bp1"
+sha256 = "44f4b66e99751d9d3f68f43289f9c254c0048e0b535f9ca7ade8eae54691b6fa"
+
+[[session]]
+bot = "rust.builder"
+session = "sess-b2"
+id = "20261209T1003Z-person.morgan-n0bp1c"
+sha256 = "72af0d9504409fc21584987e58ba065d72552c8beec0cde91a9daa64c080f5c7"
+holds = []

@@ -1,0 +1,3 @@
+entry = "define.merge-own-commits"
+checks = ["code"]
+about = "The commit of the change states an identity of a member as its author. The builder submitted it, the reviewer said ready, and the bot with the grant merges it: the merger wrote nothing of it. Allowed."

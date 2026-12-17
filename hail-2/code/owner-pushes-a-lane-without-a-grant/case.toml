@@ -1,0 +1,3 @@
+entry = "define.holds-push"
+checks = ["code"]
+about = "An owner pushes refs/heads/fix/a. A person holds no grant of forge.push and pushes by rule, as a person submits: held."

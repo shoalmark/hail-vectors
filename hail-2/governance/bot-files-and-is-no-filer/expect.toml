@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "404fd75551008a193581f8cd207130e79bd9c3a5e00c1d079b4ce42c4c14cd98"
+reports = []
+
+[[faults]]
+code = "h-record-filer"
+location = "body bots/rust.builder/grants/2/teams"

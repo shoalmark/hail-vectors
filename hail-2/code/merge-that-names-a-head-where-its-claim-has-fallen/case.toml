@@ -1,0 +1,4 @@
+entry = "define.merge-claim-named"
+fact = "merge-claim-named"
+checks = ["code"]
+about = "The same record. The merger makes the merge with its new key and names the head of the record, where the claim has fallen: refused."

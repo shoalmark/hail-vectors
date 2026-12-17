@@ -1,0 +1,3 @@
+rule = "define.sessions-there"
+checks = ["record"]
+about = "Two bots of a team are each started with the same value of session: both STARTs stand. The sessions of one bot are told apart by that value; two bots may use one."

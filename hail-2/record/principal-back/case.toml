@@ -1,0 +1,3 @@
+rule = "define.presence"
+checks = ["record"]
+about = "An owner says that the organisation's principal is away, and then that it is back. The last of the two counts: it is there."

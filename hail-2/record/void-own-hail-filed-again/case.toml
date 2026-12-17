@@ -1,0 +1,3 @@
+rule = "define.lands-once"
+checks = ["record"]
+about = "A member's second own hail lands before the first and is void. The first lands and stands. The bytes of the second land again at another path. Judged afresh that file would name the standing hail and stand; its id is spent, and it is void. A third own hail names it, and so names no standing hail: void. The key that a later hail revokes signed the first own hail beside the first key, which still counts: the first own hail stands."

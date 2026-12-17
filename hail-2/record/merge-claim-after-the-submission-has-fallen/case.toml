@@ -1,0 +1,4 @@
+rule = "define.names-void"
+fact = "merge-claim-open"
+checks = ["record"]
+about = "A submission and a ready on it stand. Then the builder's key is revoked, and the submission falls. The verdict stood where it landed and is not made void. A claim on it that lands after the fall is void: the submission is there no more."

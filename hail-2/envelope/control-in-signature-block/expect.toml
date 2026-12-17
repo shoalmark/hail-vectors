@@ -1,0 +1,13 @@
+format = 3
+verdict = "refuse"
+fault-count = 2
+file-sha256 = "09c17573bebcb18adcaf85c8805b43db92732c2f219aefda78a620d47223fece"
+reports = []
+
+[[faults]]
+code = "h-control-character"
+location = "signature 1"
+
+[[faults]]
+code = "h-signature-block"
+location = "signature 1"

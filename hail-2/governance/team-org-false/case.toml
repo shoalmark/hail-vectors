@@ -1,0 +1,4 @@
+rule = "define.teams"
+checks = ["envelope", "vocabulary", "body"]
+about = "A team that says it is not the organisation's team."
+carries = ["syntax/027-two-false-org"]

@@ -1,0 +1,3 @@
+rule = "use.skills"
+checks = ["envelope", "vocabulary"]
+about = "The value of skills is no word the rules give it."

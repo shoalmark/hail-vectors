@@ -1,0 +1,9 @@
+format = 3
+verdict = "not-judged"
+fault-count = 0
+file-sha256 = "0efd660e263349e298e9b71d7ab20bbceb9d8cf714566ff6d1b0dc6e9c6b5710"
+reports = []
+
+[[not-judged]]
+code = "h-rules-version-unknown"
+location = "header marker"

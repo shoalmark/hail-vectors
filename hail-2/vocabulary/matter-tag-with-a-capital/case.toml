@@ -1,0 +1,3 @@
+rule = "key.matter-tag"
+checks = ["envelope", "vocabulary"]
+about = "The value of matter-tag does not fit its form."

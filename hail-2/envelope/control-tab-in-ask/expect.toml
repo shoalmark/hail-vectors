@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "e095c10dae5b05fd09e1ddfa7eb96fe87f8f2358ff80f84df56184153aaf2f3a"
+reports = []
+
+[[faults]]
+code = "h-control-character"
+location = "ask"

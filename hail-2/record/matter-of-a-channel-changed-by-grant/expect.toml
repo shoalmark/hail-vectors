@@ -1,0 +1,42 @@
+format = "record-1"
+inputs-sha256 = "39c4dec637c7490c7b88af0e5a7e8bf2200cf60532dbd59b6503c8766450b05e"
+verdict = "read"
+record-id = "13873cbb82a053c37120e55294c6b0b442f5a0acef46e1bfa1ed35c110379d4a"
+head = "20261209T1001Z-person.ana-7jx8ky"
+matters = 1
+
+[[hail]]
+id = "20261209T1001Z-person.ana-7jx8ky"
+sha256 = "13873cbb82a053c37120e55294c6b0b442f5a0acef46e1bfa1ed35c110379d4a"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.ana-es4ft5"
+sha256 = "d207fd3adad8c82219c3b545a0ab8ff7e2d6c8821a195363ebd9a7c053210c47"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-person.bob-n0bp1c"
+sha256 = "c0772af5f3d9ef0f0dd1033e84c0d34a57f06f7d498fb2895bb27d57e23b9b88"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1004Z-person.bob-w7jx8k"
+sha256 = "8eb1bdf92f32c74c7a1e719983aef0e8589f26d75dce5b8bfac4e68e74c32f78"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1005Z-rust.planner-3es4ft"
+sha256 = "6b9fefca41d180640b73a24981f72207785ffb9de610dd7b5dec1018ad6a6ad5"
+result = "void"
+code = "h-matter-act"
+
+[[matter]]
+id = "20261209T1002Z-person.ana-es4ft5"
+sha256 = "d207fd3adad8c82219c3b545a0ab8ff7e2d6c8821a195363ebd9a7c053210c47"
+name = "m1"
+title = "Another title"
+status = "closed"

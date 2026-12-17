@@ -1,0 +1,4 @@
+rule = "define.body"
+checks = ["envelope"]
+about = "The second body line is -----END AGE ENCRYPTED FILE-----."
+carries = ["body-frame-line-age-end"]

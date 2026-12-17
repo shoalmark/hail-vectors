@@ -1,0 +1,4 @@
+rule = "rule.matter"
+fact = "matter-shape"
+checks = ["record"]
+about = "A hail is of a matter of another record, written with that record's id. Nothing is asked of it here. A second hail would close that matter: beside a matter of another record no key stands that would change it."

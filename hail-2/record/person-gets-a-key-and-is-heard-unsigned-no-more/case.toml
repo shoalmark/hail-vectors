@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "The root holder enrols a first key for a member. The member's earlier hail stands unsigned as it stood. From there a hail in the member's name without a block is void."

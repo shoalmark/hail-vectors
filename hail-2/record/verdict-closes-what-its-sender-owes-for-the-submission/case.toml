@@ -1,0 +1,3 @@
+rule = "define.owed-closes"
+checks = ["record"]
+about = "One of the two reviewers gives a verdict on the submission. It closes what that reviewer owes for it, as a DONE would; the other still owes."

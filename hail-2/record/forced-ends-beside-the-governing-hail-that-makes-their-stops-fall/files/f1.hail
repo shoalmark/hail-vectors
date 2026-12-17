@@ -1,0 +1,20 @@
+hail/2-draft
+id: 20261209T1013Z-person.morgan-v6hw7j
+from: person.morgan
+to: rust.builder
+re: 20261209T1008Z-person.alex-r3es4f 8c17c6e5acb3a40fc94d09b1cfbcbb588a53b0cf7237224b071f17473d4b531e
+marker: FORCED END
+written-at: 2026-12-09T10:13:00Z
+after: 20261209T1008Z-person.alex-r3es4f 8c17c6e5acb3a40fc94d09b1cfbcbb588a53b0cf7237224b071f17473d4b531e
+after: 20261209T1011Z-person.morgan-dr3es4 bbbc7718f7e4a323a9adac1c971c9a3324b644124b781f30c817d358476c842c
+bot: rust.builder
+session: sess-b1
+sources: 0
+The session is ended.
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAg6u9GQzqYovRS/HIAcidSGB5lIu
+K1F5RPghHfU8WSmD0AAAAEaGFpbAAAAAAAAAAGc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUx
+OQAAAECo9DciTQ5RGN0X4wjT8mgbwXWcdNDXbLt8NEpaU5AbqSgHBmJPDbfSjclDCHFsKp
+9pms1aKjoKH5LacQKENnwO
+-----END SSH SIGNATURE-----

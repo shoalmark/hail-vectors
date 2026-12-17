@@ -1,0 +1,3 @@
+rule = "define.signature-label"
+checks = ["envelope", "vocabulary"]
+about = "A governing hail of rules-version 1 with a block of another label: this version's rule is applied to it."

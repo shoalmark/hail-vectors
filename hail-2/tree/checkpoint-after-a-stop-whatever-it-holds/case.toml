@@ -1,0 +1,3 @@
+entry = "check.checkpoints"
+checks = ["tree"]
+about = "The same record, and hail.toml holds the body of the hail before the stop. The check is not judged all the same: it says nothing of a tree whose state it does not know."

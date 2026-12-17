@@ -1,0 +1,3 @@
+rule = "define.owed-closes"
+checks = ["record"]
+about = "A request goes to two bots. One says WILCO and owes the DONE; the other declines and owes nothing. A question goes to the two: one answers; the other owes the answer still, and the answer of a third bot, which the question was not to, closes nothing and stands. A second request: the bot that says WILCO and then DONE owes nothing; the other owes its own answer."

@@ -1,0 +1,4 @@
+format = "record-1"
+inputs-sha256 = "c072b706f5f047e293ed6170100cda0b9d6265fe38c6bb70b3e648e80f5a3593"
+verdict = "halt"
+halt = "h-record-incomplete"

@@ -1,0 +1,3 @@
+rule = "rule.governance"
+checks = ["record"]
+about = "The bot is removed and its key retired."

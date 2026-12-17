@@ -1,0 +1,10 @@
+format = "record-1"
+inputs-sha256 = "3ed6eef8d66902dfc06555c86495bfe14cbe393240cfb62b547c1c938c18e9c1"
+verdict = "read"
+record-id = "b762bf80e1827dffbceffaa80a33f4ade615e2ca38fa67878ce25218bd3c84f5"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "b762bf80e1827dffbceffaa80a33f4ade615e2ca38fa67878ce25218bd3c84f5"
+result = "stands"

@@ -1,0 +1,3 @@
+rule = "slot.re"
+checks = ["envelope"]
+about = "Two lines of re with free text, the same text: the code is given once at its location."

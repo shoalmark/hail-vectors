@@ -1,0 +1,13 @@
+hail/2-draft
+id: 20261209T1005Z-rust.planner-3es4ft
+from: rust.planner sess-1
+to: rust.builder
+re: none
+marker: FORCED END
+written-at: 2026-12-09T10:05:00Z
+after: 20261209T1001Z-person.morgan-7jx8ky ae29fe8f3c50363080634b8912db94fe4643772d8cce614823dfc8a9c146b2a9
+bot: rust.builder
+session: sess-b1
+sources: 0
+The session is ended.
+end hail/2-draft

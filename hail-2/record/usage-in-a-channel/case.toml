@@ -1,0 +1,3 @@
+rule = "define.usage-may"
+checks = ["record"]
+about = "A channel. A bot files a checkpoint for itself, and the person it answers to files one for it: both stand. The host files one for another person's bot: void. The person the bot answers to withdraws the checkpoint that the bot sent: the withdrawing checkpoint stands, and the bot's counts no more."

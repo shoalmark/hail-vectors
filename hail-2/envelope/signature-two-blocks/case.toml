@@ -1,0 +1,5 @@
+rule = "block.signature"
+checks = ["envelope"]
+about = "Two signature blocks follow the frame."
+carries = ["signature-second-block"]
+changed = "hail/2 takes several blocks: a proof of possession, or several signers."

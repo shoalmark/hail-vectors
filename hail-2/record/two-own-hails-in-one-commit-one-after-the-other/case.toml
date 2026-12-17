@@ -1,0 +1,3 @@
+rule = "define.self-no-tie"
+checks = ["record"]
+about = "One commit holds a person's first hail and a second that names it, also in after: they are held against different standing hails, and both stand."

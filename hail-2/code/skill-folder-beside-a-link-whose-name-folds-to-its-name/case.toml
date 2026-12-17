@@ -1,0 +1,4 @@
+entry = "define.merge-skills"
+fact = "merge-skills"
+checks = ["code"]
+about = "The tree holds the skill folder whole and, beside it, a link named Tools/Review-Skill. Folded, the link stands at the path of the folder itself: on a file system that folds names the one would hide the other. Refused."

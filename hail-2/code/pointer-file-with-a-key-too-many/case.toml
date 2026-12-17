@@ -1,0 +1,4 @@
+entry = "define.pointer-form"
+fact = "pointer-form"
+checks = ["code"]
+about = "The table governance holds a fourth key: refused. A reader that skipped it would let the file say more than the three things it may say."

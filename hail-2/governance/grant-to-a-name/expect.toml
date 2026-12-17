@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "03cc76d49242e5e6b369c9ad8bd9b5b2d1b1170ab1bce3650e52d9dddc8939fb"
+reports = []
+
+[[faults]]
+code = "h-grant-value"
+location = "body bots/rust.planner/grants/2/to"

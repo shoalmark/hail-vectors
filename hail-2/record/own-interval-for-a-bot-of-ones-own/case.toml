@@ -1,0 +1,3 @@
+rule = "rule.self"
+checks = ["record"]
+about = "A person sets an interval for a bot that is answered by them."

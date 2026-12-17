@@ -1,0 +1,3 @@
+rule = "block.signature"
+checks = ["envelope"]
+about = "A first line of a block inside a block: one block, and it is not complete."

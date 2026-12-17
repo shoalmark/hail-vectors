@@ -1,0 +1,3 @@
+rule = "rule.merge-claim"
+checks = ["record"]
+about = "An owner submits a head, a reviewer says ready, and the same owner claims the merge. The record asks that the reviewer is neither the submitter nor the merger; that the submitter merges is no fault here. What of a merger's own commits is read off the commits is asked where the merge is checked."

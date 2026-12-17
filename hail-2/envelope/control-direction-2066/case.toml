@@ -1,0 +1,4 @@
+rule = "charset.frame-text"
+checks = ["envelope"]
+about = "U+2066 inside a body line."
+carries = ["control-direction-2066"]

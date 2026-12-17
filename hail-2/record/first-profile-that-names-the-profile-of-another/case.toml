@@ -1,0 +1,4 @@
+rule = "rule.profile"
+fact = "profile-chain"
+checks = ["record"]
+about = "A member who has no profile sends one that names the owner's profile in supersedes: void. A subject without a profile names none."

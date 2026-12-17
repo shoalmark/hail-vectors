@@ -1,0 +1,11 @@
+hail/2-draft
+id: 20261209T1003Z-person.bo-n0bp1c
+from: person.bo
+to: org.coordinator
+re: 20261209T1002Z-org.coordinator-es4ft5 6f190401f613ea9aa788ee169b53842eb373781d2cafb58bd3d3d951dcf46e6a
+marker: DECISION
+written-at: 2026-12-09T10:03:00Z
+after: 20261209T1002Z-org.coordinator-es4ft5 6f190401f613ea9aa788ee169b53842eb373781d2cafb58bd3d3d951dcf46e6a
+answer: yes
+sources: 0
+end hail/2-draft

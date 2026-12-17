@@ -1,0 +1,6 @@
+rule = "rule.governance"
+fact = "tables-kept"
+checks = ["record"]
+about = "The third hail no longer lists the retired person."
+carries = ["identities/010-retirement-drop", "identities/011-retirement-drop-and-reuse", "identities/015-drop-ordinary-forge-repair", "identities/016-restore-lost-retirement", "deciders/059-retirement-person-change"]
+changed = "The roster kept the retirement in force and refused every right until it was put back. hail/2 voids the governing hail that drops the entry, and the head before it stays in force."

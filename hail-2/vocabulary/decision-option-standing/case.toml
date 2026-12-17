@@ -1,0 +1,3 @@
+rule = "key.scope"
+checks = ["envelope", "vocabulary"]
+about = "An option, as a standing rule."

@@ -1,0 +1,78 @@
+format = "record-1"
+inputs-sha256 = "d93b178a8b6e96073314817d37b86ebbd6c4a5620ba40eee2a8e06c670c0eef1"
+verdict = "read"
+record-id = "ddffa035788fc58fd71a5e6273456a46bd05306e0cf8db6cb955980ffa6d0037"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+asks = 2
+stops = 1
+owed = 1
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "ddffa035788fc58fd71a5e6273456a46bd05306e0cf8db6cb955980ffa6d0037"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "6d9cf4bdc4199abe03ab5cb5f289a0dbc1aa41f799b919b9e48183be39a1eb31"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-rust.builder-n0bp1c"
+sha256 = "2e80c48522b211345d39e81adf4fe96147c89165c55423838b4fb6b146693558"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1004Z-person.morgan-w7jx8k"
+sha256 = "6df41af65f96b95ff7a09c15d283c643238d2b325fa4473b22bd13bbd826cca5"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1005Z-person.morgan-3es4ft"
+sha256 = "2b52d24c1fd680f6c4a39d6d3122e7908c86178e2ec1c6344af3ebe82bc3c535"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1006Z-person.morgan-an0bp1"
+sha256 = "9a5c9b952b1e0a0c1c7eb440df7804d156703ccac0b0a19fba31044ec6917f56"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1007Z-rust.helper-hw7jx8"
+sha256 = "8df383a9082ccdefdb8f491de5e7495f095a9a856c8928e4197913c112ec2858"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1008Z-person.morgan-r3es4f"
+sha256 = "5f72ffd485be7a061fb6af7ec86f450f8f1e6b40fb95cabe681345ec25e5fe99"
+result = "stands"
+cover = "unsigned"
+
+[[due]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "6d9cf4bdc4199abe03ab5cb5f289a0dbc1aa41f799b919b9e48183be39a1eb31"
+by = "rust.builder"
+what = "done"
+
+[[stop]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "6d9cf4bdc4199abe03ab5cb5f289a0dbc1aa41f799b919b9e48183be39a1eb31"
+
+[[ask]]
+id = "20261209T1003Z-rust.builder-n0bp1c"
+sha256 = "2e80c48522b211345d39e81adf4fe96147c89165c55423838b4fb6b146693558"
+state = "closed"
+decision = "20261209T1004Z-person.morgan-w7jx8k 6df41af65f96b95ff7a09c15d283c643238d2b325fa4473b22bd13bbd826cca5"
+lapsed = true
+
+[[ask]]
+id = "20261209T1007Z-rust.helper-hw7jx8"
+sha256 = "8df383a9082ccdefdb8f491de5e7495f095a9a856c8928e4197913c112ec2858"
+state = "closed"
+decision = "20261209T1008Z-person.morgan-r3es4f 5f72ffd485be7a061fb6af7ec86f450f8f1e6b40fb95cabe681345ec25e5fe99"

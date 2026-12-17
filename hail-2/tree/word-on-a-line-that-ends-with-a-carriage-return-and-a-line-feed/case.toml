@@ -1,0 +1,3 @@
+entry = "check.sources"
+checks = ["tree"]
+about = "Every line of the file ends with a carriage return and a line feed. The source names line 2 with a word that stands in it. A line ends with a line feed, and the carriage return before it is a byte of the line like any other: allowed."

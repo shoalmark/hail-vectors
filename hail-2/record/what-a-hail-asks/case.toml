@@ -1,0 +1,3 @@
+rule = "define.owed"
+checks = ["record"]
+about = "A question asks for an answer; a request for a WILCO or a DECLINED; a STOP for a DONE; a warning, and a hail that asks for a receipt, for a RECEIVED; an ask for a decision for a decision of the owners. A plain hail asks nothing, a hail to everybody asks nothing of anybody, and nobody who is named in copy owes anything."

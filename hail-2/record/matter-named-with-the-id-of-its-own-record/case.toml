@@ -1,0 +1,3 @@
+rule = "define.merge-claim-fits"
+checks = ["record"]
+about = "The submission and the claim name the matter with the id of this record before it; the verdict names it bare. It is one matter of this record however it is written: the verdict and the claim fit, and replay gives the matter of the submission as its bare reference."

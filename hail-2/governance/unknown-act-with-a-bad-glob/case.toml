@@ -1,0 +1,5 @@
+rule = "define.grants"
+checks = ["envelope", "vocabulary", "body"]
+about = "An unknown act: its grant keys are still held to their forms."
+carries = ["unknowns/017-act-malformed-branch"]
+changed = "hail/2 gives both faults."

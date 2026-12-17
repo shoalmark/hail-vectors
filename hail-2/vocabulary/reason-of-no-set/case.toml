@@ -1,0 +1,3 @@
+rule = "use.reason"
+checks = ["envelope", "vocabulary"]
+about = "The value of reason is no word the rules give it."

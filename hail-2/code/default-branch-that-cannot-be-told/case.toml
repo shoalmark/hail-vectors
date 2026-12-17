@@ -1,0 +1,4 @@
+entry = "define.default-known"
+fact = "default-known"
+checks = ["code"]
+about = "The repository names no default branch. Nobody can say which tree holds the pointer file: refused."

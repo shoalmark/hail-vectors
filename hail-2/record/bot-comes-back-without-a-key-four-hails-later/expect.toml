@@ -1,0 +1,31 @@
+format = "record-1"
+inputs-sha256 = "90144c9f5036549364159b12526e83cfef422c6814ce57156cceacb385af6e01"
+verdict = "read"
+record-id = "36024c3e0c816c936f6ee40871c71e331d9d8afa743fb4f83f70ef552e296e93"
+head = "20261209T1004Z-person.morgan-w7jx8k"
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "36024c3e0c816c936f6ee40871c71e331d9d8afa743fb4f83f70ef552e296e93"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "e70a091de4e425bf289ca6853fc138eca7ef4570451474ca4005c7355023a5b6"
+result = "stands"
+
+[[hail]]
+id = "20261209T1003Z-person.morgan-n0bp1c"
+sha256 = "375b7c22c4675045cd4205752fc6d2e7f8da730cfb92fb8398c27f74eb7cce19"
+result = "stands"
+
+[[hail]]
+id = "20261209T1004Z-person.morgan-w7jx8k"
+sha256 = "38f93baec27b3973733b54a483f15199305665d7629f1abe724232990844087e"
+result = "stands"
+
+[[hail]]
+id = "20261209T1005Z-person.morgan-3es4ft"
+sha256 = "8ea45fa19e3de263a5b109f98087f45337d0973bc3c561d37c737f2f07909c09"
+result = "void"
+code = "h-gov-cover-dropped"

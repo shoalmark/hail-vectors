@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "8cfdaf57d20cda56d7f5344f5ea6467e5e1b4632144f6da89cc40a4a25e906f0"
+reports = []
+
+[[faults]]
+code = "h-name-reserved"
+location = "body repositories/asset"

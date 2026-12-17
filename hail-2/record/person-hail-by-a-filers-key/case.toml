@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "A filer signs the hail of a person: a filer vouches for a bot without a key, and for nobody else."

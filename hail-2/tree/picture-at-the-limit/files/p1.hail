@@ -1,0 +1,19 @@
+hail/2-draft
+id: 20261209T1002Z-person.alex-es4ft5
+from: person.alex
+to: record
+re: none
+marker: PROFILE
+written-at: 2026-12-09T10:02:00Z
+after: 20261209T1001Z-person.morgan-7jx8ky b762bf80e1827dffbceffaa80a33f4ade615e2ca38fa67878ce25218bd3c84f5
+profile-for: person.alex
+sources: 0
+display-name = "Alex"
+picture = { path = "events/assets/5cdec907b45c71f1751c595a27b2f23b58ee3793b7500fcada1af13c2088071d.png", sha256 = "5cdec907b45c71f1751c595a27b2f23b58ee3793b7500fcada1af13c2088071d" }
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAghjYTv56jkj123kMU1B37PRP5Uq
+fdQs2Uxe/q8A5SkHgAAAAEaGFpbAAAAAAAAAAGc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUx
+OQAAAEAlhGSt9BFx6yxcpgckAUel8tvBRJAa/s+dCyjv1BtakGQ93yaMalG9kOa6Uv44GL
+fIVGEXJmJK90zFZbX7ejAN
+-----END SSH SIGNATURE-----

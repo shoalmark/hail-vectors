@@ -1,0 +1,17 @@
+hail/2-draft
+id: 20261209T1100Z-rust.planner-s8t9v2
+from: rust.planner sess-alpha-01
+to: bob.pm
+re: none
+marker: START
+written-at: 2026-12-09T11:00:00Z
+after: 20261209T1010Z-person.bob-p5q6r7 5555555555555555555555555555555555555555555555555555555555555555
+matter: 20261209T1005Z-person.alice-k2m3n4 2222222222222222222222222222222222222222222222222222222222222222
+bot: rust.builder
+session: sess-beta-02
+waiting: The request p5q6r7 waits for a builder.
+skills: org:skills/code-review
+skills: org:skills/release
+sources: 0
+The lane is open.
+end hail/2-draft

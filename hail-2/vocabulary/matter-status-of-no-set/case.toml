@@ -1,0 +1,3 @@
+rule = "use.matter-status"
+checks = ["envelope", "vocabulary"]
+about = "The value of matter-status is no word the rules give it."

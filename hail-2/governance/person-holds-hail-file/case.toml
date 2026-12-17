@@ -1,0 +1,4 @@
+rule = "define.holders"
+checks = ["envelope", "vocabulary", "body"]
+about = "A filer is a bot."
+carries = ["deciders/017-records-file"]

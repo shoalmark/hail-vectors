@@ -1,0 +1,4 @@
+rule = "define.grants"
+checks = ["envelope", "vocabulary", "body"]
+about = "until names a matter, never a time."
+carries = ["grants/029-until-time-past"]

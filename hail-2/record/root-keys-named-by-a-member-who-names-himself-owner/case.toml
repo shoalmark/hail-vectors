@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "may-govern"
+checks = ["record"]
+about = "A member sends a hail that makes him owner and root holder: who may govern is read off the head."

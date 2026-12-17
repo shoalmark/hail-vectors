@@ -1,0 +1,3 @@
+rule = "define.first-not-judged"
+checks = ["record"]
+about = "The record begins under a rules-version the reader holds no file for."

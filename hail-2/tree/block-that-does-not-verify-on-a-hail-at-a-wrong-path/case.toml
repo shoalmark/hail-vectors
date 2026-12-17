@@ -1,0 +1,4 @@
+entry = "check.filing"
+fact = "filing-reads"
+checks = ["tree"]
+about = "The hail lies under the folder of another day and carries a block that verifies against nothing. Its reading is asked before its path: refused for the block."

@@ -1,0 +1,18 @@
+hail/2-draft
+id: 20261209T1100Z-rust.planner-s8t9v2
+from: rust.planner sess-alpha-01
+to: bob.pm
+re: none
+marker: REQUEST
+written-at: 2026-12-09T11:00:00Z
+after: 20261209T1010Z-person.bob-p5q6r7 5555555555555555555555555555555555555555555555555555555555555555
+matter: 20261209T1005Z-person.alice-k2m3n4 2222222222222222222222222222222222222222222222222222222222222222
+sample: one
+sources: 1
+[src#1] asset:media:notes.md:2-3 sha256 6666666666666666666666666666666666666666666666666666666666666666
+Please check PR #9 and Issue #8 against the hook in [src#1].
+ask: Confirm whether the probe cap matches your workbook config.
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgRXhhbXBsZQ==
+-----END SSH SIGNATURE-----

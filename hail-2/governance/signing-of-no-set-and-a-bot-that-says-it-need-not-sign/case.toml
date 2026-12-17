@@ -1,0 +1,3 @@
+rule = "define.keys"
+checks = ["envelope", "vocabulary", "body"]
+about = "Signing is faulted; that a bot of a personal record must sign does not hang on it."

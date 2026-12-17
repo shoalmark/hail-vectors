@@ -1,0 +1,4 @@
+rule = "define.sandbox"
+checks = ["envelope", "vocabulary", "body"]
+about = "The host forge.example.org.."
+carries = ["syntax/020-host-trailing-dot"]

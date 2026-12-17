@@ -1,0 +1,4 @@
+rule = "rule.matter"
+fact = "matter-known"
+checks = ["record"]
+about = "One commit brings an opening hail and two hails of that matter, both at earlier paths. The first names nothing in after: it lands before the matter is opened, and is void. The second names the opening hail in after and lands after it."

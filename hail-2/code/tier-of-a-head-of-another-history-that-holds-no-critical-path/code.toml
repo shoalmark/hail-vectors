@@ -1,0 +1,24 @@
+name = "rust"
+default-branch = "main"
+head = "0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a"
+
+[[commit]]
+id = "0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a"
+parents = []
+tree = "t-h"
+author = "morgan@forge.example.org"
+committer = "morgan@forge.example.org"
+
+[[commit]]
+id = "1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a"
+parents = []
+tree = "t-w"
+author = "builder@bots.example.org"
+committer = "builder@bots.example.org"
+
+[tree."t-h"]
+"src/lib.rs" = { kind = "file", text = "pub fn one() -> u32 { 1 }\n" }
+".hail-record.toml" = { kind = "file", text = "[governance]\nrecord = \"https://forge.example/example-org/org-record\"\nrecord-id = \"a87c3c18552ee2c1283e17b4ba26d8717534c65e8b9c08fbf0f6977b0d5a1d95\"\nroot-keys = [\"ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9\", \"sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIBitotetTc8KfFMuMhQjbl11nQUC1m2EooUGU6vm1NWOAAAABHNzaDo=\"]\n" }
+
+[tree."t-w"]
+"src/other.rs" = { kind = "file", text = "pub fn other() {}\n" }

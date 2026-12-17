@@ -1,0 +1,4 @@
+rule = "define.source-value"
+checks = ["envelope"]
+about = "A file of a workbench names no commit."
+carries = ["pointer-workbench", "pointer-workbench-file"]

@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "record-fixed"
+checks = ["record"]
+about = "Signing was enforced; the next hail keeps every key and makes signing optional."

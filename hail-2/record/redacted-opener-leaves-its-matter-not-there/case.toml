@@ -1,0 +1,3 @@
+rule = "define.redaction-does"
+checks = ["record"]
+about = "The hail that opened a matter is redacted. A hail of that matter that landed before stands as it stood. From the REDACTION on the matter is not there: a later hail that names it is void, as after the fall of an opener, and the record has no matter."

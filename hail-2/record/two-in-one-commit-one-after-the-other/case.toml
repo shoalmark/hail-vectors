@@ -1,0 +1,3 @@
+rule = "rule.governance"
+checks = ["record"]
+about = "The second names the first, which names the head, and names it in after: both stand."

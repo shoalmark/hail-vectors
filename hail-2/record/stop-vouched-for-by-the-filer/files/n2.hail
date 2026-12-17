@@ -1,0 +1,12 @@
+hail/2-draft
+id: 20261209T1003Z-rust.helper-n0bp1c
+from: rust.helper sess-1
+to: rust.builder
+re: none
+marker: STOP
+written-at: 2026-12-09T10:03:00Z
+after: 20261209T1001Z-person.morgan-7jx8ky 6a4df616086c02cfed8994642f1603b95838ab830cd3bb71284a7a5d476246b4
+subject: lane-4
+sources: 0
+The lane is open.
+end hail/2-draft

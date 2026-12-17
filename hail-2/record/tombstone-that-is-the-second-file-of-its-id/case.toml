@@ -1,0 +1,3 @@
+rule = "define.lands-once"
+checks = ["record"]
+about = "A hail is redacted, and its file stays. A later commit brings the tombstone of that hail at the other path of the hail. The hail holds the id: the tombstone is a second file of that id and void as one, whatever it holds. Its own reading is not asked."

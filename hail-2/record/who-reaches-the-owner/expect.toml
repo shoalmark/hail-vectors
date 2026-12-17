@@ -1,0 +1,58 @@
+format = "record-1"
+inputs-sha256 = "caf9524f9c814102daa605329f695fdb555b10f96b04386cd5cdb886c7b9f04b"
+verdict = "read"
+record-id = "ddffa035788fc58fd71a5e6273456a46bd05306e0cf8db6cb955980ffa6d0037"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "ddffa035788fc58fd71a5e6273456a46bd05306e0cf8db6cb955980ffa6d0037"
+result = "stands"
+
+[[holds]]
+who = "org.coordinator"
+act = "hail.owner"
+to = "owner"
+holds = true
+
+[[holds]]
+who = "audit.auditor"
+act = "hail.owner"
+to = "owner"
+holds = true
+
+[[holds]]
+who = "rust.planner"
+act = "hail.owner"
+to = "owner"
+holds = false
+
+[[holds]]
+who = "rust.builder"
+act = "hail.owner"
+to = "owner"
+holds = false
+
+[[holds]]
+who = "person.alex"
+act = "hail.owner"
+to = "owner"
+holds = true
+
+[[holds]]
+who = "person.morgan"
+act = "hail.owner"
+to = "owner"
+holds = true
+
+[[holds]]
+who = "person.zed"
+act = "hail.owner"
+to = "owner"
+holds = false
+
+[[holds]]
+who = "org.coordinator"
+act = "hail.owner"
+to = "rust.planner"
+holds = false

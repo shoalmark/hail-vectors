@@ -1,0 +1,38 @@
+hail/2-draft
+id: 20261209T1001Z-person.ana-7jx8ky
+from: person.ana
+to: record
+re: none
+marker: GOVERNANCE
+written-at: 2026-12-09T10:01:00Z
+after: none
+sources: 0
+[record]
+spec = "hail/2-draft"
+rules-version = 1
+kind = "channel"
+name = "Workbook"
+signing = "optional"
+date-depth = "day"
+root-keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9"]
+root-holder = "person.ana"
+[people]
+[people.ana]
+standing = "host"
+[people.bob]
+standing = "member"
+origin = "Example org"
+[people.carol]
+standing = "collaborator"
+matters = ["20261209T1010Z-person.bob-p5q6r7 5555555555555555555555555555555555555555555555555555555555555555"]
+ends = "2026-12-31T00:00:00Z"
+[bots]
+[bots."rust.planner"]
+answered-by = "person.bob"
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAg6u9GQzqYovRS/HIAcidSGB5lIu
+K1F5RPghHfU8WSmD0AAAAPaGFpbC1nb3Zlcm5hbmNlAAAAAAAAAAZzaGE1MTIAAABTAAAA
+C3NzaC1lZDI1NTE5AAAAQHfKfU2KuqGR1SSlMjacZGGyY5714gL3pciBYvtQ386fqBskNR
+Q++wDHrcO5viP0OqpacPWTjJqCPael3RCL5AQ=
+-----END SSH SIGNATURE-----

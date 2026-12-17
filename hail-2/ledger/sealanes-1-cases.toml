@@ -1,0 +1,5112 @@
+# The cases of sealanes-tests and their home in hail/2. Written by make_ledger.py; not edited by hand.
+# rewrite: the rule lives on, the case is written again in the stage named and its result derived again.
+# retire: the rule is retired, the case is kept unchanged. open: revision 4 states no rule; to be decided.
+
+[meta]
+source = "sealanes-tests"
+commit = "a9f9ac1cef77884a4287e51cb96fe6772cda1ce7"
+cases = 566
+rewrite = 399
+retire = 155
+open = 12
+
+[home.gov-toml]
+kind = "rewrite"
+stage = 2
+revision-4 = ["8.4.3"]
+text = "A governance body is TOML 1.0.0 in the stated subset: no array of tables, no date or time value, no key twice, no escape of a later TOML."
+cases = 5
+
+[home.gov-unknowns]
+kind = "rewrite"
+stage = 2
+revision-4 = ["2.3", "8.4.3"]
+text = "An unknown key, an unknown value, an unknown edition or a missing required key of a governance body."
+cases = 4
+
+[home.gov-value-forms]
+kind = "rewrite"
+stage = 2
+revision-4 = ["8.4.3"]
+text = "The type and the form of a value in a governance body: a string where a table stands, a hash that is not lower-case hex."
+cases = 2
+
+[home.grant-shape]
+kind = "rewrite"
+stage = 2
+revision-4 = ["8.7"]
+text = "The keys a grant of each act takes, which of them are required, and the values each takes. `until` takes no time."
+cases = 11
+
+[home.grant-unknowns]
+kind = "rewrite"
+stage = 2
+revision-4 = ["8.7"]
+text = "An unknown act, an unknown key of a grant, a key that does not apply, a value of the wrong type. Differs: the roster let a bot read on where the check refused; hail/2 gives one result for every reader."
+cases = 13
+
+[home.grant-roles]
+kind = "rewrite"
+stage = 2
+revision-4 = ["8.2", "8.7", "8a"]
+text = "Which acts a bot of each role may hold. Differs: `hail.brief` was no act of the roster's edition and is one of hail/2."
+cases = 3
+
+[home.url-form]
+kind = "rewrite"
+stage = 2
+revision-4 = ["8.4.5"]
+text = "The forms of a repository URL."
+cases = 10
+
+[home.url-origin]
+kind = "rewrite"
+stage = 2
+revision-4 = ["8.4.5"]
+text = "When two repository URLs name one origin, and what holds for URLs of two origins."
+cases = 3
+
+[home.glob-form]
+kind = "rewrite"
+stage = 2
+revision-4 = ["8.4.5"]
+text = "The form of a path glob and of a branch glob."
+cases = 1
+
+[home.bot-pattern]
+kind = "rewrite"
+stage = 2
+revision-4 = ["8.4.5"]
+text = "What a bot pattern matches: addresses, never names."
+cases = 2
+
+[home.path-unicode]
+kind = "rewrite"
+stage = 2
+revision-4 = ["8.4.5"]
+text = "A path with a code point that Unicode 13.0.0 does not assign."
+cases = 1
+
+[home.key-form]
+kind = "rewrite"
+stage = 2
+revision-4 = ["8.4.3"]
+text = "The form of a public key: the two Ed25519 types alone, the declared length, a bot's key as its own entry. Shared team keys are gone."
+cases = 7
+
+[home.key-unique]
+kind = "rewrite"
+stage = 2
+revision-4 = ["8.4.3"]
+text = "One active key belongs to one holder: root keys, people and bots."
+cases = 3
+
+[home.identities]
+kind = "rewrite"
+stage = 2
+revision-4 = ["8.4.3"]
+text = "Committer identities: a list of strings, unique across all live and retired identities."
+cases = 7
+
+[home.address-in-governance]
+kind = "rewrite"
+stage = 2
+revision-4 = ["3.4", "8.2"]
+text = "The names of people, teams and bots in a governance body: their form and the reserved names."
+cases = 2
+
+[home.people-roles]
+kind = "rewrite"
+stage = 2
+revision-4 = ["8.1", "8.2", "8.4.3"]
+text = "The roles and standings of people, and who must hold a key. Differs: an organisation's record may list more than one owner."
+cases = 2
+
+[home.member-scope]
+kind = "rewrite"
+stage = 2
+revision-4 = ["8.4.3"]
+text = "A member's teams and overseers: never the organisation or audit team, no cycle, an overseer's teams no narrower, an order where teams overlap."
+cases = 10
+
+[home.team-shape]
+kind = "rewrite"
+stage = 2
+revision-4 = ["8.4.3"]
+text = "A team: at most one organisation and one audit team, its principal or lead, its filer, its places and critical paths by a repository's short name."
+cases = 20
+
+[home.kinds]
+kind = "rewrite"
+stage = 2
+revision-4 = ["8.4.3"]
+text = "A kind: its definition, its required flag, its classes of model and effort, and a kind no bot uses."
+cases = 7
+
+[home.kind-name]
+kind = "rewrite"
+stage = 2
+revision-4 = ["8.4.5"]
+text = "The ASCII role name of a kind: words with single spaces, one letter at least."
+cases = 6
+
+[home.profile-sandbox]
+kind = "rewrite"
+stage = 2
+revision-4 = ["8.4.5"]
+text = "The declared sandbox profile: its values, hosts with a restricted network alone, the form of a host, a bot's profile in place of its kind's."
+cases = 11
+
+[home.owner-acts]
+kind = "rewrite"
+stage = 2
+revision-4 = ["8.4.3"]
+text = "The table of owner's acts: one key, a list of strings."
+cases = 4
+
+[home.profile-display-name]
+kind = "rewrite"
+stage = 2
+revision-4 = ["8.5"]
+text = "A display name. Differs: it stands in a PROFILE hail, so the envelope's rule for characters decides."
+cases = 2
+
+[home.gov-chain]
+kind = "rewrite"
+stage = 3
+area = "governance chain and keys"
+revision-4 = ["8.4.1", "9.5.2", "9.5.3"]
+text = "A governing change is a GOVERNANCE hail on the chain, signed by a root key, judged where it lands. One that fails is void and passed over, and a key it brings verifies nothing. Differs: the roster refused every right while a change stood unhealed; hail/2 keeps the standing head in force."
+cases = 12
+
+[home.genesis-record-id]
+kind = "rewrite"
+stage = 3
+area = "governance chain and keys"
+revision-4 = ["8.1", "8.4.1", "9.5.2"]
+text = "The first GOVERNANCE hail fixes the record by its hash. A mirror or a renamed repository is the same record; another first hail is another record."
+cases = 4
+
+[home.root-keys]
+kind = "rewrite"
+stage = 3
+area = "governance chain and keys"
+revision-4 = ["8.4.1", "8.4.2", "9.5.2"]
+text = "How keys enter: the hail that turns signing on, a new root key with its proof of possession, a hail signed by the new key alone."
+cases = 5
+
+[home.root-loss]
+kind = "rewrite"
+stage = 3
+area = "governance chain and keys"
+revision-4 = ["9.5.7"]
+text = "No root key is left. Differs: the roster counted a recovery made in person; hail/2 lets no reader follow a reset by itself, readers halt until a person pins the record again."
+cases = 2
+
+[home.key-retirement]
+kind = "rewrite"
+stage = 3
+area = "governance chain and keys"
+revision-4 = ["9.5.1", "9.5.6"]
+text = "A key ends where the hail that lists it lands, whatever date a later hail claims. What landed before stands. Differs for a retired key: a verdict or a submission signed before stays in force."
+cases = 11
+
+[home.monotone-tables]
+kind = "rewrite"
+stage = 3
+area = "governance chain and keys"
+revision-4 = ["8.4.3", "9.5.2"]
+text = "The tables of retired people, identities and keys only grow: a hail that drops or alters an entry is void."
+cases = 10
+
+[home.signature-verify]
+kind = "rewrite"
+stage = 3
+area = "signing and vouching"
+revision-4 = ["9.1", "9.2"]
+text = "A signature covers the bytes of the frame, in its namespace, by an active key of the signer. Differs: the roster read the signature of a git commit."
+cases = 6
+
+[home.signing-required]
+kind = "rewrite"
+stage = 3
+area = "signing and vouching"
+revision-4 = ["9.2", "9.4"]
+text = "Where signing is on, an unsigned hail of a sender that must sign does not stand."
+cases = 2
+
+[home.vouch]
+kind = "rewrite"
+stage = 3
+area = "signing and vouching"
+revision-4 = ["9.2"]
+text = "A filer's signature vouches for a bot without a key, and for no other: not for a keyed bot, not in place of the sender's own."
+cases = 2
+
+[home.filer-scope]
+kind = "rewrite"
+stage = 3
+area = "signing and vouching"
+revision-4 = ["8.7"]
+text = "A filer lands the hails of its teams' senders. Differs: the scope is the sender's team, not a folder."
+cases = 2
+
+[home.hail-acts]
+kind = "rewrite"
+stage = 3
+area = "acts on hails, matters, asks and sessions"
+revision-4 = ["8.7", "9.5.6"]
+text = "Who may send which marker to whom, judged by the grants in force where the hail lands. A grant removed before the landing no longer works."
+cases = 7
+
+[home.hail-owner-rule]
+kind = "rewrite"
+stage = 3
+area = "acts on hails, matters, asks and sessions"
+revision-4 = ["6.7", "8.7"]
+text = "Who may hail the owner by rule, and who may answer a person. Differs: a lead also may while the organisation's principal is away."
+cases = 9
+
+[home.until-matter]
+kind = "rewrite"
+stage = 3
+area = "acts on hails, matters, asks and sessions"
+revision-4 = ["8.6.2", "8.7"]
+text = "A grant with `until` ends for good where its matter is closed, also inside one push. Differs: `until` names a matter of the record, not a tracker, and a matter does not open again."
+cases = 7
+
+[home.decisions]
+kind = "rewrite"
+stage = 3
+area = "acts on hails, matters, asks and sessions"
+revision-4 = ["6.8", "6.9", "10b"]
+text = "Who decides an ask, a second answer, a take-up and a hand-back, a disclosure. Differs: all of it is hails in the record."
+cases = 18
+
+[home.wake]
+kind = "rewrite"
+stage = 3
+area = "acts on hails, matters, asks and sessions"
+revision-4 = ["8.7", "10.3"]
+text = "Who may start a session of which bot, the cap of sessions, and what a START carries."
+cases = 17
+
+[home.brief-issuers]
+kind = "rewrite"
+stage = 3
+area = "acts on hails, matters, asks and sessions"
+revision-4 = ["8.7", "8a"]
+text = "Who may issue a brief to whom. Differs: a brief is not carried in by a merge; its hail is judged where it lands."
+cases = 5
+
+[home.forge-push]
+kind = "rewrite"
+stage = 3
+area = "code review and merge"
+revision-4 = ["8.4.5", "8.7"]
+text = "Which branches a holder of `forge.push` may push, in which places; never the default branch or a name that folds to it."
+cases = 10
+
+[home.tier]
+kind = "rewrite"
+stage = 3
+area = "code review and merge"
+revision-4 = ["8.8.2"]
+text = "The tier of a code change. Differs: the built-in critical paths name no vendor's files (a deployment lists them), the security tag is a matter's and stays, and the records tier is `events/` and the checkpoints."
+cases = 32
+
+[home.independence]
+kind = "rewrite"
+stage = 3
+area = "code review and merge"
+revision-4 = ["8.8.3"]
+text = "The reviewer is not the submitter, the merger or an author of the change, nor started by them for a critical change. Differs: a commit attributed to nobody is answered for by the submitter."
+cases = 12
+
+[home.verdict-in-force]
+kind = "rewrite"
+stage = 3
+area = "code review and merge"
+revision-4 = ["8.8.3"]
+text = "A verdict counts where it is a standing VERDICT hail of the organisation's record, signed by its sender, pinning the reviewed head, of a tier high enough. Differs: no tag is read."
+cases = 9
+
+[home.merge]
+kind = "rewrite"
+stage = 3
+area = "code review and merge"
+revision-4 = ["8.8.3"]
+text = "The merge claim and the merge commit: exact parents, the tree of the reviewed head, the merger's signature, the two trailers. Differs: the Owner's merge takes a claim too, and a squash or a rebase is no merge."
+cases = 14
+
+[home.check-source]
+kind = "rewrite"
+stage = 3
+area = "code review and merge"
+revision-4 = ["8.8.2"]
+text = "A change is judged by the default branch's pointer file, record and checker, never by its own."
+cases = 4
+
+[home.skills-integrity]
+kind = "rewrite"
+stage = 3
+area = "code review and merge"
+revision-4 = ["8.8.2"]
+text = "A skill folder holds SKILL.md and regular files alone."
+cases = 10
+
+[home.landing]
+kind = "rewrite"
+stage = 3
+area = "landing order, redaction and the two rewrites"
+revision-4 = ["10.1"]
+text = "A record's branch grows by single-parent commits. Differs: a merge commit there is not read against its first parent; replay judges nothing at or after it."
+cases = 9
+
+[home.events-add-only]
+kind = "rewrite"
+stage = 3
+area = "landing order, redaction and the two rewrites"
+revision-4 = ["8.3", "10.1"]
+text = "Nothing under `events/` is changed or deleted, also not within one push and put back. Replay reads the blob that landed first."
+cases = 8
+
+[home.events-tree]
+kind = "rewrite"
+stage = 3
+area = "landing order, redaction and the two rewrites"
+revision-4 = ["8.3"]
+text = "A hail's path holds a regular file: no link, no submodule."
+cases = 4
+
+[home.events-path]
+kind = "rewrite"
+stage = 3
+area = "landing order, redaction and the two rewrites"
+revision-4 = ["8.3"]
+text = "A hail stands at the one path its id and marker give."
+cases = 2
+
+[home.checkpoint-exact]
+kind = "rewrite"
+stage = 3
+area = "landing order, redaction and the two rewrites"
+revision-4 = ["8.3"]
+text = "`hail.toml` equals what replay gives: a filing cannot change the governance by writing the checkpoint."
+cases = 1
+
+[home.rewrites]
+kind = "rewrite"
+stage = 3
+area = "landing order, redaction and the two rewrites"
+revision-4 = ["10.1"]
+text = "A rewritten branch: readers halt until a person pins the record again."
+cases = 2
+
+[home.chain-incomplete]
+kind = "rewrite"
+stage = 3
+area = "landing order, redaction and the two rewrites"
+revision-4 = ["9.5.7", "10.1"]
+text = "A clone that lacks the chain back to the first hail."
+cases = 2
+
+[home.send-recheck]
+kind = "rewrite"
+stage = 4
+revision-4 = ["11.1"]
+text = "The head moved between the check and the push: the tool checks again on the head it lands on."
+cases = 3
+
+[home.start-skills]
+kind = "rewrite"
+stage = 4
+revision-4 = ["8.8.2", "10.3"]
+text = "A starter loads skills from the default branch's committed tree, and no unlisted skill."
+cases = 2
+
+[home.act-check]
+kind = "rewrite"
+stage = 4
+revision-4 = ["8a"]
+text = "The sender's check of a brief at sending."
+cases = 1
+
+[home.no-roster-file]
+kind = "retire"
+revision-4 = ["8.3", "8.4", "8.8.1"]
+text = "hail/2 has no roster file. The governance is the standing GOVERNANCE hail of the record, `hail.toml` is its generated copy, and a code repository holds a pointer file alone. Nothing is discovered by a file's name, and no second roster stands in a repository."
+cases = 11
+
+[home.no-unhealed]
+kind = "retire"
+revision-4 = ["9.5.3"]
+text = "hail/2 has no unhealed change and no healing commit: a void governing hail is passed over."
+cases = 3
+
+[home.no-removal]
+kind = "retire"
+revision-4 = ["8.3", "10.1"]
+text = "A record's governance is not removed and put back: `events/` only grows."
+cases = 2
+
+[home.no-trusted-file]
+kind = "retire"
+revision-4 = ["8.4.3"]
+text = "No file is trusted by a hash line that changes with it in one commit: keys stand in governing hails, and a kind's definition is pinned across repositories."
+cases = 10
+
+[home.no-signers-file]
+kind = "retire"
+revision-4 = ["8.4.3"]
+text = "hail/2 has no signing-keys file: each key is an entry of a governing hail, written as the exact public key."
+cases = 4
+
+[home.no-carried-commit]
+kind = "retire"
+revision-4 = ["9.1", "10.1"]
+text = "A hail is signed as a file. No signed commit is carried in by a merge, so nothing is asked of a carried commit's parents, tree or history."
+cases = 45
+
+[home.no-commit-signature]
+kind = "retire"
+revision-4 = ["8.8.3", "9.1"]
+text = "hail/2 asks a signature of no commit but the merge commit, and attributes no commit of a record to an identity."
+cases = 4
+
+[home.no-folders]
+kind = "retire"
+revision-4 = ["8.3", "8.4.3"]
+text = "No folder is declared: every record has one layout, a record is one repository, and a team's places are repositories by short name."
+cases = 10
+
+[home.filing-adds-hails-only]
+kind = "retire"
+revision-4 = ["8.3", "8.7", "8.8.2"]
+text = "A filing adds hail files under `events/` and nothing else. It has no granted folder to leave and no listed path or tagged tracker to touch; listed paths and the security tag stay rules of a code change's tier."
+cases = 17
+
+[home.no-tracker]
+kind = "retire"
+revision-4 = ["8.6"]
+text = "Trackers are retired: work is a matter of the record. No tracker folder, id prefix or tracker tool is read."
+cases = 11
+
+[home.until-same-record]
+kind = "retire"
+revision-4 = ["8.6.2", "8.6.3", "8.7"]
+text = "What a grant's `until`, a take-up or a tier depends on lies in the same record. It cannot be unreadable, kept elsewhere, or named by a prefix."
+cases = 11
+
+[home.no-ready-tag]
+kind = "retire"
+revision-4 = ["8.8.3"]
+text = "No verdict tag is pushed or read: a verdict is a hail."
+cases = 5
+
+[home.no-extension]
+kind = "retire"
+revision-4 = ["2.3"]
+text = "hail/2 has no extension tables: the roster and its hail extension are one contract, which grows by its vocabulary and its rules-version."
+cases = 15
+
+[home.no-names-in-governance]
+kind = "retire"
+revision-4 = ["8.4.3", "8.5"]
+text = "A person or a bot has no name key in the governance: the address is the key, and a display name stands in a PROFILE hail."
+cases = 6
+
+[home.no-sealing-key]
+kind = "retire"
+revision-4 = ["9a"]
+text = "This edition has no sealing key: confidential hails are not in it."
+cases = 1
+
+[home.q-hail-owner-grant]
+kind = "rewrite"
+stage = 2
+revision-4 = ["8.7"]
+text = "Decided by the draft's owner on 8 Dec 2026: `hail.owner` is held by rule alone, and a grant that names it is refused wherever it stands. Differs: the roster refused it on a builder and let it stand without effect on a principal, a lead and a decider. A grant without effect misleads who reads the governance."
+cases = 4
+
+[home.q-member-acts]
+kind = "rewrite"
+stage = 2
+revision-4 = ["8.2", "8.7"]
+text = "Decided by the draft's owner on 8 Dec 2026, after the Owner's ruling on merge: a person holds no forge.push (people submit by rule), no hail.file (a filer is a bot) and no hail.answer, as in the roster."
+cases = 3
+
+[home.member-merge]
+kind = "rewrite"
+stage = 3
+area = "code review and merge"
+revision-4 = ["8.7", "8.8.3"]
+text = "The Owner's ruling of 8 Dec 2026: a member with the grant to merge may merge, person or bot. The claim and the merge commit of such a holder follow the rules of every holder: no critical change, none that holds the holder's own commits, and only within the holder's scope. Differs from revision 4, which named an owner or a bot."
+cases = 4
+
+[home.q-identity-compare]
+kind = "rewrite"
+stage = 2
+revision-4 = ["8.4.3"]
+text = "Decided by the draft's owner on 8 Dec 2026: two identities compare byte for byte, as in the roster."
+cases = 1
+
+[home.q-definition-mismatch]
+kind = "rewrite"
+stage = 3
+area = "code review and merge"
+revision-4 = ["8.4.3", "8.8.2"]
+text = "Decided by the draft's owner on 8 Dec 2026, to be written in stage 3: the path of a kind's pinned definition is a critical path, and a file that is absent, no regular file or of another hash is a mismatch that a starter refuses (the starter's duty stands in stage 4). Differs: no commit on a chain is judged by it."
+cases = 7
+
+[home.q-pointer-file]
+kind = "open"
+stage = 3
+area = "code review and merge"
+revision-4 = ["8.8.1"]
+text = "The pointer file of a code repository: revision 4 does not say what holds for a name that folds to it, a link or a submodule at its path, a file that is not TOML, or a repository that no team's places list."
+cases = 7
+
+[home.q-default-branch]
+kind = "open"
+stage = 3
+area = "code review and merge"
+revision-4 = ["8.8.2"]
+text = "Revision 4 does not say what a reader does that cannot tell the default branch."
+cases = 1
+
+[home.q-who-lands]
+kind = "open"
+stage = 3
+area = "signing and vouching"
+revision-4 = ["8.3", "8.7", "9.5"]
+text = "Revision 4 names who may add a file at filing, and replay judges signatures and order alone. It does not say whether a validly signed hail that another account landed stands, nor who lands a person's hail in an organisation's record."
+cases = 4
+
+[[case]]
+case = "carried-parents/101-rev66-c4-01"
+manifest-sha256 = "ea84eafa0ec611f111683bb88289db2e8c1e5a5a02fde9965c5f59bd584d704e"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/ok"
+home = "no-carried-commit"
+
+[[case]]
+case = "carried-parents/102-rev66-c4-02"
+manifest-sha256 = "0386e4b9c2923e3d359bdce9a8aec0e93d460d109392c036fd40249d0671ae03"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/ok"
+home = "no-carried-commit"
+
+[[case]]
+case = "carried-parents/103-rev66-c4-03"
+manifest-sha256 = "7354a16691961ff8e2c498a8794f3b6ce80891874d3b4c5c7bc01330b2823e21"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-history"
+home = "no-carried-commit"
+
+[[case]]
+case = "carried-parents/104-rev66-c4-04"
+manifest-sha256 = "a764145ca7848d392e5949e250d8f4f1b7825409ad19d991f13f9022fab1d785"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-reachable"
+home = "no-carried-commit"
+
+[[case]]
+case = "carried-parents/105-rev66-c4-05"
+manifest-sha256 = "d8a9385c4a7348c303efbe2ba32c3cd41ebbbecede5aa8dfb2640ad77b7bec1a"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-reachable"
+home = "no-carried-commit"
+
+[[case]]
+case = "carried-parents/106-rev66-c4-06"
+manifest-sha256 = "07bc6a9a0701ef4e20473412633fa73cfc9876b6d9c94b811101809a741e7e76"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-parent"
+home = "no-carried-commit"
+
+[[case]]
+case = "carried-parents/107-rev66-c4-07"
+manifest-sha256 = "db8bd4c2894ec506cb5f6fe7fed022c55374e78cfef10a685b360c4b2c572b9c"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-parent"
+home = "no-carried-commit"
+
+[[case]]
+case = "carried-parents/108-rev66-c4-08"
+manifest-sha256 = "45234e2025f7ad4b85766f0f2ef91f8986beb774176039280f7af3e1ebd5eada"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-history"
+home = "no-carried-commit"
+
+[[case]]
+case = "carried-parents/109-rev66-c4-09"
+manifest-sha256 = "03cb63bdf6619ae0fd8d1b2ddb866051af26a191baa1d71865ce17068649548a"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/ok"
+home = "no-carried-commit"
+
+[[case]]
+case = "carried-parents/110-rev66-c4-10"
+manifest-sha256 = "3046803fab83bda34bd16707b2ccb8e3c6cc194a3e682a62432e2abd19c304c3"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-empty"
+home = "no-carried-commit"
+
+[[case]]
+case = "carried-parents/202-readd-deleted"
+manifest-sha256 = "3b087bec6442371fae79f100d091a2da3d4e1b243cc34cba8d057e6e1614ac5c"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-history"
+home = "no-carried-commit"
+
+[[case]]
+case = "carried-parents/203-mode-change-restored"
+manifest-sha256 = "90dd37ad9b7f98fae63f52747b9e76853436b954b2e781e257702e702a6abe2e"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-history"
+home = "no-carried-commit"
+
+[[case]]
+case = "carried-parents/204-type-change-restored"
+manifest-sha256 = "f2b0edf8aa4b0f94845f090902605c8c452b6e4d830b51f1835279a781afb40d"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-history"
+home = "no-carried-commit"
+
+[[case]]
+case = "carried-parents/205-delete-recreate-restored"
+manifest-sha256 = "39f93d82337e85176fca51c199d053d69f2ad742c00d341fefd7a16f0538e4ce"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-history"
+home = "no-carried-commit"
+
+[[case]]
+case = "carried-parents/206-parent-only-on-side-ancestry"
+manifest-sha256 = "bc7889b9b6e54db8da9c61ef4089feba3e7f0623f3b211c339c754858502d58d"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-parent"
+home = "no-carried-commit"
+
+[[case]]
+case = "carried-parents/207-already-reachable-unchanged-path"
+manifest-sha256 = "a4e7d1e7aec59542de1c8d5460ae1acdfd5c2959eaf675f444afaa55ab2345e9"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-reachable"
+home = "no-carried-commit"
+
+[[case]]
+case = "carried-parents/208-unreadable-ancestry"
+manifest-sha256 = "7a00fe32b6f260b824d850f5dab43d92e48c2636d929ac5afbe42d2f05c6c6a8"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-parent"
+home = "no-carried-commit"
+
+[[case]]
+case = "carried-parents/209-unreadable-entry"
+manifest-sha256 = "f652f70245e644fc38709287a08dd458e594c2e776d84287c69e91342eb5811f"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-history"
+home = "no-carried-commit"
+
+[[case]]
+case = "carried-parents/210-rename-destination-changed"
+manifest-sha256 = "24acc420745920ca9a7afdaa82ddcbe2e0728f9996e040fd3814447afb028c79"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-history"
+home = "no-carried-commit"
+
+[[case]]
+case = "carried-sequences/101-rev66-c5-01"
+manifest-sha256 = "3c8f1ef2c234fde220df00102403a4a23dfa91a602eb1e624391116da98af65a"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/ok"
+home = "no-carried-commit"
+
+[[case]]
+case = "carried-sequences/102-rev66-c5-02"
+manifest-sha256 = "050c5b16eee24c32960b50ae1e70443f35f998fe7897a59e9545bff5fafd8d9a"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-parent"
+home = "no-carried-commit"
+
+[[case]]
+case = "carried-sequences/103-rev66-c5-03"
+manifest-sha256 = "e5ada71840dfb386f81beaa9e7f6f794aa73fec10289daec78d20c3669e10ae7"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-parent"
+home = "no-carried-commit"
+
+[[case]]
+case = "carried-sequences/104-rev66-c5-04"
+manifest-sha256 = "b2646ca856808fe97ce9d49c05905325edbc36097619238fee16260890fc400d"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/ok"
+home = "no-carried-commit"
+
+[[case]]
+case = "carried-sequences/105-rev66-c5-05"
+manifest-sha256 = "e9437d98ed6c9347031378b697da53f717fc6f5827e73ede608078ddfb9f4817"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/ok"
+home = "no-carried-commit"
+
+[[case]]
+case = "carried-sequences/106-rev66-c5-06"
+manifest-sha256 = "0cc934c9b929a438e4684bbf47491fd9e6cdf700f10eadf24501f711aa9dc5e0"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-parent"
+home = "no-carried-commit"
+
+[[case]]
+case = "carried-sequences/201-two-independent-hail-additions"
+manifest-sha256 = "2d14c8f52835ac9cd72b04ce418cbd9e1271d6e87e5bd05b5aa9c7394bd7aa6b"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/ok"
+home = "landing"
+
+[[case]]
+case = "carried-signatures/001-filer-signed-ordinary"
+manifest-sha256 = "2988bb5ddb6c6816170f89c7ed986ce174f5eb2761f0f75dccfb76e2ed6776b2"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/ok"
+home = "signature-verify"
+
+[[case]]
+case = "carried-signatures/101-rev66-c2-01"
+manifest-sha256 = "7e70bdb0bc5f1cc0b596f6a33092386e0856bb13c11b47c6e25fc12c1784c215"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-signature"
+home = "signing-required"
+
+[[case]]
+case = "carried-signatures/102-rev66-c2-02"
+manifest-sha256 = "de5e045b854af1d651fad61ea1dc141b206f43b98346209a6bcfc8c774a598fe"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-signature"
+home = "signature-verify"
+
+[[case]]
+case = "carried-signatures/103-rev66-c2-03"
+manifest-sha256 = "b34cf0e9f6c290d65f974d25e040d2374cd7af6ef35f1117fbe947ac53536364"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-signature"
+home = "signature-verify"
+
+[[case]]
+case = "carried-signatures/104-rev66-c2-04"
+manifest-sha256 = "495f1350577e11d922e1df7b6ba5f9e99ab5de301ff257df6780ee110258175e"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-signature"
+home = "signature-verify"
+
+[[case]]
+case = "carried-signatures/105-rev66-c2-05"
+manifest-sha256 = "c58f8eadecbceb56f09193a618b35a887acab229c9c4589607a3c03ae3117ecc"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-issuer"
+home = "vouch"
+
+[[case]]
+case = "carried-signatures/106-rev66-c2-06"
+manifest-sha256 = "54e068bfda50810d5aa4bdef18cd57b7fdf6abf489807efe45cee3b1e93f5bb7"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-request"
+home = "no-carried-commit"
+
+[[case]]
+case = "carried-signatures/107-rev66-c2-07"
+manifest-sha256 = "2c80b4bd6fd468bc0ee078a5b81e22ce7f136604049f5652d3e70ad7766b53b0"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/retired"
+home = "key-retirement"
+
+[[case]]
+case = "carried-signatures/108-rev66-c2-08"
+manifest-sha256 = "be4386310fce0be3c15477243a8afd9b76da92e63d07d3f570315f0b8b5a5f2e"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-signature"
+home = "key-retirement"
+
+[[case]]
+case = "carried-signatures/109-rev66-c2-09"
+manifest-sha256 = "b460082a37903e25e53eedf1ada8a2c240d3ff5649412b9c132b8cf3e42a0108"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/ok"
+home = "key-retirement"
+
+[[case]]
+case = "carried-signatures/113-rev66-c2-13"
+manifest-sha256 = "1b45ca74555a60f388dcca1dd2629acdeb37c16e03f2c06320415ea54d8cd79d"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-signature"
+home = "no-carried-commit"
+
+[[case]]
+case = "carried-signatures/114-rev66-c2-14"
+manifest-sha256 = "b5713c8999b15a927ede252c6a5c3f822c78ec1c0d07794f8beb0baa06bac359"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-signature"
+home = "vouch"
+
+[[case]]
+case = "carried-signatures/116-rev66-c2-16"
+manifest-sha256 = "ebd18e1a79387eee3b9b6b6faf59de0d70b0fae4108d2c0c1274856ed432db28"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-signature"
+home = "no-carried-commit"
+
+[[case]]
+case = "carried-signatures/204-historical-retirement"
+manifest-sha256 = "19c80e5106ec96fc2d196d6f134310335a8085d2dbf647eeae7a5da0100801fb"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/ok"
+home = "key-retirement"
+
+[[case]]
+case = "carried-trees/101-rev66-c3-01"
+manifest-sha256 = "46f2c58e5a4792ba2cf92744d20206628df358344a22b8edc788b8fa401c5f2b"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-tree"
+home = "no-carried-commit"
+
+[[case]]
+case = "carried-trees/102-rev66-c3-02"
+manifest-sha256 = "f6a8e338b8e9d641aec5899114a2185266a98866a226d43ded6de6eccdace631"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-tree"
+home = "no-carried-commit"
+
+[[case]]
+case = "carried-trees/103-rev66-c3-03"
+manifest-sha256 = "381a95663544b286601240b4f30838612b30b4633ee621eababed4189188017a"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-tree"
+home = "no-carried-commit"
+
+[[case]]
+case = "carried-trees/104-rev66-c3-04"
+manifest-sha256 = "cfbbe21ffeee21e9bba2b9067c455eb7e2a04c52c305966d853430f84b64e824"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/ok"
+home = "no-carried-commit"
+
+[[case]]
+case = "carried-trees/105-rev66-c3-05"
+manifest-sha256 = "1d3612b39e5d84b3127ac4266ebb635e3059ed22d0148182081a320b0e14eac2"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-tree"
+home = "no-carried-commit"
+
+[[case]]
+case = "carried-trees/106-rev66-c3-06"
+manifest-sha256 = "9a8fa8c4887e7aee2a67114dd249592ff5f5021eb029ce9516c9823d6918ba97"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/ok"
+home = "no-carried-commit"
+
+[[case]]
+case = "carried-trees/107-rev66-c3-07"
+manifest-sha256 = "a8f2111620660ecbb244c4f78e945af43189a397d454f96a2019896201c20c55"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/ok"
+home = "no-carried-commit"
+
+[[case]]
+case = "carried-trees/108-rev66-c3-08"
+manifest-sha256 = "8b41771ea3737f7056d687da3da440991b6b074e9534d81e041d99be2065b488"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-tree"
+home = "no-carried-commit"
+
+[[case]]
+case = "carried-trees/109-rev66-c3-09"
+manifest-sha256 = "1afb422735d2f1eb1e5361e1d5163e8ce8269b277232ff5b2005dbc4e22dfe3c"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/filing-nonregular"
+home = "events-tree"
+
+[[case]]
+case = "carried-trees/110-rev66-c3-10"
+manifest-sha256 = "502910023e78f1e0f8b07c85da9494112e5633c203079aa5d57a04517e8791e8"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/filing-nonregular"
+home = "events-tree"
+
+[[case]]
+case = "carried-trees/111-rev66-c3-11"
+manifest-sha256 = "b2b665b03ecd3b7f7e6ac08e1d69fcdcc520a059378d9b7fdb52dd009df99ed8"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-tree"
+home = "no-carried-commit"
+
+[[case]]
+case = "carried-trees/112-rev66-c3-12"
+manifest-sha256 = "2f9e597bf30e8105a6ac9150829131f9e4a35e65336604197541e647e327cbbd"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/filing-protected"
+home = "no-trusted-file"
+
+[[case]]
+case = "carried-trees/113-rev66-c3-13"
+manifest-sha256 = "0d1f6ce3369407589f43115ab87ac162ae2ec826678c6bf7fdede735282f114e"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/filing-protected"
+home = "q-who-lands"
+
+[[case]]
+case = "carried-trees/114-rev66-c3-14"
+manifest-sha256 = "2c6d88400ccd6deeed515b1df1571a9708cf46e56428284b65f54ee0cbc66e2b"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/filing-listed"
+home = "filing-adds-hails-only"
+
+[[case]]
+case = "carried-trees/115-rev66-c3-15"
+manifest-sha256 = "e7f35b1ae09d807e9af9d72473bd71254384bec99a39732be280c83d4d647e30"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/filing-listed"
+home = "filing-adds-hails-only"
+
+[[case]]
+case = "carried-trees/116-rev66-c3-16"
+manifest-sha256 = "4b6d21b00061d8bf82b241188d8aa9ba1fb49bec9a9aa90a7a42354451d0d25c"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/filing-tagged"
+home = "filing-adds-hails-only"
+
+[[case]]
+case = "carried-trees/117-rev66-c3-17"
+manifest-sha256 = "a4917916236620481acdd68aae332cc1f16fcece54636bf8b094ba7f8ccba034"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/path-invalid"
+home = "events-path"
+
+[[case]]
+case = "carried-trees/118-rev66-c3-18"
+manifest-sha256 = "063467b1abf681543ce48294d060a8ba74425a445f910f2cf6e061ec56758986"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-tree"
+home = "no-carried-commit"
+
+[[case]]
+case = "carried-trees/119-rev66-c3-19"
+manifest-sha256 = "8af5744a432ce4275e01bba6cfe1e229ee58147ed8d21025b2adb7fb4918d495"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/ok"
+home = "no-carried-commit"
+
+[[case]]
+case = "carried-trees/120-rev66-c3-20"
+manifest-sha256 = "ab2adbc7b9b1ac35a9de6936845c3202d200ceeca461f38ec71c7caaba2894af"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/filing-nonregular"
+home = "events-tree"
+
+[[case]]
+case = "carrying-filings/101-rev66-c1-01"
+manifest-sha256 = "72320fbe143200e33213837ae5e5c120799e4f55122697a44d6b9bbaf2d9a38c"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/ok"
+home = "no-carried-commit"
+
+[[case]]
+case = "carrying-filings/102-rev66-c1-02"
+manifest-sha256 = "0aee009bd2f47e7854e4284a0eb5e27b45828f7cf17c478398896b71dc97bd8e"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/filing-merge"
+home = "no-carried-commit"
+
+[[case]]
+case = "carrying-filings/103-rev66-c1-03"
+manifest-sha256 = "a2c96502fccf5ecb0441e617861983bd2068afbecd87fbb729c3a7410e4c782e"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/filing-merge"
+home = "no-carried-commit"
+
+[[case]]
+case = "carrying-filings/104-rev66-c1-04"
+manifest-sha256 = "cbb21e033cdfbd644db6bbb891c3344ee9eeb20d9550e2726fe6645d22641f8c"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/filing-head-moved"
+home = "send-recheck"
+
+[[case]]
+case = "carrying-filings/105-rev66-c1-05"
+manifest-sha256 = "49643cfa573b1716e0e5ed28ab58c6d0c8c6de2e89aceb0b5b067377e2d666f3"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/record-filer"
+home = "q-who-lands"
+
+[[case]]
+case = "carrying-filings/106-rev66-c1-06"
+manifest-sha256 = "00b5c645177dca0ad87c37361ea727b4fc3881664211d290bbe3a02c3dcec509"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/grant-ended"
+home = "until-matter"
+
+[[case]]
+case = "carrying-filings/107-rev66-c1-07"
+manifest-sha256 = "9cf8cb6fdcd523ac376718166b41126f4cf1b41587e2c6d5c20f0368a52352f4"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/signature-required"
+home = "no-commit-signature"
+
+[[case]]
+case = "carrying-filings/109-rev66-c1-09"
+manifest-sha256 = "e5ca81609e1171eff76bd0335ab7d8451da7404cfde808e5893d771fd7a70738"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/filing-check-source"
+home = "check-source"
+
+[[case]]
+case = "carrying-filings/110-rev66-c1-10"
+manifest-sha256 = "b4202fc55c70a4620332a418ffdd17c0d03af833b83b352c1f304809876a1a82"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/filing-merge"
+home = "no-carried-commit"
+
+[[case]]
+case = "carrying-permission/001-ordinary-unknown-extension"
+manifest-sha256 = "f4f92072dc9eea3c62cc9cf0d57684c52ce2c1a118eaee95d7074b36d3681670"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/ok"
+home = "no-extension"
+
+[[case]]
+case = "carrying-permission/002-ordinary-without-issuer-authority"
+manifest-sha256 = "c690176b04ef936533710a811862c7c3a35e0a00662ad3bd5f0b4f16b9a2a22e"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/ok"
+home = "no-carried-commit"
+
+[[case]]
+case = "carrying-permission/101-rev66-c6-01"
+manifest-sha256 = "74f35d1de06b1c0f8b873f20cad3ac2d4b1c59b724eb3c59bb69b60a56fabed8"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-request"
+home = "no-extension"
+
+[[case]]
+case = "carrying-permission/102-rev66-c6-02"
+manifest-sha256 = "96eb7a3137834e0063611c95477664a1386e847178895ba4f6fe081e8fee733f"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-request"
+home = "no-extension"
+
+[[case]]
+case = "carrying-permission/103-rev66-c6-03"
+manifest-sha256 = "14175f3efd4603e7f7aeabc5ea86baaa944bd857a5baf2b62ac00c8638d6d3fa"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-request"
+home = "no-extension"
+
+[[case]]
+case = "carrying-permission/104-rev66-c6-04"
+manifest-sha256 = "4bbb85fc0bf41137ebdf6fa6f625f8999c76208d635c79ee79862e0986b75803"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-issuer"
+home = "no-extension"
+
+[[case]]
+case = "carrying-permission/105-rev66-c6-05"
+manifest-sha256 = "d29564b31aaf0e0770dda683e2757746cccde1c5419b6f6b0e00efbde9f4064a"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/filing-folders"
+home = "filing-adds-hails-only"
+
+[[case]]
+case = "carrying-permission/106-rev66-c6-06"
+manifest-sha256 = "922d26108f056837d8fa829fef7562433c6f0dfdabd356f036fe93fd1a69bb5b"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "refuse/core-value"
+home = "no-folders"
+
+[[case]]
+case = "carrying-permission/107-rev66-c6-07"
+manifest-sha256 = "144f209edb47d94af841177264094b6a7bc5c4e77a3d79b265d497309c4f0006"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/filing-protected"
+home = "checkpoint-exact"
+
+[[case]]
+case = "carrying-permission/108-rev66-c6-08"
+manifest-sha256 = "3d6f8eb0153e8fd30abab2ce381de26ad8408eb8c0afadae10489ff12444ee13"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-signature"
+home = "no-roster-file"
+
+[[case]]
+case = "carrying-permission/111-rev66-c6-11"
+manifest-sha256 = "87aea629947169ae3ca936452cfab4ff35d4cdc4df95667d3b18d1b5bfadc0e7"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-issuer"
+home = "hail-acts"
+
+[[case]]
+case = "carrying-permission/112-rev66-c6-12"
+manifest-sha256 = "cf2a3708689db6d841d0003e892f82c77306b7ec50e5522bde07d1f0f59bdb52"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-request"
+home = "no-extension"
+
+[[case]]
+case = "carrying-permission/113-rev66-c6-13"
+manifest-sha256 = "860beeb328835099930ff7f30554ead5cf3cd70c7ee5c16b1060a60c91ee3bd0"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-request"
+home = "no-extension"
+
+[[case]]
+case = "carrying-permission/201-brief-withdrawn-at-landing"
+manifest-sha256 = "70fc93bb24b7fc7f21a4ec6164a036b2d8a99615b2ee8296ada48b5879dfcaf1"
+rules = ["3.6", "3.7", "7.2", "11.2"]
+operation = "filing"
+expected = "accept/carried-request"
+home = "act-check"
+
+[[case]]
+case = "carrying-permission/202-authority-fixed-then-deleted"
+manifest-sha256 = "2175a614f0714fd4fad78204ca2e3ffc087838830375aadb41c1f0ac00e499ad"
+rules = ["3.6", "7.2"]
+operation = "filing"
+expected = "accept/ok"
+home = "events-add-only"
+
+[[case]]
+case = "carrying-permission/203-no-event-then-edited"
+manifest-sha256 = "9b0c347bda540590179f3bbcfeac083bd6bd5b1d0498028ce763a4da72edcba9"
+rules = ["3.6", "7.2"]
+operation = "filing"
+expected = "accept/ok"
+home = "events-add-only"
+
+[[case]]
+case = "carrying-permission/204-decider-answer-rewritten"
+manifest-sha256 = "fdc8d4b073c6f90da120b011dbaa0a396c61aa4a13a355bdc3ef482c62e11339"
+rules = ["3.6", "7.2", "5.7"]
+operation = "filing"
+expected = "accept/ok"
+home = "events-add-only"
+
+[[case]]
+case = "deciders/001-identity-bare"
+manifest-sha256 = "863e8907ab65bf09def2f925774e2e924195a34ef6aaed068b0b24a3a172f54d"
+rules = ["4.2", "5.7"]
+operation = "validate"
+expected = "accept/ok"
+home = "identities"
+
+[[case]]
+case = "deciders/002-identity-unsigned"
+manifest-sha256 = "849c543f11f7b0bf9e98f15f193a322f653ba0fa2d84f95fb5f78e21c166353b"
+rules = ["4.2", "5.7"]
+operation = "validate"
+expected = "refuse/core-value"
+home = "identities"
+
+[[case]]
+case = "deciders/003-no-keys"
+manifest-sha256 = "59285d0be71c7a1dedb2ce434e5513ca1e32975e587796e210d1abf966bc031b"
+rules = ["4.2", "5.7"]
+operation = "validate"
+expected = "refuse/core-required"
+home = "people-roles"
+
+[[case]]
+case = "deciders/004-identity-bot"
+manifest-sha256 = "0893112fd374e0ca38af74ff1ac55978412b2d372755b9c357d08e584c9382ab"
+rules = ["4.2", "5.7"]
+operation = "validate"
+expected = "refuse/identity-duplicate"
+home = "identities"
+
+[[case]]
+case = "deciders/005-identity-owner"
+manifest-sha256 = "35cb491ad4b4381294a7c2e7d34f7a69fe92fa957432d6dfcba1f66fef39de49"
+rules = ["4.2", "5.7"]
+operation = "validate"
+expected = "refuse/identity-duplicate"
+home = "identities"
+
+[[case]]
+case = "deciders/006-id-owner"
+manifest-sha256 = "8fd98789feb9b0b54cebce7da5073dff2fa7dcbaecd3e5fdd5cbd5a00fef9a26"
+rules = ["4.2", "5.7"]
+operation = "validate"
+expected = "refuse/core-value"
+home = "address-in-governance"
+
+[[case]]
+case = "deciders/007-scope-org"
+manifest-sha256 = "0e6130c4531c04b042d85b4735c84d58e895739d610ef80400146ba8b29a0b1b"
+rules = ["4.2", "5.7"]
+operation = "validate"
+expected = "refuse/decider-scope"
+home = "member-scope"
+
+[[case]]
+case = "deciders/008-scope-audit"
+manifest-sha256 = "ba9470dfaca400f521911378f136e346170b54d9bf9460c024e93c9d8fe9f3f0"
+rules = ["4.2", "5.7"]
+operation = "validate"
+expected = "refuse/decider-scope"
+home = "member-scope"
+
+[[case]]
+case = "deciders/009-scope-undeclared"
+manifest-sha256 = "5a424e4bda1ba48fbea9b8ce4304a080714f6956bcd54f24e592beff010686a6"
+rules = ["4.2", "5.7"]
+operation = "validate"
+expected = "refuse/decider-scope"
+home = "member-scope"
+
+[[case]]
+case = "deciders/010-sees-self"
+manifest-sha256 = "9fd1bd7e2e4bbda129fef04f6375970f60aa853652bef64bec43844ab1b22245"
+rules = ["4.2", "5.7"]
+operation = "validate"
+expected = "refuse/decider-scope"
+home = "member-scope"
+
+[[case]]
+case = "deciders/011-sees-undeclared"
+manifest-sha256 = "a33debaae7cbc31e3dfb5414845c041d239e7b9da01789d58bbed42d8be22a60"
+rules = ["4.2", "5.7"]
+operation = "validate"
+expected = "refuse/decider-scope"
+home = "member-scope"
+
+[[case]]
+case = "deciders/012-overseer-narrower"
+manifest-sha256 = "ddec5eb14b2e32339a89f16a3b6f26da0d02a83131efd6d9d0b9868c1406af9d"
+rules = ["4.2", "5.7"]
+operation = "validate"
+expected = "refuse/decider-scope"
+home = "member-scope"
+
+[[case]]
+case = "deciders/013-overlap-no-order"
+manifest-sha256 = "908d8661e8f18c2fb98585542393f8af723142cb117edf312971308e70783a7c"
+rules = ["4.2", "5.7"]
+operation = "validate"
+expected = "refuse/decider-scope"
+home = "member-scope"
+
+[[case]]
+case = "deciders/014-cycle-two"
+manifest-sha256 = "16cd4ad6cc5f17bd404fbdf77e515900e9ad4059a7779102525f16cf90a9f29e"
+rules = ["4.2", "5.7"]
+operation = "validate"
+expected = "refuse/decider-scope"
+home = "member-scope"
+
+[[case]]
+case = "deciders/015-cycle-three"
+manifest-sha256 = "10cc2e042fbe1e6c5b15dfd6b688cd402cfcf534c841ac1ca83da126bf1a34a2"
+rules = ["4.2", "5.7"]
+operation = "validate"
+expected = "refuse/decider-scope"
+home = "member-scope"
+
+[[case]]
+case = "deciders/016-forge-push"
+manifest-sha256 = "1178e6b4caa9bdfd1f0a0f000c3e04c73d24da9fa3acf140fc94586d3536b42d"
+rules = ["4.3", "5.7"]
+operation = "validate"
+expected = "refuse/role-act"
+home = "q-member-acts"
+
+[[case]]
+case = "deciders/017-records-file"
+manifest-sha256 = "4b1edd90bbd3c46e0012315c8a5c100b7fc3cbb8eacb3cbf0cc71f8b84569e88"
+rules = ["4.3", "5.7"]
+operation = "validate"
+expected = "refuse/role-act"
+home = "q-member-acts"
+
+[[case]]
+case = "deciders/018-bot-answer"
+manifest-sha256 = "a29905b3dae978a85b9ff6baeec05ec72d556d7e3bf3ff8bea0b3745d28cdaa8"
+rules = ["4.3", "5.7"]
+operation = "validate"
+expected = "refuse/role-act"
+home = "q-member-acts"
+
+[[case]]
+case = "deciders/019-decider-to"
+manifest-sha256 = "0782fb62acee00d342ef40ca61bcf95aad5562e823e626e74739ff8a9e974504"
+rules = ["4.3", "5.7"]
+operation = "validate"
+expected = "refuse/grant-key-inapplicable"
+home = "grant-shape"
+
+[[case]]
+case = "deciders/020-wake-tool-planner"
+manifest-sha256 = "7cf7011a3bb250270007b64326555263fb4ea5e6892d887a8c0a8f2566276a54"
+rules = ["5.6", "5.7"]
+operation = "start"
+expected = "accept/ok"
+home = "wake"
+
+[[case]]
+case = "deciders/021-wake-org-coordinator"
+manifest-sha256 = "cdcbf5d52794929822990979c6843d1139aa9fa565fec6a5c2a63ba7bb200b3a"
+rules = ["5.6", "5.7"]
+operation = "start"
+expected = "accept/wake-role"
+home = "wake"
+
+[[case]]
+case = "deciders/022-wake-brand-builder"
+manifest-sha256 = "4fc3fe9000d8bd73639e9942b8376df743ea2fa40155a7b4c68888e482f38c68"
+rules = ["5.6", "5.7"]
+operation = "start"
+expected = "accept/wake-role"
+home = "wake"
+
+[[case]]
+case = "deciders/023-team-decider-decides"
+manifest-sha256 = "e6af2bbed8d8e5118b1ca805071a6c5fea246a1845f70b365689f742f8e14751"
+rules = ["5.7", "5.3"]
+operation = "answer"
+expected = "accept/ok"
+home = "decisions"
+
+[[case]]
+case = "deciders/024-wider-decider-decides"
+manifest-sha256 = "5bd10bfcd146a76a2a2efa48c4a4ae949558ee03816cc2e5369b318547b58376"
+rules = ["5.7", "5.3"]
+operation = "answer"
+expected = "accept/ok"
+home = "decisions"
+
+[[case]]
+case = "deciders/025-owner-no-scope"
+manifest-sha256 = "4e25cc714531c4904a64705a4c60963ad4eef273f3b093181e2a12ccb1db5f67"
+rules = ["5.7", "5.3"]
+operation = "answer"
+expected = "accept/ok"
+home = "decisions"
+
+[[case]]
+case = "deciders/026-second-answer-decider"
+manifest-sha256 = "5f8b4f8c455f993e1083299a3eeddad39786434238cc1854555ce00d47c0cffc"
+rules = ["5.7", "5.3"]
+operation = "answer"
+expected = "accept/answer-in-force"
+home = "decisions"
+
+[[case]]
+case = "deciders/027-second-answer-owner"
+manifest-sha256 = "326f1cf801964af4652fdff162df77cf78563e6f9ebccd02766a7950e8a6da1c"
+rules = ["5.7", "5.3"]
+operation = "answer"
+expected = "accept/answer-in-force"
+home = "decisions"
+
+[[case]]
+case = "deciders/028-owner-mark"
+manifest-sha256 = "b3a91db90a819a86cee2dd5b5d02eb8f6307e3382a4176fd00aaae7a50f56809"
+rules = ["5.7", "5.3"]
+operation = "answer"
+expected = "accept/deciding-person"
+home = "decisions"
+
+[[case]]
+case = "deciders/029-cross-domain-owner"
+manifest-sha256 = "d8c6899b8e7fee3a9cff2293ed8a4efad4ff8aabf0b092a633f5fcc25fea55e0"
+rules = ["5.7", "5.3"]
+operation = "answer"
+expected = "accept/ok"
+home = "decisions"
+
+[[case]]
+case = "deciders/030-taken-up-answer-m1"
+manifest-sha256 = "f4d6df0f494bac99d3a05ab87dab364fbea5e26e908bf2c5d2f0cfdeac5beb66"
+rules = ["5.7", "5.3"]
+operation = "answer"
+expected = "accept/take-up"
+home = "decisions"
+
+[[case]]
+case = "deciders/031-taken-up-answer-m2"
+manifest-sha256 = "3973f5ccd6a4f2e233715baae411eeb4eef1fdc6f1fee77f97f452593c327b7c"
+rules = ["5.7", "5.3"]
+operation = "answer"
+expected = "accept/take-up"
+home = "decisions"
+
+[[case]]
+case = "deciders/032-handed-back"
+manifest-sha256 = "9869ea61e7a6f412e6bd1d06b5718065ca497665c09e2e73bf7486c6154ae11d"
+rules = ["5.7", "5.3"]
+operation = "answer"
+expected = "accept/ok"
+home = "decisions"
+
+[[case]]
+case = "deciders/033-take-up-after-answer"
+manifest-sha256 = "b237c3fbdf7897917e6f152b5de7034c7d9cf33ce8be64a6f37d61dc1f3f453f"
+rules = ["5.7", "5.3"]
+operation = "take-up"
+expected = "accept/answer-in-force"
+home = "decisions"
+
+[[case]]
+case = "deciders/034-take-up-outside-grant"
+manifest-sha256 = "9d156f92a34c7edcdb68843ddcd5828a6074dcf7bfe5234fb71aaff8698db4e6"
+rules = ["5.7", "5.3"]
+operation = "take-up"
+expected = "accept/take-up"
+home = "decisions"
+
+[[case]]
+case = "deciders/035-unreadable-takeups-m1"
+manifest-sha256 = "91a9eae9bd73abaafa3c3ee1911d97e4b0e7669c8c982a2b35cc35130f034ffc"
+rules = ["5.7", "5.3"]
+operation = "answer"
+expected = "accept/deciding-person"
+home = "until-same-record"
+
+[[case]]
+case = "deciders/036-unreadable-takeups-o1"
+manifest-sha256 = "dce268f5d863842c94951ae5b9f02707fa4b0a06f34ca4d36e406e4487f4cca8"
+rules = ["5.7", "5.3"]
+operation = "answer"
+expected = "accept/deciding-person"
+home = "until-same-record"
+
+[[case]]
+case = "deciders/037-take-up-expired"
+manifest-sha256 = "43d47e0c27687a1a5adc3494a704f48ee94159dfcfcb2a46633ce9def62b3a69"
+rules = ["5.7", "5.3"]
+operation = "answer"
+expected = "accept/take-up"
+home = "decisions"
+
+[[case]]
+case = "deciders/038-take-up-narrowed-restored"
+manifest-sha256 = "6df4dd652b2b11f701c47c6695cee813798b8afcba6ab142793d34b963f5a8b0"
+rules = ["5.7", "5.3"]
+operation = "answer"
+expected = "accept/take-up"
+home = "decisions"
+
+[[case]]
+case = "deciders/039-decider-expired-next"
+manifest-sha256 = "54fd330fbd083ea2ae532bc353889ae10e8d23426b07610b62d0904e62088c5b"
+rules = ["5.7", "5.3"]
+operation = "answer"
+expected = "accept/ok"
+home = "decisions"
+
+[[case]]
+case = "deciders/040-decider-expired-owner"
+manifest-sha256 = "e9ebdae1077c406ac7047c32c5d663b51c836f8d2466c113f2853300df033524"
+rules = ["5.7", "5.3"]
+operation = "answer"
+expected = "accept/ok"
+home = "decisions"
+
+[[case]]
+case = "deciders/041-in-one-team"
+manifest-sha256 = "4d59b74022e1029876824477303db5985313c070fdd720fba2ff9840136e6c83"
+rules = ["4.3", "5.7"]
+operation = "act"
+expected = "accept/ok"
+home = "hail-acts"
+
+[[case]]
+case = "deciders/042-in-outside-scope"
+manifest-sha256 = "1cb133e81796f60be43b7f6083120a27730739ff6ddb994ff160e0ab66d8e160"
+rules = ["4.3", "5.7"]
+operation = "validate"
+expected = "refuse/grant-value"
+home = "member-scope"
+
+[[case]]
+case = "deciders/043-unknown-key"
+manifest-sha256 = "f2ffc8186106296aa070da72df65ba02f8aaf54c78dd3211047383a90e3c5a12"
+rules = ["4.3", "5.7"]
+operation = "validate"
+expected = "accept/unknown-grant-key"
+home = "grant-unknowns"
+
+[[case]]
+case = "deciders/044-owner-no-effect"
+manifest-sha256 = "b40aa73df8e90b6fc7cf9402d55e5ee04a6d6d9b43429c1b2b3661fb027cc647"
+rules = ["4.3", "5.7"]
+operation = "validate"
+expected = "accept/ok"
+home = "q-hail-owner-grant"
+
+[[case]]
+case = "deciders/045-until-in-two-teams"
+manifest-sha256 = "471d3e72dcfe14b6d60acd449551e6c62121a1275f20c4098656cf7a3f74b1f7"
+rules = ["4.3", "5.7"]
+operation = "validate"
+expected = "refuse/grant-value"
+home = "until-same-record"
+
+[[case]]
+case = "deciders/056-hail-org"
+manifest-sha256 = "c85d76e75044b9f2292f83d36de461e17544ecb3ed87a5b84e300602f46f7ccb"
+rules = ["5.7", "5.4"]
+operation = "act"
+expected = "accept/ok"
+home = "hail-owner-rule"
+
+[[case]]
+case = "deciders/057-hail-o1"
+manifest-sha256 = "9d3ced9d237fd411cbb288a61bbaf7b46292d77b34c77a3645e4670ac1fe9a89"
+rules = ["5.7", "5.4"]
+operation = "act"
+expected = "accept/ok"
+home = "hail-owner-rule"
+
+[[case]]
+case = "deciders/058-removed-disclosure-signer"
+manifest-sha256 = "6919434850e35129c067dde35e65906c39d9b45989054decc809b7cf84b76762"
+rules = ["5.7"]
+operation = "disclosure"
+expected = "accept/disclosure"
+home = "decisions"
+
+[[case]]
+case = "deciders/059-retirement-person-change"
+manifest-sha256 = "01f9eca142924c01ea01118c703c990b6836f308e5565cd5c77540833353fab4"
+rules = ["3.2", "3.3", "3.4"]
+operation = "chain"
+expected = "accept/retirement-kept"
+home = "monotone-tables"
+
+[[case]]
+case = "deciders/060-retirement-to-bot"
+manifest-sha256 = "c7be2b90e2d5323e6c01c837e61826c35e2902dc0c45af3b3463bdeb5992688c"
+rules = ["3.2", "3.3", "3.4"]
+operation = "chain"
+expected = "accept/retirement-kept"
+home = "monotone-tables"
+
+[[case]]
+case = "deciders/061-unsigned-commit"
+manifest-sha256 = "0edf7f9e1353e803d0075123955ab47eac36e201a491cd3ce75254002a5e27b6"
+rules = ["3.3", "3.7"]
+operation = "chain"
+expected = "accept/signature-required"
+home = "no-commit-signature"
+
+[[case]]
+case = "deciders/062-default-push"
+manifest-sha256 = "67f8b9bb8f6fc317d97126292f6613cc926c2c1ce9edaf4e1dbba1f76cdc23b8"
+rules = ["3.7"]
+operation = "filing"
+expected = "accept/decider-no-filing"
+home = "q-who-lands"
+
+[[case]]
+case = "deciders/063-retired-identity"
+manifest-sha256 = "117e084d3293f45ca097ca6165050aa2b0cb1a2776275576163d68ae39a88048"
+rules = ["3.2", "3.3", "3.4"]
+operation = "chain"
+expected = "accept/retired"
+home = "monotone-tables"
+
+[[case]]
+case = "deciders/066-approval-not-review"
+manifest-sha256 = "fa5dbd18f4fe24446d6ec42e93154ab618f7c9efbbf1c60752dc55b570b7a61c"
+rules = ["6.2", "5.7"]
+operation = "tier"
+expected = "accept/critical/critical"
+home = "independence"
+
+[[case]]
+case = "deciders/069-rev66-direct-brief"
+manifest-sha256 = "8941760c16745ec1f2e2cd0ee5500ac608a8e4390ada86a0e2d39b7c0d8d722c"
+rules = ["3.6", "3.7", "7.2", "11.2", "5.7"]
+operation = "filing"
+expected = "accept/decider-no-filing"
+home = "q-who-lands"
+
+[[case]]
+case = "deciders/071-rev66-c7-01"
+manifest-sha256 = "65f195df93262b54ca38d03261636e8f47678a8295992ddd54db06789c8f9851"
+rules = ["3.6", "3.7", "7.2", "11.2", "5.7"]
+operation = "filing"
+expected = "accept/ok"
+home = "brief-issuers"
+
+[[case]]
+case = "deciders/072-rev66-c7-02"
+manifest-sha256 = "c533a3953cefa2ed137c54edb2387cc9ab6ff50c2cb294c6380ccf563b061e2e"
+rules = ["3.6", "3.7", "7.2", "11.2", "5.7"]
+operation = "filing"
+expected = "accept/act-scope"
+home = "brief-issuers"
+
+[[case]]
+case = "deciders/073-rev66-c7-03"
+manifest-sha256 = "1271701598b51cb7b637002dda3f18c9dd7dcc5be0b8ac05c76d1d4eb65d792e"
+rules = ["3.6", "3.7", "7.2", "11.2", "5.7"]
+operation = "filing"
+expected = "accept/grant-ended"
+home = "until-matter"
+
+[[case]]
+case = "deciders/075-rev66-c7-05"
+manifest-sha256 = "0c85deb850a691d8e3f69c0719b7ed2864f1dbbea7f1ed6b58897f8e2ff822b8"
+rules = ["3.6", "3.7", "7.2", "11.2", "5.7"]
+operation = "filing"
+expected = "accept/ok"
+home = "no-carried-commit"
+
+[[case]]
+case = "deciders/076-rev66-c7-06"
+manifest-sha256 = "9b94dc13a1f112450ce6c77d73f2a5151e51491513f34a0eabfb4b2c9493bf2e"
+rules = ["3.6", "3.7", "7.2", "11.2", "5.7"]
+operation = "filing"
+expected = "accept/carried-issuer"
+home = "brief-issuers"
+
+[[case]]
+case = "deciders/077-rev66-c7-07"
+manifest-sha256 = "19d584c58c7bbf5b6b134e606d17b1b84effba67fb9dadf20567bf76d01ca633"
+rules = ["3.6", "3.7", "7.2", "11.2", "5.7"]
+operation = "filing"
+expected = "accept/carried-issuer"
+home = "brief-issuers"
+
+[[case]]
+case = "deciders/078-rev66-c7-08"
+manifest-sha256 = "0bb59ec44490ef62d2885ef0196c30807765f3fc08f8bb02f22e5c50ef58456c"
+rules = ["3.6", "3.7", "7.2", "11.2", "5.7"]
+operation = "filing"
+expected = "accept/ok"
+home = "brief-issuers"
+
+[[case]]
+case = "deciders/201-rev66-owner-merged-answer"
+manifest-sha256 = "37a577f3ed1dbed6a566f426fd5099ef59e7e7ae673ad93dcde8a18318350e5c"
+rules = ["3.6", "3.7", "7.2", "11.2", "5.7"]
+operation = "filing"
+expected = "accept/ok"
+home = "decisions"
+
+[[case]]
+case = "deciders/202-decider-merge"
+manifest-sha256 = "ec4e2d63f4e9cc4354ef26fc860d5cfc477d0e7445a26d8ada28c4c6dc1f2770"
+rules = ["3.6", "5.7"]
+operation = "merge"
+expected = "accept/ok"
+home = "member-merge"
+
+[[case]]
+case = "deciders/203-decider-merge-own-commit"
+manifest-sha256 = "4de227b219c22e0adb65886254577a695fd3312f02e8c46a6303215913bba3e3"
+rules = ["3.6", "5.7"]
+operation = "merge"
+expected = "accept/merge-distance"
+home = "member-merge"
+
+[[case]]
+case = "deciders/204-decider-merge-outside-scope"
+manifest-sha256 = "9a4c90c788762d07a208a9e00516dedc37a763faa41a384e398f7a83db1b4169"
+rules = ["3.6", "5.7"]
+operation = "merge"
+expected = "accept/act-scope"
+home = "member-merge"
+
+[[case]]
+case = "deciders/205-decider-commit-merged"
+manifest-sha256 = "38495745d12836fb908585420fb3af33ce690d5c4ba412a8d61eecd5abf76a92"
+rules = ["3.6", "5.7"]
+operation = "merge"
+expected = "accept/ok"
+home = "member-merge"
+
+[[case]]
+case = "discovery/001-roster-in-other-file"
+manifest-sha256 = "24a260f65b88260066b4a69f711e3d72bb71b20e12b5bc223a644a8802f9ede2"
+rules = ["2.1"]
+operation = "validate"
+expected = "accept/ok"
+home = "no-roster-file"
+
+[[case]]
+case = "discovery/002-roster-file"
+manifest-sha256 = "aeec574e559e89c6b8d4d01ea56ce1dfc78a94a0939c9d0d6efafcad3beefde2"
+rules = ["2.1"]
+operation = "validate"
+expected = "accept/ok"
+home = "no-roster-file"
+
+[[case]]
+case = "discovery/003-folded-beside"
+manifest-sha256 = "c50568e70be89e9119f726e37c490060679a14db5ece4141c54509cad2589807"
+rules = ["2.1", "4.4"]
+operation = "validate"
+expected = "refuse/roster-alias"
+home = "q-pointer-file"
+
+[[case]]
+case = "discovery/004-folded-instead"
+manifest-sha256 = "5fe5e97babd04d85e5851cacb95809e161392732bce1c2566377fd4a379d2c90"
+rules = ["2.1", "4.4"]
+operation = "validate"
+expected = "refuse/roster-alias"
+home = "q-pointer-file"
+
+[[case]]
+case = "discovery/007-no-place"
+manifest-sha256 = "64701e13bbbf337906250c19fadf829eeffc8e12499c643cd118112216682fc0"
+rules = ["2.1", "3.3"]
+operation = "validate"
+expected = "refuse/no-place"
+home = "q-pointer-file"
+
+[[case]]
+case = "discovery/008-unknown-default"
+manifest-sha256 = "d27813498175fbef54c849fad16e59bf02281441b3966c822a3cfc01e4ef8fc8"
+rules = ["3.1"]
+operation = "validate"
+expected = "accept/default-unknown"
+home = "q-default-branch"
+
+[[case]]
+case = "discovery/009-root-tracker-folder"
+manifest-sha256 = "5174f73c9d6a5e8681c473d4f2f65ff182577aa6edb74d5041746a3a9fa3609d"
+rules = ["4.2", "4.4"]
+operation = "validate"
+expected = "refuse/path-invalid"
+home = "no-folders"
+
+[[case]]
+case = "discovery/012-outside-git"
+manifest-sha256 = "bd88dcb9433d3396899877bf574050a17e4a8b3da76508b1423f145c3b9d0b36"
+rules = ["1", "11.4"]
+operation = "validate"
+expected = "not-applicable/legacy"
+home = "no-roster-file"
+
+[[case]]
+case = "discovery/014-other-table-no-roster"
+manifest-sha256 = "eca98fcdecf47e0d2ae4d5a968569bbd781068ef57f0545b574a50a63fa93317"
+rules = ["2.1"]
+operation = "validate"
+expected = "not-applicable/no-roster"
+home = "no-roster-file"
+
+[[case]]
+case = "discovery/015-not-toml-no-roster"
+manifest-sha256 = "f534fa5137bb491e2e856b5511ebad2b493231059963eaa63cb3486d6df231f4"
+rules = ["2.1"]
+operation = "validate"
+expected = "refuse/syntax-file"
+home = "q-pointer-file"
+
+[[case]]
+case = "discovery/016-roster-not-table"
+manifest-sha256 = "c570d10efb0d663b91c83f9227c34a27759126b5fd99c651573408ea3c357d98"
+rules = ["2.1"]
+operation = "validate"
+expected = "refuse/core-value"
+home = "q-pointer-file"
+
+[[case]]
+case = "discovery/017-foreign-array-of-tables"
+manifest-sha256 = "fe077406dd200945f500fdc22ae16ac11f28da2dbd2e95a99f9ce9e70b6919f5"
+rules = ["2.1"]
+operation = "validate"
+expected = "not-applicable/no-roster"
+home = "no-roster-file"
+
+[[case]]
+case = "discovery/018-roster-file-link"
+manifest-sha256 = "eed242b89830be1730591b3ac36bca2d199c9f1cb50ff97a31c7ebe4a30f8e65"
+rules = ["2.1"]
+operation = "validate"
+expected = "refuse/roster-file-nonregular"
+home = "q-pointer-file"
+
+[[case]]
+case = "discovery/019-roster-file-submodule"
+manifest-sha256 = "ceddae0ece02a8e557427dfd3b1555da8f05c9e8fdce47668d770ed8ea28a570"
+rules = ["2.1"]
+operation = "validate"
+expected = "refuse/roster-file-nonregular"
+home = "q-pointer-file"
+
+[[case]]
+case = "discovery/020-leap-second-no-roster"
+manifest-sha256 = "d1fb55e0a48185862b97fa3ad3b9d6a2eafe7b2442cf3fcfccaabe5e655761fd"
+rules = ["2.1", "4.5"]
+operation = "validate"
+expected = "not-applicable/no-roster"
+home = "no-roster-file"
+
+[[case]]
+case = "discovery/021-smaller-roster-filing"
+manifest-sha256 = "cd667b48ed307218a94ab4bb218f0983ce2145de61e60d79f024dacaa2eaad0c"
+rules = ["2.1", "3.6"]
+operation = "filing"
+expected = "accept/ok"
+home = "no-roster-file"
+
+[[case]]
+case = "discovery/022-filer-of-other-roster"
+manifest-sha256 = "390d96eaadd26d1d19493dd831311448feec78e93aa66dc0849d961cf9a03d5e"
+rules = ["2.1", "3.6", "3.7"]
+operation = "filing"
+expected = "accept/act-scope"
+home = "no-roster-file"
+
+[[case]]
+case = "discovery/023-empty-places-principal-push"
+manifest-sha256 = "7f01df901a8c91dae00afe038d4bc309f7c9c616d36c6d947375a76faded117b"
+rules = ["4.2", "4.3", "5.1"]
+operation = "act"
+expected = "accept/ok"
+home = "forge-push"
+
+[[case]]
+case = "discovery/024-empty-places-own-team-in"
+manifest-sha256 = "8f5c47efae51eb18c100036a50fda93a02b703b069f6cb96451f2f973d79d861"
+rules = ["4.3", "5.1"]
+operation = "act"
+expected = "accept/act-scope"
+home = "forge-push"
+
+[[case]]
+case = "discovery/025-places-names-private-record"
+manifest-sha256 = "d2860508bea03837aaee7ba12d5a4c79cfbdb29cff9963f6811d82913e7212af"
+rules = ["4.2", "11.3"]
+operation = "act"
+expected = "refuse/core-value"
+home = "team-shape"
+
+[[case]]
+case = "discovery/026-until-other-repository"
+manifest-sha256 = "c97f23192d336991c22686f234d4bddd0c7756834a21c1a8592c89c475cb40ed"
+rules = ["5.3", "3.6"]
+operation = "filing"
+expected = "accept/tracker-unreadable"
+home = "no-roster-file"
+
+[[case]]
+case = "discovery/027-two-origins"
+manifest-sha256 = "56f728f5b7c474c28476dda18ac762ecf19e0692e08be72bff24a905c9c86598"
+rules = ["11.3", "4.2"]
+operation = "validate"
+expected = "refuse/core-value"
+home = "url-origin"
+
+[[case]]
+case = "discovery/028-fork-or-mirror"
+manifest-sha256 = "c012ac0feb4c83bcc7520ab134391eec63a65fe6ab67a9d5c035564ca71cda7f"
+rules = ["11.3", "3.3"]
+operation = "chain"
+expected = "accept/row-3"
+home = "genesis-record-id"
+
+[[case]]
+case = "discovery/029-renamed-repository"
+manifest-sha256 = "002f62b464192858ddf238642f0cdece9d0320baf1f5b5c64290ea97ceea3747"
+rules = ["11.3"]
+operation = "validate"
+expected = "accept/ok"
+home = "genesis-record-id"
+
+[[case]]
+case = "filings/001-single-parent-fast-forward"
+manifest-sha256 = "9b96186e098d142e7129dc39d423904b385d5ca0cc302ae3063770b6dd428bf5"
+rules = ["3.6", "4.3", "6.2"]
+operation = "filing"
+expected = "accept/ok"
+home = "landing"
+
+[[case]]
+case = "filings/002-head-moved-descendant"
+manifest-sha256 = "71d70f75cd1cffcca9876e54eb0e5ba57b1f83578e14c8590de37ee9eb30d919"
+rules = ["3.6", "4.3", "6.2"]
+operation = "filing"
+expected = "accept/filing-head-moved"
+home = "send-recheck"
+
+[[case]]
+case = "filings/003-outside-folders"
+manifest-sha256 = "d22339d1c35d4059d52cebd0e7aafb69178060b1ffb9bd94f3bd39dfee978b4e"
+rules = ["3.6", "4.3", "6.2"]
+operation = "filing"
+expected = "accept/filing-folders"
+home = "filer-scope"
+
+[[case]]
+case = "filings/004-touch-revert-protected"
+manifest-sha256 = "7977587b91e6ca2e7eebba4cf33092896b1ebf0c80936fb7e982f3fd73d47952"
+rules = ["3.6", "4.3", "6.2"]
+operation = "filing"
+expected = "accept/filing-protected"
+home = "events-add-only"
+
+[[case]]
+case = "filings/005-touch-revert-trusted"
+manifest-sha256 = "2945997da561fb21462751a54ffbd2389fd1c01cc4955ff4b0f106320adb6502"
+rules = ["3.6", "4.3", "6.2"]
+operation = "filing"
+expected = "accept/filing-protected"
+home = "events-add-only"
+
+[[case]]
+case = "filings/006-touch-revert-listed"
+manifest-sha256 = "04a67dcd74821eaa7d1bf68c0dd70a2af16e5013f5dc6b664912ac48a603f8de"
+rules = ["3.6", "4.3", "6.2"]
+operation = "filing"
+expected = "accept/filing-listed"
+home = "filing-adds-hails-only"
+
+[[case]]
+case = "filings/007-touch-revert-tagged"
+manifest-sha256 = "cb07ca9ab5cd10978ac08ed49bd313f5a5c0daad018fbf6686f95d93dc913ecc"
+rules = ["3.6", "4.3", "6.2"]
+operation = "filing"
+expected = "accept/filing-tagged"
+home = "filing-adds-hails-only"
+
+[[case]]
+case = "filings/008-merge-commit"
+manifest-sha256 = "c2df19a3a55d20bd6a1c8724d558fedaa43e2133213fd4568e5213a93f20dce3"
+rules = ["3.6", "4.3", "6.2"]
+operation = "filing"
+expected = "accept/filing-merge"
+home = "landing"
+
+[[case]]
+case = "filings/009-not-fast-forward"
+manifest-sha256 = "6c10267c60db9ffde750ce9231938a61a1a17ab45157e8f762b9b80c4272c99f"
+rules = ["3.6", "4.3", "6.2"]
+operation = "filing"
+expected = "accept/filing-fast-forward"
+home = "landing"
+
+[[case]]
+case = "filings/010-folded-listed-case"
+manifest-sha256 = "b7f6bc0bb3071a0281b44876f834bcdbd11dc44ca2253a62865a447f74d08bb0"
+rules = ["3.6", "4.3", "6.2"]
+operation = "filing"
+expected = "accept/filing-listed"
+home = "filing-adds-hails-only"
+
+[[case]]
+case = "filings/011-folded-listed-unicode"
+manifest-sha256 = "395496dcc4d6a61c7266b2cd818797b375d3ef2bc064d1637192390414015ffb"
+rules = ["3.6", "4.3", "6.2"]
+operation = "filing"
+expected = "accept/filing-listed"
+home = "filing-adds-hails-only"
+
+[[case]]
+case = "filings/012-nested-claude-skills"
+manifest-sha256 = "f892fe2155b98301b136a8af54cc823dd41d7bdc733bd5eb0ddb7d901d76f032"
+rules = ["3.6", "4.3", "6.2"]
+operation = "filing"
+expected = "accept/filing-listed"
+home = "filing-adds-hails-only"
+
+[[case]]
+case = "filings/013-rename-into-folder"
+manifest-sha256 = "83bc1776b221f9943e5097023167993c8d52f92be519d5bcb415508ded28843a"
+rules = ["3.6", "4.3", "6.2"]
+operation = "filing"
+expected = "accept/filing-folders"
+home = "filing-adds-hails-only"
+
+[[case]]
+case = "filings/014-symbolic-link"
+manifest-sha256 = "ba8c4e2d641a8e51f84f2accab2521bce21be3aff31cd18e4dfc23aa5952876b"
+rules = ["3.6", "4.3", "6.2"]
+operation = "filing"
+expected = "accept/filing-nonregular"
+home = "events-tree"
+
+[[case]]
+case = "filings/015-dotdot-path"
+manifest-sha256 = "627a8203c2d79482c5164aae18b8f25cf1e6ee6cb654001d3d9e520ece106c74"
+rules = ["3.6", "4.3", "6.2"]
+operation = "filing"
+expected = "accept/path-invalid"
+home = "events-path"
+
+[[case]]
+case = "filings/016-until-ended-earlier"
+manifest-sha256 = "9a58423cadbcce74da5519b24fd0be752f4d7f4c6b2c3a4f4aa70fa1767751b3"
+rules = ["3.6", "4.3", "6.2"]
+operation = "filing"
+expected = "accept/grant-ended"
+home = "until-matter"
+
+[[case]]
+case = "filings/017-tag-then-edit"
+manifest-sha256 = "cb68d4ab0a7a983ddc282acd13dcdbc1d8bf4967bd16eb0364e797e5ee3d8db4"
+rules = ["3.6", "4.3", "6.2"]
+operation = "filing"
+expected = "accept/filing-tagged"
+home = "filing-adds-hails-only"
+
+[[case]]
+case = "filings/018-tagged-trailer-only"
+manifest-sha256 = "f2a29e4a19f7ec49f0f46eb7ac0edb3337f85eda217d5dd82f30427dbfd08427"
+rules = ["3.6", "4.3", "6.2"]
+operation = "filing"
+expected = "accept/ok"
+home = "filing-adds-hails-only"
+
+[[case]]
+case = "filings/021-adds-security-tag"
+manifest-sha256 = "16b90a1442cbe9bf92057ce73b1fae57f81e97e0bbaf48e0ef0a76b7e93085c0"
+rules = ["3.6", "4.3", "6.2"]
+operation = "filing"
+expected = "accept/filing-tagged"
+home = "filing-adds-hails-only"
+
+[[case]]
+case = "filings/022-two-grants"
+manifest-sha256 = "b30722bea6b05c0b73330a3e6736f21d3a7b507080b6372b8734279526bb3c6f"
+rules = ["3.6", "4.3", "6.2"]
+operation = "filing"
+expected = "accept/ok"
+home = "filer-scope"
+
+[[case]]
+case = "grants/001-folder-not-declared"
+manifest-sha256 = "86c95ea04935740c218f02159cc45dd06c4234bac70de787d1cb51f4e23bcd67"
+rules = ["4.3", "5.1", "5.3"]
+operation = "validate"
+expected = "refuse/filing-folders"
+home = "filing-adds-hails-only"
+
+[[case]]
+case = "grants/002-nonfiler-record"
+manifest-sha256 = "6497447aed71b09cfd62171ce598c98acfd972a5c89f066ef48121c3fafb9d61"
+rules = ["4.3", "5.1", "5.3"]
+operation = "validate"
+expected = "refuse/record-filer"
+home = "team-shape"
+
+[[case]]
+case = "grants/003-record-own-repository"
+manifest-sha256 = "abaec25aa12287518bca3acba6f60ce4e854458ebf9a7ea15b7154d507ca71bf"
+rules = ["4.3", "3.6"]
+operation = "filing"
+expected = "accept/ok"
+home = "no-folders"
+
+[[case]]
+case = "grants/004-record-wrong-repository"
+manifest-sha256 = "36891f6ce25c8b83a92a8128b2b687f13af70edcbbcad51e3197afdf69b97001"
+rules = ["4.2", "11.3", "3.6"]
+operation = "filing"
+expected = "refuse/core-value"
+home = "no-folders"
+
+[[case]]
+case = "grants/005-filer-unknown-key"
+manifest-sha256 = "0b1805d43feaf548bf6ddbdced0cf308e2b15247b84c78308b6ffada0084678b"
+rules = ["4.3", "5.3", "7.1"]
+operation = "filing"
+expected = "accept/unknown-grant-key"
+home = "grant-unknowns"
+
+[[case]]
+case = "grants/006-filer-ended"
+manifest-sha256 = "391e11adee5294ca77bcd7f7d9e02c6d7d116b115adc7d8f44e4a46eefec891a"
+rules = ["4.3", "5.3", "7.1"]
+operation = "filing"
+expected = "accept/grant-ended"
+home = "until-matter"
+
+[[case]]
+case = "grants/007-branch-case"
+manifest-sha256 = "0b6490d58cc226b39db87c047052cc8dbc1c5000eca258ee78e81ce86074528a"
+rules = ["4.3", "5.1", "5.3"]
+operation = "act"
+expected = "accept/act-scope"
+home = "forge-push"
+
+[[case]]
+case = "grants/008-branch-unassigned"
+manifest-sha256 = "e0185cc027cf298ef84f2554bc54a37414311783bbb54047bbd3064febd6f522"
+rules = ["4.3", "5.1", "5.3"]
+operation = "act"
+expected = "accept/ok"
+home = "forge-push"
+
+[[case]]
+case = "grants/010-owner-on-builder"
+manifest-sha256 = "96e1f8d2b69c30a889df77dd9f843c382d3f3b4a69d5d6ae593a3f8bdf55c9ab"
+rules = ["4.3", "5.1", "5.3"]
+operation = "act"
+expected = "refuse/role-act"
+home = "q-hail-owner-grant"
+
+[[case]]
+case = "grants/011-merge-unknown"
+manifest-sha256 = "53ead5d3bb13845557f796c2fcec6852906591171289145b2464369ecfb99a4b"
+rules = ["4.3", "5.1", "5.3"]
+operation = "act"
+expected = "refuse/unknown-act"
+home = "grant-unknowns"
+
+[[case]]
+case = "grants/012-bot-duplicate"
+manifest-sha256 = "77edb00f47559397d2002a8f14def532f9ae8985406fd9aceae8c51fd3fd0886"
+rules = ["4.3", "5.1", "5.3"]
+operation = "validate"
+expected = "refuse/syntax-file"
+home = "gov-toml"
+
+[[case]]
+case = "grants/013-bot-pattern-name"
+manifest-sha256 = "9edec95072f57a0a44d13bc016caed862d3fa667e5e471bbbef49b3cd7c3831b"
+rules = ["4.3", "5.1", "5.3"]
+operation = "validate"
+expected = "refuse/core-value"
+home = "address-in-governance"
+
+[[case]]
+case = "grants/014-identity-two-bots"
+manifest-sha256 = "b6425d2d80fded8f24b81b6a65de39f620c8599e38054efe57175ac682e56602"
+rules = ["4.3", "5.1", "5.3"]
+operation = "validate"
+expected = "refuse/identity-duplicate"
+home = "identities"
+
+[[case]]
+case = "grants/015-identity-live-retired"
+manifest-sha256 = "e514ff9208a138deea670eee3bce6e63141d1aef025c535704904c535d04acc1"
+rules = ["4.3", "5.1", "5.3"]
+operation = "validate"
+expected = "refuse/identity-retired-live"
+home = "identities"
+
+[[case]]
+case = "grants/016-team-keys-absent"
+manifest-sha256 = "82a26ad94795e111b10905c2c30f89160a1345e9f8ec3284a93d395f875b8bff"
+rules = ["4.2"]
+operation = "validate"
+expected = "refuse/core-value"
+home = "key-form"
+
+[[case]]
+case = "grants/017-filer-no-grant"
+manifest-sha256 = "a642418aafb90bf667675928ad1a2ca5e16d056f52b5eb27bce9a29f99532e30"
+rules = ["4.3", "5.1", "5.3"]
+operation = "validate"
+expected = "refuse/record-filer"
+home = "team-shape"
+
+[[case]]
+case = "grants/018-push-no-branches"
+manifest-sha256 = "3a4153fa54ff397fc903efdc3e05fcc402d890461939aa6ac731398928959195"
+rules = ["4.3", "5.1", "5.3"]
+operation = "act"
+expected = "refuse/missing-grant-key"
+home = "grant-shape"
+
+[[case]]
+case = "grants/019-default-main"
+manifest-sha256 = "560c32e89de7dbcc24a777272c7bcc9c508006c7535b2ac2d8026dfb0dd4d8d2"
+rules = ["4.3", "5.1", "5.3"]
+operation = "act"
+expected = "accept/default-ref"
+home = "forge-push"
+
+[[case]]
+case = "grants/020-default-Main"
+manifest-sha256 = "093b62c967dffd9c2c19a0424f012983a96c64091aac149be4f3cf0514ebdb1c"
+rules = ["4.3", "5.1", "5.3"]
+operation = "act"
+expected = "accept/default-ref"
+home = "forge-push"
+
+[[case]]
+case = "grants/021-default-MAIN"
+manifest-sha256 = "4918abec11b633356b2446fea63e20961ed9b83e9822873a18eb787137ec1adc"
+rules = ["4.3", "5.1", "5.3"]
+operation = "act"
+expected = "accept/default-ref"
+home = "forge-push"
+
+[[case]]
+case = "grants/022-same-short-name-heads"
+manifest-sha256 = "87bace8eac4cae6ab8c40bc5174a7ceee4f1b820110043990e81aca20cabcfff"
+rules = ["4.3", "5.1", "5.3"]
+operation = "act"
+expected = "accept/ok"
+home = "forge-push"
+
+[[case]]
+case = "grants/023-same-short-name-tags"
+manifest-sha256 = "4e9b3e61a1082712cdd7b1b8d8829f675b3d543b72a24940068852ce4f63a894"
+rules = ["4.3", "5.1", "5.3"]
+operation = "act"
+expected = "accept/default-ref"
+home = "forge-push"
+
+[[case]]
+case = "grants/025-filing-outside"
+manifest-sha256 = "a45e4e0eefe6bf78a78cb33684d3a69ebdf1c338a8ca3bb9226aba0505793b7d"
+rules = ["4.3", "5.1", "5.3"]
+operation = "filing"
+expected = "accept/filing-folders"
+home = "filing-adds-hails-only"
+
+[[case]]
+case = "grants/026-until-closed-reopened"
+manifest-sha256 = "63f61c675b11b87c5b1fe978d43e642a446b37ff40a8086052456368d5d165ae"
+rules = ["4.3", "5.1", "5.3"]
+operation = "act"
+expected = "accept/grant-ended"
+home = "until-matter"
+
+[[case]]
+case = "grants/027-until-unreadable"
+manifest-sha256 = "cd4ed76f54bd72aab1054e2b22551d1d286d877405da807998556a9768915b15"
+rules = ["4.3", "5.1", "5.3"]
+operation = "act"
+expected = "accept/tracker-unreadable"
+home = "until-same-record"
+
+[[case]]
+case = "grants/028-until-unknown-prefix"
+manifest-sha256 = "12bdc6b72cea5fc3dc056f036008d5c53118e17277b849bf59c3d363285b6440"
+rules = ["4.3", "5.1", "5.3"]
+operation = "act"
+expected = "accept/tracker-unreadable"
+home = "until-same-record"
+
+[[case]]
+case = "grants/029-until-time-past"
+manifest-sha256 = "4ccea00da23ad5cbc29eb4ee121e009fa83eed9ac6696f47fcff18662e873620"
+rules = ["4.3", "5.3"]
+operation = "act"
+expected = "refuse/grant-value"
+home = "grant-shape"
+
+[[case]]
+case = "grants/030-ready-true"
+manifest-sha256 = "20b3e95d291828c4a85f68fce850a44f6c32f00b632b06118996decb36009da7"
+rules = ["4.3", "5.1", "5.3"]
+operation = "act"
+expected = "accept/ok"
+home = "verdict-in-force"
+
+[[case]]
+case = "grants/031-ready-false"
+manifest-sha256 = "94606fd1dd0d1f3ca39e7a8f55b578a526a825ee54236195f4495af3c5446bed"
+rules = ["4.3", "5.1", "5.3"]
+operation = "act"
+expected = "accept/ready-unmet"
+home = "verdict-in-force"
+
+[[case]]
+case = "grants/032-marker-outside-only"
+manifest-sha256 = "9ad20f77b89abcfc2d8c560814a93f3f4f052e750469a66677e6739717656a94"
+rules = ["4.3", "5.1", "5.3"]
+operation = "act"
+expected = "accept/act-scope"
+home = "hail-acts"
+
+[[case]]
+case = "grants/033-unlisted-tracker"
+manifest-sha256 = "3b4f008cb458a627624851c51402ee928c56cdf13b68556537dab66d3c993c6c"
+rules = ["4.3", "5.1", "5.3"]
+operation = "act"
+expected = "accept/ok"
+home = "no-tracker"
+
+[[case]]
+case = "grants/034-unlisted-forge"
+manifest-sha256 = "c5f3ac7b6308f093556d41a508863644bb78137897ba25e48ba41afcbdb77f4f"
+rules = ["4.3", "5.1", "5.3"]
+operation = "act"
+expected = "accept/act-scope"
+home = "forge-push"
+
+[[case]]
+case = "grants/035-owner-coordinator"
+manifest-sha256 = "357baf5b8c8432b21c059d36fca84331a2abf3bdc8341fa21a56cb8209d72d25"
+rules = ["5.1", "5.4"]
+operation = "act"
+expected = "accept/ok"
+home = "hail-owner-rule"
+
+[[case]]
+case = "grants/036-owner-auditor"
+manifest-sha256 = "2561cb5e39f1835929b9d06edac1e37e8a62d7b73b63a7ee072336b53909dfda"
+rules = ["5.1", "5.4"]
+operation = "act"
+expected = "accept/ok"
+home = "hail-owner-rule"
+
+[[case]]
+case = "grants/037-owner-lead-present"
+manifest-sha256 = "f7f1e8c8238b179e9cf5679965f15eb1b7d54ea59ee9bb359c79b70c2d75fc90"
+rules = ["5.1", "5.4"]
+operation = "act"
+expected = "accept/act-scope"
+home = "hail-owner-rule"
+
+[[case]]
+case = "grants/039-owner-lead-no-org"
+manifest-sha256 = "1db5e01ceb3c326f6ae00090a29becf0df2e8354236bd26a1e0e1f0be60f062c"
+rules = ["5.1", "5.4"]
+operation = "act"
+expected = "accept/ok"
+home = "hail-owner-rule"
+
+[[case]]
+case = "grants/040-owner-no-effect-tool"
+manifest-sha256 = "2a3650713c903af154109bfcd89bdcbe2d261f7c2a6e599fd12d514ee4a416d9"
+rules = ["5.1"]
+operation = "validate"
+expected = "accept/ok"
+home = "q-hail-owner-grant"
+
+[[case]]
+case = "grants/041-owner-no-effect-org"
+manifest-sha256 = "c9493c4e3e64bd00bf28de095acddc22f057c19ddf59da26f376fc8dc6751297"
+rules = ["5.1"]
+operation = "validate"
+expected = "accept/ok"
+home = "q-hail-owner-grant"
+
+[[case]]
+case = "grants/042-warn-own-team"
+manifest-sha256 = "42a1b78119e9754bf20a8a840c1fb9125b673a8ad873825ec54b3ddc806ebfe8"
+rules = ["4.3", "5.1", "5.3"]
+operation = "act"
+expected = "accept/ok"
+home = "hail-acts"
+
+[[case]]
+case = "grants/043-warn-no-to"
+manifest-sha256 = "2801b4c5f6cbed19df29f7b6976c898c1a8284707eb423f655b48a3f34e75541"
+rules = ["4.3", "5.1", "5.3"]
+operation = "act"
+expected = "accept/ok"
+home = "hail-acts"
+
+[[case]]
+case = "grants/044-warn-every-planner"
+manifest-sha256 = "142f37eeb1d56519dacf43fa1c1d6b99a1fa5d46641c6586c9909d4403874a93"
+rules = ["5.1", "4.4"]
+operation = "act"
+expected = "accept/ok"
+home = "hail-acts"
+
+[[case]]
+case = "grants/045-message-warning"
+manifest-sha256 = "717e7c51545ca8ef264d707345c15e65a7dfba8cceb5dd96839eedf6d7a32639"
+rules = ["4.3", "5.1", "5.3"]
+operation = "act"
+expected = "accept/act-scope"
+home = "hail-acts"
+
+[[case]]
+case = "grants/046-in-undeclared"
+manifest-sha256 = "778d9fc70128bcb6e601f719d749f11bdfc9e3552fb6cf2efdab29f3e1e60cb9"
+rules = ["4.3", "5.1", "5.3"]
+operation = "act"
+expected = "refuse/grant-value"
+home = "grant-shape"
+
+[[case]]
+case = "grants/047-until-history-unreadable"
+manifest-sha256 = "3da8e08f8bd7f27329ce71fe70fb278c0d20b9ba45bb39e95423e7a8b6d66abd"
+rules = ["4.3", "5.1", "5.3"]
+operation = "act"
+expected = "accept/tracker-unreadable"
+home = "until-same-record"
+
+[[case]]
+case = "grants/048-until-tracker-unreadable"
+manifest-sha256 = "ae739c63a86fe2e4e8878fe09a5b6d0bcd38eb0ed5d8ece9bbfd1ccd7b9cdde9"
+rules = ["4.3", "5.1", "5.3"]
+operation = "act"
+expected = "accept/tracker-unreadable"
+home = "until-same-record"
+
+[[case]]
+case = "grants/049-hail-brief-bot"
+manifest-sha256 = "a632683b986fc670778b6b00e65d93e36808d0e6933914b711cbe22091afbf25"
+rules = ["5.1", "7.1"]
+operation = "validate"
+expected = "refuse/unknown-act"
+home = "grant-roles"
+
+[[case]]
+case = "grants/050-hail-brief-decider"
+manifest-sha256 = "f8839bf590a9f99f0cba97c6096a6a3a62131973d6b2bb7edc1817d95ca124ee"
+rules = ["5.1", "5.7", "7.1"]
+operation = "validate"
+expected = "refuse/unknown-act"
+home = "grant-roles"
+
+[[case]]
+case = "grants/051-until-other-team-prefix"
+manifest-sha256 = "7ad1377a508f77caf0bfde6d4e7b5955645789cc7f38cce897d238e6c0907546"
+rules = ["5.3", "4.3"]
+operation = "act"
+expected = "accept/tracker-unreadable"
+home = "until-same-record"
+
+[[case]]
+case = "grants/052-lead-hail-owner-no-org"
+manifest-sha256 = "18fb7e734ec45f11606443a8ef945cd981b681b8ed5300c16eee8c0fe3c5544d"
+rules = ["5.1", "5.4"]
+operation = "act"
+expected = "accept/ok"
+home = "hail-owner-rule"
+
+[[case]]
+case = "grants/053-builder-answers-owner-request"
+manifest-sha256 = "42d7f1d2b1e0a878798b94dd32c05782a2d89ff07e078dd6ac3c29c91e32f1b9"
+rules = ["4.3", "5.1"]
+operation = "act"
+expected = "accept/ok"
+home = "hail-owner-rule"
+
+[[case]]
+case = "grants/054-builder-unasked-owner-hail"
+manifest-sha256 = "92332fcb3c74402885b0486ed4598b3d529f4fd26318c06b7bd250133b052d5a"
+rules = ["5.1", "5.4"]
+operation = "act"
+expected = "accept/act-scope"
+home = "hail-owner-rule"
+
+[[case]]
+case = "identities/001-author-not-committer"
+manifest-sha256 = "d29db9ce2dda34166216641fd48615bc7e0fa04b31ec9c740f6f34c195b09e55"
+rules = ["3.6", "3.7"]
+operation = "filing"
+expected = "accept/filing-folders"
+home = "no-commit-signature"
+
+[[case]]
+case = "identities/003-unsigned-signed-identity"
+manifest-sha256 = "0d89ef86d5dfeb46fe6ca8a0b404717b02271b0c2292b659308819f594d9cd5a"
+rules = ["3.6", "3.7"]
+operation = "filing"
+expected = "accept/signature-required"
+home = "signing-required"
+
+[[case]]
+case = "identities/004-retire-before-after"
+manifest-sha256 = "5c071d745f3637c40336a40395c8d13b6c30f9fc9f1798f2811ddf8d3bd40486"
+rules = ["3.3", "3.7"]
+operation = "filing"
+expected = "accept/retired"
+home = "key-retirement"
+
+[[case]]
+case = "identities/005-signed-no-key"
+manifest-sha256 = "132965473d6e3b087e77529fa10ce8240bc71c7aebbd05a12d9b5fe36b251142"
+rules = ["3.7", "4.2"]
+operation = "filing"
+expected = "accept/signing-key-missing"
+home = "key-form"
+
+[[case]]
+case = "identities/006-uncounted-retirement"
+manifest-sha256 = "7373cb319c9bf2a1df87593a048b80eeeecac43b36d43a3450ccf156c94df4e4"
+rules = ["3.3", "3.7"]
+operation = "chain"
+expected = "accept/row-4"
+home = "gov-chain"
+
+[[case]]
+case = "identities/007-owner-replacement-new"
+manifest-sha256 = "5d16f3d6dc64e92b32833582cbd225cd40a3902a734076d1c8cc56a9310bb6dc"
+rules = ["3.3", "3.7"]
+operation = "chain"
+expected = "accept/row-2"
+home = "root-keys"
+
+[[case]]
+case = "identities/008-owner-replacement-old"
+manifest-sha256 = "9730bd82be531587fb701c20a9c408e6084d39b4928719c2d8862537cd5004b4"
+rules = ["3.3", "3.7"]
+operation = "chain"
+expected = "accept/row-3"
+home = "root-keys"
+
+[[case]]
+case = "identities/009-key-change-keeps-attribution"
+manifest-sha256 = "4908d34b16cc0064026cfc7076654337ecf5988f2b54c8a34839a2c53e9c627f"
+rules = ["3.3", "3.7"]
+operation = "chain"
+expected = "accept/ok"
+home = "key-retirement"
+
+[[case]]
+case = "identities/010-retirement-drop"
+manifest-sha256 = "b269a78816b87761e8a19bc9698765453a25f24de853a95f3926f551e3083a1c"
+rules = ["3.3", "3.7"]
+operation = "chain"
+expected = "accept/retirement-kept"
+home = "monotone-tables"
+
+[[case]]
+case = "identities/011-retirement-drop-and-reuse"
+manifest-sha256 = "11834ce82f5e4b327dad930ca01303d5e583a1434fcc5c9ebcd7550ac3829b5b"
+rules = ["3.3", "3.7"]
+operation = "chain"
+expected = "accept/retirement-kept"
+home = "monotone-tables"
+
+[[case]]
+case = "identities/013-retirement-change-bot"
+manifest-sha256 = "b19b1df4c489e87242400c820375773e7f2b69c46cfd2cc111f7e3f22762a056"
+rules = ["3.3", "3.7"]
+operation = "chain"
+expected = "accept/retirement-kept"
+home = "monotone-tables"
+
+[[case]]
+case = "identities/014-retirement-remove-bot-keep-entry"
+manifest-sha256 = "fbe4142fc6e6340d69c4e5f4d21b51e0f881b31fe931f8f2e242a6a2ba7b8757"
+rules = ["3.3", "3.7"]
+operation = "chain"
+expected = "accept/row-3"
+home = "monotone-tables"
+
+[[case]]
+case = "identities/015-drop-ordinary-forge-repair"
+manifest-sha256 = "af38d13fdf0c310e71302981b9b9e03f68d7678e173248ebb50fe6c2e464940c"
+rules = ["3.3", "3.7"]
+operation = "chain"
+expected = "accept/retirement-kept"
+home = "monotone-tables"
+
+[[case]]
+case = "identities/016-restore-lost-retirement"
+manifest-sha256 = "84d208467646ee7f4f2a7b51c3a711ba9e80de418c323f31633cf220d440f87f"
+rules = ["3.3", "3.7"]
+operation = "chain"
+expected = "accept/retirement-kept"
+home = "monotone-tables"
+
+[[case]]
+case = "identities/017-restore-kept-retirement"
+manifest-sha256 = "50d7740e36aec7d18cc919b88ea60fdf80b6d212f91dd8b7f3e79a9ea24f5ade"
+rules = ["3.3", "3.7"]
+operation = "chain"
+expected = "accept/row-3"
+home = "monotone-tables"
+
+[[case]]
+case = "identities/018-signature-wrong-namespace"
+manifest-sha256 = "ac6bf4a567c1822b530245f9be2a78468763b67b63563313c02df08a83f8fe99"
+rules = ["3.7"]
+operation = "filing"
+expected = "accept/signature-required"
+home = "signature-verify"
+
+[[case]]
+case = "identities/019-signature-wrong-key"
+manifest-sha256 = "4ed2e1219f402b1e72734894c8d9294cb34a3c999e04c8e1de1bc3cf97e53955"
+rules = ["3.7"]
+operation = "filing"
+expected = "accept/signature-required"
+home = "signature-verify"
+
+[[case]]
+case = "identities/021-key-shared-two-bots"
+manifest-sha256 = "c8465f2097d258e0dc32635c7adc52409700a119e4f3846f53bf06c449b976aa"
+rules = ["4.2", "3.7"]
+operation = "validate"
+expected = "refuse/identity-duplicate"
+home = "key-unique"
+
+[[case]]
+case = "identities/022-key-shared-bot-decider"
+manifest-sha256 = "b8adeb008069b9ceffde41e3ddbc27bb6910d0a66e7a2f8466815ec22816e76f"
+rules = ["4.2", "3.7"]
+operation = "validate"
+expected = "refuse/identity-duplicate"
+home = "key-unique"
+
+[[case]]
+case = "identities/023-key-shared-bot-owner-file"
+manifest-sha256 = "c92fb76bc35fe71aafa2535ac2d82522e44450d6d3355018f756975f80520ca0"
+rules = ["4.2", "3.5", "3.7"]
+operation = "validate"
+expected = "refuse/identity-duplicate"
+home = "key-unique"
+
+[[case]]
+case = "merges/001-holder-merge"
+manifest-sha256 = "623f287d0307636b54b9adfa48b4ec6f0ae6b47fbc8e3e404e14d71c1d428bbf"
+rules = ["3.6", "4.3", "6.2"]
+operation = "merge"
+expected = "accept/ok"
+home = "merge"
+
+[[case]]
+case = "merges/002-parents-reversed"
+manifest-sha256 = "60d4238890b5b9781204b6c20af66462b5ed2c52690d2f724df35b7afadb54f4"
+rules = ["3.6", "4.3", "6.2"]
+operation = "merge"
+expected = "accept/merge-parents"
+home = "merge"
+
+[[case]]
+case = "merges/003-third-parent"
+manifest-sha256 = "79c41ef4c97de98c60e095f8a456f4e9670fdd060baedb1f490f732f43556a8a"
+rules = ["3.6", "4.3", "6.2"]
+operation = "merge"
+expected = "accept/merge-parents"
+home = "merge"
+
+[[case]]
+case = "merges/004-head-not-ancestor"
+manifest-sha256 = "6e4f28228b362bb320f69b809cce1916ef106499da88e83a79a5f61bbb1d7e20"
+rules = ["3.6", "4.3", "6.2"]
+operation = "merge"
+expected = "accept/merge-parents"
+home = "merge"
+
+[[case]]
+case = "merges/005-no-change"
+manifest-sha256 = "2d07ed25fe5f18e79ece809ae404963ed7063ec8852fa7ee55c295b46a9e4609"
+rules = ["3.6", "4.3", "6.2"]
+operation = "merge"
+expected = "accept/merge-parents"
+home = "merge"
+
+[[case]]
+case = "merges/006-tree-differs"
+manifest-sha256 = "0de1ba1848c903573b43e7096c0c5bcb05209c747de1f9939068eea9ffafa59d"
+rules = ["3.6", "4.3", "6.2"]
+operation = "merge"
+expected = "accept/merge-tree"
+home = "merge"
+
+[[case]]
+case = "merges/007-head-moved"
+manifest-sha256 = "53c110c5e3b7ac31d34a61b920004900ae50b04466bcbb4dc9eaacfe57f740ec"
+rules = ["3.6", "4.3", "6.2"]
+operation = "merge"
+expected = "accept/filing-head-moved"
+home = "merge"
+
+[[case]]
+case = "merges/008-own-tool-check"
+manifest-sha256 = "ac137e94cbe0d693dc3434eede867ecb9f04b63d5961b6058e96c69942413d10"
+rules = ["3.6", "4.3", "6.2"]
+operation = "merge"
+expected = "accept/filing-check-source"
+home = "check-source"
+
+[[case]]
+case = "merges/009-github-path"
+manifest-sha256 = "f1b617f1a74e31cb9c8db3bd6d626ef948f85c4f80f013126ddca5793ba21fcf"
+rules = ["3.6", "4.3", "6.2"]
+operation = "merge"
+expected = "accept/critical"
+home = "tier"
+
+[[case]]
+case = "merges/010-security-trailer"
+manifest-sha256 = "79b76081dfab46031792ba5b5ea8c4dd72f879df363c8ac4a30dee39370fbc95"
+rules = ["3.6", "4.3", "6.2"]
+operation = "merge"
+expected = "accept/critical"
+home = "tier"
+
+[[case]]
+case = "merges/011-tag-other-commit"
+manifest-sha256 = "331734af66263d4649af94bf816152613f62e1c017585ee259f90e121f7ef8bb"
+rules = ["3.6", "4.3", "6.2"]
+operation = "merge"
+expected = "accept/ready-unmet"
+home = "verdict-in-force"
+
+[[case]]
+case = "merges/012-tag-lower-tier"
+manifest-sha256 = "c97edc8917b0c79e0fb691fa18caec0c5f73aa6a2639812d608b0582bf94ab83"
+rules = ["3.6", "4.3", "6.2"]
+operation = "merge"
+expected = "accept/ready-unmet"
+home = "verdict-in-force"
+
+[[case]]
+case = "merges/013-commit-by-holder"
+manifest-sha256 = "6070218c9f9aa822424c8d91a00a991d1a30e1dfc7cc7caaeb9a0a1200ebf5e2"
+rules = ["3.6", "4.3", "6.2"]
+operation = "merge"
+expected = "accept/merge-distance"
+home = "independence"
+
+[[case]]
+case = "merges/014-tag-by-holder"
+manifest-sha256 = "e4fce0346775befcde7c7dde2d554b2c1b0e5d2d65e0a798e3662033cce4be34"
+rules = ["3.6", "4.3", "6.2"]
+operation = "merge"
+expected = "accept/merge-distance"
+home = "independence"
+
+[[case]]
+case = "merges/015-merge-unsigned"
+manifest-sha256 = "289138bd841810fea86fd0a4c5aae9c39ae956a8e14232a73b025378e541cb70"
+rules = ["3.6", "4.3", "6.2"]
+operation = "merge"
+expected = "accept/signature-required"
+home = "merge"
+
+[[case]]
+case = "merges/016-merge-signed-by-other"
+manifest-sha256 = "8fd712701715972c6de9f19973805e32c6f6121d3da8da9cdafa9127a8715ae8"
+rules = ["3.6", "4.3", "6.2"]
+operation = "merge"
+expected = "accept/signature-required"
+home = "merge"
+
+[[case]]
+case = "merges/017-in-team-no-place"
+manifest-sha256 = "304c7718d80af4f765a58d6fd09543ebad21b168e7404e51f49f9c47d28b5d5b"
+rules = ["3.6", "4.3", "6.2"]
+operation = "merge"
+expected = "accept/act-scope"
+home = "merge"
+
+[[case]]
+case = "merges/018-until-ended"
+manifest-sha256 = "4126e8bd717b0c7f092100e4462a2ecdfb2851353d53373c82e6585794c4fb3f"
+rules = ["3.6", "4.3", "6.2"]
+operation = "merge"
+expected = "accept/grant-ended"
+home = "until-matter"
+
+[[case]]
+case = "merges/019-no-after"
+manifest-sha256 = "9ec2cac76bfc0be476286661e6bef85f41001cf04a1c78d86bf83485c27c999c"
+rules = ["3.6", "4.3", "6.2"]
+operation = "merge"
+expected = "refuse/missing-grant-key"
+home = "grant-shape"
+
+[[case]]
+case = "merges/020-branches"
+manifest-sha256 = "2ace4a645869185398617ef8d7fdc8f35b2008784d56c3135a382db369257f1b"
+rules = ["3.6", "4.3", "6.2"]
+operation = "merge"
+expected = "refuse/grant-key-inapplicable"
+home = "grant-shape"
+
+[[case]]
+case = "merges/021-records-change"
+manifest-sha256 = "4ef419da9eb894bb17a57b64b6463c4c589b207e939d6647fc7bdd8488dd49d1"
+rules = ["3.6", "4.3", "6.2"]
+operation = "merge"
+expected = "accept/ok"
+home = "no-tracker"
+
+[[case]]
+case = "merges/022-earned"
+manifest-sha256 = "bd5e393d696b858831a7b86ae167a5e838611702f336e3b499e49a505bf1d837"
+rules = ["3.6", "4.3", "6.2"]
+operation = "merge"
+expected = "accept/ok"
+home = "grant-shape"
+
+[[case]]
+case = "merges/023-critical-merge-on-chain"
+manifest-sha256 = "33dd416b23a99233d378be60f4fd8b9cb6abf0f04ffbb54b344def3f908fde2f"
+rules = ["3.3", "3.6"]
+operation = "chain"
+expected = "accept/row-1"
+home = "merge"
+
+[[case]]
+case = "merges/024-record-folder-here"
+manifest-sha256 = "667fcc9aedae6efdba322dd3c2f7fbb9fd9080eacf4212357847059ff2f3c611"
+rules = ["3.6", "4.3", "6.2"]
+operation = "merge"
+expected = "accept/ok"
+home = "tier"
+
+[[case]]
+case = "merges/025-tag-unsigned"
+manifest-sha256 = "9ad12ae5480aae8c4bd7e886f3f1aaae408c5da82b9514e73b9a1216c903480b"
+rules = ["3.6", "4.3", "6.2"]
+operation = "merge"
+expected = "accept/ready-unmet"
+home = "verdict-in-force"
+
+[[case]]
+case = "merges/026-tag-other-key"
+manifest-sha256 = "76668c0070ee9c23037f28dd37a1893a285d7e24ebd9e8c059692fb633ade4a1"
+rules = ["3.6", "4.3", "6.2"]
+operation = "merge"
+expected = "accept/ready-unmet"
+home = "verdict-in-force"
+
+[[case]]
+case = "merges/027-tracker-ready-only"
+manifest-sha256 = "5276934212fdd038a13d494e58abc55c3077d7042c3b878c1741e1c49c7c54a5"
+rules = ["3.6", "4.3", "6.2"]
+operation = "merge"
+expected = "accept/ready-unmet"
+home = "verdict-in-force"
+
+[[case]]
+case = "merges/028-tag-other-repository"
+manifest-sha256 = "6e32a0e0fc48e9d84889dbc937c245c2e872fee89c4050a8b69603d27516eec9"
+rules = ["3.6", "4.3", "6.2"]
+operation = "merge"
+expected = "accept/ready-unmet"
+home = "verdict-in-force"
+
+[[case]]
+case = "merges/029-builder-own-tag"
+manifest-sha256 = "26e9c6ea250a9c344caeadf8708a7fbcf429489dfe0da73c008fe5dd5b640092"
+rules = ["3.6", "4.3", "6.2"]
+operation = "merge"
+expected = "accept/review-same-bot"
+home = "independence"
+
+[[case]]
+case = "merges/030-commit-unattributed"
+manifest-sha256 = "0afb0d6a0c6ebf9d92391afabab0cc5c41299a9e34d05bad001cef33beae93f1"
+rules = ["3.6", "4.3", "6.2"]
+operation = "merge"
+expected = "accept/merge-distance"
+home = "independence"
+
+[[case]]
+case = "merges/031-tag-outside-prefix"
+manifest-sha256 = "b01b4dcdc0561b5b33346fd5bf171fcb8601368070a37407229405fe267772c0"
+rules = ["3.6", "4.3", "6.2"]
+operation = "merge"
+expected = "accept/ready-unmet"
+home = "no-ready-tag"
+
+[[case]]
+case = "merges/032-tracker-in-other-repository"
+manifest-sha256 = "ce05d6e9381655bf5294c9d3948cd96b93163ee3d6a04443c0d0bcbf46c835e0"
+rules = ["3.6", "4.3", "6.2"]
+operation = "merge"
+expected = "accept/ok"
+home = "no-tracker"
+
+[[case]]
+case = "merges/033-tracker-repository-unreadable"
+manifest-sha256 = "3ffb521b42377395b57985b97f1d3502ddb43634fc21e6113a85d6b6de765695"
+rules = ["3.6", "4.3", "6.2"]
+operation = "merge"
+expected = "accept/ok"
+home = "no-tracker"
+
+[[case]]
+case = "merges/034-security-tracker-elsewhere"
+manifest-sha256 = "703c01c302237fb60a2569a0c0e37695ef363eb2aebf7ba5141aeb98d83710b2"
+rules = ["3.6", "4.3", "6.2"]
+operation = "merge"
+expected = "accept/ok"
+home = "until-same-record"
+
+[[case]]
+case = "merges/035-security-tracker-elsewhere-unreadable"
+manifest-sha256 = "9350a23a05c9ded5e4ec11aa7cd37996558ed7c1841f0d08b9340052900bf940"
+rules = ["3.6", "4.3", "6.2"]
+operation = "merge"
+expected = "accept/ok"
+home = "until-same-record"
+
+[[case]]
+case = "merges/036-security-elsewhere-tier-critical"
+manifest-sha256 = "45f1dec9d975d58ac713d3a59e43f182e60a4b880fe358c325d6fb650b42e657"
+rules = ["3.6", "4.3", "6.2"]
+operation = "merge"
+expected = "accept/critical"
+home = "tier"
+
+[[case]]
+case = "merges/037-tier-records-trailer"
+manifest-sha256 = "6412538b6acac069a4f3c407a0fb258457bc1e67b9cd5cffe5c756457f03de0c"
+rules = ["3.6", "4.3", "6.2"]
+operation = "merge"
+expected = "accept/ok"
+home = "tier"
+
+[[case]]
+case = "merges/038-brief-tier-elsewhere"
+manifest-sha256 = "34038d0b6927c2c7c359cc4b2bf3db18f3f36d2ca6f2cae57a16bf9fb786f5cc"
+rules = ["3.6", "4.3", "6.2"]
+operation = "merge"
+expected = "accept/ok"
+home = "until-same-record"
+
+[[case]]
+case = "merges/039-lead-pushes-verdict-tag"
+manifest-sha256 = "cb335e3bc4e63c4ad4d337623cd324d55a0afcb7bc1bc91378bebceef5e50375"
+rules = ["4.3", "5.1"]
+operation = "act"
+expected = "accept/ok"
+home = "no-ready-tag"
+
+[[case]]
+case = "merges/040-lead-pushes-other-team-tag"
+manifest-sha256 = "d113966e606621438cacf49507115823d776df0a9d9450c5dd58bc15e02fde04"
+rules = ["4.3", "5.1"]
+operation = "act"
+expected = "accept/default-ref"
+home = "no-ready-tag"
+
+[[case]]
+case = "merges/041-reviewer-pushes-verdict-tag"
+manifest-sha256 = "1480cd7204fe7cfdf35dd3abbf58a639676eb9b4a9ec9b971d19dc9c7c3585ed"
+rules = ["4.3", "5.1"]
+operation = "act"
+expected = "accept/default-ref"
+home = "no-ready-tag"
+
+[[case]]
+case = "merges/042-lead-pushes-tag-outside-prefix"
+manifest-sha256 = "cc05e824c56964ac032635e62effdd80539f2d2938548f4c3417fbec25cc4cf6"
+rules = ["4.3", "5.1", "5.2"]
+operation = "act"
+expected = "accept/default-ref"
+home = "no-ready-tag"
+
+[[case]]
+case = "merges/043-two-builders-one-signs"
+manifest-sha256 = "5745673fb3d1557f9c6abae315bb35c96e4c2b6a42d357962443a2f77df100c8"
+rules = ["3.6", "4.3", "6.2"]
+operation = "merge"
+expected = "accept/review-same-bot"
+home = "independence"
+
+[[case]]
+case = "merges/044-records-builder-tag"
+manifest-sha256 = "5989fbd2753ee977490451e3b683c5acf996037cdc0906ae5b2cfdb1145c33f7"
+rules = ["3.6", "4.3", "6.2"]
+operation = "merge"
+expected = "accept/review-same-bot"
+home = "tier"
+
+[[case]]
+case = "merges/045-decider-tag"
+manifest-sha256 = "bf07ebaf6ca8224160e6ad3ef34cfeaff591cb26919fe4221317eee5b2b40a02"
+rules = ["3.6", "4.3", "6.2"]
+operation = "merge"
+expected = "accept/ready-unmet"
+home = "verdict-in-force"
+
+[[case]]
+case = "merges/046-builder-key-replaced"
+manifest-sha256 = "1f383ece4c45385d6a0072cc22bea97e84ff4542c57821ed213cae4fc40ae002"
+rules = ["3.6", "4.3", "6.2"]
+operation = "merge"
+expected = "accept/merge-distance"
+home = "key-retirement"
+
+[[case]]
+case = "merges/047-reviewer-key-replaced"
+manifest-sha256 = "25d1d169389d08c8eff933f6b45f52d49c505e74663809a03423554786a96222"
+rules = ["3.6", "4.3", "6.2"]
+operation = "merge"
+expected = "accept/ready-unmet"
+home = "key-retirement"
+
+[[case]]
+case = "names/003-bot-no-name"
+manifest-sha256 = "c1c73c84a5389dd51881cfe888c70d245e3880206ee0bb84c325e632e388ff88"
+rules = ["4.2", "7.1"]
+operation = "validate"
+expected = "refuse/core-required"
+home = "no-names-in-governance"
+
+[[case]]
+case = "names/004-owner-no-name"
+manifest-sha256 = "93cf06444350c6dae957b8451081fc22381d91716675b4440bbacddf6ff28e36"
+rules = ["4.2", "7.1"]
+operation = "validate"
+expected = "refuse/core-required"
+home = "no-names-in-governance"
+
+[[case]]
+case = "names/005-decider-no-name"
+manifest-sha256 = "6d5f33b8647e73600489735316989737451e610f16229fb6e78efcae6913ed1d"
+rules = ["4.2", "7.1"]
+operation = "validate"
+expected = "refuse/core-required"
+home = "no-names-in-governance"
+
+[[case]]
+case = "names/006-all-name-keys"
+manifest-sha256 = "9dfcd6fc441ebfe688f9cbbbbed65e91db00952d89c71cc948065ddd65c51891"
+rules = ["4.2", "4.4"]
+operation = "validate"
+expected = "accept/ok"
+home = "no-names-in-governance"
+
+[[case]]
+case = "names/007-name-not-string"
+manifest-sha256 = "3c37c074327986da8efb9bcda287042e21117b80fd59f5261b533d35ffd7bb7c"
+rules = ["4.2", "7.1"]
+operation = "validate"
+expected = "refuse/core-value"
+home = "kind-name"
+
+[[case]]
+case = "names/008-two-word-name"
+manifest-sha256 = "bfdf5378bbc9690d274160421b46adc80bccdb9fa3c3622fc417872cac3d1372"
+rules = ["4.4"]
+operation = "validate"
+expected = "accept/ok"
+home = "kind-name"
+
+[[case]]
+case = "names/009-name-double-space"
+manifest-sha256 = "4d12cddcbf0f4f7b6a772d520353e2635e3a5fe33d88af2a8b706fcab3afcbec"
+rules = ["4.4"]
+operation = "validate"
+expected = "refuse/name-form"
+home = "kind-name"
+
+[[case]]
+case = "names/010-name-leading-hyphen"
+manifest-sha256 = "58193bd468ca0cff54b0e9f622a5ef504adebcd5714b5012ec97516795a8d11e"
+rules = ["4.4"]
+operation = "validate"
+expected = "refuse/name-form"
+home = "kind-name"
+
+[[case]]
+case = "names/011-name-non-ascii"
+manifest-sha256 = "9ca8287070ee016ee9c4e49437c6e758bd18c5bcd0474411b3cf19aae91e08ee"
+rules = ["4.4"]
+operation = "validate"
+expected = "refuse/name-form"
+home = "kind-name"
+
+[[case]]
+case = "names/012-name-no-letter"
+manifest-sha256 = "c714bf84c99830b440c76b964d161451dc57862cb002c7686bf7f53e6f74cf91"
+rules = ["4.4"]
+operation = "validate"
+expected = "refuse/name-form"
+home = "kind-name"
+
+[[case]]
+case = "names/014-display-name-non-ascii"
+manifest-sha256 = "8ee21c6b8f87fab6fbee19e902a91dbbd9eea3875a1bdbfc8f1f82742785c12d"
+rules = ["4.4"]
+operation = "validate"
+expected = "accept/ok"
+home = "profile-display-name"
+
+[[case]]
+case = "names/018-bot-names-fold"
+manifest-sha256 = "f9325e2c6ec84a4bfe266452ceee55943d8d8e266e29ee22aa0d1e9c2268dd9d"
+rules = ["4.4"]
+operation = "validate"
+expected = "accept/ok"
+home = "no-names-in-governance"
+
+[[case]]
+case = "names/030-lead-by-name"
+manifest-sha256 = "3e780c6d11d1dc65754b1165d1f999c7763380767499271e300323fdf01036ae"
+rules = ["4.2", "4.4"]
+operation = "validate"
+expected = "refuse/team-shape"
+home = "team-shape"
+
+[[case]]
+case = "names/031-pattern-by-name"
+manifest-sha256 = "c8ef26d137c9aaccf3765a2190aaf3cf79097825cf506280b784d2dffa1f59b3"
+rules = ["4.4"]
+operation = "match-bot"
+expected = "accept/ok"
+home = "bot-pattern"
+
+[[case]]
+case = "names/044-display-name-zero-width"
+manifest-sha256 = "f3f0a3b5ea53f1f99462a56a85702130de27472fca99d5769fc06ed9e7868d35"
+rules = ["4.4"]
+operation = "validate"
+expected = "accept/ok"
+home = "profile-display-name"
+
+[[case]]
+case = "owner-keys/001-first-enrollment"
+manifest-sha256 = "ca134d32aa896dd0be94a510d68d52b9a1ec2579909a314422d73351597716b3"
+rules = ["3.5", "3.3", "4.2"]
+operation = "chain"
+expected = "accept/row-3"
+home = "root-keys"
+
+[[case]]
+case = "owner-keys/002-recovery"
+manifest-sha256 = "076a3f0cc12a671b31586bfc7ba78cf0d2d144458861ce64c111e88d2fe53ddd"
+rules = ["3.5", "3.3", "4.2"]
+operation = "chain"
+expected = "accept/row-3"
+home = "root-loss"
+
+[[case]]
+case = "owner-keys/003-unverified-then-recovery"
+manifest-sha256 = "ea54788c900bdfb629e1c667539d6189b467a19d2b6e9ef6d3d335ac35a447e5"
+rules = ["3.5", "3.3"]
+operation = "chain"
+expected = "accept/row-3"
+home = "root-loss"
+
+[[case]]
+case = "owner-keys/004-add-key"
+manifest-sha256 = "d73317ca7c07be4e8be2f6389885be7dae453b5fe047036f1b903db7961d85ea"
+rules = ["3.5", "3.3", "4.2"]
+operation = "chain"
+expected = "accept/row-3"
+home = "root-keys"
+
+[[case]]
+case = "owner-keys/005-revoke-key"
+manifest-sha256 = "aa4323fe5378922df25c0b0e120641511df72706e53a39b57a596f47753a39b6"
+rules = ["3.5", "3.3", "4.2"]
+operation = "chain"
+expected = "accept/row-3"
+home = "root-keys"
+
+[[case]]
+case = "owner-keys/010-invalid-utf8-in-place"
+manifest-sha256 = "f17b6b2c6b554aa532b0e7570b62012a42f5645c604317a78dd815dd09325972"
+rules = ["3.5", "3.3", "4.2"]
+operation = "chain"
+expected = "accept/owner-file"
+home = "no-signers-file"
+
+[[case]]
+case = "owner-keys/012-rsa-refused"
+manifest-sha256 = "c4406af4a51434e425928b7954bdeef936e72ea9edf91ecf81ea260c3c8c8ae5"
+rules = ["3.5", "3.3", "4.2"]
+operation = "chain"
+expected = "accept/owner-file"
+home = "key-form"
+
+[[case]]
+case = "owner-keys/013-ecdsa-refused"
+manifest-sha256 = "bc1956e184522e220d194f68cbf6f730e2065ccb01b3407f32dd42c05d433145"
+rules = ["3.5", "3.3", "4.2"]
+operation = "chain"
+expected = "accept/owner-file"
+home = "key-form"
+
+[[case]]
+case = "owner-keys/014-both-ed25519-types"
+manifest-sha256 = "44480c8f82f17f55e68aaa6d2bbe37a028a4e9dfcd9b5dc77aad16e596f68420"
+rules = ["3.5", "3.3", "4.2"]
+operation = "chain"
+expected = "accept/row-3"
+home = "key-form"
+
+[[case]]
+case = "owner-keys/015-namespaces-match"
+manifest-sha256 = "3ea4b44910a80311d81f84e92ba5507eab3e6768d60d7cfd33b1826f7afa82ba"
+rules = ["3.5", "3.3"]
+operation = "chain"
+expected = "accept/owner-file"
+home = "no-signers-file"
+
+[[case]]
+case = "owner-keys/028-revocation-by-order"
+manifest-sha256 = "7816e1de44f13dc36a45594359d864e256d3494987ecd791b1dddffe4a892134"
+rules = ["3.5", "3.3", "3.7"]
+operation = "chain"
+expected = "accept/row-2"
+home = "key-retirement"
+
+[[case]]
+case = "owner-keys/033-removed-key-ordinary-file"
+manifest-sha256 = "ce13f961953c9bbfb68ea80ab0835ba22f5e13787bfb0e8a7c25003bc5ad2bcb"
+rules = ["3.5", "3.3", "3.7"]
+operation = "chain"
+expected = "accept/row-4"
+home = "key-retirement"
+
+[[case]]
+case = "profile/001-unknown-value"
+manifest-sha256 = "4597f3db852e2795f5e028fedd8e9666d359269b2ab4b72d2e7c064e21ecd9cc"
+rules = ["6.3", "7.1"]
+operation = "validate"
+expected = "refuse/core-value"
+home = "profile-sandbox"
+
+[[case]]
+case = "profile/002-open-hosts"
+manifest-sha256 = "63319db462123603fce65160e4f39503370c41e03c1ffe578a812c57e0ea348b"
+rules = ["6.3"]
+operation = "validate"
+expected = "refuse/profile-hosts"
+home = "profile-sandbox"
+
+[[case]]
+case = "profile/003-hosts-without-network"
+manifest-sha256 = "60eb54bf570a283297fca352390a91d0a3156584e4efbbf5eca4256c52abc456"
+rules = ["6.3"]
+operation = "validate"
+expected = "refuse/profile-hosts"
+home = "profile-sandbox"
+
+[[case]]
+case = "profile/004-whole-bot-profile"
+manifest-sha256 = "73dfc010e1e3d8a3632d28960d500e269d01e149d7a722f061449f98160e8ecf"
+rules = ["6.3", "4.2"]
+operation = "validate"
+expected = "accept/profile-replacement"
+home = "profile-sandbox"
+
+[[case]]
+case = "reading-chain/001-table-row-1"
+manifest-sha256 = "97e5d055fb76d343e31d7db78aef19a7404f90281bf63acd72dd8e70b39403d1"
+rules = ["3.3"]
+operation = "chain"
+expected = "accept/row-1"
+home = "gov-chain"
+
+[[case]]
+case = "reading-chain/002-table-row-2"
+manifest-sha256 = "253f4e0e65ccd9c731f9f11148c634976ba70167b3389c18dbe48b49e8a80f84"
+rules = ["3.3"]
+operation = "chain"
+expected = "accept/row-2"
+home = "gov-chain"
+
+[[case]]
+case = "reading-chain/003-table-row-3"
+manifest-sha256 = "5d7ae892f92d9332a815ccdcd169e96a3a24ea12a556ad68f432aa33c8052117"
+rules = ["3.3"]
+operation = "chain"
+expected = "accept/row-3"
+home = "gov-chain"
+
+[[case]]
+case = "reading-chain/004-table-row-4"
+manifest-sha256 = "dc5f10e2a8ae6efc5ef96acc1823502d1179cdc5b812f92262982a6aa71240ec"
+rules = ["3.3"]
+operation = "chain"
+expected = "accept/row-4"
+home = "gov-chain"
+
+[[case]]
+case = "reading-chain/005-duplicate-identity-repair"
+manifest-sha256 = "bd5847bd6c335a8f47ad2394542f2f011b3dc14e6130cc7cb3defa0c0f65bad8"
+rules = ["3.3"]
+operation = "chain"
+expected = "accept/identity-duplicate"
+home = "gov-chain"
+
+[[case]]
+case = "reading-chain/006-lane-roster-ignored"
+manifest-sha256 = "b2290e5c34be978489c861af4b21a65b3206700f8f060b698111dc7af9c91c06"
+rules = ["3.3"]
+operation = "chain"
+expected = "accept/default-state"
+home = "check-source"
+
+[[case]]
+case = "reading-chain/007-remove-unverified"
+manifest-sha256 = "b1365f33d4a6c310ad9a2abf146214faaf28679a84a94a4ae2022f06da2174b8"
+rules = ["3.3"]
+operation = "chain"
+expected = "accept/row-2"
+home = "events-add-only"
+
+[[case]]
+case = "reading-chain/008-remove-verified"
+manifest-sha256 = "6dec64f8f06fdf7b310194b07d6a64f8cf42989d15e4be19fc25a1d907e67885"
+rules = ["3.3"]
+operation = "chain"
+expected = "accept/row-3"
+home = "no-removal"
+
+[[case]]
+case = "reading-chain/009-restore-same-owner"
+manifest-sha256 = "485bda2f5fde7a6de9d079d9a1aa12926d85b092614ae0d3ae2c1f5acaee2195"
+rules = ["3.3"]
+operation = "chain"
+expected = "accept/row-3"
+home = "no-removal"
+
+[[case]]
+case = "reading-chain/010-restore-newcomer"
+manifest-sha256 = "1e7ef098a1bb8ffa3f601a634aea72ee3259689040be3a3c3b0cda81bdbf0dfd"
+rules = ["3.3"]
+operation = "chain"
+expected = "accept/row-2"
+home = "genesis-record-id"
+
+[[case]]
+case = "reading-chain/011-second-owner"
+manifest-sha256 = "f0ce197048c4900cb85f0a3d53aec7f05bbd62e16f13c4c2ea8fb5cacfb960c8"
+rules = ["3.7", "4.2"]
+operation = "validate"
+expected = "refuse/owner-only"
+home = "people-roles"
+
+[[case]]
+case = "reading-chain/012-merge-first-parent"
+manifest-sha256 = "c37c2d9c166c7121f9cd648d512e1efc1414b4aa3b96b0e271f76b561dae8c29"
+rules = ["3.3"]
+operation = "chain"
+expected = "accept/row-1"
+home = "landing"
+
+[[case]]
+case = "reading-chain/013-unreadable-chain"
+manifest-sha256 = "709a4d030ba318ea53c47373349becdb99a2255e68b6ac94f443bb4e22e90396"
+rules = ["3.3"]
+operation = "chain"
+expected = "accept/chain-unreadable"
+home = "chain-incomplete"
+
+[[case]]
+case = "reading-chain/014-first-roster"
+manifest-sha256 = "29f435f50ab64ed4c4a6e6428d3851b9216b60e70cb616a0afbc9ebc077aacc0"
+rules = ["3.3"]
+operation = "chain"
+expected = "accept/row-3"
+home = "genesis-record-id"
+
+[[case]]
+case = "reading-chain/015-two-paths-partial-full-heal"
+manifest-sha256 = "d5f451b83f8bcdcf7657555d3203d9061d1efad61fcd2694d965be845daf5814"
+rules = ["3.3"]
+operation = "chain"
+expected = "accept/row-3"
+home = "no-unhealed"
+
+[[case]]
+case = "reading-chain/016-folded-name-does-not-heal"
+manifest-sha256 = "c7a076c55e0338518e8e48490ed9835ef04b790e97e69b3a7395cc240ce8eb5e"
+rules = ["3.3"]
+operation = "chain"
+expected = "accept/row-4"
+home = "no-unhealed"
+
+[[case]]
+case = "reading-chain/017-unknown-act-local"
+manifest-sha256 = "138927148c59cc304b93a835d0c545d6f227a017237f32d493360e214b91c713"
+rules = ["3.3"]
+operation = "chain"
+expected = "refuse/unknown-act"
+home = "gov-chain"
+
+[[case]]
+case = "reading-chain/019-unknown-hail-extension"
+manifest-sha256 = "2f1f80cb4d4e34a3b6b4206b523cec65e4e2443caafac87d20431a6711c49015"
+rules = ["3.3"]
+operation = "chain"
+expected = "refuse/extension-unknown"
+home = "no-extension"
+
+[[case]]
+case = "reading-chain/021-unsigned-signed-bot-on-chain"
+manifest-sha256 = "ef60e1bc64e0a9195af2cd674d2751bb2fd9e58ef780b0e11793b10862b12cde"
+rules = ["3.3", "3.7"]
+operation = "chain"
+expected = "accept/row-4"
+home = "no-commit-signature"
+
+[[case]]
+case = "reading-chain/023-h1-single-parent-fast-forward"
+manifest-sha256 = "2dbc4541171c57c74a4559e459dd54281b759585a5d557f6b18af599ffa3a9a4"
+rules = ["3.8", "3.6", "3.3"]
+operation = "filing"
+expected = "accept/ok"
+home = "landing"
+
+[[case]]
+case = "reading-chain/024-h2-touch-revert-protected"
+manifest-sha256 = "78ceae91544a3a8ca22f7787052f45b7a4da4183970e4d607b53e2271a698659"
+rules = ["3.8", "3.6", "3.3"]
+operation = "filing"
+expected = "accept/filing-protected"
+home = "events-add-only"
+
+[[case]]
+case = "reading-chain/025-h2-touch-revert-trusted"
+manifest-sha256 = "d1a1e827898bab07c2eb506b3b6adb03bded9cbe1fb17cd4df9d8e7836ca505b"
+rules = ["3.8", "3.6", "3.3"]
+operation = "filing"
+expected = "accept/filing-protected"
+home = "events-add-only"
+
+[[case]]
+case = "reading-chain/026-h2-touch-revert-listed"
+manifest-sha256 = "784becb971d7ebb496fdb8b42692d0c4925ccedf67630f6baad1bd40ae6fdd5d"
+rules = ["3.8", "3.6", "3.3"]
+operation = "filing"
+expected = "accept/filing-listed"
+home = "filing-adds-hails-only"
+
+[[case]]
+case = "reading-chain/027-h2-touch-revert-tagged"
+manifest-sha256 = "371126d3cd16f0748cbee389ccc33aee1c098898e704a9fc8e96f51f0e729584"
+rules = ["3.8", "3.6", "3.3"]
+operation = "filing"
+expected = "accept/filing-tagged"
+home = "filing-adds-hails-only"
+
+[[case]]
+case = "reading-chain/028-h3-merge-commit"
+manifest-sha256 = "18ed227932cb5d9624e240105e9373c497f8019a2e27d590ead20b15672bd7f2"
+rules = ["3.8", "3.6", "3.3"]
+operation = "filing"
+expected = "accept/filing-merge"
+home = "landing"
+
+[[case]]
+case = "reading-chain/029-h3-not-fast-forward"
+manifest-sha256 = "52e737cc84fe7f1a3f6fd3f0cdf5689f8c74f2c919e9b605850d71e5fc19dbb4"
+rules = ["3.8", "3.6", "3.3"]
+operation = "filing"
+expected = "accept/filing-fast-forward"
+home = "landing"
+
+[[case]]
+case = "reading-chain/030-h4-head-moved-descendant"
+manifest-sha256 = "548fb8fe97c4dbd069cafc5ee3c09468d26daaba00c229c97321b3d23c973f14"
+rules = ["3.8", "3.6", "3.3"]
+operation = "filing"
+expected = "accept/filing-head-moved"
+home = "send-recheck"
+
+[[case]]
+case = "reading-chain/031-h5-owner-merge"
+manifest-sha256 = "0f94bbbd35de632ff5c32693a9e0cdc244e4c0a130a4c8ec6a174aa8fe6a88a9"
+rules = ["3.3", "3.8", "6.2", "5.2"]
+operation = "chain"
+expected = "accept/row-3/critical"
+home = "merge"
+
+[[case]]
+case = "reading-chain/032-h5-owner-squash"
+manifest-sha256 = "31118bc50f9612d334e88a8e17edfc0f398d918be2bf11bd2fe7997f436f25c7"
+rules = ["3.3", "3.8", "6.2", "5.2"]
+operation = "chain"
+expected = "accept/row-3/critical"
+home = "merge"
+
+[[case]]
+case = "reading-chain/033-h5-owner-rebase"
+manifest-sha256 = "9aac5d057c7063283b06115cc6e3953299c421d00b300fd2d1e921fff4f57edb"
+rules = ["3.3", "3.8", "6.2", "5.2"]
+operation = "chain"
+expected = "accept/row-3/critical"
+home = "merge"
+
+[[case]]
+case = "reading-chain/034-h6-split-file-first"
+manifest-sha256 = "e376a149daec8fa1cb587c982bc8b40e64dac0bc69b887bc2ee056a34feba335"
+rules = ["3.3", "3.8"]
+operation = "chain"
+expected = "accept/trusted-mismatch"
+home = "no-trusted-file"
+
+[[case]]
+case = "reading-chain/035-h6-split-hash-first"
+manifest-sha256 = "b62ebd36bac0c23fe2e53a7130b5e84bc25925e706951363dd0ce711d0650b49"
+rules = ["3.3", "3.8"]
+operation = "chain"
+expected = "accept/trusted-mismatch"
+home = "no-trusted-file"
+
+[[case]]
+case = "reading-chain/036-h7-untrusted-key-protected"
+manifest-sha256 = "328997a88d4ae1d8688437b18e168b9d691189b551784bf3f204dcf75f490801"
+rules = ["3.3", "3.8", "3.5"]
+operation = "chain"
+expected = "accept/row-2"
+home = "gov-chain"
+
+[[case]]
+case = "reading-chain/037-h7-untrusted-key-ordinary"
+manifest-sha256 = "8a5c5b441aa93e86aa65a5599ec447d08a60271ab06064045bb5c37bec958369"
+rules = ["3.3", "3.8", "3.5"]
+operation = "chain"
+expected = "accept/row-2"
+home = "gov-chain"
+
+[[case]]
+case = "reading-chain/038-h8-close-reopen"
+manifest-sha256 = "a13c75a590e40386cc90ffe78dd2245d0879fcee3059fc25cfbaaf98778a182a"
+rules = ["3.3", "3.8", "5.3"]
+operation = "chain"
+expected = "accept/grant-ended"
+home = "until-matter"
+
+[[case]]
+case = "reading-chain/039-h9-force-push"
+manifest-sha256 = "62631416df5157e05cb91441dfe537d98253b408b55268d654ccf920b647522b"
+rules = ["3.3", "3.8", "5.2", "12"]
+operation = "chain"
+expected = "accept/history-purged"
+home = "rewrites"
+
+[[case]]
+case = "reading-chain/040-h9-history-purge"
+manifest-sha256 = "6bda71c662f53612d1a73851b2c2fa0f927b77d332b2b3c4d488aaf0a73a8286"
+rules = ["3.3", "3.8", "5.2", "12"]
+operation = "chain"
+expected = "accept/history-purged"
+home = "rewrites"
+
+[[case]]
+case = "reading-chain/042-h11-unreadable"
+manifest-sha256 = "4448ce3f231e431e8f0b0682e7ed1378279f1a9f0eabefe1efe80fbddc14bc6a"
+rules = ["3.3", "3.8"]
+operation = "chain"
+expected = "accept/chain-unreadable"
+home = "chain-incomplete"
+
+[[case]]
+case = "reading-chain/043-h12-forge-then-incomplete-owner"
+manifest-sha256 = "12582c50ad39e86ea3dcca64acfef0113e257769df6ce1b64cdfef87744a1047"
+rules = ["3.3", "3.8"]
+operation = "chain"
+expected = "accept/row-4"
+home = "no-unhealed"
+
+[[case]]
+case = "reading-chain/045-forge-button-merge"
+manifest-sha256 = "28da94b56497931992d9d61dc3b6379d694849f6ad2149726967c281aa891360"
+rules = ["3.3", "3.7"]
+operation = "chain"
+expected = "accept/row-4"
+home = "landing"
+
+[[case]]
+case = "sessions/006-lead-no-grant"
+manifest-sha256 = "e5011ec8b99e915238d838aa729da40c1e6685dc80c612cf4c396ba43ec88588"
+rules = ["4.2", "5.6"]
+operation = "start"
+expected = "accept/wake-role"
+home = "wake"
+
+[[case]]
+case = "sessions/007-lead-own-builder"
+manifest-sha256 = "8453432673372495c7ab7800b4a248972a26040bb94a84a34b10d1034b9044f2"
+rules = ["4.2", "5.6"]
+operation = "start"
+expected = "accept/ok"
+home = "wake"
+
+[[case]]
+case = "sessions/008-lead-other-builder"
+manifest-sha256 = "e8a96497d1ba9950b802dc66813d0b60c07d529a80dd3bb682808649a79b03e3"
+rules = ["4.2", "5.6"]
+operation = "start"
+expected = "accept/wake-role"
+home = "wake"
+
+[[case]]
+case = "sessions/009-lead-self"
+manifest-sha256 = "b4ef7201df3ff12ce725e71db8bac5a07a8f85f3c292fa680df07d287f1737f0"
+rules = ["4.2", "5.6"]
+operation = "start"
+expected = "accept/wake-role"
+home = "wake"
+
+[[case]]
+case = "sessions/010-kinds-restrict"
+manifest-sha256 = "e862206ddc40546778d105fbfd3c14edaaa5672b845e862cf449f220ba43c28b"
+rules = ["4.2", "5.6"]
+operation = "start"
+expected = "accept/wake-role"
+home = "wake"
+
+[[case]]
+case = "sessions/011-coordinator-lead"
+manifest-sha256 = "b1d9c8d043bf64bdb352bc1af77d0d9ddd0da70edade8a96bb479430bd9b10a3"
+rules = ["4.2", "5.6"]
+operation = "start"
+expected = "accept/ok"
+home = "wake"
+
+[[case]]
+case = "sessions/012-coordinator-builder"
+manifest-sha256 = "e9515bf7bef6e1b9cef27129d678b3cafd56927812fc87cf76aa39cc37178dae"
+rules = ["4.2", "5.6"]
+operation = "start"
+expected = "accept/wake-role"
+home = "wake"
+
+[[case]]
+case = "sessions/013-builder-wake"
+manifest-sha256 = "7749ef864bf599814f87c5c33e33b16eddc7e95883376cc2eebf5d49fa1fd6f3"
+rules = ["4.2", "5.6"]
+operation = "start"
+expected = "refuse/role-act"
+home = "grant-roles"
+
+[[case]]
+case = "sessions/014-principal-org"
+manifest-sha256 = "9b84d0747f4c47d6aa7d813eeaeed3d7487ac9c7c4a958a948c03b38bb4ca759"
+rules = ["4.2", "5.6"]
+operation = "start"
+expected = "accept/wake-role"
+home = "wake"
+
+[[case]]
+case = "sessions/015-principal-audit"
+manifest-sha256 = "57aae65b7689a2180d3b0efdbaa796653c22a6f4fb0e010374034a03fb9c7bb4"
+rules = ["4.2", "5.6"]
+operation = "start"
+expected = "accept/wake-role"
+home = "wake"
+
+[[case]]
+case = "sessions/016-owner-in-person"
+manifest-sha256 = "e1d95a0d45bcaa1ec029b2622ecf0a80f5e775f778f6ee9bce6c9ee48fcf25a6"
+rules = ["4.2", "5.6"]
+operation = "start"
+expected = "accept/ok"
+home = "wake"
+
+[[case]]
+case = "sessions/019-wake-in"
+manifest-sha256 = "687fd74ffe0e862526b481bd11e5fbcd8880bc653ece2b80bc89edd15da99ac6"
+rules = ["4.2", "5.6"]
+operation = "start"
+expected = "refuse/grant-key-inapplicable"
+home = "grant-shape"
+
+[[case]]
+case = "sessions/020-wake-after"
+manifest-sha256 = "3b16b71e66a461d277754ddbfc5f26d546a32e7253f909c824562207e58dd6f4"
+rules = ["4.2", "5.6"]
+operation = "start"
+expected = "refuse/grant-key-inapplicable"
+home = "grant-shape"
+
+[[case]]
+case = "sessions/021-wake-tiers"
+manifest-sha256 = "7fbb5e7b05c12d713dabd1a8093aeaa93246bb188f24fd7adc65a6627cbadeb0"
+rules = ["4.2", "5.6"]
+operation = "start"
+expected = "accept/unknown-grant-key"
+home = "grant-unknowns"
+
+[[case]]
+case = "sessions/022-start-before-critical-work"
+manifest-sha256 = "09ba3cb9976a84fdab4e50a55c3e12f763d4d07961f7f78c54309e7b0ace8d8d"
+rules = ["4.2", "5.6"]
+operation = "start"
+expected = "accept/ok/critical"
+home = "independence"
+
+[[case]]
+case = "sessions/023-one-kind-two-bots"
+manifest-sha256 = "637349f9c2d26e897205c699aacfd65df50bf2a9b966fed5d845db67cce2714e"
+rules = ["4.2", "5.6"]
+operation = "start"
+expected = "accept/ok"
+home = "wake"
+
+[[case]]
+case = "sessions/024-two-sessions-two-acts"
+manifest-sha256 = "4cc8a57ac8538c8306acde48e2343929d46daf520c4d9b450509cc4dee205292"
+rules = ["5.6", "3.6"]
+operation = "acts-and-filing"
+expected = "accept/ok"
+home = "wake"
+
+[[case]]
+case = "sessions/025-start-carries-brief"
+manifest-sha256 = "30d46e1ea8d6e86567498b994e3222c0be63b42e99d9a70b9b28986ad2584c66"
+rules = ["4.2", "5.6"]
+operation = "start"
+expected = "accept/ok"
+home = "wake"
+
+[[case]]
+case = "skills/001-absent-local"
+manifest-sha256 = "4785f45bf06eb5b5da8eb8bef77dcf915ac12638e3db74b14155d208e0e7c60d"
+rules = ["4.2", "3.3", "5.6"]
+operation = "chain"
+expected = "refuse/skill-folder"
+home = "skills-integrity"
+
+[[case]]
+case = "skills/003-missing-skill-md-local"
+manifest-sha256 = "c9b3985ca8afdab2ce4f1cbf84cb8ddac2ef1343cea102e28ef9b1ed62be9d03"
+rules = ["4.2", "3.3", "5.6"]
+operation = "chain"
+expected = "refuse/skill-folder"
+home = "skills-integrity"
+
+[[case]]
+case = "skills/005-outside-local"
+manifest-sha256 = "a719875fad6dc4301d03c764a959ad39799581cda04e548d88fe7171acebe1dd"
+rules = ["4.2", "3.3", "5.6"]
+operation = "chain"
+expected = "refuse/skill-folder"
+home = "skills-integrity"
+
+[[case]]
+case = "skills/007-symlink-local"
+manifest-sha256 = "45af69b200c4edfc5b8245b4c232deb5d7973ac1a327bcaaa7cfadea710afeb9"
+rules = ["4.2", "3.3", "5.6"]
+operation = "chain"
+expected = "refuse/skill-folder"
+home = "skills-integrity"
+
+[[case]]
+case = "skills/009-submodule-local"
+manifest-sha256 = "6b27f914b06c79f459345b63999bffea72a897da2833be83ff4d532774a15011"
+rules = ["4.2", "3.3", "5.6"]
+operation = "chain"
+expected = "refuse/skill-folder"
+home = "skills-integrity"
+
+[[case]]
+case = "skills/011-duplicate-local"
+manifest-sha256 = "0aaed7e71425d5a72ff17a652a05e48c57f3dc4caaaa88f11c6e85273caa4a6d"
+rules = ["4.2", "3.3", "5.6"]
+operation = "chain"
+expected = "refuse/skill-folder"
+home = "skills-integrity"
+
+[[case]]
+case = "skills/013-linked-skill-md-local"
+manifest-sha256 = "28980ecccfb965a5cf2bb16e5d44f33b433ff4dba28a29cff1354ab94cb2126c"
+rules = ["4.2", "3.3", "5.6"]
+operation = "chain"
+expected = "refuse/skill-folder"
+home = "skills-integrity"
+
+[[case]]
+case = "skills/015-linked-support-local"
+manifest-sha256 = "e2ebc3822fafbe34a6f6f3a41f663fa46f03a33a1ae6dd433bc346640320385a"
+rules = ["4.2", "3.3", "5.6"]
+operation = "chain"
+expected = "refuse/skill-folder"
+home = "skills-integrity"
+
+[[case]]
+case = "skills/017-target-only-local"
+manifest-sha256 = "19f1a3e961c02809ea862ff65551e4c5c957afa252590d579ba212b77654639f"
+rules = ["4.2", "3.3", "5.6"]
+operation = "chain"
+expected = "refuse/skill-folder"
+home = "skills-integrity"
+
+[[case]]
+case = "skills/019-filing-named-folder"
+manifest-sha256 = "cb8a06cb342090e15f5cd4f91d65ceae76617029de15903b5844b271f26807fb"
+rules = ["3.6", "6.2"]
+operation = "filing"
+expected = "accept/filing-listed/critical"
+home = "tier"
+
+[[case]]
+case = "skills/026-organisation-unreadable"
+manifest-sha256 = "d3aa025269628625b642d8d7a0b3c3caf9bc9ba44222e975c2e5f4f2cb709f02"
+rules = ["5.6", "3.3"]
+operation = "start"
+expected = "accept/skill-unavailable"
+home = "start-skills"
+
+[[case]]
+case = "skills/027-load-unlisted"
+manifest-sha256 = "a54a8f7b5bc9ce57703c8618330aa73c34618a4e7c97fe9d8c4fa36d650401a4"
+rules = ["5.6"]
+operation = "load-skill"
+expected = "accept/skill-not-listed"
+home = "start-skills"
+
+[[case]]
+case = "skills/028-folded-regular-folder"
+manifest-sha256 = "5d3b293d78862c1be8593e6f4567b024faa2fd8ff281c41d7e5bdbc763c2371b"
+rules = ["4.2", "4.4"]
+operation = "validate"
+expected = "accept/ok"
+home = "skills-integrity"
+
+[[case]]
+case = "skills/054-skill-from-state-in-force"
+manifest-sha256 = "94cbb31f321e5bb6cc1caf07063e945b867bcbef7ce55128e17f1f456583eb1d"
+rules = ["5.6", "4.2"]
+operation = "start"
+expected = "accept/ok"
+home = "wake"
+
+[[case]]
+case = "syntax/001-duplicate-key"
+manifest-sha256 = "8fdfa70cebac41dbf4621fc60709e32cdf4ffe8a730d201b26862e410de97074"
+rules = ["4.5"]
+operation = "validate"
+expected = "refuse/syntax-file"
+home = "gov-toml"
+
+[[case]]
+case = "syntax/002-array-of-tables"
+manifest-sha256 = "9252532219f43b18fb0a158fb0130abcb480c737e9c73a36f30a29bdd5d85349"
+rules = ["4.5"]
+operation = "validate"
+expected = "refuse/syntax-file"
+home = "gov-toml"
+
+[[case]]
+case = "syntax/003-date-value"
+manifest-sha256 = "1aaeacd929e31c15854e68f8de98a5b6c1b006cef51bda21df6f6fae7c111498"
+rules = ["4.5"]
+operation = "validate"
+expected = "refuse/syntax-file"
+home = "gov-toml"
+
+[[case]]
+case = "syntax/004-uppercase-sha"
+manifest-sha256 = "6fcc180c2a9755747eb96b2cccfa9c6f98b5cbbd6f196199346c1e0c7b4737c8"
+rules = ["2.2", "4.2"]
+operation = "validate"
+expected = "refuse/hash-form"
+home = "gov-value-forms"
+
+[[case]]
+case = "syntax/007-empty-branches"
+manifest-sha256 = "64112e6d6c378890a0ec350a06c43e9e60e905f410d796d98004993960d60de4"
+rules = ["4.3"]
+operation = "validate"
+expected = "refuse/missing-grant-key"
+home = "grant-shape"
+
+[[case]]
+case = "syntax/008-equivalent-origins"
+manifest-sha256 = "27acfa24f73976b3d0f4c597bf9bc1455899bc994b8b9d3bdc376a7d2e1a4be6"
+rules = ["11.3"]
+operation = "origins"
+expected = "accept/origin-equal"
+home = "url-origin"
+
+[[case]]
+case = "syntax/009-missing-signed"
+manifest-sha256 = "a68f4037d3136ec819f041fdbc019b37b93b0e8d7f596c4307a9080a24e9c382"
+rules = ["4.2", "7.1"]
+operation = "validate"
+expected = "refuse/core-value"
+home = "gov-value-forms"
+
+[[case]]
+case = "syntax/010-identity-case-sensitive"
+manifest-sha256 = "1796720ed6f249c99b4a4e20377ee86b4fafaf97e4d77e144ccc0460f3961fcc"
+rules = ["4.2"]
+operation = "validate"
+expected = "accept/ok"
+home = "q-identity-compare"
+
+[[case]]
+case = "syntax/011-duplicate-prefix"
+manifest-sha256 = "8ba2c6c3c3ef8678ebb09896c45a395dd6973100519bcea252458d25e4d48635"
+rules = ["4.2"]
+operation = "validate"
+expected = "refuse/range-prefix"
+home = "no-tracker"
+
+[[case]]
+case = "syntax/013-root-record"
+manifest-sha256 = "cd067ac7f21150908f95d2922ee417fcb0d7f514c27de6d5802d8ea0a760bc0e"
+rules = ["4.2"]
+operation = "validate"
+expected = "refuse/path-invalid"
+home = "no-folders"
+
+[[case]]
+case = "syntax/014-rsa-bot-key"
+manifest-sha256 = "ea93bb0320e009e0281aadff1a50f046061af6a4858519a83fca6f812b87165f"
+rules = ["4.2"]
+operation = "validate"
+expected = "refuse/public-key-type"
+home = "key-form"
+
+[[case]]
+case = "syntax/015-ssh-sealing-key"
+manifest-sha256 = "026495775a89914027c51166d3ffd19a9fd22cd34c7bea1d29c32778603df480"
+rules = ["4.2"]
+operation = "validate"
+expected = "refuse/public-key-type"
+home = "no-sealing-key"
+
+[[case]]
+case = "syntax/016-host-ipv4"
+manifest-sha256 = "47b76325a24418e5db13c6b2d0f5b00ad183b1fa63ed2a8ee5da5bc09af6a8c8"
+rules = ["6.3"]
+operation = "validate"
+expected = "refuse/host-form"
+home = "profile-sandbox"
+
+[[case]]
+case = "syntax/017-host-invalid-ipv4"
+manifest-sha256 = "645c43cdc75a3473a6c998613bc39fb78cbb101fea827531daeeccba7a87b45c"
+rules = ["6.3"]
+operation = "validate"
+expected = "refuse/host-form"
+home = "profile-sandbox"
+
+[[case]]
+case = "syntax/018-host-digits-dots"
+manifest-sha256 = "8c39b1ea6866dba07a7c483518e2089241db8247717cc5dcf67b93f12baa491b"
+rules = ["6.3"]
+operation = "validate"
+expected = "refuse/host-form"
+home = "profile-sandbox"
+
+[[case]]
+case = "syntax/019-host-underscore"
+manifest-sha256 = "45f6bb45e4d0d9a149d3db1b4a92f0e875efaf77b40b9a1ac6fd01b1dca60504"
+rules = ["6.3"]
+operation = "validate"
+expected = "refuse/host-form"
+home = "profile-sandbox"
+
+[[case]]
+case = "syntax/020-host-trailing-dot"
+manifest-sha256 = "6b7e4b1daebbd7c26c9e83882517943cdc9126b1236916606a41318067cc8cf3"
+rules = ["6.3"]
+operation = "validate"
+expected = "refuse/host-form"
+home = "profile-sandbox"
+
+[[case]]
+case = "syntax/021-host-zero-port"
+manifest-sha256 = "7c522c46382a2f12e0d4def69afcb8c98ed1014b3de0bff1c56213d88e1a47dc"
+rules = ["6.3"]
+operation = "validate"
+expected = "refuse/host-form"
+home = "profile-sandbox"
+
+[[case]]
+case = "syntax/022-host-numeric-first-label"
+manifest-sha256 = "3a1596d51c52ffcbb3c19a16c604ec26c3dcbf167c3918828988d1accafeda81"
+rules = ["6.3"]
+operation = "validate"
+expected = "accept/ok"
+home = "profile-sandbox"
+
+[[case]]
+case = "syntax/023-unused-kind"
+manifest-sha256 = "d2d4a40f1926a911d403f3dbd84533c8d053f05203d48d11fefb2e8dc6bbac9d"
+rules = ["4.2"]
+operation = "validate"
+expected = "accept/unused-kind"
+home = "kinds"
+
+[[case]]
+case = "syntax/025-uppercase-namespace"
+manifest-sha256 = "421f825b0d812d12dcca0bf4a89aad7715b5343d5546d6d844dc7423106c8207"
+rules = ["4.2", "7.2"]
+operation = "validate"
+expected = "refuse/extension-metadata"
+home = "no-extension"
+
+[[case]]
+case = "syntax/026-wrong-extends"
+manifest-sha256 = "e55c9cf9e9b9ed0bc8348c9484d10cab440f42f4cc3bb0b99b9db66d33e9f53e"
+rules = ["7.2"]
+operation = "validate"
+expected = "refuse/extension-metadata"
+home = "no-extension"
+
+[[case]]
+case = "syntax/027-two-false-org"
+manifest-sha256 = "dfd429023acd3694a23631604470695df197a443382e38f0feb0be4d821561d9"
+rules = ["4.2"]
+operation = "validate"
+expected = "accept/ok"
+home = "team-shape"
+
+[[case]]
+case = "syntax/028-table-beside-roster"
+manifest-sha256 = "86d66a926867bccc05fd00cecd0ac090a125f2978c33732d05f36f40e158c33b"
+rules = ["2.1", "4.5"]
+operation = "validate"
+expected = "refuse/roster-file-content"
+home = "no-roster-file"
+
+[[case]]
+case = "syntax/029-escape-in-file"
+manifest-sha256 = "dd622a4c7d8bdbabae979c0edd124f53cda808620d9251826a32108c9158333c"
+rules = ["4.5"]
+operation = "validate"
+expected = "refuse/syntax-file"
+home = "gov-toml"
+
+[[case]]
+case = "syntax/030-url-double-slash"
+manifest-sha256 = "832386c8e8b2d1f007fa12f5eb7ee2fcad13d311b9472e41fa2ed8e2c9b9f8b6"
+rules = ["11.3"]
+operation = "validate"
+expected = "refuse/url-form"
+home = "url-form"
+
+[[case]]
+case = "syntax/031-url-underscore-host"
+manifest-sha256 = "074ea34ffe73f7194bdb8f2df3456bf8121a461f2c4855ff98af9c1a18e793ef"
+rules = ["11.3"]
+operation = "validate"
+expected = "refuse/url-form"
+home = "url-form"
+
+[[case]]
+case = "syntax/032-url-localhost"
+manifest-sha256 = "05b4c3d6c01e158f87393b42e47a33dc30476af9f66922c0c26c82b0e13c7dcb"
+rules = ["11.3"]
+operation = "validate"
+expected = "refuse/url-form"
+home = "url-form"
+
+[[case]]
+case = "syntax/033-url-ip-host"
+manifest-sha256 = "5f454ef27989674668cbacf781b8266e40fe2634e6f5afcf510b240c57bb41d9"
+rules = ["11.3"]
+operation = "validate"
+expected = "refuse/url-form"
+home = "url-form"
+
+[[case]]
+case = "syntax/034-url-bad-user"
+manifest-sha256 = "07c762cac56d009eec51d00b9db9d5338e2222f4cf403683a2069ae15141e488"
+rules = ["11.3"]
+operation = "validate"
+expected = "refuse/url-form"
+home = "url-form"
+
+[[case]]
+case = "syntax/035-url-encoded-path"
+manifest-sha256 = "a789962d2ba0aa09449cedd319c559597015fce08c79f4a58eda3ce924b8a319"
+rules = ["11.3"]
+operation = "validate"
+expected = "refuse/url-form"
+home = "url-form"
+
+[[case]]
+case = "syntax/036-url-dot-path"
+manifest-sha256 = "2b67b1666268379a7a2da836770c840a69f1f90d722a57ed6508973fdab22aa4"
+rules = ["11.3"]
+operation = "validate"
+expected = "refuse/url-form"
+home = "url-form"
+
+[[case]]
+case = "syntax/037-url-high-port"
+manifest-sha256 = "79a6cbc46b4b61d2a4e98d4c2af479753e2f907ade0c7296f04d7cacceffc31f"
+rules = ["11.3"]
+operation = "validate"
+expected = "refuse/url-form"
+home = "url-form"
+
+[[case]]
+case = "syntax/038-url-zero-port"
+manifest-sha256 = "08612a31762c1b6d8c27d64cd7d1c3532d9f75ef39718fb4f4ffb31ed9dbee86"
+rules = ["11.3"]
+operation = "validate"
+expected = "refuse/url-form"
+home = "url-form"
+
+[[case]]
+case = "syntax/039-url-query"
+manifest-sha256 = "119d13d9e149f8e13ea545766de7752832cde2e6dad37993792a73d60aa60a24"
+rules = ["11.3"]
+operation = "validate"
+expected = "refuse/url-form"
+home = "url-form"
+
+[[case]]
+case = "syntax/040-url-host-case"
+manifest-sha256 = "a6e7e6030e14ef19d9e5a6f502dcbbc14d79a6ef07f1aa6a47215acd887d2384"
+rules = ["11.3"]
+operation = "validate"
+expected = "accept/origin-equal"
+home = "url-origin"
+
+[[case]]
+case = "syntax/041-nonempty-bot-pattern"
+manifest-sha256 = "0a160ea6458176fdc4a0991d4630657bfd42691c541a1f06363b547361347d21"
+rules = ["4.4"]
+operation = "match-bot"
+expected = "accept/bot-pattern"
+home = "bot-pattern"
+
+[[case]]
+case = "syntax/042-unknown-wake-kind"
+manifest-sha256 = "0399fb978052efb4bc81fc04db7e5a564552f8fd2a4336ae6050047d1d1e165d"
+rules = ["4.3"]
+operation = "validate"
+expected = "refuse/grant-value"
+home = "grant-shape"
+
+[[case]]
+case = "syntax/043-embedded-double-star"
+manifest-sha256 = "1b47841844add3e81ece00aba76d445e9ca4519cd414f1f139ffba8c6c6269ec"
+rules = ["4.4"]
+operation = "validate"
+expected = "refuse/path-invalid"
+home = "glob-form"
+
+[[case]]
+case = "syntax/045-star-place-folder"
+manifest-sha256 = "4d12114f1deee6c5168b760988af0f1a5b9628791d25eed2b576c036bff3005f"
+rules = ["4.2"]
+operation = "validate"
+expected = "refuse/path-invalid"
+home = "no-folders"
+
+[[case]]
+case = "syntax/046-star-record-folder"
+manifest-sha256 = "994bcb08d1154bd98dbc857d6c9b2954f8fc2a47363a84cdd7d49a5283329ed9"
+rules = ["4.2"]
+operation = "validate"
+expected = "refuse/path-invalid"
+home = "no-folders"
+
+[[case]]
+case = "syntax/047-missing-extension-metadata"
+manifest-sha256 = "8de1ebcd1163d66aa0bdfd168c1cef3c83957b352a5afeb4d0f4347d36da2a3b"
+rules = ["7.2", "7.1"]
+operation = "validate"
+expected = "refuse/extension-metadata"
+home = "no-extension"
+
+[[case]]
+case = "syntax/049-unicode-unassigned"
+manifest-sha256 = "b5fac9b5a67b5f4b215293c0f6e836382d9899a22b0632a82676e15dd2aca27a"
+rules = ["4.4"]
+operation = "validate"
+expected = "refuse/unicode-unassigned"
+home = "path-unicode"
+
+[[case]]
+case = "syntax/051-ed25519-declared-length"
+manifest-sha256 = "f8ce777bda5be490b369838228eb12e261aab0eded47bb21dd56436f2b022685"
+rules = ["4.2", "3.5", "3.3"]
+operation = "validate"
+expected = "refuse/public-key-type"
+home = "key-form"
+
+[[case]]
+case = "teams/001-no-required"
+manifest-sha256 = "8705ad7cec2eb740aa649e34759ad2cf61fe6d2c850a25b4ba7dce7be8572c4c"
+rules = ["4.2", "9"]
+operation = "validate"
+expected = "accept/ok"
+home = "kinds"
+
+[[case]]
+case = "teams/002-required-missing"
+manifest-sha256 = "2f9cb523bf3c5f9e25bf97cd41789259a9fb9c2831e704cdbe48508d1f10667a"
+rules = ["4.2", "9"]
+operation = "validate"
+expected = "refuse/team-shape"
+home = "kinds"
+
+[[case]]
+case = "teams/003-required-single-exempt"
+manifest-sha256 = "52371b5f05be14d214dedbee045af08c7ca0130f3dd3f6bc6bae9226d9a05826"
+rules = ["4.2", "9"]
+operation = "validate"
+expected = "accept/ok"
+home = "kinds"
+
+[[case]]
+case = "teams/004-no-definition"
+manifest-sha256 = "8633a8fd1e78d3b676e16e3f78fadb49f93325dcdb1a158073188af56536eb51"
+rules = ["4.2", "9"]
+operation = "validate"
+expected = "accept/missing-definition"
+home = "kinds"
+
+[[case]]
+case = "teams/005-two-org"
+manifest-sha256 = "6740a9ea3c72a1a0fc3d570ef4db1bf2c0040e61a70cfc7bb8e77396b1c364d0"
+rules = ["4.2", "9"]
+operation = "validate"
+expected = "refuse/team-shape"
+home = "team-shape"
+
+[[case]]
+case = "teams/006-two-audit"
+manifest-sha256 = "dbfd3a2c0eed9d919ff07dd02d0d26deeb01e1d9eff36c9694f227bd484a0170"
+rules = ["4.2", "9"]
+operation = "validate"
+expected = "refuse/team-shape"
+home = "team-shape"
+
+[[case]]
+case = "teams/007-both-org-audit"
+manifest-sha256 = "20203e21a361fa43e0b5a9de571e911674b78c6236eb4e7a5797eb1f16baddc8"
+rules = ["4.2", "9"]
+operation = "validate"
+expected = "refuse/team-shape"
+home = "team-shape"
+
+[[case]]
+case = "teams/008-neither-org-audit"
+manifest-sha256 = "9e72c4643daf3638194064afaf11f0bfd95e02abf7d3a4018ff81b7730336c03"
+rules = ["4.2", "9"]
+operation = "validate"
+expected = "accept/ok"
+home = "team-shape"
+
+[[case]]
+case = "teams/009-foreign-principal"
+manifest-sha256 = "b9bf15bc65988ae33886b5f1f4aaa08170793b434fa70ba1c27ff21907bcb28f"
+rules = ["4.2", "9"]
+operation = "validate"
+expected = "refuse/team-shape"
+home = "team-shape"
+
+[[case]]
+case = "teams/010-foreign-lead"
+manifest-sha256 = "9bc0dbf009338b9a10d55f37e6986cd6f908e6c59993ec2a1f368779b2b160c6"
+rules = ["4.2", "9"]
+operation = "validate"
+expected = "refuse/team-shape"
+home = "team-shape"
+
+[[case]]
+case = "teams/011-foreign-filer"
+manifest-sha256 = "8958a2ac001173fb8559a5c986e3510b11d0de73eb8949baf98f92b09fea56bf"
+rules = ["4.2", "9"]
+operation = "validate"
+expected = "refuse/record-filer"
+home = "team-shape"
+
+[[case]]
+case = "teams/012-principal-ordinary"
+manifest-sha256 = "33c0edc2773287f3f4add43acbac34882a2544b28aacca358b01fc8d9e21f1e4"
+rules = ["4.2", "9"]
+operation = "validate"
+expected = "refuse/team-shape"
+home = "team-shape"
+
+[[case]]
+case = "teams/013-lead-org"
+manifest-sha256 = "55e4cff7791bd6360c4536cf766f8381444d64f3c0cd8858eeb5c523ac7015ba"
+rules = ["4.2", "9"]
+operation = "validate"
+expected = "refuse/team-shape"
+home = "team-shape"
+
+[[case]]
+case = "teams/014-lead-audit"
+manifest-sha256 = "798aa5343f0288c2abf1ce5f7c8a9d9435cca635414291a20e4d19675ca09dea"
+rules = ["4.2", "9"]
+operation = "validate"
+expected = "refuse/team-shape"
+home = "team-shape"
+
+[[case]]
+case = "teams/015-no-role"
+manifest-sha256 = "14958c1819903d066c0f4f648bae9cfe9117c68634a4beb984e4d070e1467fc7"
+rules = ["4.2", "9"]
+operation = "validate"
+expected = "refuse/core-required"
+home = "team-shape"
+
+[[case]]
+case = "teams/016-repo-only-place"
+manifest-sha256 = "04f18eb9d02767205df6fd137860b9a0fb1074ca00ee750d407ebc41ac846b03"
+rules = ["4.2", "9"]
+operation = "validate"
+expected = "accept/ok"
+home = "team-shape"
+
+[[case]]
+case = "teams/017-prefix-without-folder"
+manifest-sha256 = "480dbc45725d1fe9e3a7366f6f01e90ee5688e86c6cec51f6f7a8f03e7813d2f"
+rules = ["4.2", "9"]
+operation = "validate"
+expected = "refuse/core-required"
+home = "no-tracker"
+
+[[case]]
+case = "teams/018-two-repo-only"
+manifest-sha256 = "8a11982c58d41aea39fc2ada03cd55a5205656fe412d4ec9da58050aa0b108f1"
+rules = ["4.2", "9"]
+operation = "validate"
+expected = "accept/ok"
+home = "team-shape"
+
+[[case]]
+case = "teams/019-record-outside-other-tracker"
+manifest-sha256 = "36a27eea9f9ed288d3c249a8ec67491d611232f4c479faf717b4b54c820d4942"
+rules = ["4.2", "9"]
+operation = "validate"
+expected = "accept/ok"
+home = "no-folders"
+
+[[case]]
+case = "teams/020-record-inside-other-tracker"
+manifest-sha256 = "4023acba02efeda46ac080ce53e48d4752114a5ec93b2e95a7124b688d6b2ab7"
+rules = ["4.2", "9"]
+operation = "validate"
+expected = "refuse/team-shape"
+home = "no-folders"
+
+[[case]]
+case = "teams/021-owner-retired"
+manifest-sha256 = "28a2f3d82ee0e51dee39285cba209a16c176f7890fc690124685dc1ba0d068f0"
+rules = ["4.2", "9"]
+operation = "validate"
+expected = "refuse/identity-retired-live"
+home = "identities"
+
+[[case]]
+case = "teams/022-nested-records"
+manifest-sha256 = "390383e143acf194b84a97ee1a44cbec33c46ecd7ed3989a8d8ddbb5a8bdc903"
+rules = ["4.2", "9"]
+operation = "validate"
+expected = "refuse/team-shape"
+home = "no-folders"
+
+[[case]]
+case = "teams/026-prefix-clash"
+manifest-sha256 = "7a0fb9086bcaadcd436d51e1a732f02ab1518547883dbd9429b0b2a891d9f9ce"
+rules = ["4.2", "9"]
+operation = "validate"
+expected = "refuse/range-prefix"
+home = "no-tracker"
+
+[[case]]
+case = "teams/027-multiple-prefix-no-new"
+manifest-sha256 = "6086455a3190c29ebcb7c2393eaf06c5abae5860c82068f1d95b755a58084172"
+rules = ["4.2", "9"]
+operation = "validate"
+expected = "refuse/core-required"
+home = "no-tracker"
+
+[[case]]
+case = "teams/037-two-teams-one-tracker-folder"
+manifest-sha256 = "0a263145b6dccce5a777dd895ba79b954075c7d7564de096567fffac572bf4b3"
+rules = ["4.2"]
+operation = "validate"
+expected = "refuse/team-shape"
+home = "no-tracker"
+
+[[case]]
+case = "teams/038-tracker-in-other-repository"
+manifest-sha256 = "c13f290454257fcc086eed2ec935d06bcdb0a09d026430a29be198c680405ca3"
+rules = ["4.2", "11.3"]
+operation = "validate"
+expected = "refuse/core-value"
+home = "no-tracker"
+
+[[case]]
+case = "teams/039-tracker-inside-record"
+manifest-sha256 = "a701cd91c5557a9e6c501a24057662de9f8d21bd4f37cfd6f645a6ee9d5197d4"
+rules = ["4.2"]
+operation = "validate"
+expected = "refuse/team-shape"
+home = "no-tracker"
+
+[[case]]
+case = "teams/040-team-keys"
+manifest-sha256 = "8a2cbf1c8ba340ca6b26b6579840ec0f9edb57b4428e5848830568e721cd6dbb"
+rules = ["4.2", "7.1"]
+operation = "validate"
+expected = "refuse/core-key"
+home = "team-shape"
+
+[[case]]
+case = "tiers/001-protected"
+manifest-sha256 = "42a2992723c186c81162f1703067fa8042820f321d4377f5dfbbdd1f9c886a8f"
+rules = ["6.2"]
+operation = "tier"
+expected = "accept/critical/critical"
+home = "tier"
+
+[[case]]
+case = "tiers/002-trusted"
+manifest-sha256 = "3e11d68de64946f1db36a61d41a36e3c3026863a07439fbe5dc3d509974e669c"
+rules = ["6.2"]
+operation = "tier"
+expected = "accept/critical/critical"
+home = "q-definition-mismatch"
+
+[[case]]
+case = "tiers/003-roster-file-comment"
+manifest-sha256 = "2ee952344b61176061340449c3063aa694353fb8bc98a0b9ddeb9c4866481e47"
+rules = ["6.2"]
+operation = "tier"
+expected = "accept/critical/critical"
+home = "tier"
+
+[[case]]
+case = "tiers/004-github"
+manifest-sha256 = "be27768ad3d64f5bd467d8367882dadf72bdcd2951424c25a6512ad007765905"
+rules = ["6.2"]
+operation = "tier"
+expected = "accept/critical/critical"
+home = "tier"
+
+[[case]]
+case = "tiers/005-other-team-tag"
+manifest-sha256 = "0415473fa2eada5b93f02d765216555cecb36c966358f9d57697653763776482"
+rules = ["6.2"]
+operation = "tier"
+expected = "accept/critical/critical"
+home = "tier"
+
+[[case]]
+case = "tiers/006-view-only-source"
+manifest-sha256 = "99fcb3cf74d47b31c97692425561796df15b0f79b6d590323675346c504f683e"
+rules = ["6.2"]
+operation = "tier"
+expected = "accept/critical/critical"
+home = "tier"
+
+[[case]]
+case = "tiers/007-source-case-alias"
+manifest-sha256 = "21514452c428a9373e11697ebe20515d02be6c6c14e2355496aa6aa67e9027d0"
+rules = ["6.2"]
+operation = "tier"
+expected = "accept/critical/critical"
+home = "tier"
+
+[[case]]
+case = "tiers/008-full-case-fold"
+manifest-sha256 = "eb8362bd46519bea9d447c826af5448dc08fc915a4801aa573d42d3b88c4ad8a"
+rules = ["6.2"]
+operation = "tier"
+expected = "accept/critical/critical"
+home = "tier"
+
+[[case]]
+case = "tiers/009-squash-revert-contract"
+manifest-sha256 = "da2915dec6429e5a2b646fd32799c6bd6e780ddcfea336ad30bd3a47d342c4d7"
+rules = ["6.2"]
+operation = "tier"
+expected = "accept/critical/critical"
+home = "tier"
+
+[[case]]
+case = "tiers/010-rename-out"
+manifest-sha256 = "9bc23f5fefa6f1a1cfcceacf68581f436c8360d759c72eb7f67c4a6c3a46975e"
+rules = ["6.2"]
+operation = "tier"
+expected = "accept/critical/critical"
+home = "tier"
+
+[[case]]
+case = "tiers/011-team-glob"
+manifest-sha256 = "3c555bcb80fe222bf328fb6572fada227a9fbcaee94b2b3911eaea2756def92e"
+rules = ["6.2"]
+operation = "tier"
+expected = "accept/critical/critical"
+home = "tier"
+
+[[case]]
+case = "tiers/012-team-repo-path"
+manifest-sha256 = "9af2813065d57260c04376f72ce9a29a46bc5de14eadbd3a086e8b6c81e5c02f"
+rules = ["6.2"]
+operation = "tier"
+expected = "accept/critical/critical"
+home = "tier"
+
+[[case]]
+case = "tiers/013-foreign-critical-repo"
+manifest-sha256 = "59fb51c181a3fb86ffc65e2ff3682746acf1243408364da126fe74dd9d7d7693"
+rules = ["4.2", "11.3"]
+operation = "validate"
+expected = "refuse/core-value"
+home = "team-shape"
+
+[[case]]
+case = "tiers/014-tagged-trailer"
+manifest-sha256 = "7e76c7b11dcd3c3ba528f17910df560c445387b940115715d441f9b3e54c5129"
+rules = ["6.2"]
+operation = "tier"
+expected = "accept/critical/critical"
+home = "tier"
+
+[[case]]
+case = "tiers/015-removes-security-tag"
+manifest-sha256 = "447910cac69b55b1ab7173547d5a87ad38d0bfff972bc4c859b58cefbc04e819"
+rules = ["6.2"]
+operation = "tier"
+expected = "accept/critical/critical"
+home = "tier"
+
+[[case]]
+case = "tiers/016-brief-raises"
+manifest-sha256 = "f194188be9b5e7224afff05e1911acea943660ae24981a2b84dcb6dbd3f9171d"
+rules = ["6.2"]
+operation = "tier"
+expected = "accept/critical/critical"
+home = "tier"
+
+[[case]]
+case = "tiers/017-brief-cannot-lower"
+manifest-sha256 = "181fbb72898f5a038a29177de3727d356021e7fd0a2fc6875bb26e15c1196966"
+rules = ["6.2"]
+operation = "tier"
+expected = "accept/critical/critical"
+home = "tier"
+
+[[case]]
+case = "tiers/018-check-computed-base"
+manifest-sha256 = "d44010f5f241bebb2220417a4a9cbda56fe0a5a1b1774b0d30fe169b6c932ce9"
+rules = ["6.2"]
+operation = "tier"
+expected = "accept/critical/critical"
+home = "check-source"
+
+[[case]]
+case = "tiers/019-tracker-only"
+manifest-sha256 = "a3ba670c1e7e7080840dd3ea2b9769cd2d30916181c904e2f702163780354bf7"
+rules = ["6.2"]
+operation = "tier"
+expected = "accept/records/records"
+home = "tier"
+
+[[case]]
+case = "tiers/020-adjacent-module"
+manifest-sha256 = "c60eff171a792f27ee61a22e3aba702062c7c7b2549148d83baffcfd765a9890"
+rules = ["6.2"]
+operation = "tier"
+expected = "accept/standard/standard"
+home = "tier"
+
+[[case]]
+case = "tiers/021-own-build-script"
+manifest-sha256 = "18a38c0ad8aea83a8bf7233ba5a4d0e9a06bcc1b7f666d0a49ea93b194f3387f"
+rules = ["6.2"]
+operation = "tier"
+expected = "accept/critical/critical"
+home = "tier"
+
+[[case]]
+case = "tiers/022-own-entry-removed"
+manifest-sha256 = "eab32bd239c8711997ad3f85d75bd7f1c60bc14db465317b3ea6fafed240b45b"
+rules = ["6.2"]
+operation = "tier"
+expected = "accept/standard/standard"
+home = "tier"
+
+[[case]]
+case = "tiers/023-touch-and-revert"
+manifest-sha256 = "ed3dc2bfffd9488d34481b1ca5ae3986df3838097f2da910ac2645dea1122529"
+rules = ["6.2"]
+operation = "tier"
+expected = "accept/critical/critical"
+home = "tier"
+
+[[case]]
+case = "tiers/024-merge-bases-0"
+manifest-sha256 = "7b54105f4c8613069d7c49a64788154112ba9ac43a52da9e31a88961f2d94550"
+rules = ["6.2"]
+operation = "tier"
+expected = "accept/critical/critical"
+home = "tier"
+
+[[case]]
+case = "tiers/025-merge-bases-2"
+manifest-sha256 = "8578d90f293ddbfbf185dda8c32dfc332c681b67495627b711961a3dbb0ec5fe"
+rules = ["6.2"]
+operation = "tier"
+expected = "accept/critical/critical"
+home = "tier"
+
+[[case]]
+case = "tiers/026-review-same-bot"
+manifest-sha256 = "1d34693a88bb6b09773dec37351f385c853a11f544d16ee64727bc44da83e52e"
+rules = ["6.2", "5.6"]
+operation = "tier"
+expected = "accept/review-same-bot/standard"
+home = "independence"
+
+[[case]]
+case = "tiers/027-review-different-bot"
+manifest-sha256 = "398d52e509816ceea710ee343a4295cc03ec61ed5b395c97db015352c500dc7b"
+rules = ["6.2", "5.6"]
+operation = "tier"
+expected = "accept/ok/standard"
+home = "independence"
+
+[[case]]
+case = "tiers/028-review-lead-started"
+manifest-sha256 = "55b37c4a79403d24c98ef028eba59e2ef86f7e18736a94ea16351832143b1c60"
+rules = ["6.2", "5.6"]
+operation = "tier"
+expected = "accept/review-independent/critical"
+home = "independence"
+
+[[case]]
+case = "tiers/029-review-owner-started"
+manifest-sha256 = "10c24d629accffd1b7464fb9b9b6609d801416102b711a6d871afdb81c0e458e"
+rules = ["6.2", "5.6"]
+operation = "tier"
+expected = "accept/ok/critical"
+home = "independence"
+
+[[case]]
+case = "tiers/030-review-lead-own-session"
+manifest-sha256 = "423142ecafffb0336ebb72925090bc389466f32eba1ffcbcb304ae6dc00f0076"
+rules = ["6.2", "5.6"]
+operation = "tier"
+expected = "accept/review-same-bot/critical"
+home = "independence"
+
+[[case]]
+case = "tiers/031-nested-settings"
+manifest-sha256 = "edcdf288d2f5b1605d364a19b3209511b81bc15a5f97e66b53bc3d104917eaa8"
+rules = ["6.2"]
+operation = "tier"
+expected = "accept/critical/critical"
+home = "tier"
+
+[[case]]
+case = "tiers/032-unicode-unassigned"
+manifest-sha256 = "3b9cf1f895ada01dfb5ef6bad67f1200d18e9277778864f4d73905b3cb864809"
+rules = ["4.4", "6.2", "3.6"]
+operation = "filing"
+expected = "accept/unicode-unassigned/critical"
+home = "tier"
+
+[[case]]
+case = "tiers/033-empty-places-critical-paths"
+manifest-sha256 = "45ea4a672c1c92aeee71f66659b8f1359a8101650eaa4f7e5956b60f684026e4"
+rules = ["6.2", "4.2"]
+operation = "tier"
+expected = "accept/critical/critical"
+home = "tier"
+
+[[case]]
+case = "trusted-files/001-matching-signers"
+manifest-sha256 = "e078ec6f0991ed1ea013dc09a40f508c96f94c810fa9cb33ca156ac9b1d505ea"
+rules = ["3.2"]
+operation = "validate"
+expected = "accept/ok"
+home = "no-signers-file"
+
+[[case]]
+case = "trusted-files/002-folded-collision"
+manifest-sha256 = "b0024d5c3ba74baafdaa48e878fac594ed734abd8484fca992c60b69d158706f"
+rules = ["3.2", "3.3", "3.4"]
+operation = "chain"
+expected = "accept/trusted-mismatch"
+home = "q-definition-mismatch"
+
+[[case]]
+case = "trusted-files/003-signers-mismatch"
+manifest-sha256 = "9a6a6b88f7e2fd3cb55873c6ee826d5af2fd6f39667f8452f82c698198e232f9"
+rules = ["3.2", "3.3", "3.4"]
+operation = "chain"
+expected = "accept/trusted-mismatch"
+home = "no-signers-file"
+
+[[case]]
+case = "trusted-files/004-kind-mismatch"
+manifest-sha256 = "820c8f5fac35cbe3ceb335055ccd3bde3c5b2d02609ee49c4052e1b7b290c43b"
+rules = ["3.2", "3.3", "3.4"]
+operation = "chain"
+expected = "accept/trusted-mismatch"
+home = "q-definition-mismatch"
+
+[[case]]
+case = "trusted-files/005-absent"
+manifest-sha256 = "43059ffba4d4d3db9600cdd721183d8f16907b0f7c335fcdfe89bb9050efb1c2"
+rules = ["3.2", "3.3", "3.4"]
+operation = "chain"
+expected = "accept/trusted-mismatch"
+home = "q-definition-mismatch"
+
+[[case]]
+case = "trusted-files/006-symlink"
+manifest-sha256 = "dc720b45d797e8467526e1323fe35dbe8e564944e5bff6319828654f0820ed2b"
+rules = ["3.2", "3.3", "3.4"]
+operation = "chain"
+expected = "accept/trusted-mismatch"
+home = "q-definition-mismatch"
+
+[[case]]
+case = "trusted-files/007-submodule"
+manifest-sha256 = "10152ed45f48c639bfa8f991ff4aa49d693970a899d0e30c53ef02382d95b6ae"
+rules = ["3.2", "3.3", "3.4"]
+operation = "chain"
+expected = "accept/trusted-mismatch"
+home = "q-definition-mismatch"
+
+[[case]]
+case = "trusted-files/008-file-only-owner"
+manifest-sha256 = "66f6e9a2d243ba7945526b6d62766bbaba130532d967c08f0f8af5073b992e98"
+rules = ["3.2", "3.3", "3.4"]
+operation = "chain"
+expected = "accept/trusted-mismatch"
+home = "no-trusted-file"
+
+[[case]]
+case = "trusted-files/009-file-only-bot"
+manifest-sha256 = "99444dd636de02d15d798ed5ad907c0a2a38836617c519f3e25ae19000e0ac2f"
+rules = ["3.2", "3.3", "3.4"]
+operation = "chain"
+expected = "accept/row-2"
+home = "no-trusted-file"
+
+[[case]]
+case = "trusted-files/010-atomic-file-hash"
+manifest-sha256 = "2262ddad76533f8cf14807607cd86a77e81938192e94530d78a6108417a441a0"
+rules = ["3.2", "3.3", "3.4"]
+operation = "chain"
+expected = "accept/row-3"
+home = "no-trusted-file"
+
+[[case]]
+case = "trusted-files/011-move-to-edited-file"
+manifest-sha256 = "4eca97cf1ec4bdc12fd60b31aefb53cc52fc4d90628f0e22ad30c74ef548bf80"
+rules = ["3.2", "3.3", "3.4"]
+operation = "chain"
+expected = "accept/trusted-mismatch"
+home = "no-trusted-file"
+
+[[case]]
+case = "trusted-files/012-split-file-first"
+manifest-sha256 = "3df7fa10186bafd426ff99ce38c7bb7f3c77d46e906c13c914b19ee5e3cff1f5"
+rules = ["3.2", "3.3", "3.4"]
+operation = "chain"
+expected = "accept/trusted-mismatch"
+home = "no-trusted-file"
+
+[[case]]
+case = "trusted-files/013-split-hash-first"
+manifest-sha256 = "faa38456b87f78e6bcc97efb89ddf16a4cc6b429fb6538600b771855c9fd2dd9"
+rules = ["3.2", "3.3", "3.4"]
+operation = "chain"
+expected = "accept/trusted-mismatch"
+home = "no-trusted-file"
+
+[[case]]
+case = "trusted-files/014-split-new-path-first"
+manifest-sha256 = "72b34fa8816b4592239f857487b9a4cf0b09d17d793ffdb6ead7c620f0763418"
+rules = ["3.2", "3.3", "3.4"]
+operation = "chain"
+expected = "accept/trusted-mismatch"
+home = "no-trusted-file"
+
+[[case]]
+case = "trusted-files/015-mismatched-key-repair-protected"
+manifest-sha256 = "9ad6cfa15e4b6b94d089cc0982a9b1942870e77badb3fc358e35fd84b75e0866"
+rules = ["3.2", "3.3", "3.4"]
+operation = "chain"
+expected = "accept/row-2"
+home = "gov-chain"
+
+[[case]]
+case = "trusted-files/016-mismatched-key-repair-ordinary"
+manifest-sha256 = "f3715f9dbd8471203451b98fa299d8458da50311964d7ab061597459bd3acd4d"
+rules = ["3.2", "3.3", "3.4"]
+operation = "chain"
+expected = "accept/row-4"
+home = "gov-chain"
+
+[[case]]
+case = "trusted-files/017-old-record-new-act"
+manifest-sha256 = "f718909dcc659d509550b189e36a444b86e306279c7104c1dc653e868dd33e6c"
+rules = ["3.2", "3.3", "3.4"]
+operation = "chain"
+expected = "accept/signature-required"
+home = "key-retirement"
+
+[[case]]
+case = "trusted-files/024-unused-kind-document"
+manifest-sha256 = "d7bf228a0513ccbd1b24193cbd1120e9646ed1bc99d1c21d5df34f70a44f576f"
+rules = ["3.2", "3.3", "4.2"]
+operation = "chain"
+expected = "accept/row-2"
+home = "q-definition-mismatch"
+
+[[case]]
+case = "unknowns/001-edition"
+manifest-sha256 = "d58a153ad277f650041809bd3bb250dd7a061ba16a61aab9789875bb76b00ae4"
+rules = ["7.1"]
+operation = "validate"
+expected = "refuse/core-value"
+home = "gov-unknowns"
+
+[[case]]
+case = "unknowns/002-core-key"
+manifest-sha256 = "c4c82d9abe2a8471f5040f717103b3696016d2eecd32fa4c18505c6336d5b2a6"
+rules = ["7.1"]
+operation = "validate"
+expected = "refuse/core-key"
+home = "gov-unknowns"
+
+[[case]]
+case = "unknowns/003-core-value"
+manifest-sha256 = "f539409c0c88ac864604716cc6c76a069b7e3516e70e6eb238a1005f7ebc088c"
+rules = ["7.1"]
+operation = "validate"
+expected = "refuse/core-value"
+home = "gov-unknowns"
+
+[[case]]
+case = "unknowns/004-required-core-key"
+manifest-sha256 = "d6a5532691a272674369d67bd6ca5e1a94e84f7bd5afa8b3795500c5127d955e"
+rules = ["7.1"]
+operation = "validate"
+expected = "refuse/core-required"
+home = "gov-unknowns"
+
+[[case]]
+case = "unknowns/005-act-check"
+manifest-sha256 = "7f9c80a0706d0f21b8a20dddd09aa413e9aeb995c462db5b407a639ccf43a669"
+rules = ["7.1", "4.3"]
+operation = "validate"
+expected = "refuse/unknown-act"
+home = "grant-unknowns"
+
+[[case]]
+case = "unknowns/006-act-bot"
+manifest-sha256 = "82746bfcc22e762adce6232f3e43c3c2e6b206cda02a880c00937b9f6365838c"
+rules = ["7.1", "4.3"]
+operation = "validate"
+expected = "accept/unknown-act"
+home = "grant-unknowns"
+
+[[case]]
+case = "unknowns/007-grant-key-check"
+manifest-sha256 = "4a7df3ff506aaa5365f4f1f90e9489ecc09d5440b9480ee0cfa93923e5b8ce1d"
+rules = ["7.1", "4.3"]
+operation = "validate"
+expected = "accept/unknown-grant-key"
+home = "grant-unknowns"
+
+[[case]]
+case = "unknowns/008-grant-key-bot"
+manifest-sha256 = "bfcfac45d24e7a35be749c8a8a29105ec5856f1e0003aba0c32d0a998da393a6"
+rules = ["7.1", "4.3"]
+operation = "validate"
+expected = "accept/unknown-grant-key"
+home = "grant-unknowns"
+
+[[case]]
+case = "unknowns/009-inapplicable-check"
+manifest-sha256 = "05fda9b50321f3a182e0597b9436f1f663f80953cef0daab8a61438863c3afd3"
+rules = ["7.1", "4.3"]
+operation = "validate"
+expected = "refuse/grant-key-inapplicable"
+home = "grant-unknowns"
+
+[[case]]
+case = "unknowns/010-inapplicable-bot"
+manifest-sha256 = "3c033b334ac24a32e02e714ad617f1ab9257bff02ee77f168e53363d297d165a"
+rules = ["7.1", "4.3"]
+operation = "validate"
+expected = "accept/grant-key-inapplicable"
+home = "grant-unknowns"
+
+[[case]]
+case = "unknowns/011-value-type-check"
+manifest-sha256 = "c27d886c8ef9b53254fd5fc165f6801039510fda3d518485b6f0e147713eace8"
+rules = ["7.1", "4.3"]
+operation = "validate"
+expected = "refuse/grant-value"
+home = "grant-unknowns"
+
+[[case]]
+case = "unknowns/012-value-type-bot"
+manifest-sha256 = "bb710740c7524e5556a608b00a512db31deb0175f699aebd4cfa39fa3cedd9d8"
+rules = ["7.1", "4.3"]
+operation = "validate"
+expected = "accept/grant-value"
+home = "grant-unknowns"
+
+[[case]]
+case = "unknowns/013-hail-unknown-enforcer"
+manifest-sha256 = "58c490debd8577375e2ac23479e883147c02d9bb68777fe3982dc17290ce6c70"
+rules = ["7.2"]
+operation = "act"
+expected = "refuse/extension-unknown"
+home = "no-extension"
+
+[[case]]
+case = "unknowns/014-hail-unknown-tracker"
+manifest-sha256 = "79c89212b204755ad69da0251e698180f3c80151f14eee643765ba625ae0b968"
+rules = ["7.2"]
+operation = "act"
+expected = "accept/ok"
+home = "no-extension"
+
+[[case]]
+case = "unknowns/015-known-extension-unknown-key"
+manifest-sha256 = "ff78050bf9aafbbf3c7e3158d1d67ea2e1c55e486936e67f6741fd7a549d2bf9"
+rules = ["7.2"]
+operation = "act"
+expected = "refuse/extension-unknown"
+home = "no-extension"
+
+[[case]]
+case = "unknowns/016-foreign-act-restriction"
+manifest-sha256 = "42f4c65aed3907cb2bd830689ddd7eec67169a0d7d627dc7b6847ce6a291cdd2"
+rules = ["7.2"]
+operation = "act"
+expected = "accept/ok"
+home = "no-extension"
+
+[[case]]
+case = "unknowns/017-act-malformed-branch"
+manifest-sha256 = "27bbf095ea90dc3775fb34cb265bc99711c41d266c7d5a407478343a42bcf285"
+rules = ["4.4", "7.1", "3.3"]
+operation = "validate"
+expected = "refuse/path-invalid"
+home = "grant-unknowns"
+
+[[case]]
+case = "unknowns/018-bot-effort-value"
+manifest-sha256 = "e84c6564e0c853c9326e6ab5a29e55fea8b7a9646d2b8a87205abe0f610d167e"
+rules = ["4.2", "6.1", "7.1"]
+operation = "validate"
+expected = "refuse/core-value"
+home = "kinds"
+
+[[case]]
+case = "unknowns/019-effort-each-class"
+manifest-sha256 = "303f1cc27a759326cb339132aa7b45b2e4d793759cd6c32d5dbc85c0c3302910"
+rules = ["4.2", "6.1"]
+operation = "validate"
+expected = "accept/ok"
+home = "kinds"
+
+[[case]]
+case = "unknowns/020-owner-acts-list"
+manifest-sha256 = "e874025e765d24aca2c8022c3391a80a41f3b118d91771b108302a7ad6f73f4a"
+rules = ["4.2", "5.2"]
+operation = "validate"
+expected = "accept/ok"
+home = "owner-acts"
+
+[[case]]
+case = "unknowns/021-owner-acts-string"
+manifest-sha256 = "ba2081f398d361ed0a36742ffc04768e76bc56612a2df1702c7bccfc10c11c98"
+rules = ["4.2", "7.1"]
+operation = "validate"
+expected = "refuse/core-value"
+home = "owner-acts"
+
+[[case]]
+case = "unknowns/022-owner-acts-non-string"
+manifest-sha256 = "0275558a04ce67e6394371b53d8f250f8cd3f17976ea53ee7fd5fec60a1cad52"
+rules = ["4.2", "7.1"]
+operation = "validate"
+expected = "refuse/core-value"
+home = "owner-acts"
+
+[[case]]
+case = "unknowns/023-owner-acts-unknown-key"
+manifest-sha256 = "5ea6ffd12da2e6c54263e35319e30cac9e8f7bb274e966fc432239de26ed1fd9"
+rules = ["4.2", "7.1"]
+operation = "validate"
+expected = "refuse/core-key"
+home = "owner-acts"
+
+[[case]]
+case = "unknowns/024-owner-commit-unknown-value"
+manifest-sha256 = "9699945ae6584cc1607ad087482e441ba8cdc4472d298166357ddefeb6889c0a"
+rules = ["7.1", "3.3"]
+operation = "chain"
+expected = "accept/row-4"
+home = "gov-chain"
+
+[[case]]
+case = "unknowns/025-owner-commit-bot-without-name"
+manifest-sha256 = "42f25b48b698aae1ac6b0edf78a38e1798de9c2d210f33e82a15624aee704a26"
+rules = ["7.1", "4.2", "3.3"]
+operation = "chain"
+expected = "accept/row-4"
+home = "no-names-in-governance"

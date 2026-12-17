@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "44cdf28da8c3456e41750091fa9ec94617096a7d46f68b5e39acfa860926e7ea"
+reports = []
+
+[[faults]]
+code = "h-gov-value"
+location = "body usage/harness"

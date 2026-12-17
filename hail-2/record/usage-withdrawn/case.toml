@@ -1,0 +1,4 @@
+rule = "rule.usage"
+fact = "usage-names"
+checks = ["record"]
+about = "A session files a checkpoint and then one that names the first in supersedes: the first is withdrawn and counts no more. A third that names the first again is void. An owner withdraws the second so. A checkpoint of another session that names the owner's is void: a checkpoint is withdrawn by one of its own session. And the filer of the team, who may file for that bot, does not withdraw what another sent."

@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "root-signed"
+checks = ["record"]
+about = "One byte follows the signature inside the block. The block does not verify."

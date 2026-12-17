@@ -1,0 +1,4 @@
+rule = "define.sandbox"
+checks = ["envelope", "vocabulary", "body"]
+about = "A declared sandbox with one host whose first label is a digit."
+carries = ["syntax/022-host-numeric-first-label"]

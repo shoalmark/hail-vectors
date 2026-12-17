@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "a7548b38c2a792b01f9a208342cf4c5157385b41ea8d8ec23c0b1c410992a7ed"
+reports = []
+
+[[faults]]
+code = "h-gov-value"
+location = "body bots/ana.helper"

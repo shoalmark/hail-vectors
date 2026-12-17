@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "The hail is signed with a key that a later governing hail gives the bot: void where it lands, and it stays void."

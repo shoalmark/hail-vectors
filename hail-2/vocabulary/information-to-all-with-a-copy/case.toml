@@ -1,0 +1,3 @@
+rule = "key.copy"
+checks = ["envelope", "vocabulary"]
+about = "A hail to everybody may say that everybody is shown it; it says nothing more."

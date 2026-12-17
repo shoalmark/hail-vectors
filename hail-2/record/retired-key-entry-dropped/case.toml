@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "tables-kept"
+checks = ["record"]
+about = "The next hail no longer lists the retired key."

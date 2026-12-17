@@ -1,0 +1,4 @@
+rule = "rule.matter"
+fact = "matter-no-cycle"
+checks = ["record"]
+about = "A fall left a circle: m1 serves m2, and m2 has the parent m1 again. One hail ends it: the lead says that m2 has no parent. To give m2 the parent m1 once more would close the circle anew, and is void."

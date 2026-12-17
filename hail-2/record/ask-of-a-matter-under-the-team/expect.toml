@@ -1,0 +1,81 @@
+format = "record-1"
+inputs-sha256 = "71c7f61bc38aaee3b0f8675de273f6a68f563f591ee18227c6bfbafa43694ee7"
+verdict = "read"
+record-id = "ddffa035788fc58fd71a5e6273456a46bd05306e0cf8db6cb955980ffa6d0037"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+asks = 3
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "ddffa035788fc58fd71a5e6273456a46bd05306e0cf8db6cb955980ffa6d0037"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "e7f5eb431b2e3720b3d5d4e05132e19da8a8eda5142fa023903fd71ae2aa3ce1"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-person.morgan-n0bp1c"
+sha256 = "9d66c0d25bff08701a354589aac88b671e5cd82b7de4553e17666b933c012fdf"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1004Z-person.morgan-w7jx8k"
+sha256 = "f51e96884a3a77e386e707faaf9287b3a588cb7e42885cce0dcc855f831275a3"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1005Z-docs.lead-3es4ft"
+sha256 = "d94614752eddc81e30dc50774875f15832bddc6c34275f733684d27d91e6d894"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1006Z-docs.lead-an0bp1"
+sha256 = "6fc46b0255c482de02b0960255ad6f097e9154c3c3e926b7b847e2f492900296"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1007Z-docs.lead-hw7jx8"
+sha256 = "a171bf78b0d87fc64c776a7f8fc2c8ba4d9cbc58eac2cdfaffe53633653f87c3"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1008Z-person.alex-r3es4f"
+sha256 = "a84912654edaa83707dece91320480ab34da45b479fef7d969b4bf64bb3f16d8"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1009Z-person.alex-zan0bp"
+sha256 = "c897d4348dac774b47b22a22869aa44e8eb0c8d8911b578be15f935eb8974721"
+result = "void"
+code = "h-take-up"
+
+[[hail]]
+id = "20261209T1010Z-person.alex-6hw7jx"
+sha256 = "52ac29ff572190780369073bba65c83171f767f399e066a2f1c45b209e6b5dbb"
+result = "void"
+code = "h-take-up"
+
+[[ask]]
+id = "20261209T1005Z-docs.lead-3es4ft"
+sha256 = "d94614752eddc81e30dc50774875f15832bddc6c34275f733684d27d91e6d894"
+state = "open"
+taker = "person.alex"
+
+[[ask]]
+id = "20261209T1006Z-docs.lead-an0bp1"
+sha256 = "6fc46b0255c482de02b0960255ad6f097e9154c3c3e926b7b847e2f492900296"
+state = "open"
+
+[[ask]]
+id = "20261209T1007Z-docs.lead-hw7jx8"
+sha256 = "a171bf78b0d87fc64c776a7f8fc2c8ba4d9cbc58eac2cdfaffe53633653f87c3"
+state = "open"

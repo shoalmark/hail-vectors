@@ -1,0 +1,35 @@
+format = "record-1"
+inputs-sha256 = "fce361d50aee8d22c9fb90a765f8350365cf8df31381fc03225926ddff4e71f9"
+verdict = "read"
+record-id = "0a74a5a2dc6d7ab29d5f245e8b0c630a4618850951aaa10d1785ef23a14f9c52"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "0a74a5a2dc6d7ab29d5f245e8b0c630a4618850951aaa10d1785ef23a14f9c52"
+result = "stands"
+
+[[key]]
+holder = "org.coordinator"
+public = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIH3PNwPVUIFuq44NQnoyaPVxndm9ZAquDuVwvU4W6cD2"
+namespaces = ["hail"]
+
+[[key]]
+holder = "person.alex"
+public = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIIY2E7+eo5I9dt5DFNQd+z0T+VKn3ULNlMXv6vAOUpB4"
+namespaces = ["hail", "hail-decision", "hail-governance"]
+
+[[key]]
+holder = "person.morgan"
+public = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9"
+namespaces = ["hail", "hail-decision", "hail-governance"]
+
+[[key]]
+holder = "rust.builder"
+public = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKrF/WDxWYILMx3QRo76oSWakfbhAFqdZcmxHeo1+4Ij"
+namespaces = ["hail"]
+
+[[key]]
+holder = "rust.planner"
+public = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAPACcXaJ9fQSzKapo7i74aj9TAVIp/lqK1UsEZCc7BD"
+namespaces = ["hail"]

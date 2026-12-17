@@ -1,0 +1,3 @@
+rule = "define.source-value"
+checks = ["envelope"]
+about = "The short name of a store is in lower case."

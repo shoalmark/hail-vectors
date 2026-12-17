@@ -1,0 +1,3 @@
+entry = "define.change"
+checks = ["code"]
+about = "The first commit of the change adds a file under .github; the second changes a file of the sources and leaves that file as it is. The change is every commit that W holds and the branch does not, not its last commit alone: critical."

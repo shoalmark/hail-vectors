@@ -1,0 +1,4 @@
+rule = "rule.matter"
+fact = "matter-act"
+checks = ["record"]
+about = "A member answers an ask with a DECISION that would close a matter. In this part a DECISION is held to the rule as any hail, and the member holds no matter.close: void. What more a decision may do, the rules of asks say."

@@ -1,0 +1,3 @@
+rule = "define.record-marker"
+checks = ["envelope", "vocabulary"]
+about = "A profile goes to the record. The fault is that of its marker, once."

@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "A bot without a key whose team names a filer has cover: its hail without a block is void, and the one its filer signs is vouched for."

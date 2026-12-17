@@ -1,0 +1,3 @@
+entry = "check.merge"
+checks = ["code"]
+about = "A member who holds a grant of forge.merge claimed the merge of a standard change that the builder wrote, and made it with the member's own key: allowed."

@@ -1,0 +1,78 @@
+format = "record-1"
+inputs-sha256 = "caf9524f9c814102daa605329f695fdb555b10f96b04386cd5cdb886c7b9f04b"
+verdict = "read"
+record-id = "ddffa035788fc58fd71a5e6273456a46bd05306e0cf8db6cb955980ffa6d0037"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "ddffa035788fc58fd71a5e6273456a46bd05306e0cf8db6cb955980ffa6d0037"
+result = "stands"
+
+[[holds]]
+who = "person.morgan"
+act = "hail.message"
+to = "rust.planner"
+holds = true
+
+[[holds]]
+who = "person.morgan"
+act = "hail.message"
+to = "rust.planner"
+marker = "WARNING"
+holds = false
+
+[[holds]]
+who = "person.morgan"
+act = "hail.message"
+to = "rust.planner"
+marker = "STOP"
+holds = false
+
+[[holds]]
+who = "person.morgan"
+act = "hail.brief"
+to = "rust.planner"
+holds = true
+
+[[holds]]
+who = "person.morgan"
+act = "hail.brief"
+to = "person.alex"
+holds = false
+
+[[holds]]
+who = "person.morgan"
+act = "hail.warn"
+to = "rust.planner"
+holds = true
+
+[[holds]]
+who = "person.morgan"
+act = "hail.warn"
+to = "person.alex"
+holds = true
+
+[[holds]]
+who = "person.morgan"
+act = "hail.shout"
+to = "rust.planner"
+holds = false
+
+[[holds]]
+who = "person.alex"
+act = "hail.warn"
+to = "person.morgan"
+holds = true
+
+[[holds]]
+who = "person.alex"
+act = "hail.warn"
+to = "rust.planner"
+holds = false
+
+[[holds]]
+who = "rust.planner"
+act = "hail.warn"
+to = "person.alex"
+holds = false

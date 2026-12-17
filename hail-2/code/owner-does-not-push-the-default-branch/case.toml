@@ -1,0 +1,3 @@
+entry = "define.holds-push"
+checks = ["code"]
+about = "An owner pushes refs/heads/main, the default branch. The default branch moves by the merge commit alone, the owner's too: not held."

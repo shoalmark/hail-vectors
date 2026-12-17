@@ -1,0 +1,4 @@
+entry = "define.filing-names"
+fact = "filing-names"
+checks = ["tree"]
+about = "One commit brings two hails. The first by the order of the paths answers the second: its line re names a file that has not landed where it lands. Every reference of a hail names a file that landed before the hail: refused."

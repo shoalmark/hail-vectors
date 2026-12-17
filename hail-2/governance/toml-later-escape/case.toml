@@ -1,0 +1,4 @@
+rule = "define.body-toml"
+checks = ["envelope", "vocabulary", "body"]
+about = "An escape of a later TOML."
+carries = ["syntax/029-escape-in-file"]

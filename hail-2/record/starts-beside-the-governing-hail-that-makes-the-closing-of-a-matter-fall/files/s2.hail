@@ -1,0 +1,22 @@
+hail/2-draft
+id: 20261209T1008Z-rust.planner-r3es4f
+from: rust.planner sess-1
+to: rust.builder
+re: none
+marker: START
+written-at: 2026-12-09T10:08:00Z
+after: 20261209T1006Z-person.morgan-an0bp1 9c8c433c6379f9e16976b0f213962b8d1f478fbc2e9d4b6a62e2b6d1251b9ad6
+after: 20261209T1002Z-person.morgan-es4ft5 9c4dea4fdeae30030e5c016807ff20a6ab158f7465f94d836cf7dbb17891eefa
+matter: 20261209T1002Z-person.morgan-es4ft5 9c4dea4fdeae30030e5c016807ff20a6ab158f7465f94d836cf7dbb17891eefa
+bot: rust.builder
+session: sess-b2
+waiting: Lane 4 waits for a builder.
+sources: 0
+Start on lane 4.
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgA8AJxdon19BLMpqmjuLvhqP1MB
+Uin+WorVSwRkJzsEMAAAAEaGFpbAAAAAAAAAAGc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUx
+OQAAAEBQXIgmn3xpo9jHkZqocVHRGldkPLctvSFSZ1g1e4lzWTMTYrAJxT9ol38uXDj/tq
+BYa6P3C7sXLWBBViUQtgEE
+-----END SSH SIGNATURE-----

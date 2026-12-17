@@ -1,0 +1,80 @@
+format = "record-1"
+inputs-sha256 = "16b6385d7e0e1371a1ef6d1476367189b719c417f5d5fdd84ac7857b9b4bb2a9"
+verdict = "read"
+record-id = "ddffa035788fc58fd71a5e6273456a46bd05306e0cf8db6cb955980ffa6d0037"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+matters = 3
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "ddffa035788fc58fd71a5e6273456a46bd05306e0cf8db6cb955980ffa6d0037"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "e7f5eb431b2e3720b3d5d4e05132e19da8a8eda5142fa023903fd71ae2aa3ce1"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-person.morgan-n0bp1c"
+sha256 = "aa3df451f54e5be383dff5985b5f4bf5f1f6fe7f8fbd461bb546e8d93171cd6b"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1004Z-person.morgan-w7jx8k"
+sha256 = "457a7d3d3242ae45a883548dd8a749bcdf2efc74d47bb2f67302a7bd015d6db3"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1005Z-person.morgan-3es4ft"
+sha256 = "d26afcc19ce59c15dd0c4c2dc6da61a501ec5efa234b6a3dd31e807c03e99be7"
+result = "void"
+code = "h-matter-cycle"
+
+[[hail]]
+id = "20261209T1006Z-person.morgan-an0bp1"
+sha256 = "3da7f372273cecf248586fcf1b02260c5ad8e7058cbb9964bdecebb6cb942746"
+result = "void"
+code = "h-matter-cycle"
+
+[[hail]]
+id = "20261209T1007Z-person.morgan-hw7jx8"
+sha256 = "02d643bb602ff63f429a39e1388bedf916aef1de58ff83df65cf519b58e881d5"
+result = "void"
+code = "h-matter-cycle"
+
+[[hail]]
+id = "20261209T1008Z-person.morgan-r3es4f"
+sha256 = "e83201d2deae612658c20a2007c714b492df79f325ec61e30014e3c4c3a54a08"
+result = "stands"
+cover = "unsigned"
+
+[[matter]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "e7f5eb431b2e3720b3d5d4e05132e19da8a8eda5142fa023903fd71ae2aa3ce1"
+name = "m1"
+title = "The lane"
+status = "open"
+team = "rust"
+
+[[matter]]
+id = "20261209T1003Z-person.morgan-n0bp1c"
+sha256 = "aa3df451f54e5be383dff5985b5f4bf5f1f6fe7f8fbd461bb546e8d93171cd6b"
+name = "m2"
+title = "The lane"
+status = "open"
+team = "rust"
+parent = "20261209T1002Z-person.morgan-es4ft5 e7f5eb431b2e3720b3d5d4e05132e19da8a8eda5142fa023903fd71ae2aa3ce1"
+serves = ["20261209T1002Z-person.morgan-es4ft5 e7f5eb431b2e3720b3d5d4e05132e19da8a8eda5142fa023903fd71ae2aa3ce1"]
+
+[[matter]]
+id = "20261209T1004Z-person.morgan-w7jx8k"
+sha256 = "457a7d3d3242ae45a883548dd8a749bcdf2efc74d47bb2f67302a7bd015d6db3"
+name = "m3"
+title = "The lane"
+status = "open"
+team = "rust"
+serves = ["20261209T1003Z-person.morgan-n0bp1c aa3df451f54e5be383dff5985b5f4bf5f1f6fe7f8fbd461bb546e8d93171cd6b"]

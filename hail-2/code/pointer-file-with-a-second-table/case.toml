@@ -1,0 +1,4 @@
+entry = "define.pointer-form"
+fact = "pointer-form"
+checks = ["code"]
+about = "The file holds a second table beside governance: refused."

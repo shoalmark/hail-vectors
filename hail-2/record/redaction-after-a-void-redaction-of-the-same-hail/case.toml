@@ -1,0 +1,3 @@
+rule = "define.redaction-once"
+checks = ["record"]
+about = "A REDACTION that no root key signs is void and takes nothing. A second REDACTION of the same hail, by the root holder, stands and takes it: only a REDACTION that stands has taken a hail."

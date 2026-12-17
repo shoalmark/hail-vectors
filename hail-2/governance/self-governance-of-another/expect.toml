@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "ce6f7bae57aea5850e559cb157423a872a9d2bc9d1d9433280606d178d10cf62"
+reports = []
+
+[[faults]]
+code = "h-gov-boundary"
+location = "body self/alex"

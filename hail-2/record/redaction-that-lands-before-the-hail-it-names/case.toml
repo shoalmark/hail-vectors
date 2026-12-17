@@ -1,0 +1,4 @@
+rule = "rule.redaction"
+fact = "redaction-names"
+checks = ["record"]
+about = "One commit brings a hail and a REDACTION of it that does not name it in after. The REDACTION lies under events/governance and lands first, by its path: the file it names has not landed before it. Void, and the hail stands."

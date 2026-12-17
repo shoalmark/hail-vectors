@@ -1,0 +1,16 @@
+format = "record-1"
+inputs-sha256 = "7fe34437eed462659e44f05cfba5dcef8dfa4a8fad81ef0d2efcdce3b4b7a253"
+verdict = "read"
+record-id = "1318ac7cbacbe0896279e5411688e5e8bf9078e3d736a371f9ad98352c516352"
+head = "20261209T1001Z-person.ana-7jx8ky"
+
+[[hail]]
+id = "20261209T1001Z-person.ana-7jx8ky"
+sha256 = "1318ac7cbacbe0896279e5411688e5e8bf9078e3d736a371f9ad98352c516352"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.bob-es4ft5"
+sha256 = "83324f81dce941779e34a77ce51d3f427630e6cf31340318d16feddef42c3438"
+result = "void"
+code = "h-gov-sender"

@@ -1,0 +1,68 @@
+format = "record-1"
+inputs-sha256 = "e9cee4501a394c9b4ff970b6dc849a7f52ccfbe53674499b415cbba050654827"
+verdict = "read"
+record-id = "355a7d23778e9f79991e80a2407f7708fdd8e871db331588f2f19a04963c2fbb"
+head = "20261209T1006Z-person.morgan-an0bp1"
+matters = 1
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "355a7d23778e9f79991e80a2407f7708fdd8e871db331588f2f19a04963c2fbb"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.alex-es4ft5"
+sha256 = "974c06ce421f0de97f28e7a51dcbac1938f6e82d19ed84816f4d33bae50aaebe"
+result = "void"
+code = "h-key-revoked"
+by = "20261209T1006Z-person.morgan-an0bp1"
+
+[[hail]]
+id = "20261209T1003Z-person.alex-n0bp1c"
+sha256 = "5f90420589e96759dd9dd68a3599e946f23d6570f174f29ccce127d17d064707"
+result = "void"
+code = "h-key-revoked"
+by = "20261209T1002Z-person.alex-es4ft5"
+
+[[hail]]
+id = "20261209T1004Z-person.alex-w7jx8k"
+sha256 = "924b40752e4fcab2385e074133bec7b106ed27b1b2720cfb301e6e9100d73999"
+result = "void"
+code = "h-matter-unknown"
+
+[[hail]]
+id = "20261209T1005Z-rust.planner-3es4ft"
+sha256 = "530ffd5b0f5562664d5adf4b0e0e4c7b64a38139eaa991c68ffc13627597911f"
+result = "stands"
+cover = "signed"
+signer = "rust.planner"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAPACcXaJ9fQSzKapo7i74aj9TAVIp/lqK1UsEZCc7BD"]
+
+[[hail]]
+id = "20261209T1006Z-person.morgan-an0bp1"
+sha256 = "be662eab1d9a81bd858d785642334a798ac9bb6fb40913a991e2878a6d7fe20c"
+result = "stands"
+
+[[hail]]
+id = "20261209T1007Z-rust.planner-hw7jx8"
+sha256 = "60421fd7ac5ab56d6ce9d73e624ba39a92195bfb6341a49758e490b88a24d8a7"
+result = "void"
+code = "h-matter-unknown"
+
+[[hail]]
+id = "20261209T1008Z-rust.planner-r3es4f"
+sha256 = "dc18ada495eff6fbab6121cfd5233c2e644f2a990905ca5af62073af09df159e"
+result = "stands"
+cover = "signed"
+signer = "rust.planner"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAPACcXaJ9fQSzKapo7i74aj9TAVIp/lqK1UsEZCc7BD"]
+
+[own]
+
+[[matter]]
+id = "20261209T1008Z-rust.planner-r3es4f"
+sha256 = "dc18ada495eff6fbab6121cfd5233c2e644f2a990905ca5af62073af09df159e"
+name = "m1"
+title = "The lane"
+status = "open"
+team = "rust"

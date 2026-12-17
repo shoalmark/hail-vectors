@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "0b930aec2fc8f3bee13a5a0f28e8b634da655c5e856241f72272229354e778a2"
+reports = []
+
+[[faults]]
+code = "h-time"
+location = "header decide-by"

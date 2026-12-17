@@ -1,0 +1,15 @@
+hail/2-draft
+id: 20261209T1005Z-person.alex-3es4ft
+from: person.alex
+to: org.coordinator
+re: none
+marker: START
+written-at: 2026-12-09T10:05:00Z
+after: 20261209T1002Z-person.morgan-es4ft5 060c640ef118c10a0940866a9a50488d47dfdc5939a3b4d4ef9bacc860fc4cee
+matter: 20261209T1002Z-person.morgan-es4ft5 060c640ef118c10a0940866a9a50488d47dfdc5939a3b4d4ef9bacc860fc4cee
+bot: org.coordinator
+session: sess-c3
+waiting: Lane 4 waits for a builder.
+sources: 0
+Start on lane 4.
+end hail/2-draft

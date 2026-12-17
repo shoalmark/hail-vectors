@@ -1,0 +1,5 @@
+rule = "rule.session"
+fact = "session-matter"
+checks = ["record"]
+about = "The entry of a bot states two sessions, and two run. The first takes a matter with a CLAIM. The CLAIM of the second for the same matter is void: one session of a bot holds a matter at a time. Its CLAIM of another matter stands."
+carries = ["sessions/024-two-sessions-two-acts"]

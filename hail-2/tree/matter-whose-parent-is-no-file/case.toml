@@ -1,0 +1,4 @@
+entry = "define.filing-names"
+fact = "filing-names"
+checks = ["tree"]
+about = "A hail opens a matter and names as its parent a reference that no file of the record holds: refused. A filing brings no hail with a reference to nothing, in the line of a parent as in the line of a matter."

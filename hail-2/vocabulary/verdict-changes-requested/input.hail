@@ -1,0 +1,12 @@
+hail/2-draft
+id: 20261209T1100Z-rust.reviewer-s8t9v2
+from: rust.reviewer sess-9
+to: bob.pm
+re: 20261209T1010Z-person.bob-p5q6r7 5555555555555555555555555555555555555555555555555555555555555555
+marker: VERDICT
+written-at: 2026-12-09T11:00:00Z
+after: 20261209T1010Z-person.bob-p5q6r7 5555555555555555555555555555555555555555555555555555555555555555
+verdict: changes-requested
+sources: 0
+The lane is open.
+end hail/2-draft

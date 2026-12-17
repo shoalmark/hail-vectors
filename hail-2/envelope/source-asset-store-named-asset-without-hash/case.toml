@@ -1,0 +1,3 @@
+rule = "define.source-value"
+checks = ["envelope"]
+about = "A store called asset, and no sha256. No store bears that name: the value lacks more than its sha256, and has no form."

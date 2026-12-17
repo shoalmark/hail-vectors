@@ -1,0 +1,13 @@
+format = 3
+verdict = "refuse"
+fault-count = 2
+file-sha256 = "5579299d4daeb3d814da92d9ebecfa68cb5e201dae71274376cab3acafa21b5a"
+reports = []
+
+[[faults]]
+code = "h-member-scope"
+location = "body people/bo/teams"
+
+[[faults]]
+code = "h-gov-value"
+location = "body people/cy/seen-by"

@@ -1,0 +1,30 @@
+format = "record-1"
+inputs-sha256 = "1cac14fac56bcc09937c743415cd3f76c0dfd2fdf911410aefd9f542906c538c"
+verdict = "read"
+record-id = "632636623fb5a59ac7d12bfdacd861cbb81348671f7fbcb4d7843fddc01f4d1a"
+head = "20261209T1001Z-person.ana-7jx8ky"
+matters = 1
+
+[[hail]]
+id = "20261209T1001Z-person.ana-7jx8ky"
+sha256 = "632636623fb5a59ac7d12bfdacd861cbb81348671f7fbcb4d7843fddc01f4d1a"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.carol-es4ft5"
+sha256 = "99b832eaf80d1e9152940a6539e4e3c6156aaa979c5df8805de56acae6f95628"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-person.carol-n0bp1c"
+sha256 = "cc824b6a64012a1b3ae6539234b6c6d2df58cfafcd7bc943afce07bda0a76315"
+result = "stands"
+cover = "unsigned"
+
+[[matter]]
+id = "20261209T1003Z-person.carol-n0bp1c"
+sha256 = "cc824b6a64012a1b3ae6539234b6c6d2df58cfafcd7bc943afce07bda0a76315"
+name = "m1"
+title = "The lane"
+status = "open"

@@ -1,0 +1,7 @@
+format = "tree-1"
+inputs-sha256 = "df78729e24c23ef9b3fabf32e52750d45d717227c47cebc11058dd3c226b88a3"
+verdict = "refused"
+check = "sources"
+fact = "source-hail"
+code = "h-source-hash"
+source = 1

@@ -1,0 +1,4 @@
+rule = "define.header"
+checks = ["envelope"]
+about = "No space after the colon."
+carries = ["header-no-space"]

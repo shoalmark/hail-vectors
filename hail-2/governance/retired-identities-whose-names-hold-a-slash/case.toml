@@ -1,0 +1,3 @@
+rule = "define.retired-identities"
+checks = ["envelope", "vocabulary", "body"]
+about = "One entry is no table; another, whose name begins like it and holds a slash, is a table of its own and holds neither key."

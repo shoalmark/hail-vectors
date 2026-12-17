@@ -1,0 +1,3 @@
+rule = "slot.marker"
+checks = ["envelope"]
+about = "Two spaces inside a marker."

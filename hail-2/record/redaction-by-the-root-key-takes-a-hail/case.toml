@@ -1,0 +1,3 @@
+rule = "define.redaction-does"
+checks = ["record"]
+about = "A member's hail stands. The root holder files a REDACTION of it, signed with the root key in the namespace of governing: it names the hail by id and hash and copies its after line. The REDACTION stands, and the hail is redacted from there on: void, by that REDACTION."

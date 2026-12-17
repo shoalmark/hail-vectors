@@ -1,0 +1,12 @@
+hail/2-draft
+id: 20261209T1010Z-rust.builder-6hw7jx
+from: rust.builder sess-b2
+to: person.morgan
+re: 20261209T1006Z-person.morgan-an0bp1 44f4b66e99751d9d3f68f43289f9c254c0048e0b535f9ca7ade8eae54691b6fa
+marker: DONE
+written-at: 2026-12-09T10:10:00Z
+after: 20261209T1006Z-person.morgan-an0bp1 44f4b66e99751d9d3f68f43289f9c254c0048e0b535f9ca7ade8eae54691b6fa
+after: 20261209T1008Z-person.morgan-r3es4f 3d9c9c333ffdc43aa2683c7fcf2d4b8e724d9110494ea055ef5ef80a62f783e5
+sources: 0
+Noted.
+end hail/2-draft

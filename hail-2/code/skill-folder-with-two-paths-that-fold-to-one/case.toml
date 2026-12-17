@@ -1,0 +1,4 @@
+entry = "define.merge-skills"
+fact = "merge-skills"
+checks = ["code"]
+about = "The skill folder holds checks/list.md and Checks/List.md. Folded they are one path: on a file system that folds names one would hide the other, and which of the two a session is given nobody could say. Refused."

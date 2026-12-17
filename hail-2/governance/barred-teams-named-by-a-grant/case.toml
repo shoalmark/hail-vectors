@@ -1,0 +1,3 @@
+rule = "define.grants"
+checks = ["envelope", "vocabulary", "body"]
+about = "A personal record has no teams: a table of teams there is not there, and a grant cannot name a team of it."

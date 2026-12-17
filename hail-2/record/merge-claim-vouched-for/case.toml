@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "signed-directly"
+checks = ["record"]
+about = "A bot without a key sends a WILCO that names a VERDICT, and the filer of its team signs it. The record gives no bot without a key the right to merge; the rule cover asks before that: a WILCO that names a VERDICT is signed by its own sender. Void."

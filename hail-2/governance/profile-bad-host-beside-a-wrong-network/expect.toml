@@ -1,0 +1,13 @@
+format = 3
+verdict = "refuse"
+fault-count = 2
+file-sha256 = "8654004cbb32b691918609093ab689990126fd0ffa50f3ab7e3e244ef2d6e065"
+reports = []
+
+[[faults]]
+code = "h-host-form"
+location = "body kinds/planner/profile/hosts"
+
+[[faults]]
+code = "h-gov-value"
+location = "body kinds/planner/profile/network"

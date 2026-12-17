@@ -1,0 +1,3 @@
+rule = "define.file"
+checks = ["envelope"]
+about = "An armor of the word SIGNATURE alone: no label, so no block begins."

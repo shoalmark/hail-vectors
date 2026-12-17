@@ -1,0 +1,4 @@
+entry = "check.sources"
+fact = "source-change-path"
+checks = ["tree"]
+about = "The path is a regular file at the first commit and a link at the second: refused."

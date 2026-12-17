@@ -1,0 +1,3 @@
+rule = "define.source-value"
+checks = ["envelope"]
+about = "The envelope asks nothing of what a file is: a recording in a folder whose name begins with a full stop, and a file without an ending."

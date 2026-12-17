@@ -1,0 +1,6 @@
+format = "code-1"
+inputs-sha256 = "a0edc0d713e890e386cb9ec69f6535c9e14eb153219ab62a0f9f8c256a789c92"
+verdict = "refused"
+check = "merge"
+fact = "merge-in-force"
+code = "h-merge-trailer"

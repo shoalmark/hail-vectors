@@ -1,0 +1,3 @@
+rule = "define.reserved-marker"
+checks = ["envelope", "vocabulary"]
+about = "A bot sends no governing hail."

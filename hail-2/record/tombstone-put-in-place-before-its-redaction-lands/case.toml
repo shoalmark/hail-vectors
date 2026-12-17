@@ -1,0 +1,3 @@
+rule = "define.tombstone"
+checks = ["record"]
+about = "A commit turns the file of a hail into a tombstone, and the REDACTION that the tombstone names lands one commit later. Where the file was changed no REDACTION stood: the path is named as changed. The REDACTION stands and takes the hail from where it lands."

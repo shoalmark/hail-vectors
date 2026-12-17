@@ -1,0 +1,377 @@
+# The cases of hail/1 on keys and markers, and where each went. Written by tools/make_vocabulary_cases.py.
+# status: carried (to the cases named), later (the stage that takes it), retired (with the reason).
+source = "shoalmark/hail-tests at 1c259be: the compatibility corpus and edition-3"
+
+[case."answer-later"]
+status = "carried"
+to = ["vocabulary/decision-later"]
+
+[case."answer-later-bad-time"]
+status = "carried"
+to = ["vocabulary/answer-later-without-a-time"]
+
+[case."answer-option-f"]
+status = "carried"
+to = ["vocabulary/answer-option-f"]
+
+[case."answer-unknown"]
+status = "carried"
+to = ["vocabulary/answer-of-no-form"]
+
+[case."ask-missing"]
+status = "carried"
+to = ["vocabulary/ask-missing-on-request"]
+
+[case."ask-missing-on-question"]
+status = "carried"
+to = ["vocabulary/ask-missing-on-question"]
+
+[case."ask-on-answer"]
+status = "carried"
+to = ["vocabulary/ask-on-answer"]
+
+[case."away-from-a-bot"]
+status = "carried"
+to = ["vocabulary/away-from-a-bot"]
+
+[case."bot-on-information"]
+status = "carried"
+to = ["vocabulary/bot-on-information"]
+
+[case."brief-on-start"]
+status = "carried"
+to = ["vocabulary/brief-on-start"]
+
+[case."brief-without-hash"]
+status = "carried"
+to = ["vocabulary/brief-without-hash"]
+
+[case."claim-without-matter"]
+status = "carried"
+to = ["vocabulary/claim-without-matter"]
+
+[case."clarify-bad-address"]
+status = "carried"
+to = ["vocabulary/clarify-with-a-bad-address"]
+
+[case."clarify-gate-first"]
+status = "carried"
+to = ["vocabulary/clarify-gate-first"]
+
+[case."decider-owner-ask-without-for-team"]
+status = "later"
+stage = 3
+why = "Whether a person's ask must name a team depends on the person's role in the record."
+
+[case."decision-from-a-bot"]
+status = "carried"
+to = ["vocabulary/decision-from-a-bot"]
+
+[case."decision-key-not-owner"]
+status = "later"
+stage = 3
+why = "Whose decision a use names is read from the record."
+
+[case."decision-no-without-reason"]
+status = "carried"
+to = ["vocabulary/decision-no-without-reason"]
+
+[case."decision-without-answer"]
+status = "carried"
+to = ["vocabulary/decision-without-answer"]
+
+[case."decision-words-without-reason"]
+status = "carried"
+to = ["vocabulary/decision-words-without-reason"]
+
+[case."disposition-on-question"]
+status = "carried"
+to = ["vocabulary/disposition-on-question"]
+
+[case."disposition-unknown"]
+status = "carried"
+to = ["vocabulary/disposition-of-no-set"]
+
+[case."edition-3/body-sufficiency-not-checkable"]
+status = "carried"
+to = ["vocabulary/information-plain"]
+
+[case."edition-3/done-no-result-source"]
+status = "carried"
+to = ["vocabulary/done-one-reference"]
+
+[case."edition-3/information-no-receipt"]
+status = "carried"
+to = ["vocabulary/information-plain"]
+
+[case."edition-3/information-receipt"]
+status = "carried"
+to = ["vocabulary/information-receipt"]
+
+[case."edition-3/new-answer-not-owed"]
+status = "carried"
+to = ["vocabulary/answer-with-reference"]
+
+[case."edition-3/plan-team-present"]
+status = "carried"
+to = ["vocabulary/matter-keys"]
+changed = "hail/1 wrote the team into the matter string; hail/2 names it in the key matter-team."
+
+[case."edition-3/plan-team-required"]
+status = "later"
+stage = 3
+why = "That an owner names the team of a matter is a rule of matters."
+
+[case."edition-3/receipt-no-loop"]
+status = "carried"
+to = ["vocabulary/receipt-on-received"]
+
+[case."edition-3/request-answer-no-receipt"]
+status = "carried"
+to = ["vocabulary/request-with-ask"]
+
+[case."edition-3/sources-and-pointer"]
+status = "carried"
+to = ["vocabulary/retired-pointer"]
+
+[case."for-capitalised"]
+status = "carried"
+to = ["vocabulary/for-capitalised"]
+
+[case."for-on-request"]
+status = "carried"
+to = ["vocabulary/for-on-request"]
+
+[case."for-team-on-bot-owner-ask"]
+status = "carried"
+to = ["vocabulary/for-team-on-a-bot-ask"]
+
+[case."forced-end-own-session"]
+status = "carried"
+to = ["vocabulary/forced-end-own-session"]
+
+[case."harm-by-without-urgent"]
+status = "carried"
+to = ["vocabulary/harm-by-without-urgent"]
+
+[case."instruction"]
+status = "carried"
+to = ["vocabulary/instruction"]
+
+[case."marker-unknown-with-ask"]
+status = "carried"
+to = ["vocabulary/unknown-marker-with-ask"]
+
+[case."min-class-on-plain"]
+status = "carried"
+to = ["vocabulary/retired-sealed-keys"]
+changed = "hail/1 knew the key on a sealed hail; hail/2 has no sealed hail and retires the key."
+
+[case."model-one-word"]
+status = "carried"
+to = ["vocabulary/model-one-word"]
+
+[case."model-three-words"]
+status = "carried"
+to = ["vocabulary/model-three-words"]
+
+[case."options-label-f"]
+status = "carried"
+to = ["vocabulary/options-six"]
+changed = "hail/1 wrote the options as lines of the body; hail/2 writes them as keys. A sixth is a choice this reader does not know: the hail is not judged, where hail/1 refused it."
+
+[case."options-label-repeated"]
+status = "carried"
+to = ["vocabulary/options-repeated"]
+changed = "hail/1 wrote the options as lines of the body; hail/2 writes them as keys."
+
+[case."options-not-sequential"]
+status = "carried"
+to = ["vocabulary/options-not-sequential"]
+changed = "hail/1 wrote the options as lines of the body; hail/2 writes them as keys."
+
+[case."options-on-allow-once"]
+status = "carried"
+to = ["vocabulary/options-on-allow-once"]
+changed = "hail/1 wrote the options as lines of the body; hail/2 writes them as keys."
+
+[case."options-one"]
+status = "carried"
+to = ["vocabulary/options-one"]
+changed = "hail/1 wrote the options as lines of the body; hail/2 writes them as keys."
+
+[case."options-six"]
+status = "carried"
+to = ["vocabulary/options-six"]
+changed = "hail/1 wrote the options as lines of the body; hail/2 writes them as keys. A sixth is a choice this reader does not know: the hail is not judged, where hail/1 refused it."
+
+[case."options-with-prose"]
+status = "retired"
+why = "hail/2 writes the options as keys; the body of an ask is free text."
+
+[case."outcome-on-information"]
+status = "carried"
+to = ["vocabulary/outcome-on-information"]
+
+[case."owner-ask-bad-decide-by"]
+status = "carried"
+to = ["vocabulary/owner-ask-decide-by-with-z"]
+changed = "hail/1 asked an offset in digits; hail/2 has one form of a time, the envelope's, which takes Z."
+
+[case."owner-ask-decide-by-offset-outside-a-day"]
+status = "carried"
+to = ["vocabulary/decide-by-offset-of-a-day"]
+
+[case."owner-ask-kind-capitalised"]
+status = "carried"
+to = ["vocabulary/kind-capitalised"]
+
+[case."owner-ask-kind-unknown"]
+status = "carried"
+to = ["vocabulary/kind-of-no-set"]
+
+[case."owner-ask-without-clarify"]
+status = "carried"
+to = ["vocabulary/owner-ask-without-clarify"]
+
+[case."owner-ask-without-decide-by"]
+status = "carried"
+to = ["vocabulary/owner-ask-without-decide-by"]
+
+[case."owner-ask-without-kind"]
+status = "carried"
+to = ["vocabulary/owner-ask-without-kind"]
+
+[case."owner-ask-without-why"]
+status = "carried"
+to = ["vocabulary/owner-ask-without-why"]
+
+[case."receipt-re-after-id-sender"]
+status = "carried"
+to = ["vocabulary/done-id-of-another-sender"]
+
+[case."receipt-re-before-key-not-allowed"]
+status = "carried"
+to = ["vocabulary/done-names-nothing-and-carries-disposition"]
+changed = "hail/1 gave the first fault it met; hail/2 gives every fault."
+
+[case."receipt-re-declined-free-description"]
+status = "carried"
+to = ["vocabulary/receipt-re-free-text-declined"]
+
+[case."receipt-re-declined-none"]
+status = "carried"
+to = ["vocabulary/receipt-re-none-declined"]
+
+[case."receipt-re-done-free-description"]
+status = "carried"
+to = ["vocabulary/receipt-re-free-text-done"]
+
+[case."receipt-re-done-none"]
+status = "carried"
+to = ["vocabulary/receipt-re-none-done"]
+
+[case."receipt-re-one-id"]
+status = "carried"
+to = ["vocabulary/done-one-reference"]
+
+[case."receipt-re-received-free-description"]
+status = "carried"
+to = ["vocabulary/receipt-re-free-text-received"]
+
+[case."receipt-re-received-none"]
+status = "carried"
+to = ["vocabulary/receipt-re-none-received"]
+
+[case."receipt-re-two-ids"]
+status = "carried"
+to = ["vocabulary/done-two-references"]
+changed = "hail/1 wrote two ids on one line; hail/2 writes one reference a line."
+
+[case."receipt-re-wilco-free-description"]
+status = "carried"
+to = ["vocabulary/receipt-re-free-text-wilco"]
+
+[case."receipt-re-wilco-none"]
+status = "carried"
+to = ["vocabulary/receipt-re-none-wilco"]
+
+[case."retired-acting-for"]
+status = "carried"
+to = ["vocabulary/retired-acting-for"]
+
+[case."retired-grant-change"]
+status = "carried"
+to = ["vocabulary/retired-kind-grant-change"]
+
+[case."retired-handover"]
+status = "carried"
+to = ["vocabulary/retired-handover"]
+
+[case."retired-owner-pair"]
+status = "carried"
+to = ["vocabulary/from-owner-pair"]
+changed = "hail/1 named the retired form; in hail/2 the envelope's form of from leaves no room for it."
+
+[case."retired-roster"]
+status = "carried"
+to = ["vocabulary/retired-roster"]
+
+[case."scope-capitalised"]
+status = "carried"
+to = ["vocabulary/scope-capitalised"]
+
+[case."scope-on-question"]
+status = "carried"
+to = ["vocabulary/scope-on-question"]
+
+[case."sealed-keys-on-plain"]
+status = "carried"
+to = ["vocabulary/retired-sealed-keys"]
+changed = "hail/1 knew the key on a sealed hail; hail/2 has no sealed hail and retires the key."
+
+[case."sealed-to-on-plain"]
+status = "carried"
+to = ["vocabulary/retired-sealed-keys"]
+changed = "hail/1 knew the key on a sealed hail; hail/2 has no sealed hail and retires the key."
+
+[case."start-bot-upper-case"]
+status = "carried"
+to = ["vocabulary/bot-with-a-capital"]
+
+[case."start-own-session"]
+status = "carried"
+to = ["vocabulary/start-own-session"]
+
+[case."start-without-waiting"]
+status = "carried"
+to = ["vocabulary/start-without-waiting"]
+
+[case."stop-two-subjects"]
+status = "carried"
+to = ["vocabulary/stop-two-subjects"]
+changed = "hail/1 wrote two items on one line; hail/2 writes one a line, and a STOP takes one line."
+
+[case."stop-without-subject"]
+status = "carried"
+to = ["vocabulary/stop-without-subject"]
+
+[case."supersedes-not-an-id"]
+status = "carried"
+to = ["vocabulary/supersedes-is-no-reference"]
+
+[case."urgent-on-request"]
+status = "carried"
+to = ["vocabulary/urgent-on-request"]
+
+[case."waiting-on-claim"]
+status = "carried"
+to = ["vocabulary/waiting-on-claim"]
+
+[case."written-against-short-commit"]
+status = "carried"
+to = ["vocabulary/written-against-short-commit"]
+
+[case."written-against-upper-case-commit"]
+status = "carried"
+to = ["vocabulary/written-against-upper-case-commit"]

@@ -1,0 +1,4 @@
+entry = "check.sources"
+fact = "source-ancestry"
+checks = ["tree"]
+about = "The source names a change between two commits of which neither descends from the other: refused."

@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "240c72f7efabf283673ac2329d07999fc184f1f6944652744483b9ab430f4516"
+reports = []
+
+[[faults]]
+code = "h-source-uncited"
+location = "source 1"

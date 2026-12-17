@@ -1,0 +1,3 @@
+entry = "check.sources"
+checks = ["tree"]
+about = "The second commit has two parents, and the first commit is an ancestor of it by the second of them alone: allowed. An ancestor is one by the parents that the commits themselves name, each of them."

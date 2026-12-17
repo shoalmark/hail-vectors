@@ -1,0 +1,3 @@
+entry = "check.sources"
+checks = ["tree"]
+about = "A personal record lists a repository. A hail of its owner names a commit of it and a file at that commit by its hash, and the reader holds both: allowed."

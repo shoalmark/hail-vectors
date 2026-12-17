@@ -1,0 +1,3 @@
+rule = "define.source-value"
+checks = ["envelope"]
+about = "A store and no path: no file with no commit, as it would be for a repository."

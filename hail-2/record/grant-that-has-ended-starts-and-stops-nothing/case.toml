@@ -1,0 +1,4 @@
+rule = "rule.start"
+fact = "start-may"
+checks = ["record"]
+about = "The lead's grants of bot.wake and of hail.stop each end with a matter that the record does not have: neither is in force. Its START is void. The owner starts the session, and the lead's FORCED END of it is void."

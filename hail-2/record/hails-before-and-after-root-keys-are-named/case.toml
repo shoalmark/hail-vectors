@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "The owner names the root keys and leaves signing optional. The hail before stands unsigned as it stood. After it the owner, who holds the root keys, is heard only signed. The owner's bot has no key yet and is heard unsigned."

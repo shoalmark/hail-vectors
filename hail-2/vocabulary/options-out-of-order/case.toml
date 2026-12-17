@@ -1,0 +1,3 @@
+rule = "define.options"
+checks = ["envelope", "vocabulary"]
+about = "Option b before option a: the key that steps back gives the fault."

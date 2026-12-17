@@ -1,0 +1,3 @@
+rule = "use.tier"
+checks = ["envelope", "vocabulary"]
+about = "The value of tier is no word the rules give it."

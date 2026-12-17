@@ -1,0 +1,12 @@
+hail/2-draft
+id: 20261209T1009Z-person.morgan-zan0bp
+from: person.morgan
+to: rust.planner
+re: 20261209T1003Z-rust.planner-n0bp1c 506b73b5a1a4e2a1fd59ce374aef2f4a4c801f9ac3407cd6ebeaaf4b45d9afa5
+marker: DECISION
+written-at: 2026-12-09T10:09:00Z
+after: 20261209T1003Z-rust.planner-n0bp1c 506b73b5a1a4e2a1fd59ce374aef2f4a4c801f9ac3407cd6ebeaaf4b45d9afa5
+answer: no
+sources: 0
+The window is closed.
+end hail/2-draft

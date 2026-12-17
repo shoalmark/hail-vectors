@@ -1,0 +1,3 @@
+rule = "define.close-tie"
+checks = ["record"]
+about = "One commit brings a member's take-up of an ask and an owner's decision of it, and neither names the other. Both would change the ask: a tie, and neither stands, whichever path comes first. The ask is open and in nobody's hands. The owner decides the first ask again in the next commit, and that decision stands."

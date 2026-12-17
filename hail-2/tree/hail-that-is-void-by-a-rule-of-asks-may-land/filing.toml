@@ -1,0 +1,8 @@
+by = "person.alex"
+
+[[commit]]
+id = "f1"
+
+[[commit.adds]]
+path = "events/profiles/2026/12/09/20261209T1003Z-person.alex-n0bp1c.txt"
+file = "files/p2.hail"

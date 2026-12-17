@@ -1,0 +1,24 @@
+hail/2-draft
+id: 20261209T1004Z-person.morgan-w7jx8k
+from: person.morgan
+to: record
+re: none
+marker: GOVERNANCE
+written-at: 2026-12-09T10:04:00Z
+after: 20261209T1002Z-person.morgan-es4ft5 78e57ded8e4c9ac03492f1dfa8d04bd9aaab849f40da9fef57b9ac71c7b78b3e
+supersedes: 20261209T1005Z-person.morgan-3es4ft 2a1a4429c357d23d9ef3f54aacadb973ed4aea9d9ac41f4f9619ba72e7dbcae3
+sources: 0
+[record]
+spec = "hail/2-draft"
+rules-version = 1
+kind = "personal"
+name = "Two"
+signing = "optional"
+date-depth = "day"
+[people]
+[people.morgan]
+role = "owner"
+[bots]
+[bots."morgan.helper"]
+answered-by = "person.morgan"
+end hail/2-draft

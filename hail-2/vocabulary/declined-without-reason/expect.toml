@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "ef1d17f6cfb81e1bae7e5b967ddf731739eaf5c444cb391d79e93a7caa1092fb"
+reports = []
+
+[[faults]]
+code = "h-key-missing"
+location = "header reason"

@@ -1,0 +1,4 @@
+rule = "define.allowed"
+checks = ["envelope", "vocabulary"]
+about = "A request is not urgent by a key."
+carries = ["urgent-on-request"]

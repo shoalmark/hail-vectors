@@ -1,0 +1,5 @@
+rule = "define.holders"
+checks = ["envelope", "vocabulary", "body"]
+about = "Nor on a person."
+carries = ["deciders/044-owner-no-effect"]
+changed = "The roster let this grant stand without effect on a principal, a lead and a decider; hail/2 refuses it on every holder."

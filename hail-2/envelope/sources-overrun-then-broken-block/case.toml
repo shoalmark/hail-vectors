@@ -1,0 +1,3 @@
+rule = "define.sources"
+checks = ["envelope"]
+about = "The same, followed by a signature block with no line in it."

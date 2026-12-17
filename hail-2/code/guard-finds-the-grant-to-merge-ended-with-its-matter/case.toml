@@ -1,0 +1,4 @@
+entry = "define.merge-by-in-force"
+fact = "merge-by-in-force"
+checks = ["code"]
+about = "The merger's grant of forge.merge runs until a matter. The claim landed while that matter was open, and the matter was closed after it. A guard asks at the head of the record as it is as well: there the grant is in force no more. Refused."

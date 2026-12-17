@@ -1,0 +1,3 @@
+rule = "define.collaborator-scope"
+checks = ["record"]
+about = "The entry of a collaborator lists no matters: the collaborator is held to none, and opens a matter as everybody of a channel does."

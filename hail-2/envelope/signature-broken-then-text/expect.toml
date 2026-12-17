@@ -1,0 +1,17 @@
+format = 3
+verdict = "refuse"
+fault-count = 3
+file-sha256 = "5a437a0358f925e6551061ea8538a25d681d6ae9ffd1124bee6ca73d617d6a6c"
+reports = []
+
+[[faults]]
+code = "h-signature-block"
+location = "signature 1"
+
+[[faults]]
+code = "h-control-character"
+location = "after frame"
+
+[[faults]]
+code = "h-frame"
+location = "after frame"

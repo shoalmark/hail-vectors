@@ -1,0 +1,7 @@
+format = "tree-1"
+inputs-sha256 = "70aaa4caa35a1558df90af69b393fee15cf9b7c155014f3c4bcf857360baecb2"
+verdict = "refused"
+check = "sources"
+fact = "source-listed"
+code = "h-repository"
+source = 1

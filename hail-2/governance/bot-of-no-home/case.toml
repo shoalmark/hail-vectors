@@ -1,0 +1,3 @@
+rule = "define.homes"
+checks = ["envelope", "vocabulary", "body"]
+about = "A bot whose home is no person and no team."

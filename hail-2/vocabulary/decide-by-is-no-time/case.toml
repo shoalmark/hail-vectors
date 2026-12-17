@@ -1,0 +1,3 @@
+rule = "key.decide-by"
+checks = ["envelope", "vocabulary"]
+about = "The value of decide-by does not fit its form."

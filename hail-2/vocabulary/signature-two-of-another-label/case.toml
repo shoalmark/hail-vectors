@@ -1,0 +1,3 @@
+rule = "define.signature-label"
+checks = ["envelope", "vocabulary"]
+about = "Each block of another label is named."

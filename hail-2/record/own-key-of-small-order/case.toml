@@ -1,0 +1,4 @@
+rule = "rule.self"
+fact = "self-keys-proven"
+checks = ["record"]
+about = "A person gives themself a key of small order and adds a signature that a loose check takes for any message under such a key: it is no proof."

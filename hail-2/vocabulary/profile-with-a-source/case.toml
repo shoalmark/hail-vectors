@@ -1,0 +1,3 @@
+rule = "define.record-marker"
+checks = ["envelope", "vocabulary"]
+about = "A hail to the record holds no source."

@@ -1,0 +1,3 @@
+entry = "define.holds-push"
+checks = ["code"]
+about = "The builder pushes refs/heads/MAIN: not held."

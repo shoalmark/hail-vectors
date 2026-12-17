@@ -1,0 +1,3 @@
+rule = "define.name-of-a-file"
+checks = ["record"]
+about = "The file has no id line and no line of sources, and a line of its body begins with id and holds an id: that is no header line, and names nothing."

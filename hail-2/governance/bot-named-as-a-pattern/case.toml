@@ -1,0 +1,4 @@
+rule = "define.names"
+checks = ["envelope", "vocabulary", "body"]
+about = "A bot whose name is a pattern."
+carries = ["grants/013-bot-pattern-name"]

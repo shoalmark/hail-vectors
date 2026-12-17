@@ -1,0 +1,4 @@
+entry = "define.default-known"
+fact = "default-known"
+checks = ["code"]
+about = "The default branch is named and has no commit at its head: refused."

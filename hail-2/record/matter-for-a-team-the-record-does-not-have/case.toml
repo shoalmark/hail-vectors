@@ -1,0 +1,4 @@
+rule = "rule.matter"
+fact = "matter-team"
+checks = ["record"]
+about = "The team that matter-team names is no team of the record. The same from a bot that holds no grant to open a matter: the team is asked before the right."

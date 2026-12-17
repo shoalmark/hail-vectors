@@ -1,0 +1,4 @@
+format = "record-1"
+inputs-sha256 = "91360b35499435b4ec6873360be0b6e4d086f47642da95dad57de559b9222141"
+verdict = "halt"
+halt = "h-record-pin"

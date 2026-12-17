@@ -1,0 +1,3 @@
+rule = "define.needed"
+checks = ["envelope", "vocabulary", "body"]
+about = "The key session is missing: that is the one fault, and nothing of the body is checked."

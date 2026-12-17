@@ -1,0 +1,5 @@
+rule = "define.vouched"
+checks = ["record"]
+about = "The filer of a team holds hail.file until a matter is closed. It vouches for a bot of its team. The matter is closed: the grant is not in force any more, and the filer vouches still, for the team names it. Whether it may add the file is asked by the tool that files."
+carries = ["grants/006-filer-ended"]
+changed = "The roster let a filer file no more once its grant had ended. In hail/2 replay asks nobody's right to file: a filer covers the hails of its team while the team names it, and the tool that files asks whether the grant of hail.file is in force."

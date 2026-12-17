@@ -1,0 +1,5 @@
+rule = "define.grant-in-force"
+checks = ["record"]
+about = "The grant reaches the team rust and ends with a matter of the team docs. A grant's until is held against no team: while that matter is open the grant is in force."
+carries = ["deciders/045-until-in-two-teams"]
+changed = "The roster refused a grant whose until named a tracker outside the teams of its key in. hail/2 reads until where the grant is used, and asks only whether that matter is open."

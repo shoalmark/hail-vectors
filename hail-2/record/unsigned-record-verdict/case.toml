@@ -1,0 +1,3 @@
+rule = "define.signed-directly"
+checks = ["record"]
+about = "No root keys are named: a bot's VERDICT carries no block, and nothing is asked of who signed."

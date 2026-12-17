@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "bba699806556a6f1ee4fa8cffab04c31adefc06ca9d1e75ceee62bcecf78de74"
+reports = ["vocabulary-not-checked"]
+
+[[faults]]
+code = "h-address-form"
+location = "header from"

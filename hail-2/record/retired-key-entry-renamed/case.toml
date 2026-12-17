@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "tables-kept"
+checks = ["record"]
+about = "The entry stands under another name with the same content: an entry is kept under its name."

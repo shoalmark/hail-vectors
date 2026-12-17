@@ -1,0 +1,5 @@
+rule = "rule.governance"
+fact = "root-signed"
+checks = ["record"]
+about = "A void hail named a new root key; that key then signs a hail: it is no root key of the head."
+carries = ["reading-chain/037-h7-untrusted-key-ordinary", "trusted-files/016-mismatched-key-repair-ordinary"]

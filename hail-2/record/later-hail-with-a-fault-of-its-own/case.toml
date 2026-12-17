@@ -1,0 +1,5 @@
+rule = "define.own-reading"
+checks = ["record"]
+about = "A signed hail of the root holder holds a key the body does not have: void by its own reading, with that code."
+carries = ["reading-chain/004-table-row-4", "unknowns/024-owner-commit-unknown-value", "reading-chain/017-unknown-act-local", "reading-chain/005-duplicate-identity-repair"]
+changed = "The roster refused every right while an unsound state stood unhealed. hail/2 voids the hail and keeps the head in force."

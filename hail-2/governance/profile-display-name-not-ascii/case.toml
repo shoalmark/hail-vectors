@@ -1,0 +1,4 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "A display name with a letter outside ASCII."
+carries = ["names/014-display-name-non-ascii"]

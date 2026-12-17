@@ -1,0 +1,7 @@
+format = "tree-1"
+inputs-sha256 = "4b76d244916d7fe8072437612b9c20949a1bb92f4aac1709aa9cd82a7d8dd12a"
+verdict = "refused"
+check = "sources"
+fact = "source-ancestry"
+code = "h-source-ancestry"
+source = 1

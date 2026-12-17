@@ -1,0 +1,21 @@
+hail/2-draft
+id: 20261209T1003Z-person.morgan-n0bp1c
+from: person.morgan
+to: record
+re: none
+marker: PROFILE
+written-at: 2026-12-09T10:03:00Z
+after: 20261209T1002Z-person.morgan-es4ft5 5834c1dd893e8a5a127238d7826dc4ecc974d8a7395e0bfe18a0a6c2ad53438a
+supersedes: 20261209T1002Z-person.morgan-es4ft5 5834c1dd893e8a5a127238d7826dc4ecc974d8a7395e0bfe18a0a6c2ad53438a
+profile-for: rust
+sources: 0
+display-name = "Rust"
+[bots."org.coordinator"]
+display-name = "Coordinator"
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAg6u9GQzqYovRS/HIAcidSGB5lIu
+K1F5RPghHfU8WSmD0AAAAEaGFpbAAAAAAAAAAGc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUx
+OQAAAECqU8s3tyh1/FFSq7VO1B509ZK0oz9tGLErNIbDf0k6OG6xhRrOWHohlJ12wD6IIx
+6oKAt9CW3py9eF+Eet/wUO
+-----END SSH SIGNATURE-----

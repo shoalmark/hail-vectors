@@ -1,0 +1,4 @@
+entry = "check.filing"
+fact = "filing-names"
+checks = ["tree"]
+about = "The same, with the matter written with the id of this record before its reference: it is read as a matter of this record, and no file of the record is named: refused."

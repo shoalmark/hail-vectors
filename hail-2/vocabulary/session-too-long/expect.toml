@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "91518a2f9524c33e219e2104c73eb6ccab5a1a864e93098a0d07fc7e0ff3235b"
+reports = []
+
+[[faults]]
+code = "h-limit-exceeded"
+location = "header session"

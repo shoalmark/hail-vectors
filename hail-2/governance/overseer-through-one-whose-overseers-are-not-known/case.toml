@@ -1,0 +1,3 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "One is overseen by a third whose own overseers are not known: the third may be overseen by the other."

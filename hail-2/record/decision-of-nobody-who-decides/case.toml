@@ -1,0 +1,4 @@
+rule = "rule.decision"
+fact = "decision-decider"
+checks = ["record"]
+about = "A member who is no owner answers the ask to the owner with a DECISION: void, for in an organisation's record the owners decide. The same member is asked by name, and decides: void too. The owner decides that ask."

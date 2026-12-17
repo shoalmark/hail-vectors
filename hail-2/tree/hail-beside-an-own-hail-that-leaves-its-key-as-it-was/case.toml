@@ -1,0 +1,4 @@
+entry = "check.filing"
+fact = "filing-named-in-after"
+checks = ["tree"]
+about = "One commit brings an own hail that gives a second key, and a hail signed with the first key, which the own hail leaves as it was. Neither names the other in after: refused. Every other hail of a commit leans on an own hail of that commit, whatever it changes."

@@ -1,0 +1,3 @@
+rule = "define.file"
+checks = ["envelope"]
+about = "A blank line between the closing line and the signature block."

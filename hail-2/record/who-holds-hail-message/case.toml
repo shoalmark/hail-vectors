@@ -1,0 +1,5 @@
+rule = "define.holds-message"
+checks = ["record"]
+about = "A helper holds hail.message for its lead alone; the lead for every bot of its team. The lead of another team holds it for that lead, for a REQUEST only: its INFORMATION is not covered. No grant of hail.message sends a WARNING. A member holds it for the bots of one team by grant, and for the organisation's principal by rule; an owner for everybody. A person hails a person; no grant of a bot reaches a person."
+carries = ["deciders/041-in-one-team", "grants/032-marker-outside-only", "grants/045-message-warning", "deciders/056-hail-org"]
+changed = "The roster answered such a question at a gate, for one filing. In hail/2 replay asks it of no ordinary hail: the tool that sends and a reader ask it by the same entry, and a case asks it at the end of its record."

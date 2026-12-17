@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "0402745e3304509717c1cc4b9dd87408ba2d3d6e6759563060a8ed482e3d4efc"
+reports = []
+
+[[faults]]
+code = "h-brief-form"
+location = "header brief"

@@ -1,0 +1,13 @@
+format = 3
+verdict = "refuse"
+fault-count = 2
+file-sha256 = "3d9dfef7cb1cb9a65a2c69a976ca290da33dcc8d95cff62b5ab5b88a873c8eb0"
+reports = []
+
+[[faults]]
+code = "h-gov-required"
+location = "body record/root-holder"
+
+[[faults]]
+code = "h-gov-value"
+location = "body revoked-keys/x/public"

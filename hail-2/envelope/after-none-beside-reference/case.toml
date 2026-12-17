@@ -1,0 +1,3 @@
+rule = "define.none"
+checks = ["envelope"]
+about = "none beside a reference."

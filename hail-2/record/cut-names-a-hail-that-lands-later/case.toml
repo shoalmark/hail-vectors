@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "cut-in-ancestors"
+checks = ["record"]
+about = "The hail that revokes names, in after and in its cut, a hail by the hash of its file; that hail lands in the next commit. A hail that lands later is no parent."

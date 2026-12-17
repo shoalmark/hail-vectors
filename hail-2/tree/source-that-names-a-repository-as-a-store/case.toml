@@ -1,0 +1,4 @@
+entry = "check.sources"
+fact = "source-listed"
+checks = ["tree"]
+about = "The source is of the form asset and names a repository of the record: refused, a repository is no store."

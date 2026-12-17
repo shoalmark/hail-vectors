@@ -1,0 +1,6 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "The filer of another team signs: a filer vouches for the bots of its own team."
+carries = ["filings/003-outside-folders"]
+changed = "The roster bound a filer to folders and refused the whole filing. hail/2 binds a filer to the bots of its team and voids the one hail."

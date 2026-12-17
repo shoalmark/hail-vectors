@@ -1,0 +1,3 @@
+rule = "rule.submission"
+checks = ["record"]
+about = "An owner submits a head. An owner needs no grant."

@@ -1,0 +1,4 @@
+rule = "define.needed"
+checks = ["envelope", "vocabulary"]
+about = "A stop names its subject."
+carries = ["stop-without-subject"]

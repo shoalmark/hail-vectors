@@ -1,0 +1,4 @@
+rule = "define.source-value"
+checks = ["envelope"]
+about = "A whole file without its sha256."
+carries = ["edition-3/source-hash-required"]

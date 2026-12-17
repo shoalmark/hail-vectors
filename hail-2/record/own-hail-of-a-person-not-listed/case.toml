@@ -1,0 +1,4 @@
+rule = "rule.self"
+fact = "self-person"
+checks = ["record"]
+about = "The sender is no person of the record."

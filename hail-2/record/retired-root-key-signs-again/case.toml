@@ -1,0 +1,6 @@
+rule = "rule.governance"
+fact = "root-signed"
+checks = ["record"]
+about = "After the change the old root key signs a governing hail: it is inactive from where its retirement landed."
+carries = ["owner-keys/028-revocation-by-order", "owner-keys/033-removed-key-ordinary-file"]
+changed = "The roster judged a commit by the key file in force; hail/2 judges a hail by the governing state where it lands, whatever date it claims."

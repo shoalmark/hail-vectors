@@ -1,0 +1,13 @@
+hail/2-draft
+id: 20261209T1003Z-org.coordinator-n0bp1c
+from: org.coordinator sess-1
+to: person.alex
+re: 20261209T1002Z-person.alex-es4ft5 3b37bdfeb9978fba58aaa9e9e7e302e1828a7a7e14614e5d69a1aa1656618712
+marker: VERDICT
+written-at: 2026-12-09T10:03:00Z
+after: 20261209T1002Z-person.alex-es4ft5 3b37bdfeb9978fba58aaa9e9e7e302e1828a7a7e14614e5d69a1aa1656618712
+verdict: ready
+tier: standard
+sources: 0
+The lane is open.
+end hail/2-draft

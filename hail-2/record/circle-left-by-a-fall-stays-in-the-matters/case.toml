@@ -1,0 +1,3 @@
+rule = "define.matters-there"
+checks = ["record"]
+about = "The same record up to the revocation, and nobody puts it right. The matters are what the hails that still count say: m1 serves m2, and m2 has the parent m1. A hail of m2 stands. So does a hail that names again the parent m2 has, and one that names again the matter m1 serves: neither sets a link anew, and so neither is held to the circle."

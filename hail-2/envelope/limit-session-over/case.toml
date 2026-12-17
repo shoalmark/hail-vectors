@@ -1,0 +1,3 @@
+rule = "limit.session"
+checks = ["envelope"]
+about = "A session of 65 bytes."

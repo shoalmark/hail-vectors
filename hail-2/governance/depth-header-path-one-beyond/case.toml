@@ -1,0 +1,3 @@
+rule = "limit.body-depth"
+checks = ["envelope", "vocabulary", "body"]
+about = "A header whose path has thirty-three parts: its tables reach depth 33."

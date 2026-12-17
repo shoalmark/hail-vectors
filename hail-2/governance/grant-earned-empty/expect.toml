@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "7c692ff971cb3f91f915e9f68a59ab410d165d28b5b4b60e07b9deb3a29e4a80"
+reports = []
+
+[[faults]]
+code = "h-grant-value"
+location = "body people/alex/grants/1/earned"

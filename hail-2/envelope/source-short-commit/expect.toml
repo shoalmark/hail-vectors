@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "e7466bcb4274176c39c46488b37bef3255b01782fbcc98a495ecc22742453539"
+reports = []
+
+[[faults]]
+code = "h-source-commit"
+location = "source 1"

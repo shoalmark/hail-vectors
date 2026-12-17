@@ -1,0 +1,3 @@
+rule = "define.unknown-key-refused"
+checks = ["envelope", "vocabulary"]
+about = "On a marker that refuses unknown keys, a sixth option is refused, and its cause stands beside the fault."

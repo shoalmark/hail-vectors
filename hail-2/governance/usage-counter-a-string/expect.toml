@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "838ba7f8d68b65644a5d27728d6c439bf059a3c237f34cece3f3f45f23ecc106"
+reports = []
+
+[[faults]]
+code = "h-gov-value"
+location = "body models/model-a/input"

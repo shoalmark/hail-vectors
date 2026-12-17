@@ -1,0 +1,19 @@
+hail/2-draft
+id: 20261209T1003Z-person.alex-n0bp1c
+from: person.alex
+to: record
+re: none
+marker: PROFILE
+written-at: 2026-12-09T10:03:00Z
+after: 20261209T1002Z-person.morgan-es4ft5 a53f62825c17f3b1414f71766e548e7addf9a0089bb08c51297e561248089680
+supersedes: 20261209T1002Z-person.morgan-es4ft5 a53f62825c17f3b1414f71766e548e7addf9a0089bb08c51297e561248089680
+profile-for: rust
+sources: 0
+display-name = "p2"
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAghjYTv56jkj123kMU1B37PRP5Uq
+fdQs2Uxe/q8A5SkHgAAAAEaGFpbAAAAAAAAAAGc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUx
+OQAAAEBKrU4bXslhenfYOlOUP3/Nz+RU4Ou66YfGYZbRNdC3At6ZHY2xwZLSxLOfxWBX0w
+BwynTMZyGYH7V27mc/cPoM
+-----END SSH SIGNATURE-----

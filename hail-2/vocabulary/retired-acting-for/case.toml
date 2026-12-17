@@ -1,0 +1,4 @@
+rule = "define.retired"
+checks = ["envelope", "vocabulary"]
+about = "The retired key acting-for."
+carries = ["retired-acting-for"]

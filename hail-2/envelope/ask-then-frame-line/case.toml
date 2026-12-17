@@ -1,0 +1,3 @@
+rule = "define.ask"
+checks = ["envelope"]
+about = "The line after the ask is a frame line: two faults at one location, in the order of the table of codes."

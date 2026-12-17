@@ -1,0 +1,4 @@
+rule = "rule.self"
+fact = "self-person"
+checks = ["record"]
+about = "The person was retired by the head; a hail of their own lands after it."

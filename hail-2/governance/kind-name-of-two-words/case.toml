@@ -1,0 +1,4 @@
+rule = "define.role-name"
+checks = ["envelope", "vocabulary", "body"]
+about = "A name of two words."
+carries = ["names/008-two-word-name"]

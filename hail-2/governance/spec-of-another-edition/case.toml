@@ -1,0 +1,3 @@
+rule = "define.rules-version"
+checks = ["envelope", "vocabulary", "body"]
+about = "The spec named is not the first line of the file: a fault, and nothing of the body is checked."

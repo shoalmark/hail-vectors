@@ -1,0 +1,3 @@
+rule = "define.lands-once"
+checks = ["record"]
+about = "One commit brings the same bytes twice: under the folder of the day before the date of the id, and at the right path. The wrong path comes first in the order of the bytes, so that file holds the id, and it is void for where it lies. The file at the right path is a second file of the id: void. Who holds an id is read off the commits and the paths, before any reading."

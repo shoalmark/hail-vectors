@@ -1,0 +1,3 @@
+rule = "define.original-after"
+checks = ["envelope", "vocabulary"]
+about = "More lines than a hail may have of after."

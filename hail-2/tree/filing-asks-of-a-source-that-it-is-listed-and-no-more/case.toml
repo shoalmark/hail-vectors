@@ -1,0 +1,3 @@
+entry = "check.filing"
+checks = ["tree"]
+about = "A member brings a hail with three sources: a commit that nobody may hold, a file of a listed store, and a path that is a link. Each names a listed repository or store, and a filing asks no more: allowed. The check of sources is for the tool that sends."

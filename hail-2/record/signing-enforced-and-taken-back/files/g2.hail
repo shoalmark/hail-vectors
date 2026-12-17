@@ -1,0 +1,30 @@
+hail/2-draft
+id: 20261209T1003Z-person.morgan-n0bp1c
+from: person.morgan
+to: record
+re: none
+marker: GOVERNANCE
+written-at: 2026-12-09T10:03:00Z
+after: 20261209T1002Z-person.morgan-es4ft5 b833a2d04f9036eecb0736b39522b811d2d066da4ddc3f1323952d25049dd9d5
+supersedes: 20261209T1002Z-person.morgan-es4ft5 b833a2d04f9036eecb0736b39522b811d2d066da4ddc3f1323952d25049dd9d5
+sources: 0
+[record]
+spec = "hail/2-draft"
+rules-version = 1
+kind = "personal"
+name = "Morgan"
+signing = "optional"
+date-depth = "day"
+[people]
+[people.morgan]
+role = "owner"
+[bots]
+[bots."morgan.helper"]
+answered-by = "person.morgan"
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAg6u9GQzqYovRS/HIAcidSGB5lIu
+K1F5RPghHfU8WSmD0AAAAPaGFpbC1nb3Zlcm5hbmNlAAAAAAAAAAZzaGE1MTIAAABTAAAA
+C3NzaC1lZDI1NTE5AAAAQNu7HHevNhswlf8ipFpyyea/O9ItZ+tYQq3k1+gmWmdxJOVmCv
+625T3EWkLUN+CC2kb8X1PZ7Rt9w1znID5kzw8=
+-----END SSH SIGNATURE-----

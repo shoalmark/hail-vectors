@@ -1,0 +1,3 @@
+entry = "check.sources"
+checks = ["tree"]
+about = "The same commit of two parents, and the first commit is its first parent: allowed."

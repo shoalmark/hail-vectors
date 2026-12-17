@@ -1,0 +1,4 @@
+entry = "define.pointer-file"
+fact = "pointer-file"
+checks = ["code"]
+about = "The tree at the head of the default branch holds no pointer file. A repository that the record lists and that does not name the record is refused: the commit that first brings the file is made before any guard asks."

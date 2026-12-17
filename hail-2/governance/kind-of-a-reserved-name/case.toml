@@ -1,0 +1,3 @@
+rule = "define.names"
+checks = ["envelope", "vocabulary", "body"]
+about = "A kind is named like a person or a team."

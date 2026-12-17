@@ -1,0 +1,4 @@
+rule = "define.turns"
+fact = "decision-decider"
+checks = ["record"]
+about = "One commit brings three governing hails, each naming the one before it in supersedes. The second names the first in after and is of the second turn. The third makes a member an owner; it names nothing of the commit in after and is of the first turn, though it landed last. That person decides three asks. The decision that names nothing of the commit finds the governing state of the commit before: its sender is a member, and it is void. The decision that names the first governing hail is of the second turn: the first and the third governing hail are there for it, the third landed last, and it stands. The decision that names the second governing hail is of the third turn: all three are there for it, and the third, which landed last, gives the governing state, though it is of an earlier turn than the second: it stands."

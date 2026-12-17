@@ -1,0 +1,79 @@
+# The roster cases on signing and vouching, and where each went. Written by make_record_cases.py.
+
+[case."carried-signatures/001-filer-signed-ordinary"]
+status = "carried"
+to = ["record/bot-hail-signed"]
+
+[case."carried-signatures/101-rev66-c2-01"]
+status = "carried"
+to = ["record/person-hail-unsigned"]
+changed = "The roster read the signature of a commit and refused the whole filing. hail/2 reads the signature in the hail's own file and voids that hail alone."
+
+[case."carried-signatures/102-rev66-c2-02"]
+status = "carried"
+to = ["record/person-hail-in-another-namespace"]
+changed = "The roster read the signature of a commit and refused the whole filing. hail/2 reads the signature in the hail's own file and voids that hail alone."
+
+[case."carried-signatures/103-rev66-c2-03"]
+status = "carried"
+to = ["record/person-hail-signature-over-other-bytes"]
+changed = "The roster read the signature of a commit and refused the whole filing. hail/2 reads the signature in the hail's own file and voids that hail alone."
+
+[case."carried-signatures/104-rev66-c2-04"]
+status = "carried"
+to = ["record/person-hail-by-another-persons-key"]
+changed = "The roster read the signature of a commit and refused the whole filing. hail/2 reads the signature in the hail's own file and voids that hail alone."
+
+[case."carried-signatures/105-rev66-c2-05"]
+status = "carried"
+to = ["record/keyed-bot-hail-by-the-filer"]
+changed = "The roster read the signature of a commit and refused the whole filing. hail/2 reads the signature in the hail's own file and voids that hail alone."
+
+[case."carried-signatures/114-rev66-c2-14"]
+status = "carried"
+to = ["record/keyed-bot-hail-by-the-filer"]
+changed = "The roster read the signature of a commit and refused the whole filing. hail/2 reads the signature in the hail's own file and voids that hail alone."
+
+[case."carried-trees/113-rev66-c3-13"]
+status = "carried"
+to = ["record/one-commit-brings-the-hails-of-four-senders"]
+changed = "The roster asked who filed a commit, and refused a filing by one without the right to file. Replay in hail/2 reads no name of a commit: a hail stands by its own signature and where it lands. Who may push is the repository's to guard, and a tool's to ask before it files."
+
+[case."carrying-filings/105-rev66-c1-05"]
+status = "carried"
+to = ["record/one-commit-brings-the-hails-of-four-senders"]
+changed = "The roster asked who filed a commit, and refused a filing by one without the right to file. Replay in hail/2 reads no name of a commit: a hail stands by its own signature and where it lands. Who may push is the repository's to guard, and a tool's to ask before it files."
+
+[case."deciders/062-default-push"]
+status = "carried"
+to = ["record/one-commit-brings-the-hails-of-four-senders"]
+changed = "The roster asked who filed a commit, and refused a filing by one without the right to file. Replay in hail/2 reads no name of a commit: a hail stands by its own signature and where it lands. Who may push is the repository's to guard, and a tool's to ask before it files."
+
+[case."deciders/069-rev66-direct-brief"]
+status = "carried"
+to = ["record/one-commit-brings-the-hails-of-four-senders"]
+changed = "The roster asked who filed a commit, and refused a filing by one without the right to file. Replay in hail/2 reads no name of a commit: a hail stands by its own signature and where it lands. Who may push is the repository's to guard, and a tool's to ask before it files."
+
+[case."filings/003-outside-folders"]
+status = "carried"
+to = ["record/unkeyed-bot-hail-by-another-teams-filer"]
+changed = "The roster bound a filer to folders and refused the whole filing. hail/2 binds a filer to the bots of its team and voids the one hail."
+
+[case."filings/022-two-grants"]
+status = "later"
+why = "Whether a filer may add a file for a sender is asked by the tool that files; replay asks nobody's right to file (define.committer)."
+
+[case."identities/003-unsigned-signed-identity"]
+status = "carried"
+to = ["record/person-hail-unsigned", "record/bot-hail-unsigned"]
+changed = "The roster read the signature of a commit and refused the whole filing. hail/2 reads the signature in the hail's own file and voids that hail alone."
+
+[case."identities/018-signature-wrong-namespace"]
+status = "carried"
+to = ["record/bot-hail-in-another-namespace"]
+changed = "The roster read the signature of a commit and refused the whole filing. hail/2 reads the signature in the hail's own file and voids that hail alone."
+
+[case."identities/019-signature-wrong-key"]
+status = "carried"
+to = ["record/bot-hail-by-another-bots-key"]
+changed = "The roster read the signature of a commit and refused the whole filing. hail/2 reads the signature in the hail's own file and voids that hail alone."

@@ -1,0 +1,3 @@
+entry = "define.merge-head"
+checks = ["code"]
+about = "The same record, and the merge names the commit of the claim: allowed. An empty first commit harms nothing."

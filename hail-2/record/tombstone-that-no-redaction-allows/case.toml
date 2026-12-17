@@ -1,0 +1,3 @@
+rule = "define.tombstone"
+checks = ["record"]
+about = "A tombstone lies at the path of a hail and names a REDACTION that the record does not hold. It is refused, and it holds the id it states: the hail itself, filed after it at its other path, is void. Who files a tombstone without its REDACTION takes the id for nothing."

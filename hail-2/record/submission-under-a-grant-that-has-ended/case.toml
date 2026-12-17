@@ -1,0 +1,4 @@
+rule = "rule.submission"
+fact = "submission-by-in-force"
+checks = ["record"]
+about = "The builder's grant of forge.push runs until a matter, and that matter is closed before the REQUEST lands: the grant is in force no more."

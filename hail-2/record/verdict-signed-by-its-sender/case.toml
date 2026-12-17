@@ -1,0 +1,3 @@
+rule = "rule.cover"
+checks = ["record"]
+about = "A bot signs its own VERDICT. This case holds it to its signature alone; what a verdict asks beyond that, the rules of review say."

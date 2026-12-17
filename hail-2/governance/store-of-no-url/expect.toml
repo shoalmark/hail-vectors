@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "322811cdaf704d456f5f56067c7039058f0764382bbdebb4b8926bdcb5cc3a3a"
+reports = []
+
+[[faults]]
+code = "h-url-form"
+location = "body attachments/media"

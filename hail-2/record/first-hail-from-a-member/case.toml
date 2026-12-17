@@ -1,0 +1,4 @@
+rule = "rule.genesis"
+fact = "genesis-form"
+checks = ["record"]
+about = "No root keys are named and the sender is a member, no owner."

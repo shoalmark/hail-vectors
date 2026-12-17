@@ -1,0 +1,3 @@
+rule = "define.urls"
+checks = ["envelope", "vocabulary", "body"]
+about = "A public destination is a repository of the record or a URL: the short name of a store is neither."

@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "bb94a41b0c05b68056bfaacaa8bae6d8cf214835240cd48576fcbb683f6134ad"
+reports = []
+
+[[faults]]
+code = "h-canonical"
+location = "header sample"

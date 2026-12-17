@@ -1,0 +1,4 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "A list given as one string."
+carries = ["unknowns/021-owner-acts-string"]

@@ -1,0 +1,3 @@
+rule = "define.unknown-key-refused"
+checks = ["envelope", "vocabulary"]
+about = "What a person signs as a decision holds no key a reader skips."

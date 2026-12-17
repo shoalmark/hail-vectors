@@ -1,0 +1,4 @@
+rule = "define.teams"
+checks = ["envelope", "vocabulary", "body"]
+about = "No team is the organisation's team or the audit team."
+carries = ["teams/008-neither-org-audit"]

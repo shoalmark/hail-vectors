@@ -1,0 +1,4 @@
+rule = "define.body-toml"
+checks = ["envelope", "vocabulary", "body"]
+about = "A key stands twice."
+carries = ["syntax/001-duplicate-key"]

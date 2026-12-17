@@ -1,0 +1,3 @@
+rule = "define.tombstone"
+checks = ["record"]
+about = "A hail that names the first hail in after is redacted. A later commit puts a file of the form tombstone at its path, with the id, the hash and the REDACTION right, and the word none in after. That is not the tombstone of this hail, which states the after lines as the hail has them: the path is named among the paths that were changed. Kept through an erasure, such a file would make its own REDACTION void."

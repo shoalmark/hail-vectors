@@ -1,0 +1,3 @@
+entry = "define.tier"
+checks = ["code"]
+about = "The change touches a file under .github and its commit carries the trailer Tier with the value standard. No trailer lowers a tier: critical."

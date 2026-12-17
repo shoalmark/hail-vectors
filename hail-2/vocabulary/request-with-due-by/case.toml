@@ -1,0 +1,3 @@
+rule = "key.due-by"
+checks = ["envelope", "vocabulary"]
+about = "A request that says by when it is to be done."

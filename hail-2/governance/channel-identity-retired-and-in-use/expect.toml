@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "1b4f384fab15db3c5c204c5e2a52ad55bb0ced0da77777a5b5291fadf356b3c8"
+reports = []
+
+[[faults]]
+code = "h-identity-retired-live"
+location = "body people/carol/identities"

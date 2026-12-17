@@ -1,0 +1,3 @@
+rule = "define.repeat"
+checks = ["envelope"]
+about = "An unknown key that stands again after another key."

@@ -1,0 +1,4 @@
+rule = "rule.redaction"
+fact = "redaction-names"
+checks = ["record"]
+about = "A file of the form tombstone names in redacted-by an id and no hash. A reference is an id and a hash: it is no tombstone, it is refused, and it states no id that a reader takes. The REDACTION after it names a hail that the record does not hold: void."

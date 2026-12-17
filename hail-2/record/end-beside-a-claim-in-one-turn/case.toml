@@ -1,0 +1,4 @@
+rule = "rule.session"
+fact = "session-no-tie"
+checks = ["record"]
+about = "One commit brings a CLAIM and an END of one session. A hail that ends a session is in a tie with one that gives it a matter: neither stands, and the session runs on and holds nothing. The next commit brings its END and an owner's FORCED END: two hails that end one session say the same, and both stand."

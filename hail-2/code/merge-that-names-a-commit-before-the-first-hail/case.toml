@@ -1,0 +1,4 @@
+entry = "define.merge-head"
+fact = "merge-head"
+checks = ["code"]
+about = "The first commit of the record brings no file; the first hail lands in the second. The merge names the first commit as the head it was made against. There the record holds nothing to ask: refused."

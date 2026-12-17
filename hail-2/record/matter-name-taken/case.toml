@@ -1,0 +1,4 @@
+rule = "rule.matter"
+fact = "matter-new"
+checks = ["record"]
+about = "A second matter is opened under a name that a matter of the record bears: void, in another team too. A matter is not given the name of another. It is given a free name, and given that name again, which changes nothing."

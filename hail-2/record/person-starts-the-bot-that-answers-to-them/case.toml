@@ -1,0 +1,3 @@
+rule = "define.wake"
+checks = ["record"]
+about = "A channel. A member starts a session of the bot that answers to them, and the host one of the host's own bot: both stand. The host starts one of the member's bot: void. A channel has no owner over everybody's bots."

@@ -1,0 +1,3 @@
+rule = "define.to-all"
+checks = ["envelope", "vocabulary"]
+about = "An INFORMATION to everybody of the record."

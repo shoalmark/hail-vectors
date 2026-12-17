@@ -1,0 +1,17 @@
+hail/2-draft
+id: 20261209T1006Z-rust.builder-an0bp1
+from: rust.builder sess-1
+to: org.reviewer
+re: 20261209T1003Z-rust.builder-n0bp1c cf99e97415a5b78fcdfa704d4d4e29e1df6409bebfacab1b7c7b19479bfe619c
+marker: EXPIRE
+written-at: 2026-12-09T10:06:00Z
+after: 20261209T1003Z-rust.builder-n0bp1c cf99e97415a5b78fcdfa704d4d4e29e1df6409bebfacab1b7c7b19479bfe619c
+sources: 0
+The lane is open.
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgqsX9YPFZggszHdBGjvqhJZqR9u
+EAWp1lybEd6jX7giMAAAAEaGFpbAAAAAAAAAAGc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUx
+OQAAAEAJ+jUg/77hkW3EymE9NrTiGEzpBJAyLtAe2FRfL/IHy7HOS4NciYs86izHqvE+eC
+sXscUELOUxQtR/oGsshe0H
+-----END SSH SIGNATURE-----

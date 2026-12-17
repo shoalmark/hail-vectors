@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "011961af2838583ec9909a45e1b362ec8eac4b48d1b2b56af161a5e207848ab2"
+reports = []
+
+[[faults]]
+code = "h-gov-key"
+location = "body people/alex/first-key"

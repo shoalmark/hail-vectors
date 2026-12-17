@@ -1,0 +1,4 @@
+rule = "define.file"
+checks = ["envelope"]
+about = "A body line that equals the closing line closes the frame; what follows stands outside it."
+carries = ["body-end-hail-1-ends-the-span"]

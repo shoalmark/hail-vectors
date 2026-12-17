@@ -1,0 +1,3 @@
+rule = "rule.governance"
+checks = ["record"]
+about = "The first key is retired and another takes its place: cover is kept."

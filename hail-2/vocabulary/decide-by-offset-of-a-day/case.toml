@@ -1,0 +1,4 @@
+rule = "define.value"
+checks = ["envelope", "vocabulary"]
+about = "An offset of twenty-four hours."
+carries = ["owner-ask-decide-by-offset-outside-a-day"]

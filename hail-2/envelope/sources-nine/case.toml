@@ -1,0 +1,4 @@
+rule = "slot.sources"
+checks = ["envelope"]
+about = "Nine sources, each cited."
+carries = ["edition-3/sources-nine"]

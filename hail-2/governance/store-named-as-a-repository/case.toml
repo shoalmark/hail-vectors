@@ -1,0 +1,3 @@
+rule = "define.origins"
+checks = ["envelope", "vocabulary", "body"]
+about = "One short name in both tables, with two origins."

@@ -1,0 +1,5 @@
+rule = "rule.start"
+fact = "start-may"
+checks = ["record"]
+about = "The lead's grant of bot.wake names the kind planner. A start of a builder is void: the grant reaches bots of the kinds it names."
+carries = ["sessions/010-kinds-restrict"]

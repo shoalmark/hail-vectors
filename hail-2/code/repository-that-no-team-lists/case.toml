@@ -1,0 +1,4 @@
+entry = "define.pointer-place"
+fact = "pointer-place"
+checks = ["code"]
+about = "The pointer file names the record, and no team of the record lists the repository among its places. A file in a repository gives that repository no place in a record: refused."

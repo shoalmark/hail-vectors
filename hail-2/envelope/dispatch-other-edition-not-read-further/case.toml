@@ -1,0 +1,3 @@
+rule = "define.dispatch"
+checks = ["envelope"]
+about = "Another edition, followed by bytes that are no UTF-8."

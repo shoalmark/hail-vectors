@@ -1,0 +1,89 @@
+format = "record-1"
+inputs-sha256 = "e8a9fcf3a085d29d8e71b56bf8d54e155ae6dbeebfe6402b411013d9a02be0fa"
+verdict = "read"
+record-id = "a5978ee6e4bba02633b1306de72458525ae2850c0c6a8028ca4357945a24fc01"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+sessions = 2
+stops = 2
+owed = 1
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "a5978ee6e4bba02633b1306de72458525ae2850c0c6a8028ca4357945a24fc01"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "fea6f73be7fdf19e15f7b6574cf0706a6862f19b3b0e8d4d63c825e2b4f5d939"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-rust.planner-n0bp1c"
+sha256 = "028ca8f0af4bac7251a3100ba93959603e97859809d6f81471eeba2b2ce5a0d8"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1004Z-rust.planner-w7jx8k"
+sha256 = "504f1c1f4cc8467ece1862b6821fb7250917022139cbad083cee3fbfd2041a53"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1005Z-rust.builder-3es4ft"
+sha256 = "25cef6eca67147db9963fd982ce9e833b5396f98ab0abb43f031e7b77e38fe5d"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1006Z-person.morgan-an0bp1"
+sha256 = "44f4b66e99751d9d3f68f43289f9c254c0048e0b535f9ca7ade8eae54691b6fa"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1007Z-rust.builder-hw7jx8"
+sha256 = "31f7488163688a43c12b403f03d0933661ffecb33a547c5c8dce7119c9d94794"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1008Z-person.morgan-r3es4f"
+sha256 = "e13603c8e006aa0493ccdb3df49dace40335f3ec13d62dbc84bfa425207b60bc"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1009Z-rust.builder-zan0bp"
+sha256 = "b3a38a76f2677c3b12d3da70239e781b5102415035a754391d204473c718a858"
+result = "stands"
+cover = "unsigned"
+
+[[due]]
+id = "20261209T1006Z-person.morgan-an0bp1"
+sha256 = "44f4b66e99751d9d3f68f43289f9c254c0048e0b535f9ca7ade8eae54691b6fa"
+by = "rust.builder"
+what = "done"
+
+[[stop]]
+id = "20261209T1006Z-person.morgan-an0bp1"
+sha256 = "44f4b66e99751d9d3f68f43289f9c254c0048e0b535f9ca7ade8eae54691b6fa"
+
+[[stop]]
+id = "20261209T1008Z-person.morgan-r3es4f"
+sha256 = "e13603c8e006aa0493ccdb3df49dace40335f3ec13d62dbc84bfa425207b60bc"
+
+[[session]]
+bot = "rust.builder"
+session = "sess-b1"
+id = "20261209T1003Z-rust.planner-n0bp1c"
+sha256 = "028ca8f0af4bac7251a3100ba93959603e97859809d6f81471eeba2b2ce5a0d8"
+holds = ["20261209T1002Z-person.morgan-es4ft5 fea6f73be7fdf19e15f7b6574cf0706a6862f19b3b0e8d4d63c825e2b4f5d939"]
+
+[[session]]
+bot = "rust.builder"
+session = "sess-b2"
+id = "20261209T1004Z-rust.planner-w7jx8k"
+sha256 = "504f1c1f4cc8467ece1862b6821fb7250917022139cbad083cee3fbfd2041a53"
+holds = []

@@ -1,0 +1,3 @@
+entry = "check.filing"
+checks = ["tree"]
+about = "In a channel the person a bot answers to brings its hail: allowed."

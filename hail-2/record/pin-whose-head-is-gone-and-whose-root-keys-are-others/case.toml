@@ -1,0 +1,3 @@
+rule = "define.pin-head"
+checks = ["record"]
+about = "The pin holds the id of the record, a commit that the branch holds no more, and other root keys than the record's first. Both the head and the keys would halt the reading. The head is asked first: nothing of the record is judged, for the rewrite."

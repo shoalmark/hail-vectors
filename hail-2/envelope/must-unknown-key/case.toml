@@ -1,0 +1,3 @@
+rule = "define.unknown-key"
+checks = ["envelope"]
+about = "A key that begins with must- and that this reader does not know."

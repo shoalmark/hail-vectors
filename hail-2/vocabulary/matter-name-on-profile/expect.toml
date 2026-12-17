@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "7bf429d16dedbd5dd3f65c471795c95d498c493dcc85967ec508377013974eff"
+reports = []
+
+[[faults]]
+code = "h-key-not-allowed"
+location = "header matter-name"

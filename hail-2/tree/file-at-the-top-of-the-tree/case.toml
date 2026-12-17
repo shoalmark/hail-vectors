@@ -1,0 +1,4 @@
+entry = "define.tree"
+fact = "filing-places"
+checks = ["tree"]
+about = "Beside the hail the commit adds a README at the top of the tree: refused, a filing brings nothing there."

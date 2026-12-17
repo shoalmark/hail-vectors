@@ -1,0 +1,3 @@
+entry = "define.holds-push"
+checks = ["code"]
+about = "The builder pushes refs/heads/any/branch/at/all: the two asterisks take every segment. Held."

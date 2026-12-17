@@ -1,0 +1,18 @@
+hail/2-draft
+id: 20261209T1003Z-rust.builder-n0bp1c
+from: rust.builder sess-b1
+to: record
+re: none
+marker: USAGE
+written-at: 2026-12-09T10:03:00Z
+after: 20261209T1002Z-rust.builder-es4ft5 7d92150a0cfb4b00dee861fc74c586b91a38db401b22fbd479dc715839270589
+supersedes: 20261209T1002Z-rust.builder-es4ft5 7d92150a0cfb4b00dee861fc74c586b91a38db401b22fbd479dc715839270589
+bot: rust.builder
+session: sess-b1
+sources: 0
+[usage]
+mode = "cumulative"
+[models.model-a]
+input = 90
+output = 9
+end hail/2-draft

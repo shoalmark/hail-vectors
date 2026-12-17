@@ -1,0 +1,3 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "Whether the team is the organisation's is not known: its principal is neither refused nor asked for."

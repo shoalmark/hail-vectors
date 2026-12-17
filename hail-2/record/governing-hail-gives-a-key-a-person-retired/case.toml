@@ -1,0 +1,3 @@
+rule = "define.retirement"
+checks = ["record"]
+about = "A person retired a key of their own in their own table. The root holder then gives that key to a bot: a person's own table ends the key as that person's own, and no more."

@@ -1,0 +1,4 @@
+entry = "check.sources"
+fact = "source-ancestry"
+checks = ["tree"]
+about = "The same commit of two parents. The first commit is a child of one of its ancestors and is reached by neither parent: refused."

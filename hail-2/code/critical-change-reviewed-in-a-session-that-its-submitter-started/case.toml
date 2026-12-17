@@ -1,0 +1,4 @@
+entry = "define.session-started-by"
+fact = "merge-independent"
+checks = ["code"]
+about = "The principal of the organisation's team submitted the change and started the session of the reviewer. The commit of the change is tied to nobody. The session that reviewed was started by a session of the sender of the submission: refused."

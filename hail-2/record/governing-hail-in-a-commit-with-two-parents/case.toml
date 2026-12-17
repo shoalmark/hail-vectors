@@ -1,0 +1,3 @@
+rule = "define.merge-in-a-record"
+checks = ["record"]
+about = "A commit with two parents brings a governing hail of the root holder, rightly signed. It is not judged, and the head is the first hail."

@@ -1,0 +1,4 @@
+rule = "rule.self"
+fact = "self-names-own"
+checks = ["record"]
+about = "A person's second hail names the first in supersedes, and in after only a hail that lands in a later commit and itself names the first."

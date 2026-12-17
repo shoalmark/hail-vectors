@@ -1,0 +1,4 @@
+rule = "rule.self"
+fact = "self-retires-own"
+checks = ["record"]
+about = "A person's first hail lists a key as retired: no hail of theirs gave it."

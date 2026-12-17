@@ -1,0 +1,3 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "A dotted key of thirty-two parts in the table record: every part but the last makes a table, the deepest at depth 32. The body is read, and the first part is a key no entry names."

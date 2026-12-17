@@ -1,0 +1,3 @@
+rule = "define.pin-head"
+checks = ["record"]
+about = "After a REDACTION the file of the hail was removed from the history: the tombstone lies at its path from its first commit on, before the REDACTION that it names. The pin was made again. The record is read: the tombstone counts, and the REDACTION stands."

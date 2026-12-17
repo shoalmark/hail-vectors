@@ -1,0 +1,3 @@
+rule = "define.body-toml"
+checks = ["envelope", "vocabulary", "body"]
+about = "An array over three lines, with a comma after its last string: TOML 1.0.0 takes both."

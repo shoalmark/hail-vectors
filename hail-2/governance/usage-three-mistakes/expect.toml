@@ -1,0 +1,17 @@
+format = 3
+verdict = "refuse"
+fault-count = 3
+file-sha256 = "cb79795ec45350984937adb32bed6ec6a1e972f76d916d3bb7cdb0d51d9310f3"
+reports = []
+
+[[faults]]
+code = "h-gov-value"
+location = "body models/model-a/input"
+
+[[faults]]
+code = "h-gov-value"
+location = "body usage/mode"
+
+[[faults]]
+code = "h-usage-window"
+location = "body usage/window-end"

@@ -1,0 +1,4 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "A needed key is missing."
+carries = ["unknowns/004-required-core-key"]

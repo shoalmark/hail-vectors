@@ -1,0 +1,3 @@
+rule = "define.keys"
+checks = ["envelope", "vocabulary", "body"]
+about = "A lead need not have its key yet while signing is optional. It may not say that it need not sign."

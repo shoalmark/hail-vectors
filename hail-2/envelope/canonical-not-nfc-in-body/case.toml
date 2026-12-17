@@ -1,0 +1,3 @@
+rule = "define.canonical"
+checks = ["envelope"]
+about = "An e with a combining acute, not composed."

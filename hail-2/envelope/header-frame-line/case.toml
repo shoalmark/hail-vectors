@@ -1,0 +1,4 @@
+rule = "define.header"
+checks = ["envelope"]
+about = "A frame line among the header lines is no header line."
+carries = ["body-frame-line-in-header"]

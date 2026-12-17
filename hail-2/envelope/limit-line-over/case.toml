@@ -1,0 +1,3 @@
+rule = "limit.line"
+checks = ["envelope"]
+about = "A line of 16,385 bytes."

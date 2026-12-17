@@ -1,0 +1,121 @@
+# The roster cases on submissions, verdicts and merge claims, and where each went. Written by make_record_cases.py.
+
+[case."deciders/202-decider-merge"]
+status = "carried"
+to = ["record/merge-claim-by-a-member-who-may-merge"]
+changed = "The roster judged a merge commit, with the right to merge and the READY read where the commit landed. hail/2 splits it: the claim is a hail of the record and is judged here, where it lands; the merge commit is held to the claim where merges are checked."
+
+[case."deciders/203-decider-merge-own-commit"]
+status = "later"
+why = "Asked where the merge commit is checked, the second part of this area: that the merger wrote no commit of the change is read off the commits."
+
+[case."deciders/204-decider-merge-outside-scope"]
+status = "carried"
+to = ["record/merge-claim-under-a-grant-for-another-team"]
+changed = "The roster judged a merge commit, with the right to merge and the READY read where the commit landed. hail/2 splits it: the claim is a hail of the record and is judged here, where it lands; the merge commit is held to the claim where merges are checked."
+
+[case."deciders/205-decider-commit-merged"]
+status = "later"
+why = "Asked where the merge commit is checked, the second part of this area: whose commits a change holds is read off the commits."
+
+[case."grants/030-ready-true"]
+status = "carried"
+to = ["record/verdict-by-a-bot-that-may-review"]
+changed = "The roster read a READY off a signed tag on the reviewed head. In hail/2 a ready is a VERDICT of the record on a submission that pins the head, with the same first source."
+
+[case."grants/031-ready-false"]
+status = "carried"
+to = ["record/claim-on-an-unsigned-verdict-claims-nothing"]
+changed = "The roster refused the merge for want of a READY. In hail/2 a WILCO that names no verdict on a submission claims no merge, so that no merge can lean on it; that a merge without a standing claim is refused is asked where merges are checked."
+
+[case."merges/001-holder-merge"]
+status = "carried"
+to = ["record/merge-claim-by-a-bot-that-may-merge"]
+changed = "The roster judged a merge commit, with the right to merge and the READY read where the commit landed. hail/2 splits it: the claim is a hail of the record and is judged here, where it lands; the merge commit is held to the claim where merges are checked."
+
+[case."merges/002-parents-reversed"]
+status = "later"
+why = "Asked where the merge commit is checked, the second part of this area: the parents of the merge commit."
+
+[case."merges/003-third-parent"]
+status = "later"
+why = "Asked where the merge commit is checked, the second part of this area: the parents of the merge commit."
+
+[case."merges/004-head-not-ancestor"]
+status = "later"
+why = "Asked where the merge commit is checked, the second part of this area: that the base is an ancestor of the reviewed head."
+
+[case."merges/005-no-change"]
+status = "later"
+why = "Asked where the merge commit is checked, the second part of this area: that the reviewed head is not the base."
+
+[case."merges/006-tree-differs"]
+status = "later"
+why = "Asked where the merge commit is checked, the second part of this area: that the tree of the merge commit is the tree of the reviewed head."
+
+[case."merges/007-head-moved"]
+status = "later"
+why = "Asked where the merge commit is checked, the second part of this area: that the branch moves from the base that was checked."
+
+[case."merges/011-tag-other-commit"]
+status = "carried"
+to = ["record/verdict-of-another-head"]
+changed = "The roster read a READY off a signed tag on the reviewed head. In hail/2 a ready is a VERDICT of the record on a submission that pins the head, with the same first source."
+
+[case."merges/012-tag-lower-tier"]
+status = "later"
+why = "Asked where the merge commit is checked, the second part of this area: the tier of a change is worked out from its paths and commits; that a verdict states a tier is a rule of one hail."
+
+[case."merges/015-merge-unsigned"]
+status = "later"
+why = "Asked where the merge commit is checked, the second part of this area: the signature of the merge commit. That the claim is signed by its own sender is held here."
+
+[case."merges/016-merge-signed-by-other"]
+status = "later"
+why = "Asked where the merge commit is checked, the second part of this area: the signature of the merge commit. That the claim is signed by its own sender is held here."
+
+[case."merges/017-in-team-no-place"]
+status = "carried"
+to = ["record/merge-claim-under-a-grant-for-another-team"]
+changed = "The roster judged a merge commit, with the right to merge and the READY read where the commit landed. hail/2 splits it: the claim is a hail of the record and is judged here, where it lands; the merge commit is held to the claim where merges are checked."
+
+[case."merges/023-critical-merge-on-chain"]
+status = "later"
+why = "Asked where the merge commit is checked, the second part of this area: the tier of a change, and who merges a critical one."
+
+[case."merges/025-tag-unsigned"]
+status = "carried"
+to = ["record/claim-on-an-unsigned-verdict-claims-nothing"]
+changed = "The roster refused the merge for want of a READY. In hail/2 a WILCO that names no verdict on a submission claims no merge, so that no merge can lean on it; that a merge without a standing claim is refused is asked where merges are checked."
+
+[case."merges/026-tag-other-key"]
+status = "carried"
+to = ["record/claim-on-a-verdict-signed-with-another-s-key-claims-nothing"]
+changed = "The roster refused the merge for want of a READY. In hail/2 a WILCO that names no verdict on a submission claims no merge, so that no merge can lean on it; that a merge without a standing claim is refused is asked where merges are checked."
+
+[case."merges/027-tracker-ready-only"]
+status = "later"
+why = "hail/2 reads no tracker. A ready is a VERDICT of the record that the rule verdict lets stand, and nothing else (define.verdict-in-force); nothing of a tracker is left to carry."
+
+[case."merges/028-tag-other-repository"]
+status = "carried"
+to = ["record/verdict-of-another-repository"]
+changed = "The roster read a READY off a signed tag on the reviewed head. In hail/2 a ready is a VERDICT of the record on a submission that pins the head, with the same first source."
+
+[case."merges/045-decider-tag"]
+status = "carried"
+to = ["record/verdict-by-a-member"]
+changed = "The roster let no decider sign a verdict tag. In hail/2 an owner reviews by rule and a member does not."
+
+[case."reading-chain/031-h5-owner-merge"]
+status = "carried"
+to = ["record/merge-claim-by-an-owner"]
+changed = "The roster judged a merge commit, with the right to merge and the READY read where the commit landed. hail/2 splits it: the claim is a hail of the record and is judged here, where it lands; the merge commit is held to the claim where merges are checked."
+
+[case."reading-chain/032-h5-owner-squash"]
+status = "later"
+why = "Asked where the merge commit is checked, the second part of this area: a merge commit has the base and the reviewed head as its parents; a squash is none."
+
+[case."reading-chain/033-h5-owner-rebase"]
+status = "later"
+why = "Asked where the merge commit is checked, the second part of this area: a merge commit has the base and the reviewed head as its parents; a rebase is none."

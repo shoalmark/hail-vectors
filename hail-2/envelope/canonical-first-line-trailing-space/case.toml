@@ -1,0 +1,3 @@
+rule = "define.canonical"
+checks = ["envelope"]
+about = "A space after the first line."

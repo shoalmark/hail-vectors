@@ -1,0 +1,3 @@
+rule = "define.cover-falls"
+checks = ["record"]
+about = "The cut names the second hail, which names the first in after: both are kept. The third, beside them, falls."

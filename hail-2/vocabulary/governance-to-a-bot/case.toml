@@ -1,0 +1,3 @@
+rule = "define.governance-frame"
+checks = ["envelope", "vocabulary"]
+about = "A governing hail goes to the record."

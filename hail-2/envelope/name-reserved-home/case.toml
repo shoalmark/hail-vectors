@@ -1,0 +1,3 @@
+rule = "define.reserved"
+checks = ["envelope"]
+about = "owner as the home of a bot."

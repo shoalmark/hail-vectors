@@ -1,0 +1,4 @@
+rule = "define.team-head"
+checks = ["envelope", "vocabulary", "body"]
+about = "The audit team has no lead."
+carries = ["teams/014-lead-audit"]

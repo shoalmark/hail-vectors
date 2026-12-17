@@ -1,0 +1,3 @@
+entry = "check.filing"
+checks = ["tree"]
+about = "A filing of two commits: the first brings an own hail that gives a second key, the second a hail signed with that key. Each is asked against the record as it stands with the commits before it: allowed."

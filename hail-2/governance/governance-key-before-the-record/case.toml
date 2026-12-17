@@ -1,0 +1,3 @@
+rule = "define.rules-version"
+checks = ["envelope", "vocabulary", "body"]
+about = "A key before the table record: the body does not begin with its three lines."

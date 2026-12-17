@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "aadd1ae955ebf513dd85cbe8a785a1652553c026676088afb83859e30db4ad51"
+reports = []
+
+[[faults]]
+code = "h-name-reserved"
+location = "body attachments/asset"

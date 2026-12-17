@@ -1,0 +1,3 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "A header of thirty-one parts and in its table one empty array, at depth 32: counted on the tree, however it is written."

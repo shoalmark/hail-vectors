@@ -1,0 +1,3 @@
+rule = "define.tombstone"
+checks = ["record"]
+about = "A tombstone lies under events/governance. No hail of that folder is ever redacted, so no tombstone counts there: it is refused as a tombstone that no redaction allows, and no fault of the layout is made of it. It holds the id it states and is named by the hash it states, so the REDACTION names it and stands; it is no tombstone that counts."

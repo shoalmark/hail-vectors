@@ -1,0 +1,3 @@
+rule = "define.usage-models"
+checks = ["envelope", "vocabulary", "body"]
+about = "A table of models that holds none."

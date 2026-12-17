@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "names-head"
+checks = ["record"]
+about = "A hail that names an older hail and is unsigned: the first fact that does not hold gives the code."

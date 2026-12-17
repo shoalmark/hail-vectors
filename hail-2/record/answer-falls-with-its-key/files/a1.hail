@@ -1,0 +1,17 @@
+hail/2-draft
+id: 20261209T1003Z-person.alex-n0bp1c
+from: person.alex
+to: rust.planner
+re: 20261209T1002Z-rust.planner-es4ft5 d3d326ba775dbc38e957fdfc97102987ca8667709c7fdcbc22c7f4fa0de36250
+marker: ANSWER
+written-at: 2026-12-09T10:03:00Z
+after: 20261209T1002Z-rust.planner-es4ft5 d3d326ba775dbc38e957fdfc97102987ca8667709c7fdcbc22c7f4fa0de36250
+sources: 0
+It is.
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAghjYTv56jkj123kMU1B37PRP5Uq
+fdQs2Uxe/q8A5SkHgAAAAEaGFpbAAAAAAAAAAGc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUx
+OQAAAECZYWgvcTCDZvfF3DbQUnEAko9B6cd5wkrsG3uTU/RDmizVTDLYAPgfTy0O4dSao8
+MU5gf4gEGigEaWeFbmRBAE
+-----END SSH SIGNATURE-----

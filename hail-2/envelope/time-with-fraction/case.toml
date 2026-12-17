@@ -1,0 +1,4 @@
+rule = "slot.written-at"
+checks = ["envelope"]
+about = "A fraction of a second."
+carries = ["time-with-fraction"]

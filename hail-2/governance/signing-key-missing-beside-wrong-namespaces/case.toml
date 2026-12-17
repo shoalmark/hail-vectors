@@ -1,0 +1,3 @@
+rule = "define.keys"
+checks = ["envelope", "vocabulary", "body"]
+about = "The namespaces are faulted; the signing key beside them is not there, and a lead must have one."

@@ -1,0 +1,3 @@
+rule = "define.cover-falls"
+checks = ["record"]
+about = "The hail is signed with the first key and with the phone's key, which the second own hail gave. One governing hail revokes the first key and the laptop's key: both own hails fall, the first signature goes by the revocation and the second with the own hails. The governing hail is the hail that made the hail fall."

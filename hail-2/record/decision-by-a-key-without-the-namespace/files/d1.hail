@@ -1,0 +1,17 @@
+hail/2-draft
+id: 20261209T1004Z-person.alex-w7jx8k
+from: person.alex
+to: org.coordinator
+re: 20261209T1003Z-org.coordinator-n0bp1c e90aa034bb25fb0cdfc72954cd99470773b20dfd0166d6a8c0bd7c833b5f7eb2
+marker: DECISION
+written-at: 2026-12-09T10:04:00Z
+after: 20261209T1003Z-org.coordinator-n0bp1c e90aa034bb25fb0cdfc72954cd99470773b20dfd0166d6a8c0bd7c833b5f7eb2
+answer: yes
+sources: 0
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgIC8Q86jsHhAtyGYfS6ikx7bsFV
+pKb6er3HGutjD7YL0AAAANaGFpbC1kZWNpc2lvbgAAAAAAAAAGc2hhNTEyAAAAUwAAAAtz
+c2gtZWQyNTUxOQAAAED/QcvTty4vdE8gjGwraUlyhMIWUjEB5iF2GU79oMmFMNG6kAMTp/
+Y9HiErreTxe/S9zwdUJDgR6o16IdkT5JIL
+-----END SSH SIGNATURE-----

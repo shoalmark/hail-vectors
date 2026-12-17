@@ -1,0 +1,4 @@
+entry = "define.pointer-alone"
+fact = "pointer-alone"
+checks = ["code"]
+about = "The pointer file is there, and beside it a second file whose name folds to its name. On a file system that folds names one of the two would hide the other: refused."

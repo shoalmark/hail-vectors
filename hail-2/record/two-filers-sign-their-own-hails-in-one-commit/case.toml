@@ -1,0 +1,3 @@
+rule = "define.signer"
+checks = ["record"]
+about = "The same two hails in one commit. Who made the commit is asked by nobody: each hail is held to the signature in its own file."

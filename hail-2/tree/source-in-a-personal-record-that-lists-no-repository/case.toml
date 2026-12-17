@@ -1,0 +1,4 @@
+entry = "check.sources"
+fact = "source-listed"
+checks = ["tree"]
+about = "A personal record lists no repository, and a hail of its owner names a commit of one: refused."

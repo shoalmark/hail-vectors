@@ -1,0 +1,3 @@
+rule = "define.names-void"
+checks = ["record"]
+about = "The reviewer's key is revoked and the verdict falls. A WILCO that then names it names no verdict that is there: it claims no merge, and stands as any receipt."

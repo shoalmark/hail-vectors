@@ -1,0 +1,5 @@
+rule = "slot.from"
+checks = ["envelope"]
+about = "Two pairs joined on one line: hail/2 has one pair a line, so the value of from has no form and to is missing."
+carries = ["header-pairs-on-one-line", "header-key-twice-on-one-line"]
+changed = "hail/2 has one pair on each line."

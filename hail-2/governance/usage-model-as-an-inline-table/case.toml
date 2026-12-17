@@ -1,0 +1,3 @@
+rule = "define.usage"
+checks = ["envelope", "vocabulary", "body"]
+about = "The counters of a model written as a table on one line."

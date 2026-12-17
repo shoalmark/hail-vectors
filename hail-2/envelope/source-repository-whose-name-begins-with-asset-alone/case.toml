@@ -1,0 +1,3 @@
+rule = "define.source-value"
+checks = ["envelope"]
+about = "The word asset alone is reserved. A repository called assets with no commit lacks its commit, as any repository."

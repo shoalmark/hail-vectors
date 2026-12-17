@@ -1,0 +1,4 @@
+rule = "rule.matter"
+fact = "matter-act"
+checks = ["record"]
+about = "The host gives a member matter.close and matter.triage. In a channel such a grant reaches every matter: the member gives the host's matter another title and closes it. The member's bot holds no grant."

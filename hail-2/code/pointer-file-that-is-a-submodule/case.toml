@@ -1,0 +1,4 @@
+entry = "define.pointer-file"
+fact = "pointer-file"
+checks = ["code"]
+about = "At the path of the pointer file lies a submodule: refused."

@@ -1,0 +1,3 @@
+entry = "check.filing"
+checks = ["tree"]
+about = "The hail that opens lands first, and the one that closes names it in after: allowed, and both stand."

@@ -1,0 +1,4 @@
+rule = "define.body"
+checks = ["envelope"]
+about = "No body line at all."
+carries = ["edition-3/request-no-source-or-subject"]

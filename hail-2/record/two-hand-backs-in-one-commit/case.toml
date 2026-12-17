@@ -1,0 +1,4 @@
+rule = "rule.take-up"
+fact = "take-up-no-tie"
+checks = ["record"]
+about = "One commit brings two hand-backs of one ask by the member who has it; the second also withdraws another ask of that member. A hand-back changes the ask as a take-up does: the two are in a tie. Neither stands, the ask stays in the member's hands, and nothing is withdrawn."

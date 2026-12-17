@@ -1,0 +1,5 @@
+rule = "rule.merge-claim"
+checks = ["record"]
+about = "An owner claims the merge of a head that a reviewer called ready: a WILCO that names the verdict, with its matter and its first source."
+carries = ["reading-chain/031-h5-owner-merge"]
+changed = "The roster judged a merge commit, with the right to merge and the READY read where the commit landed. hail/2 splits it: the claim is a hail of the record and is judged here, where it lands; the merge commit is held to the claim where merges are checked."

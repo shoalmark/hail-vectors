@@ -1,0 +1,3 @@
+rule = "slot.id"
+checks = ["envelope"]
+about = "An id in year 0000."

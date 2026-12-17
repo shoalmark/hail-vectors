@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "9c935102f37dbddb1bc78cfadc42cfeceab68b5afdf7bd9465b2e4ec1f9365c9"
+reports = []
+
+[[faults]]
+code = "h-to-all"
+location = "header to"

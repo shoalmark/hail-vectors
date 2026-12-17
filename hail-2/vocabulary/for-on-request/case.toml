@@ -1,0 +1,4 @@
+rule = "define.allowed"
+checks = ["envelope", "vocabulary"]
+about = "The key for stands on a QUESTION alone."
+carries = ["for-on-request"]

@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "710a193da78c9671a2e4a9c326efd7536599ab88374c501ccda45e14ae34b4f1"
+reports = []
+
+[[faults]]
+code = "h-gov-key"
+location = "body self/morgan/keys/laptop/color"

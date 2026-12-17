@@ -1,0 +1,3 @@
+rule = "rule.genesis"
+checks = ["record"]
+about = "A record begins with optional signing and names its root keys: the first hail is of its root holder and proves both. The keys in force are given as where signing is enforced."

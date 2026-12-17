@@ -1,0 +1,13 @@
+format = 3
+verdict = "refuse"
+fault-count = 2
+file-sha256 = "236288fc9632489408b07258d7f65876959c4a75ec48f89b339c24c49d7e37a1"
+reports = []
+
+[[faults]]
+code = "h-gov-value"
+location = "body people"
+
+[[faults]]
+code = "h-gov-value"
+location = "body record/root-holder"

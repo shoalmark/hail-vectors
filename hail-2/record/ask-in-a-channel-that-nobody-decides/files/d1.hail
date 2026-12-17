@@ -1,0 +1,11 @@
+hail/2-draft
+id: 20261209T1003Z-person.bob-n0bp1c
+from: person.bob
+to: ana.helper
+re: 20261209T1002Z-ana.helper-es4ft5 9a8bbc3383a83b8ae21a30c00f37d8a84db2bfc6fb87e470881ce2146ca1ca24
+marker: DECISION
+written-at: 2026-12-09T10:03:00Z
+after: 20261209T1002Z-ana.helper-es4ft5 9a8bbc3383a83b8ae21a30c00f37d8a84db2bfc6fb87e470881ce2146ca1ca24
+answer: yes
+sources: 0
+end hail/2-draft

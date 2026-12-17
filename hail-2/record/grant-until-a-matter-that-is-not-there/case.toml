@@ -1,0 +1,6 @@
+rule = "rule.matter"
+fact = "matter-act-in-force"
+checks = ["record"]
+about = "The grant names in until a reference that is no matter of the record. The governing hail stands; the grant is not in force."
+carries = ["grants/027-until-unreadable", "grants/028-until-unknown-prefix", "grants/047-until-history-unreadable", "grants/048-until-tracker-unreadable", "grants/051-until-other-team-prefix"]
+changed = "The roster named an unreadable tracker as the cause. A record is whole or replay halts: a grant whose until names no matter of the record is not in force, with the code of an ended grant."

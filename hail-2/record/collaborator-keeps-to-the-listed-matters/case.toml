@@ -1,0 +1,4 @@
+rule = "rule.matter"
+fact = "collaborator-scope"
+checks = ["record"]
+about = "The entry of a collaborator lists one matter. The collaborator's hail of that matter stands. A hail of another matter, a hail of no matter and an opening hail are void, and the same holds for the collaborator's bot. A member is held to no list. An opening hail of the collaborator that names a team is void for the list, which is asked before the team; a hail of a matter that is not there is void for that, which is asked first."

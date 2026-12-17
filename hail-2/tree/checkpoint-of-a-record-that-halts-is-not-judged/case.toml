@@ -1,0 +1,3 @@
+entry = "check.checkpoints"
+checks = ["tree"]
+about = "The first hail of the record is no governing hail: nothing of the record is judged, and neither is the check."

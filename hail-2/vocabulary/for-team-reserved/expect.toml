@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "d3caf53117bf99bac92dd08dbf4e8b322869a45837122c8e14eb161189a9ed40"
+reports = []
+
+[[faults]]
+code = "h-name-reserved"
+location = "header for-team"

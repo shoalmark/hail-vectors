@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "The hail lands before the member's own hail that gives its key: void where it lands, and it stays void when the key is given."

@@ -1,0 +1,3 @@
+rule = "marker.EXPIRE"
+checks = ["envelope", "vocabulary"]
+about = "An ask is closed as expired."

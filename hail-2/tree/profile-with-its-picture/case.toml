@@ -1,0 +1,3 @@
+entry = "check.filing"
+checks = ["tree"]
+about = "A person brings a profile that names a picture, the picture, and the checkpoint of the profile: allowed."

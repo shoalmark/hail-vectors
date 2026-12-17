@@ -1,0 +1,4 @@
+rule = "define.body"
+checks = ["envelope"]
+about = "The second body line is -----END SSH SIGNATURE-----."
+carries = ["body-frame-line-ssh-end"]

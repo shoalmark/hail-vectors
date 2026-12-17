@@ -1,0 +1,12 @@
+hail/2-draft
+id: 20261209T1004Z-rust.builder-w7jx8k
+from: rust.builder sess-1
+to: rust.planner
+re: 20261209T1002Z-rust.planner-es4ft5 d3e6fa92d0281539b79af1d5ba77340d66611f98c9b6750a4a4db1652b12356d
+marker: DECLINED
+written-at: 2026-12-09T10:04:00Z
+after: 20261209T1002Z-rust.planner-es4ft5 d3e6fa92d0281539b79af1d5ba77340d66611f98c9b6750a4a4db1652b12356d
+reason: cant-act
+sources: 0
+Noted.
+end hail/2-draft

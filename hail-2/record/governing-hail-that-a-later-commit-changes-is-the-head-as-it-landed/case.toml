@@ -1,0 +1,3 @@
+rule = "define.never-changes"
+checks = ["record"]
+about = "A governing hail stands and is the head. A later commit puts other bytes at its path. The head is the hail as it landed."

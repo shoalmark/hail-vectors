@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "root-signed"
+checks = ["record"]
+about = "The number S of the signature is its value plus the order of the group: the same point, another number. The block does not verify."

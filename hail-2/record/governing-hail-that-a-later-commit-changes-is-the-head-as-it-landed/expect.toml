@@ -1,0 +1,21 @@
+format = "record-1"
+inputs-sha256 = "52ff0d2f0a1109430d85d5d1f3169ef49fe3b65cb72a214d1b16e0343635d09b"
+verdict = "read"
+record-id = "b762bf80e1827dffbceffaa80a33f4ade615e2ca38fa67878ce25218bd3c84f5"
+head = "20261209T1002Z-person.morgan-es4ft5"
+changed = 1
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "b762bf80e1827dffbceffaa80a33f4ade615e2ca38fa67878ce25218bd3c84f5"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "301681c77e68b1f769d7b4a402759f020783cec76f712f6d1c79eaae5c084b77"
+result = "stands"
+
+[[mutated]]
+path = "events/governance/2026/12/09/20261209T1002Z-person.morgan-es4ft5.txt"
+commit = "c3"
+what = "changed"

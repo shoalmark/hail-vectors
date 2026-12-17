@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "e1434670f5c5337cc43cd59bf378f04f27acbadb8e605a5015c7b995a5047d74"
+reports = []
+
+[[faults]]
+code = "h-stop-subject"
+location = "header subject"

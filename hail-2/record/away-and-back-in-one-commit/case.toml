@@ -1,0 +1,4 @@
+rule = "rule.presence"
+fact = "presence-no-tie"
+checks = ["record"]
+about = "One commit brings an AWAY and a BACK of the owner, and neither names the other: nothing says which was meant last. A tie: neither stands, and the principal is there as before. The next commit brings two AWAYs: they say the same, both stand, and the principal is away."

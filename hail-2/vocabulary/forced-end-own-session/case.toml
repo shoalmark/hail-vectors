@@ -1,0 +1,4 @@
+rule = "define.session-distinct"
+checks = ["envelope", "vocabulary"]
+about = "A session does not end itself by force."
+carries = ["forced-end-own-session"]

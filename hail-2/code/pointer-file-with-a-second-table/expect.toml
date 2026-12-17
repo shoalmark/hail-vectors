@@ -1,0 +1,6 @@
+format = "code-1"
+inputs-sha256 = "ddded45d587a9a13d835ef5741d4b24f39869c77886746ada8c2a28499fcbf36"
+verdict = "refused"
+check = "repository"
+fact = "pointer-form"
+code = "h-record-pointer"

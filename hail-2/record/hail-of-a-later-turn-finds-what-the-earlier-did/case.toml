@@ -1,0 +1,3 @@
+rule = "define.turns"
+checks = ["record"]
+about = "Two owners. One commit brings a plain hail, the first owner's decision of an ask, and the second owner's decision of it, which names the plain hail in after and lies at the earliest path. The second decision is of the second turn: it is in no tie with the first, and it is read after it, though its file lands before. It finds the ask closed and names no decision in supersedes: void. The first stands."

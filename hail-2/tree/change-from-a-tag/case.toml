@@ -1,0 +1,4 @@
+entry = "check.sources"
+fact = "source-commit"
+checks = ["tree"]
+about = "The source names a change from the id of a tag to a commit: refused, the first is no commit."

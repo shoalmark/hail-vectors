@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "c75869a4481a490bc0d4016f9ec89be8e79fe3930210a289f83e7834cf28b2f5"
+reports = []
+
+[[faults]]
+code = "h-record-filer"
+location = "body teams/rust/filers"

@@ -1,0 +1,4 @@
+rule = "define.turns"
+fact = "session-runs"
+checks = ["record"]
+about = "A second owner has started a session of a builder with a START signed by their first key. One commit brings a plain hail; a governing hail that names it in after and revokes that key; and two CLAIMs of the session. The first names nothing of the commit: for it the START has not fallen, the session runs, and the CLAIM stands. The second names the governing hail in after: for it the START has fallen, no such session runs, and it is void. At the end the START has fallen and no session runs: the CLAIM that stands holds nothing."

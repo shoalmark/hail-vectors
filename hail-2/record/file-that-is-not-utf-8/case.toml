@@ -1,0 +1,3 @@
+rule = "define.name-of-a-file"
+checks = ["record"]
+about = "One byte of the body is no UTF-8: the file is named by its path, though its id line could be made out."

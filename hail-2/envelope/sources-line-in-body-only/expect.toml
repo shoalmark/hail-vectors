@@ -1,0 +1,13 @@
+format = 3
+verdict = "refuse"
+fault-count = 2
+file-sha256 = "8e2bdbe3c5bc978b1c12dd84a30e6d32a47d75801b633b1d3bd9f258e5692202"
+reports = ["source-count-not-checked"]
+
+[[faults]]
+code = "h-header"
+location = "header line 9"
+
+[[faults]]
+code = "h-source-count"
+location = "header sources"

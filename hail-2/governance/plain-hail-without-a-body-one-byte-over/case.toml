@@ -1,0 +1,3 @@
+rule = "limit.body-other"
+checks = ["envelope", "vocabulary", "body"]
+about = "The same with one byte more. The limit is of the file, and its fault stands at body, also on a hail that holds no line of a body."

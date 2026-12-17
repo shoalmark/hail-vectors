@@ -1,0 +1,3 @@
+rule = "use.tier"
+checks = ["envelope", "vocabulary"]
+about = "The rule of the tier says nothing where the verdict is unknown; the tier is still held to its own set."

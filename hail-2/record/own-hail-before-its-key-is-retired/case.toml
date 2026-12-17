@@ -1,0 +1,4 @@
+rule = "define.retirement"
+checks = ["record"]
+about = "The first key signed a hail of the person; a later governing hail retires that key. What it signed before stands."
+carries = ["identities/004-retire-before-after", "trusted-files/017-old-record-new-act"]

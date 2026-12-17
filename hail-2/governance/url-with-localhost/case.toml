@@ -1,0 +1,4 @@
+rule = "define.urls"
+checks = ["envelope", "vocabulary", "body"]
+about = "The URL https://localhost/cases/shoalmark."
+carries = ["syntax/032-url-localhost"]

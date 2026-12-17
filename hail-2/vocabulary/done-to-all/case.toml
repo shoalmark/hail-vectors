@@ -1,0 +1,3 @@
+rule = "define.to-all"
+checks = ["envelope", "vocabulary"]
+about = "A hail of this marker names whom it is for; it does not go to everybody."

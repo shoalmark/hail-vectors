@@ -1,0 +1,4 @@
+entry = "define.pointer-file"
+fact = "pointer-file"
+checks = ["code"]
+about = "A file whose name folds to the name of the pointer file lies in the tree, and no file at that very path: refused."

@@ -1,0 +1,4 @@
+rule = "rule.genesis"
+fact = "genesis-form"
+checks = ["record"]
+about = "The first hail of a record lies under the folder of another day than its id's. Its own reading in the record is refused: it is no first hail, and nothing of the record is judged."

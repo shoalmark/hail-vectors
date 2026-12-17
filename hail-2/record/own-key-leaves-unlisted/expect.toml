@@ -1,0 +1,24 @@
+format = "record-1"
+inputs-sha256 = "60870e007459dc52fb297d3f8f4b9e0cf197e7079d7fb30b29c09c0e906a9466"
+verdict = "read"
+record-id = "b762bf80e1827dffbceffaa80a33f4ade615e2ca38fa67878ce25218bd3c84f5"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "b762bf80e1827dffbceffaa80a33f4ade615e2ca38fa67878ce25218bd3c84f5"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.alex-es4ft5"
+sha256 = "21ecbcb61aad26ff6513ebc8d9550e3f09eabe4541dca56efe3bff74a6958293"
+result = "stands"
+
+[[hail]]
+id = "20261209T1003Z-person.alex-n0bp1c"
+sha256 = "c9b17b8e9c58040b5638259ab4cbc5266db8cc66e4fd5f1aa0199bb99c509c8d"
+result = "void"
+code = "h-gov-not-retired"
+
+[own]
+alex = "20261209T1002Z-person.alex-es4ft5"

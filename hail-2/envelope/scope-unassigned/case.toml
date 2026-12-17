@@ -1,0 +1,3 @@
+rule = "define.scope"
+checks = ["envelope"]
+about = "A scope before an address."

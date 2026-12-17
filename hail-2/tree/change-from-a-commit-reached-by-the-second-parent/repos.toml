@@ -1,0 +1,43 @@
+[[repository]]
+name = "rust"
+
+[[repository.commit]]
+id = "1111111111111111111111111111111111111111"
+parents = []
+tree = "t1"
+
+[[repository.commit]]
+id = "2222222222222222222222222222222222222222"
+parents = ["1111111111111111111111111111111111111111"]
+tree = "t2"
+
+[[repository.commit]]
+id = "4444444444444444444444444444444444444444"
+parents = []
+tree = "t1"
+
+[[repository.commit]]
+id = "6666666666666666666666666666666666666666"
+parents = ["4444444444444444444444444444444444444444", "2222222222222222222222222222222222222222"]
+tree = "t2"
+
+[[repository.commit]]
+id = "5555555555555555555555555555555555555555"
+parents = ["2222222222222222222222222222222222222222"]
+tree = "t2"
+
+[repository.tree.t1]
+"src/lib.rs" = { kind = "file", text = "fn main() {\n    run();\n}\n" }
+"src/gen.rs" = { kind = "file", text = "// made\n" }
+"notes/plan.md" = { kind = "file", text = "# Plan\nfirst step\nlast step" }
+"bin/tool" = { kind = "link" }
+"vendor/dep" = { kind = "submodule" }
+"data/blob.bin" = { kind = "file", hex = "fffe0a41" }
+"data/nul.txt" = { kind = "file", hex = "6100620a" }
+"empty.txt" = { kind = "file", text = "" }
+
+[repository.tree.t2]
+"src/lib.rs" = { kind = "file", text = "fn main() {\n    walk();\n}\n" }
+"src/gen.rs" = { kind = "link" }
+"docs/new.md" = { kind = "file", text = "New.\n" }
+"bin/tool" = { kind = "link" }

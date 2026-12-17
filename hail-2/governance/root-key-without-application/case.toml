@@ -1,0 +1,3 @@
+rule = "define.public-key"
+checks = ["envelope", "vocabulary", "body"]
+about = "A key of the type that begins with sk, with an empty application."

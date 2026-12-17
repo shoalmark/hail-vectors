@@ -1,0 +1,3 @@
+rule = "rule.governance"
+checks = ["record"]
+about = "The old key is listed as revoked: that too is a way a key ends."

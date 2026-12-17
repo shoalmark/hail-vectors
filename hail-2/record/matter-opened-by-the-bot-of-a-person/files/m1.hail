@@ -1,0 +1,13 @@
+hail/2-draft
+id: 20261209T1002Z-alex.helper-es4ft5
+from: alex.helper sess-1
+to: org.coordinator
+re: none
+marker: INFORMATION
+written-at: 2026-12-09T10:02:00Z
+after: 20261209T1001Z-person.morgan-7jx8ky e959e64caeaabda7a24f1f6a32c9af08c2aca9d7ee7d4df5166f2577eda00c5a
+matter-name: m1
+matter-title: The lane
+sources: 0
+The lane is open.
+end hail/2-draft

@@ -1,0 +1,3 @@
+rule = "define.landing"
+checks = ["record"]
+about = "One commit brings a member's own hail and a hail that the key it gives signed. Neither names the other, so the path decides: the own hail lands first, and the key is the member's where the hail lands."

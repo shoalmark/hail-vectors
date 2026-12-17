@@ -1,0 +1,4 @@
+entry = "define.merge-parents"
+fact = "merge-parents"
+checks = ["code"]
+about = "W has no parent: the head of the branch is no ancestor of it. Refused."

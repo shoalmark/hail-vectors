@@ -1,0 +1,4 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "A key beside acts."
+carries = ["unknowns/023-owner-acts-unknown-key"]

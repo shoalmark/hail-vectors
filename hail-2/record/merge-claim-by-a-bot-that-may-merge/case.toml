@@ -1,0 +1,5 @@
+rule = "rule.merge-claim"
+checks = ["record"]
+about = "A bot that holds a grant of forge.merge for the team of the repository claims the merge."
+carries = ["merges/001-holder-merge"]
+changed = "The roster judged a merge commit, with the right to merge and the READY read where the commit landed. hail/2 splits it: the claim is a hail of the record and is judged here, where it lands; the merge commit is held to the claim where merges are checked."

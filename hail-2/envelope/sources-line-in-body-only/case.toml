@@ -1,0 +1,3 @@
+rule = "define.header"
+checks = ["envelope"]
+about = "The first line that begins with sources and a colon is the sources line, wherever it stands: the line before it is then a header line, and its value is no digit."

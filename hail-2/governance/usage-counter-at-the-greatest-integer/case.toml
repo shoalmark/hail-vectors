@@ -1,0 +1,3 @@
+rule = "define.usage-counters"
+checks = ["envelope", "vocabulary", "body"]
+about = "A counter of the greatest integer a body takes."

@@ -1,0 +1,3 @@
+entry = "check.filing"
+checks = ["tree"]
+about = "A filing of three commits by a member: a hail, then a profile that names a picture, then the picture. Each commit is held to the record with the commits before it: the profile of the second stands where the third brings the picture: allowed."

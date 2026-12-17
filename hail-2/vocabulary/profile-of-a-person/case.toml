@@ -1,0 +1,3 @@
+rule = "marker.PROFILE"
+checks = ["envelope", "vocabulary"]
+about = "A profile of a person."

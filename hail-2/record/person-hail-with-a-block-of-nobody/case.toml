@@ -1,0 +1,3 @@
+rule = "define.signs"
+checks = ["record"]
+about = "Beside the member's block stands a block of a key the record does not hold: it changes nothing."

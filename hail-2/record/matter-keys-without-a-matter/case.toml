@@ -1,0 +1,4 @@
+rule = "rule.matter"
+fact = "matter-shape"
+checks = ["record"]
+about = "Four hails carry no matter and one key of a matter each: a title without a name, a name without a title, a status, a tag. None opens a matter and none is of one."

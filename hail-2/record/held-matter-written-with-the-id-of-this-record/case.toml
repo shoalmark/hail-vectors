@@ -1,0 +1,3 @@
+rule = "define.session-does"
+checks = ["record"]
+about = "A session takes a matter of this record, and its CLAIM writes the reference with the id of the record before it. The owner's STOP names that matter without the id. They are one matter: the FORCED END that names the STOP stands."

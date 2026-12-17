@@ -1,0 +1,3 @@
+rule = "define.keys"
+checks = ["envelope", "vocabulary", "body"]
+about = "Signing is optional and root keys are named: each filer answers with its own key for the bots it files for, the second as the first."

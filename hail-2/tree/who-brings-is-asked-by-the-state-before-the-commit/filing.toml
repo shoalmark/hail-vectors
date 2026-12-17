@@ -1,0 +1,16 @@
+by = "org.coordinator"
+
+[[commit]]
+id = "f1"
+
+[[commit.adds]]
+path = "events/governance/2026/12/09/20261209T1002Z-person.morgan-es4ft5.txt"
+file = "files/g1.hail"
+
+[[commit.adds]]
+path = "events/hails/2026/12/09/20261209T1003Z-person.alex-n0bp1c.txt"
+file = "files/n1.hail"
+
+[[commit.changes]]
+path = "hail.toml"
+file = "files/b-9341011b0eb8eb63"

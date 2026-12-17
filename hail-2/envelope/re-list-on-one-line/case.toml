@@ -1,0 +1,4 @@
+rule = "slot.re"
+checks = ["envelope"]
+about = "Two references on one line."
+carries = ["re-ids-comma-alone", "re-ids-semicolon"]

@@ -1,0 +1,19 @@
+hail/2-draft
+id: 20261209T1005Z-person.morgan-3es4ft
+from: person.morgan
+to: org.reviewer
+re: 20261209T1004Z-org.reviewer-w7jx8k cb031155c1563d81b3f7999b10870d55d55dc8b21ecbf056498b5ab4869edccc
+marker: WILCO
+written-at: 2026-12-09T10:05:00Z
+after: 20261209T1004Z-org.reviewer-w7jx8k cb031155c1563d81b3f7999b10870d55d55dc8b21ecbf056498b5ab4869edccc
+matter: 20261209T1002Z-person.morgan-es4ft5 6bb53804d1c45354370db6c0b6aa523bc0ddb329d9ad417d759ea6087a6f54d4
+sources: 1
+[src#1] rust@1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a
+The change is at [src#1].
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAg6u9GQzqYovRS/HIAcidSGB5lIu
+K1F5RPghHfU8WSmD0AAAAEaGFpbAAAAAAAAAAGc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUx
+OQAAAECQ9KcOszWBK72PArEsMdX99jhGO21f6w9nVFDsAFiqRFD4MbajFC49F8eE7WxQl3
+WUOH3zZ+Lu5JgLga80cLEI
+-----END SSH SIGNATURE-----

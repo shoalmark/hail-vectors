@@ -1,0 +1,4 @@
+rule = "key.brief"
+checks = ["envelope", "vocabulary"]
+about = "The value of brief does not fit its form."
+carries = ["brief-without-hash"]

@@ -1,0 +1,3 @@
+rule = "define.retired-identities"
+checks = ["envelope", "vocabulary", "body"]
+about = "One of bot and person, not both."

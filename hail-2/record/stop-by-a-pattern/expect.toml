@@ -1,0 +1,43 @@
+format = "record-1"
+inputs-sha256 = "cc35596af88f7edc7f2acaf8262d9a65e2c604f7b1f3183ec1d170aec1346d29"
+verdict = "read"
+record-id = "75f63395d506049deaf781aefe37ac31dffd21bb99651ddc644b7e7b9ba5f7a7"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+stops = 2
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "75f63395d506049deaf781aefe37ac31dffd21bb99651ddc644b7e7b9ba5f7a7"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-org.coordinator-es4ft5"
+sha256 = "ffc0ce3dfacdfc002ab7951b32687a19d8a3f32f2868d59799bdc9029640542c"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-org.coordinator-n0bp1c"
+sha256 = "12f38dabfe03dbdfd485d9ee55e962dbabe0404f20a9af66a1f2af91b3957e86"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1004Z-org.coordinator-w7jx8k"
+sha256 = "28ddb7779245bb22f0b04dab32f3e2044ac7578f48f85e9884db43ef70ccc21d"
+result = "void"
+code = "h-stop"
+
+[[hail]]
+id = "20261209T1005Z-org.coordinator-3es4ft"
+sha256 = "e5bb6e65228068b096babec92bd5e2041a75e4c289e9e83dadb197ee70facf88"
+result = "void"
+code = "h-stop"
+
+[[stop]]
+id = "20261209T1002Z-org.coordinator-es4ft5"
+sha256 = "ffc0ce3dfacdfc002ab7951b32687a19d8a3f32f2868d59799bdc9029640542c"
+
+[[stop]]
+id = "20261209T1003Z-org.coordinator-n0bp1c"
+sha256 = "12f38dabfe03dbdfd485d9ee55e962dbabe0404f20a9af66a1f2af91b3957e86"

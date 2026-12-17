@@ -1,0 +1,15 @@
+hail/2-draft
+id: 20261209T1100Z-rust.builder-s8t9v2
+from: rust.builder sess-beta-02
+to: bob.pm
+re: none
+marker: RELEASE
+written-at: 2026-12-09T11:00:00Z
+after: 20261209T1010Z-person.bob-p5q6r7 5555555555555555555555555555555555555555555555555555555555555555
+matter: 20261209T1005Z-person.alice-k2m3n4 2222222222222222222222222222222222222222222222222222222222222222
+bot: rust.builder
+session: sess-beta-02
+matter-tag: security
+sources: 0
+The lane is open.
+end hail/2-draft

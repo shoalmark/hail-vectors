@@ -1,0 +1,4 @@
+entry = "check.sources"
+fact = "source-text"
+checks = ["tree"]
+about = "The source names lines of a file whose bytes are no UTF-8: refused."

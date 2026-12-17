@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "04c547d7904bedaa763cf5f7e8ecf2e5a3b2470e0619aa6e2c4104f4775709b6"
+reports = []
+
+[[faults]]
+code = "h-model-form"
+location = "header model"

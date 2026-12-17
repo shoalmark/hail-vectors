@@ -1,0 +1,4 @@
+rule = "define.time"
+checks = ["envelope"]
+about = "An offset of 24 hours."
+carries = ["time-offset-outside-a-day"]

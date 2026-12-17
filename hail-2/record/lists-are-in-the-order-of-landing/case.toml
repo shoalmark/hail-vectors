@@ -1,0 +1,3 @@
+rule = "define.replay-result"
+checks = ["record"]
+about = "One commit brings a plain hail, an ask and a STOP, and a second ask and a second STOP that name the plain hail in after and lie at earlier paths. Those two land before the first two and are of the later turn. What replay gives lists the asks, the stops and what is owed in the order of landing, whatever the turns."

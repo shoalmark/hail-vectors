@@ -1,0 +1,4 @@
+rule = "define.merge-in-a-record"
+fact = "merge-in-a-record"
+checks = ["record"]
+about = "The same first commit, and a second commit of one parent that brings a member's hail. Replay does not read on from a state that it never had: nothing of the record is judged."

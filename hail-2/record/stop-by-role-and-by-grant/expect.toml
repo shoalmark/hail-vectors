@@ -1,0 +1,71 @@
+format = "record-1"
+inputs-sha256 = "7b3ad5b77a4f9cbbab4df03bc89c7b78164989a4e5bd29ff1459937523d7db8e"
+verdict = "read"
+record-id = "45435bbd9a614730ea72d731f8cd07bb3f55f49434f6bb4545b6a77d678b610d"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+stops = 3
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "45435bbd9a614730ea72d731f8cd07bb3f55f49434f6bb4545b6a77d678b610d"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "c685d8065a07561e0d24cd1eeae808ba813c306e85d1bcd015eb95f24eb0029b"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-rust.planner-n0bp1c"
+sha256 = "e2ee3e50551fc4da3d51adea969340339ceda254390f509fe0aa1b41a25fcee7"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1004Z-rust.helper-w7jx8k"
+sha256 = "eb18414bfeb22836e920c408a82b20c6fac91ed37af355b80cb3f78950a976e3"
+result = "void"
+code = "h-stop"
+
+[[hail]]
+id = "20261209T1005Z-rust.planner-3es4ft"
+sha256 = "8adaaccf0c62c6e68f75de6aae4c1176e419cb73f3339f954d93d1a22b31b68d"
+result = "void"
+code = "h-stop"
+
+[[hail]]
+id = "20261209T1006Z-rust.planner-an0bp1"
+sha256 = "94cbc51737f8a4fc358292baf994bcd31558e6a8a56ef67636adc4f4d0aaf953"
+result = "void"
+code = "h-stop"
+
+[[hail]]
+id = "20261209T1007Z-person.alex-hw7jx8"
+sha256 = "d81d3c9c2e4a868848b49254e1b854d3362bad21046293018629ad76105aa05a"
+result = "void"
+code = "h-stop"
+
+[[hail]]
+id = "20261209T1008Z-rust.planner-r3es4f"
+sha256 = "eae897e2faf336c034042974200b7c302f15f500280998375520ffd605edb18e"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1009Z-person.morgan-zan0bp"
+sha256 = "3ddea5db45cb8bbcf280fbee3b649d80d3d44ea8ee147448c600892db2093d5c"
+result = "void"
+code = "h-stop"
+
+[[stop]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "c685d8065a07561e0d24cd1eeae808ba813c306e85d1bcd015eb95f24eb0029b"
+
+[[stop]]
+id = "20261209T1003Z-rust.planner-n0bp1c"
+sha256 = "e2ee3e50551fc4da3d51adea969340339ceda254390f509fe0aa1b41a25fcee7"
+
+[[stop]]
+id = "20261209T1008Z-rust.planner-r3es4f"
+sha256 = "eae897e2faf336c034042974200b7c302f15f500280998375520ffd605edb18e"

@@ -1,0 +1,4 @@
+entry = "define.merge-independent"
+fact = "merge-independent"
+checks = ["code"]
+about = "The commit of the change states an identity of the reviewer as its author. In the record the reviewer is neither the submitter nor the merger; the commits show that it reviewed its own work. Refused."

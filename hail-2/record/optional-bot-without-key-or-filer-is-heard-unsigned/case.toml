@@ -1,0 +1,3 @@
+rule = "define.has-cover"
+checks = ["record"]
+about = "A team names no filer. Its bot and its lead have no key: both are heard unsigned. A block of the filer of another team counts for nothing."

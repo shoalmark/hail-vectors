@@ -1,0 +1,3 @@
+entry = "define.merge-independent"
+checks = ["code"]
+about = "The record has two owners. The builder submitted a critical change; one owner said ready for the critical tier, the other claimed the merge and made it. The sender of the verdict is a person: the rule on who started a session speaks of the session of a bot, and no START is asked for. Allowed."

@@ -1,0 +1,19 @@
+hail/2-draft
+id: 20261209T1011Z-rust.planner-dr3es4
+from: rust.planner sess-1
+to: org.coordinator
+re: none
+marker: INFORMATION
+written-at: 2026-12-09T10:11:00Z
+after: 20261209T1009Z-person.morgan-zan0bp df5081be774c9ac2a6f3c8f46f5d9e5cdeb25417f99395d7044921b63e9fe866
+matter-name: gamma
+matter-title: The lane
+sources: 0
+The lane is open.
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgA8AJxdon19BLMpqmjuLvhqP1MB
+Uin+WorVSwRkJzsEMAAAAEaGFpbAAAAAAAAAAGc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUx
+OQAAAEDFz2aJVZAvE3EJ2/1MP/Ev+rGu/C/8jCdeFK38gjmajrVDlDnd7WVN4yYDzhu5rM
+JMQOoKJdsKGtavCzRShiQK
+-----END SSH SIGNATURE-----

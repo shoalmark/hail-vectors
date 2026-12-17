@@ -1,0 +1,3 @@
+entry = "define.filing"
+checks = ["tree"]
+about = "A member brings one commit with one hail of their own, signed with their key, at its path: allowed."

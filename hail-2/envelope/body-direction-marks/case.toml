@@ -1,0 +1,4 @@
+rule = "charset.frame-text"
+checks = ["envelope"]
+about = "U+061C, U+200E and U+200F are not barred."
+carries = ["body-arabic-letter-mark", "body-left-to-right-mark", "body-right-to-left-mark"]

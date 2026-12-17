@@ -1,0 +1,5 @@
+rule = "define.kinds"
+checks = ["envelope", "vocabulary", "body"]
+about = "A kind no bot uses."
+carries = ["syntax/023-unused-kind"]
+changed = "The roster passed this with a remark; a reader of hail/2 gives no remark, a writing tool may."

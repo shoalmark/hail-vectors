@@ -1,0 +1,3 @@
+rule = "define.tombstone"
+checks = ["record"]
+about = "A hail is redacted. A later commit puts its tombstone at its path: the id, the hash of the hail, its after line, and the REDACTION. Replay has read the hail as it landed. The path is not named among the paths that were changed: the REDACTION allows it."

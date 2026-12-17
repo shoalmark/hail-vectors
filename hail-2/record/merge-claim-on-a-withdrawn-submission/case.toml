@@ -1,0 +1,4 @@
+rule = "rule.merge-claim"
+fact = "merge-claim-open"
+checks = ["record"]
+about = "A reviewer said ready. The builder then submits another head and withdraws the first submission. A claim on the verdict is void: nothing of a withdrawn submission is merged."

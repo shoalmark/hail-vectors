@@ -1,0 +1,11 @@
+hail/2-draft
+id: 20261209T1009Z-rust.builder-zan0bp
+from: rust.builder sess-b1
+to: person.morgan
+re: 20261209T1008Z-person.morgan-r3es4f e13603c8e006aa0493ccdb3df49dace40335f3ec13d62dbc84bfa425207b60bc
+marker: DONE
+written-at: 2026-12-09T10:09:00Z
+after: 20261209T1008Z-person.morgan-r3es4f e13603c8e006aa0493ccdb3df49dace40335f3ec13d62dbc84bfa425207b60bc
+sources: 0
+Noted.
+end hail/2-draft

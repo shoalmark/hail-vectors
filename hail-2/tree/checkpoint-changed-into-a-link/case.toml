@@ -1,0 +1,4 @@
+entry = "check.filing"
+fact = "filing-regular"
+checks = ["tree"]
+about = "The commit changes hail.toml into a link: refused."

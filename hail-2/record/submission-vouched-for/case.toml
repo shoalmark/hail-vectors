@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "signed-directly"
+checks = ["record"]
+about = "A bot without a key sends a REQUEST that pins a head, and the filer of its team signs it. A submission is signed by its own sender: who submits answers for every commit of the change. Void, by the rule cover."

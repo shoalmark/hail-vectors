@@ -1,0 +1,4 @@
+rule = "define.id"
+checks = ["envelope", "vocabulary"]
+about = "The id's sender is the envelope's fault; the vocabulary is then not checked."
+carries = ["receipt-re-after-id-sender"]

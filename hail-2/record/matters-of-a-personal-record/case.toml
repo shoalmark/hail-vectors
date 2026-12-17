@@ -1,0 +1,3 @@
+rule = "define.matter"
+checks = ["record"]
+about = "In a personal record the owner and the owner's bot each open a matter. No matter has a team there."

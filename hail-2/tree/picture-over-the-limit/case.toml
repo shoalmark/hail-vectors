@@ -1,0 +1,4 @@
+entry = "check.filing"
+fact = "filing-pictures"
+checks = ["tree"]
+about = "The picture is 65,537 bytes long: refused."

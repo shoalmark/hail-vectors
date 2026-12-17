@@ -1,0 +1,4 @@
+rule = "define.session-distinct"
+checks = ["envelope", "vocabulary"]
+about = "The session named is the sender's own."
+carries = ["start-own-session"]

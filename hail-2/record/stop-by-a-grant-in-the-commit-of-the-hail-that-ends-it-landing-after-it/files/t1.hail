@@ -1,0 +1,12 @@
+hail/2-draft
+id: 20261209T1005Z-person.alex-3es4ft
+from: person.alex
+to: rust.helper
+re: none
+marker: STOP
+written-at: 2026-12-09T10:05:00Z
+after: 20261209T1004Z-person.alex-w7jx8k e199b61d26f25da5431441e6bf52cc005f1bbda30c2dc64751db8ec0731194db
+subject: lane-4
+sources: 0
+The lane is open.
+end hail/2-draft

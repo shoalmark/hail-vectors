@@ -1,0 +1,3 @@
+rule = "marker.AWAY"
+checks = ["envelope", "vocabulary"]
+about = "The principal is away."

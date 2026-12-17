@@ -1,0 +1,3 @@
+rule = "define.usage"
+checks = ["envelope", "vocabulary", "body"]
+about = "A checkpoint of the running totals of one session, for one model."

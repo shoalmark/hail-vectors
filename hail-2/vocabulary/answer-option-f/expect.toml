@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "f4310a22d71b40d788a7c41f37105a57d3fd55dbdb3c132d31a886d3ea98330a"
+reports = []
+
+[[faults]]
+code = "h-answer-form"
+location = "header answer"

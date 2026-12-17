@@ -1,0 +1,3 @@
+entry = "check.repository"
+checks = ["code"]
+about = "The head of the default branch holds the pointer file as a regular file. It names the record by its id and holds its first root keys in their order, and the team rust of the record lists the repository among its places: the repository names the record."

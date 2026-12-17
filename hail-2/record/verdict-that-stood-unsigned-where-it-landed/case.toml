@@ -1,0 +1,4 @@
+rule = "rule.verdict"
+fact = "verdict-signed"
+checks = ["record"]
+about = "One commit brings the governing hail that names the root keys, a submission that names that governing hail in after, and a VERDICT on the submission that names neither in after. The governing hail waits for a file of a later path; the VERDICT, of an early path, lands before it: by the order of landing the record names no root keys there, the VERDICT needs no signature, and its block counts for nothing. By the turns it comes after the submission, and is a verdict on it. The rule verdict asks what the rule cover found: it stood unsigned, and is void."

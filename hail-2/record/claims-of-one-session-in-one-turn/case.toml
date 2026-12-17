@@ -1,0 +1,3 @@
+rule = "define.close-tie"
+checks = ["record"]
+about = "One commit brings two CLAIMs of one session, each of another matter, and neither names the other in after: both stand, for two hails that give a session matters are in no tie over the session. A second commit brings a RELEASE and a CLAIM of one of those matters from that session: both would change the hold of the bot on that matter. A tie: neither stands, and the session holds both matters still."

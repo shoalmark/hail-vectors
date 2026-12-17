@@ -1,0 +1,58 @@
+format = "record-1"
+inputs-sha256 = "5c86e96d818783c0fadc630141d0a72b2a3196a65957bf873f7390c9dd32674e"
+verdict = "read"
+record-id = "ddffa035788fc58fd71a5e6273456a46bd05306e0cf8db6cb955980ffa6d0037"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+matters = 2
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "ddffa035788fc58fd71a5e6273456a46bd05306e0cf8db6cb955980ffa6d0037"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "e7f5eb431b2e3720b3d5d4e05132e19da8a8eda5142fa023903fd71ae2aa3ce1"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-person.morgan-n0bp1c"
+sha256 = "8a67abc1cf3593ea62cc4ea5eedcac233a1f59e5ca5538c101b93cc3e15e47ad"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1004Z-rust.helper-w7jx8k"
+sha256 = "edf038dea6b3e621c0eb18dbfc2397afa6bef69bf5744b4037252c36bb221e22"
+result = "void"
+code = "h-matter-act"
+
+[[hail]]
+id = "20261209T1005Z-person.morgan-3es4ft"
+sha256 = "27565332dfadf5c5178788578922adac8229fe533266013a6e8e67a5c55715ca"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1006Z-rust.helper-an0bp1"
+sha256 = "359208167eb40d9168adbc59c98353b1bc64d138cd22b373d81a17e9ceae297d"
+result = "stands"
+cover = "unsigned"
+
+[[matter]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "e7f5eb431b2e3720b3d5d4e05132e19da8a8eda5142fa023903fd71ae2aa3ce1"
+name = "m1"
+title = "The lane"
+status = "open"
+team = "rust"
+serves = ["20261209T1003Z-person.morgan-n0bp1c 8a67abc1cf3593ea62cc4ea5eedcac233a1f59e5ca5538c101b93cc3e15e47ad"]
+
+[[matter]]
+id = "20261209T1003Z-person.morgan-n0bp1c"
+sha256 = "8a67abc1cf3593ea62cc4ea5eedcac233a1f59e5ca5538c101b93cc3e15e47ad"
+name = "m2"
+title = "The lane"
+status = "open"
+team = "rust"

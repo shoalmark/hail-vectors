@@ -1,0 +1,3 @@
+rule = "define.body-toml"
+checks = ["envelope", "vocabulary", "body"]
+about = "An integer beyond 64 bits with a sign."

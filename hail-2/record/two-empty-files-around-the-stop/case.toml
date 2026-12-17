@@ -1,0 +1,3 @@
+rule = "define.later-version"
+checks = ["record"]
+about = "An empty file lands and is void. A governing hail of rules-version 2 stops the reading. Then an empty file lands at another path: the same bytes, and no id in either. Each file has its own result: the second lies after the stop and is not judged."

@@ -1,0 +1,3 @@
+format = "code-1"
+inputs-sha256 = "d223d2e42de7faba51e10f5a4e18a57ca545e4dc1eab6ac2770c6dc9dd7cc103"
+verdict = "allowed"

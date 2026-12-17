@@ -1,0 +1,3 @@
+rule = "define.usage-window"
+checks = ["envelope", "vocabulary", "body"]
+about = "One end of a window alone: nothing to put in order."

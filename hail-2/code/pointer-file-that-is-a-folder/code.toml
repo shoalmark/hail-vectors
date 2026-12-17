@@ -1,0 +1,14 @@
+name = "rust"
+default-branch = "main"
+head = "h"
+
+[[commit]]
+id = "h"
+parents = []
+tree = "t"
+author = "Sam Builder <sam@builders.example>"
+committer = "Sam Builder <sam@builders.example>"
+
+[tree."t"]
+"src/lib.rs" = { kind = "file", text = "pub fn one() -> u32 { 1 }\n" }
+".hail-record.toml/inner.toml" = { kind = "file", text = "[governance]\nrecord = \"https://forge.example/example-org/org-record\"\nrecord-id = \"d70ad441fe67274efff05429d4f1822d717fd14eaf430a27361e9fb2d528545f\"\nroot-keys = [\"ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9\", \"sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIBitotetTc8KfFMuMhQjbl11nQUC1m2EooUGU6vm1NWOAAAABHNzaDo=\"]\n" }

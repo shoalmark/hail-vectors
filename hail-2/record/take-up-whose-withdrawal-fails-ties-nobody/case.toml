@@ -1,0 +1,3 @@
+rule = "define.close-tie"
+checks = ["record"]
+about = "One commit brings two take-ups of one ask. The first also names another sender's hail in supersedes, and is void for that. A hail that is void where it lands is in no tie: the second take-up stands."

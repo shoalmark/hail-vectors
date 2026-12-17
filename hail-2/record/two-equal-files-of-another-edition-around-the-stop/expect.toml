@@ -1,0 +1,28 @@
+format = "record-1"
+inputs-sha256 = "3affcfb40c07a31cf4f261446fde7be569d8026d43e1ee863b5183e1b8b1d6c8"
+verdict = "read"
+record-id = "b762bf80e1827dffbceffaa80a33f4ade615e2ca38fa67878ce25218bd3c84f5"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "b762bf80e1827dffbceffaa80a33f4ade615e2ca38fa67878ce25218bd3c84f5"
+result = "stands"
+
+[[hail]]
+path = "events/hails/2026/12/09/a-v3.txt"
+sha256 = "9bb5c0d6fca7051b3995e145354ada2f62b38b229c829c3958a96d2f5598d7d5"
+result = "not-judged"
+code = "h-unknown-form"
+
+[[hail]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "5290a51c4eb3cd979af362de333f1fa4d3d27ab4c95c959fe62f104b0d5d75a5"
+result = "not-judged"
+code = "h-rules-version-unknown"
+
+[[hail]]
+path = "events/hails/2026/12/09/z-v3.txt"
+sha256 = "9bb5c0d6fca7051b3995e145354ada2f62b38b229c829c3958a96d2f5598d7d5"
+result = "not-judged"
+code = "h-rules-version-unknown"

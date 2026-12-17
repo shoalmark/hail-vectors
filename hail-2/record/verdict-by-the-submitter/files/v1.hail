@@ -1,0 +1,21 @@
+hail/2-draft
+id: 20261209T1004Z-person.morgan-w7jx8k
+from: person.morgan
+to: person.morgan
+re: 20261209T1003Z-person.morgan-n0bp1c 791a5600ab9a8438fcd9e0732d5196575dec1c22c1dbe7b5bbacd35ccc324c1b
+marker: VERDICT
+written-at: 2026-12-09T10:04:00Z
+after: 20261209T1003Z-person.morgan-n0bp1c 791a5600ab9a8438fcd9e0732d5196575dec1c22c1dbe7b5bbacd35ccc324c1b
+matter: 20261209T1002Z-person.morgan-es4ft5 a53d458f9d82dfc37b46b099669ad3af78c8d3396665161b1c8cd93c0a202c5c
+verdict: ready
+tier: standard
+sources: 1
+[src#1] rust@1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a
+The change is at [src#1].
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAg6u9GQzqYovRS/HIAcidSGB5lIu
+K1F5RPghHfU8WSmD0AAAAEaGFpbAAAAAAAAAAGc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUx
+OQAAAED2wd99UpnmUjb5VC+LwLZ5Y3r6l6i1HG7/pb2f55rTOGiY5zRhCZ1aOVHoN2PJ+n
+FJeb/DX7YXp8vaLM4oc9UD
+-----END SSH SIGNATURE-----

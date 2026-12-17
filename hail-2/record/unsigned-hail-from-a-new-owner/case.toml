@@ -1,0 +1,3 @@
+rule = "define.governing-state"
+checks = ["record"]
+about = "The owner makes a member an owner; the new owner then governs: the sender is held against the head."

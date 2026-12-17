@@ -1,0 +1,3 @@
+rule = "define.unknown-key"
+checks = ["envelope", "vocabulary"]
+about = "A key that begins with must-: the envelope does not judge the hail, and the vocabulary is still checked."

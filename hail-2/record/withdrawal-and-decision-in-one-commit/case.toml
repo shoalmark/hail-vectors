@@ -1,0 +1,4 @@
+rule = "rule.withdrawal"
+fact = "withdrawal-no-tie"
+checks = ["record"]
+about = "One commit brings the owner's decision of an ask and a hail of the asker that withdraws the ask. Each would close it: neither stands. The owner's decision in the next commit closes it."

@@ -1,0 +1,13 @@
+format = 3
+verdict = "refuse"
+fault-count = 2
+file-sha256 = "4551d3e9f150b169b20daf58e3fe2a5deb83886bf98977000bfe1d0d7a33e76c"
+reports = []
+
+[[faults]]
+code = "h-header"
+location = "header line 3"
+
+[[faults]]
+code = "h-key-missing"
+location = "header from"

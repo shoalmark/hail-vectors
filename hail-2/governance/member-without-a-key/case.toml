@@ -1,0 +1,4 @@
+rule = "define.keys"
+checks = ["envelope", "vocabulary", "body"]
+about = "Where signing is enforced, every person but the root holder has a first key."
+carries = ["deciders/003-no-keys"]

@@ -1,0 +1,31 @@
+hail/2-draft
+id: 20261209T1003Z-person.alex-n0bp1c
+from: person.alex
+to: record
+re: none
+marker: GOVERNANCE
+written-at: 2026-12-09T10:03:00Z
+after: 20261209T1002Z-person.morgan-es4ft5 5bb06b720699f6d5661fc3c7b4db4c434a6023bfa5788774932222a8c8adc926
+supersedes: 20261209T1002Z-person.morgan-es4ft5 5bb06b720699f6d5661fc3c7b4db4c434a6023bfa5788774932222a8c8adc926
+sources: 0
+[record]
+spec = "hail/2-draft"
+rules-version = 1
+kind = "org"
+name = "Other"
+signing = "optional"
+date-depth = "day"
+[people]
+[people.morgan]
+role = "owner"
+[people.alex]
+role = "owner"
+[teams]
+[teams.org]
+org = true
+principal = "org.coordinator"
+[bots]
+[bots."org.coordinator"]
+answered-by = "org"
+role = "principal"
+end hail/2-draft

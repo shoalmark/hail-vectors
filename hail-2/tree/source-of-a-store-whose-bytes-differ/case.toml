@@ -1,0 +1,3 @@
+entry = "check.sources"
+checks = ["tree"]
+about = "The reader happens to hold files under the name of the store, and the file at that path has other bytes than the hash says. The bytes of a store are not read: allowed."

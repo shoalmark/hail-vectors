@@ -1,0 +1,66 @@
+format = "record-1"
+inputs-sha256 = "aaad9f096f21cb6701d321c5cbd877ae45364d10355d287211362f8411286eae"
+verdict = "read"
+record-id = "b4749c4d2e8ccef9d688563d9a1ca94055d8ccf6e91b6b70e198bdb0d79a94d6"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+matters = 2
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "b4749c4d2e8ccef9d688563d9a1ca94055d8ccf6e91b6b70e198bdb0d79a94d6"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "c7acdcfd913ad63a21a88457b715d1d387247e88707bfc749d5d2bc483b10d44"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-person.morgan-n0bp1c"
+sha256 = "c521bbb4c8e21e1084a5aa7f7b3662a0156590115b12986ebb8fa21983d1fdd0"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1004Z-rust.planner-w7jx8k"
+sha256 = "9520b5f8b7d7cf1208609f3e2175ade0cc5bb0b5a18acf277efe000889955f47"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1005Z-rust.planner-3es4ft"
+sha256 = "0e7ec46a39b36690731da4e16f97afe8c798bf12fac1e2bbd461a1c6959b1312"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1006Z-rust.helper-an0bp1"
+sha256 = "165e9dd091460d29351bcbe214223c6edb69866d72452a672707f42e50ddb0d6"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1007Z-rust.helper-hw7jx8"
+sha256 = "52ee1a8905e4e522dcc3cb1e2264fc86fe25b5c64a71a7d50c764fb53186cf01"
+result = "void"
+code = "h-matter-act"
+
+[[matter]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "c7acdcfd913ad63a21a88457b715d1d387247e88707bfc749d5d2bc483b10d44"
+name = "lane-2"
+title = "Another title"
+status = "open"
+team = "rust"
+parent = "20261209T1003Z-person.morgan-n0bp1c c521bbb4c8e21e1084a5aa7f7b3662a0156590115b12986ebb8fa21983d1fdd0"
+serves = ["20261209T1003Z-person.morgan-n0bp1c c521bbb4c8e21e1084a5aa7f7b3662a0156590115b12986ebb8fa21983d1fdd0"]
+tags = ["urgent", "late"]
+
+[[matter]]
+id = "20261209T1003Z-person.morgan-n0bp1c"
+sha256 = "c521bbb4c8e21e1084a5aa7f7b3662a0156590115b12986ebb8fa21983d1fdd0"
+name = "yard"
+title = "The lane"
+status = "open"
+team = "rust"

@@ -1,0 +1,3 @@
+rule = "define.identities"
+checks = ["envelope", "vocabulary", "body"]
+about = "A channel with optional signing and no root keys lists an identity for its host, two for a member and one for the member's bot. An identity is no key: it stands where the record names no root keys, and in every kind of record."

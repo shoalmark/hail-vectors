@@ -1,0 +1,4 @@
+entry = "define.merge-trailers"
+fact = "merge-trailers"
+checks = ["code"]
+about = "The trailer Hail-Head is there and holds nothing: refused."

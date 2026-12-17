@@ -1,0 +1,13 @@
+hail/2-draft
+id: 20261209T1005Z-person.morgan-3es4ft
+from: person.morgan
+to: rust.helper, rust.builder
+re: none
+marker: STOP
+written-at: 2026-12-09T10:05:00Z
+after: 20261209T1004Z-person.morgan-w7jx8k 898d395ed0f323305721199ab8b4ab77fef485bd3d83e67d22923f2ce827471b
+supersedes: 20261209T1004Z-person.morgan-w7jx8k 898d395ed0f323305721199ab8b4ab77fef485bd3d83e67d22923f2ce827471b
+subject: lane-4
+sources: 0
+The lane is open.
+end hail/2-draft

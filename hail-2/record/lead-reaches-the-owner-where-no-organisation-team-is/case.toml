@@ -1,0 +1,5 @@
+rule = "define.holds-owner"
+checks = ["record"]
+about = "The record has no organisation's team. Every lead reaches the owner itself; a bot that is no lead does not."
+carries = ["grants/039-owner-lead-no-org", "grants/052-lead-hail-owner-no-org"]
+changed = "The roster answered such a question at a gate, for one filing. In hail/2 replay asks it of no ordinary hail: the tool that sends and a reader ask it by the same entry, and a case asks it at the end of its record."

@@ -1,0 +1,13 @@
+format = 3
+verdict = "refuse"
+fault-count = 2
+file-sha256 = "e308025f15fef61d8e24453ca4b2c08bfbc8d6e2a859a05f2b7ce1658d449ee9"
+reports = []
+
+[[faults]]
+code = "h-gov-value"
+location = "body people"
+
+[[faults]]
+code = "h-gov-key"
+location = "body people/alex/color"

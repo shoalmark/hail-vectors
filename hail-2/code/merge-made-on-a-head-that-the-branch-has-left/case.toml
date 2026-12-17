@@ -1,0 +1,4 @@
+entry = "define.merge-parents"
+fact = "merge-parents"
+checks = ["code"]
+about = "The branch has moved on by one commit since the merge was made. The first parent of the merge commit is not the head that the branch would move from: refused, and the merger makes the merge again."

@@ -1,0 +1,4 @@
+entry = "check.sources"
+fact = "source-hash"
+checks = ["tree"]
+about = "The source names a whole file by the hash of the bytes it has at the next commit: refused."

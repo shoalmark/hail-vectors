@@ -1,0 +1,4 @@
+rule = "rule.genesis"
+fact = "genesis-form"
+checks = ["record"]
+about = "The first hail holds a key the body does not have: its own reading fails, and so the record has no first hail."

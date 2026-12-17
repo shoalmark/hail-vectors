@@ -1,0 +1,3 @@
+entry = "define.session-started-by"
+checks = ["code"]
+about = "The principal of the organisation's team holds a grant of bot.wake and started the session of the reviewer. It neither submitted the change nor wrote a commit of it: allowed."

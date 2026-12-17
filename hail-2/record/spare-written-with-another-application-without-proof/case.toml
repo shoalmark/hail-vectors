@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "root-keys-proven"
+checks = ["record"]
+about = "The next governing hail writes the spare, a security key, with another application, and only the root key signs. A key as written anew is proven anew."

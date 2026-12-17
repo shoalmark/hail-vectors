@@ -1,0 +1,4 @@
+rule = "rule.start"
+fact = "start-new"
+checks = ["record"]
+about = "A bot has room for two sessions, and one runs. A START of the value that runs is void: a value names one session of a bot, once."

@@ -1,0 +1,31 @@
+format = "record-1"
+inputs-sha256 = "38444ffe26a6503e113004957a2119c56e5912b6f89dc9e707df915800524c88"
+verdict = "read"
+record-id = "136d4d03b572463fb154c09200af809b4f7bef6d409a92b6504e3fee460fc095"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+matters = 1
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "136d4d03b572463fb154c09200af809b4f7bef6d409a92b6504e3fee460fc095"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-rust.planner-es4ft5"
+sha256 = "a65fcae9bb93e64acb310eace63ff4c71018b14d5a9de1b19aa5a4e0b25f278e"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-rust.helper-n0bp1c"
+sha256 = "2055f63ee1ffeccb4f8d2c2f61258189b6379e9a730816a7a52456e07a22ba69"
+result = "stands"
+cover = "unsigned"
+
+[[matter]]
+id = "20261209T1002Z-rust.planner-es4ft5"
+sha256 = "a65fcae9bb93e64acb310eace63ff4c71018b14d5a9de1b19aa5a4e0b25f278e"
+name = "m1"
+title = "The lane"
+status = "open"
+team = "rust"

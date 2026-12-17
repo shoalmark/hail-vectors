@@ -1,0 +1,3 @@
+rule = "define.holds"
+checks = ["record"]
+about = "A channel. A bot whose entry carries no grants hails and answers everybody of the channel, and warns them, a person too. So does a person of the channel. A bot whose entry carries grants holds what they give and no more: it warns nobody. A person stops the bot that answers to them, and nobody else's. Nobody of a channel holds hail.owner: a channel has no owner."

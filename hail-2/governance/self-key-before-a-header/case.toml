@@ -1,0 +1,3 @@
+rule = "define.boundary"
+checks = ["envelope", "vocabulary", "body"]
+about = "A key written with full stops and no header before it: laid after the record's part, it would fall into that part's last table."

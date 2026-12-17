@@ -1,0 +1,37 @@
+complete = true
+
+[[commit]]
+id = "c1"
+
+[[commit.adds]]
+path = "events/governance/2026/12/09/20261209T1001Z-person.morgan-7jx8ky.txt"
+file = "files/g0.hail"
+
+[[commit]]
+id = "c2"
+
+[[commit.adds]]
+path = "events/hails/2026/12/09/20261209T1002Z-rust.planner-es4ft5.txt"
+file = "files/q1.hail"
+
+[[commit]]
+id = "c3"
+
+[[commit.adds]]
+path = "events/hails/2026/12/09/20261209T1003Z-person.alex-n0bp1c.txt"
+file = "files/d0.hail"
+
+[[commit]]
+id = "c4"
+
+[[commit.adds]]
+path = "events/hails/2026/12/09/20261209T1004Z-person.morgan-w7jx8k.txt"
+file = "files/h1.hail"
+
+[[commit.adds]]
+path = "events/governance/2026/12/09/20261209T1005Z-person.morgan-3es4ft.txt"
+file = "files/g1.hail"
+
+[[commit.adds]]
+path = "events/hails/2026/12/09/20261209T1006Z-person.morgan-an0bp1.txt"
+file = "files/h2.hail"

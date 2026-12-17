@@ -1,0 +1,70 @@
+format = "record-1"
+inputs-sha256 = "7e522048a44692041cb98975be7e9ace1326f6cd5b178b9434c84e2b49792256"
+verdict = "read"
+record-id = "6ca1841e5e0207aad29eac60a57d2b206ec3870a6e4b3942ac20924eb3e13561"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+sessions = 3
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "6ca1841e5e0207aad29eac60a57d2b206ec3870a6e4b3942ac20924eb3e13561"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "24f71300e64c8ec2354f497cf6f6319cfe6e43885c64b245cec8e3f5d1a1d834"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-rust.planner-n0bp1c"
+sha256 = "308cac600df66fbb13018116861b81a7ab348c55b8b26aeb5759864deb8a21e1"
+result = "void"
+code = "h-session-tie"
+by = "20261209T1004Z-rust.planner-w7jx8k"
+
+[[hail]]
+id = "20261209T1004Z-rust.planner-w7jx8k"
+sha256 = "0ebd345e8d12edfeec5d60f7a8d133c965ff312d468053ae0ee2f3cd834775b3"
+result = "void"
+code = "h-session-tie"
+by = "20261209T1003Z-rust.planner-n0bp1c"
+
+[[hail]]
+id = "20261209T1005Z-rust.planner-3es4ft"
+sha256 = "da049b7531cad8def2df9a1bf8a4634d04bdcbd530d30a944a97d2b2cfa6a931"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1006Z-rust.planner-an0bp1"
+sha256 = "ac226922ed4f8d4d36d9bd73cc338de44c0b8b79fa3f3917229b444c8697a73c"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1007Z-rust.planner-hw7jx8"
+sha256 = "38b8f4ac753b468a280a26ee2ea6709353f49d0176277df63abc61af3c63dfe6"
+result = "stands"
+cover = "unsigned"
+
+[[session]]
+bot = "rust.helper"
+session = "sess-h3"
+id = "20261209T1005Z-rust.planner-3es4ft"
+sha256 = "da049b7531cad8def2df9a1bf8a4634d04bdcbd530d30a944a97d2b2cfa6a931"
+holds = []
+
+[[session]]
+bot = "rust.helper"
+session = "sess-h4"
+id = "20261209T1006Z-rust.planner-an0bp1"
+sha256 = "ac226922ed4f8d4d36d9bd73cc338de44c0b8b79fa3f3917229b444c8697a73c"
+holds = []
+
+[[session]]
+bot = "rust.builder"
+session = "sess-b1"
+id = "20261209T1007Z-rust.planner-hw7jx8"
+sha256 = "38b8f4ac753b468a280a26ee2ea6709353f49d0176277df63abc61af3c63dfe6"
+holds = []

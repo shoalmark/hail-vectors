@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "abb2676157de51ee705411933cd193211723c4b8670a7e25c53554c4cf99f141"
+reports = []
+
+[[faults]]
+code = "h-gov-value"
+location = "body teams/rust/critical-paths"

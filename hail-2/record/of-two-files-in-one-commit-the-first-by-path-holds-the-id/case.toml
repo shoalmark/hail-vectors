@@ -1,0 +1,3 @@
+rule = "define.lands-once"
+checks = ["record"]
+about = "One commit brings two files that state one id and hold other texts, each rightly signed. The second lies at the path with the day of the id, the first at the path with the month alone, which comes later in the order of paths: the second holds the id and stands, and the first is void. The hash of the hail that stands says which of the two it is."

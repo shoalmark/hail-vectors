@@ -1,0 +1,3 @@
+rule = "define.owed-closes"
+checks = ["record"]
+about = "Three asks to the owner each ask for a receipt too. The first expires: nothing is owed for it. The owner receipts the second, and it expires then. For the third the owners owe the receipt and the decision."

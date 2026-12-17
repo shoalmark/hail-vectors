@@ -1,0 +1,3 @@
+rule = "rule.governance"
+checks = ["record"]
+about = "The hail that revokes a key names a hail in its cut that is one of its parents."

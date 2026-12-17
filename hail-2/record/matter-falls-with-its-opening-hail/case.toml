@@ -1,0 +1,4 @@
+rule = "define.matters-there"
+fact = "matter-new"
+checks = ["record"]
+about = "A member opens one matter with a key of their own and one with the first key, and closes the second with the key of their own. While the first matter is there, the lead may not open another under its name. Then the key of the member's own is revoked. The opening hail of the first matter falls, and with it the matter: its name is free, and the lead opens a matter under it; a hail of the fallen matter is of nothing. The closing of the second matter falls too, and that matter is open. The opening hail that was void for the name stays void. So does a hail that the member signed with the revoked key and that named a matter which was not there: it was void where it landed, for that."

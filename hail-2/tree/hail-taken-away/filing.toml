@@ -1,0 +1,7 @@
+by = "person.alex"
+
+[[commit]]
+id = "f1"
+
+[[commit.removes]]
+path = "events/hails/2026/12/09/20261209T1002Z-person.alex-es4ft5.txt"

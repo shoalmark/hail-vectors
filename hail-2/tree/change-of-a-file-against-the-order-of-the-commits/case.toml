@@ -1,0 +1,4 @@
+entry = "check.sources"
+fact = "source-ancestry"
+checks = ["tree"]
+about = "The source names the change of one file from a commit to its parent: refused, as for the change of a whole tree."

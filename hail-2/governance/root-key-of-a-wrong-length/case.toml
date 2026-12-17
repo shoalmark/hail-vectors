@@ -1,0 +1,4 @@
+rule = "define.public-key"
+checks = ["envelope", "vocabulary", "body"]
+about = "The same in a root key."
+carries = ["syntax/051-ed25519-declared-length"]

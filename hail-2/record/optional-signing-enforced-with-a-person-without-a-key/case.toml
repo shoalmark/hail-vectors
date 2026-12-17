@@ -1,0 +1,3 @@
+rule = "define.own-reading"
+checks = ["record"]
+about = "A hail enforces signing while a member and a lead have no key: its own reading refuses it, and signing stays optional."

@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "462b717dc7f71b7052d0d3677e4492b0d687afa1de67c9c92f5d18d100f04db6"
+reports = []
+
+[[faults]]
+code = "h-hash-form"
+location = "body kinds/planner/definition/sha256"

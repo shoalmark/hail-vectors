@@ -1,0 +1,5 @@
+rule = "slot.marker"
+checks = ["envelope"]
+about = "A marker is written in upper case."
+carries = ["marker-defined-information-case", "marker-defined-stop-case", "marker-reserved-decision-case", "marker-unknown-mixed-case"]
+changed = "hail/1 read an unknown word in mixed case as INFORMATION; in hail/2 no marker has a lower-case letter."

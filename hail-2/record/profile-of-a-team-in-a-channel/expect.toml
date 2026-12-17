@@ -1,0 +1,18 @@
+format = "record-1"
+inputs-sha256 = "a80f0fb764de8a16e469a577289ed0bfdb2f6446f099131258b99fc8adf60fc2"
+verdict = "read"
+record-id = "1318ac7cbacbe0896279e5411688e5e8bf9078e3d736a371f9ad98352c516352"
+head = "20261209T1001Z-person.ana-7jx8ky"
+
+[[hail]]
+id = "20261209T1001Z-person.ana-7jx8ky"
+sha256 = "1318ac7cbacbe0896279e5411688e5e8bf9078e3d736a371f9ad98352c516352"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.ana-es4ft5"
+sha256 = "bb9ad8b0d19f992009eccb06ab3aecf97aaa3e87ae9f9e7569f2119eef55b89f"
+result = "void"
+code = "h-profile"
+
+[profiles]

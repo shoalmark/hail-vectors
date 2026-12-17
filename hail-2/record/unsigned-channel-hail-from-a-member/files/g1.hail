@@ -1,0 +1,31 @@
+hail/2-draft
+id: 20261209T1002Z-person.bob-es4ft5
+from: person.bob
+to: record
+re: none
+marker: GOVERNANCE
+written-at: 2026-12-09T10:02:00Z
+after: 20261209T1001Z-person.ana-7jx8ky 1318ac7cbacbe0896279e5411688e5e8bf9078e3d736a371f9ad98352c516352
+supersedes: 20261209T1001Z-person.ana-7jx8ky 1318ac7cbacbe0896279e5411688e5e8bf9078e3d736a371f9ad98352c516352
+sources: 0
+[record]
+spec = "hail/2-draft"
+rules-version = 1
+kind = "channel"
+name = "Other"
+signing = "optional"
+date-depth = "day"
+[people]
+[people.ana]
+standing = "host"
+[people.bob]
+standing = "member"
+origin = "Example org"
+[people.carol]
+standing = "collaborator"
+matters = ["20261209T1010Z-person.bob-p5q6r7 5555555555555555555555555555555555555555555555555555555555555555"]
+ends = "2026-12-31T00:00:00Z"
+[bots]
+[bots."rust.planner"]
+answered-by = "person.bob"
+end hail/2-draft

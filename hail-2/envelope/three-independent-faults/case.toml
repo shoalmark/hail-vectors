@@ -1,0 +1,4 @@
+rule = "define.citation"
+checks = ["envelope"]
+about = "Three faults that do not depend on one another are all given, in the order of the file."
+carries = ["edition-3/three-independent-faults"]

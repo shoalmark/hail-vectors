@@ -1,0 +1,4 @@
+rule = "define.member-scope"
+checks = ["envelope", "vocabulary", "body"]
+about = "A person oversees themselves."
+carries = ["deciders/010-sees-self"]

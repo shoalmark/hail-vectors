@@ -1,0 +1,3 @@
+rule = "define.cover-falls"
+checks = ["record"]
+about = "Two keys of the member sign a hail. The first revocation takes one signature, and the hail stands by the other. The second takes the other: the hail falls, and the hail that made it fall is the second. The member's own hail, signed with the first key alone, falls there too."

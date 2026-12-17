@@ -1,0 +1,3 @@
+rule = "define.merge-claim"
+checks = ["record"]
+about = "One commit brings a verdict and a WILCO that names it in re and not in after. The WILCO is of the verdict's turn and finds no verdict: it claims no merge and stands as any receipt."

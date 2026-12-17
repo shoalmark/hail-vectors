@@ -1,0 +1,25 @@
+hail/2-draft
+id: 20261209T1100Z-person.morgan-s8t9v2
+from: person.morgan
+to: record
+re: none
+marker: GOVERNANCE
+written-at: 2026-12-09T11:00:00Z
+after: 20261209T1010Z-person.bob-p5q6r7 5555555555555555555555555555555555555555555555555555555555555555
+sources: 0
+[record]
+spec = "hail/2-draft"
+rules-version = 1
+kind = "personal"
+name = "Morgan"
+signing = "optional"
+date-depth = "month"
+[people]
+[people.morgan]
+role = "owner"
+[people.alex]
+role = "member"
+[bots]
+[bots."morgan.helper"]
+answered-by = "person.morgan"
+end hail/2-draft

@@ -1,0 +1,3 @@
+rule = "define.lands-once"
+checks = ["record"]
+about = "A governing hail of rules-version 2 would stop the reading. This one states the id of the first hail: it counts for nothing, and the hail after it is judged."

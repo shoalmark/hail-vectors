@@ -1,0 +1,3 @@
+rule = "define.once"
+checks = ["envelope", "vocabulary"]
+about = "The rule of options says nothing where the kind is unknown; an option twice is still a key twice."

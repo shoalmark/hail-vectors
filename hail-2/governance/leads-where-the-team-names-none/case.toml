@@ -1,0 +1,3 @@
+rule = "define.team-head"
+checks = ["envelope", "vocabulary", "body"]
+about = "No lead is named and two bots say lead: which of them the team would name is not known, so the key that is missing is the one fault."

@@ -1,0 +1,4 @@
+rule = "rule.forced-end"
+fact = "forced-stop"
+checks = ["record"]
+about = "A session holds a matter of another record. The owner stops its bot, and the subject of the STOP is plain words with a slash in them. A FORCED END of the session that names this STOP is void: the STOP is over nothing that the session holds. And the DONE of another session of the bot closes what the bot owes for the STOP: no session holds its subject. The owner then stops the bot over the matter of the other record, written as the CLAIM wrote it: the FORCED END that names this STOP stands."

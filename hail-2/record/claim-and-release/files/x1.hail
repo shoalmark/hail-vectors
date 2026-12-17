@@ -1,0 +1,14 @@
+hail/2-draft
+id: 20261209T1006Z-rust.builder-an0bp1
+from: rust.builder sess-b1
+to: org.coordinator
+re: none
+marker: RELEASE
+written-at: 2026-12-09T10:06:00Z
+after: 20261209T1003Z-person.morgan-n0bp1c 65f53ec70a1f84c36f6116d8a226b6724759e248b0b81163a365fd67e3d180dd
+matter: 20261209T1003Z-person.morgan-n0bp1c 65f53ec70a1f84c36f6116d8a226b6724759e248b0b81163a365fd67e3d180dd
+bot: rust.builder
+session: sess-b1
+sources: 0
+Noted.
+end hail/2-draft

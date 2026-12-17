@@ -1,0 +1,3 @@
+rule = "define.names-void"
+checks = ["record"]
+about = "A bot that may merge claimed the merge. Then its key is revoked and the claim falls: it is not there for what lands after its fall. The owner's claim on the same verdict finds no claim on the submission, and stands."

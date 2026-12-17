@@ -1,0 +1,4 @@
+rule = "define.member-scope"
+checks = ["envelope", "vocabulary", "body"]
+about = "An overseer the record does not have."
+carries = ["deciders/011-sees-undeclared"]

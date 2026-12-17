@@ -1,0 +1,3 @@
+rule = "define.to-all"
+checks = ["envelope", "vocabulary"]
+about = "A marker no file names is read as INFORMATION, and goes to everybody as that does."

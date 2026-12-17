@@ -1,0 +1,4 @@
+rule = "define.asks-there"
+fact = "decision-decider"
+checks = ["record"]
+about = "One commit brings a plain hail; the owner's DECISION with talk, which names it in after and is of the second turn; and a member's take-up of the ask, of the first turn, whose file lies after the owner's. The take-up comes first, by its turn, and the owner's talk ends it. In the next commit the member decides the ask: for that hail too the earlier commit is taken turn by turn, so the ask is in nobody's hands and the decision is void."

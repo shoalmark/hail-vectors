@@ -1,0 +1,4 @@
+rule = "rule.profile"
+fact = "profile-by"
+checks = ["record"]
+about = "An owner sends a profile for a team that the governing state does not list: void."

@@ -1,0 +1,6 @@
+format = "code-1"
+inputs-sha256 = "8e265876abe186ac4b872effee084ac905920de0ca5be301554d5456bf9aa7c7"
+verdict = "refused"
+check = "merge"
+fact = "merge-skills"
+code = "h-skill-folder"

@@ -1,0 +1,13 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "7ff09fb6ada1b7f007443062c0e42fe23e64e0dc5802ab78e6a2365cf133ab3e"
+reports = []
+
+[[faults]]
+code = "h-clarify-order"
+location = "header clarify"
+
+[[not-judged]]
+code = "h-scope-unassigned"
+location = "header clarify"

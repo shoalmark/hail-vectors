@@ -1,0 +1,4 @@
+entry = "check.filing"
+fact = "filing-named-in-after"
+checks = ["tree"]
+about = "An owner brings one commit with a REDACTION that takes a picture, a profile of the owner that names that picture, and the picture. The profile lands after the REDACTION and does not name it in after: refused. Every other hail of a commit leans on its REDACTION."

@@ -1,0 +1,4 @@
+rule = "rule.forced-end"
+fact = "forced-may"
+checks = ["record"]
+about = "A session runs and holds no matter. A FORCED END from a bot that may not stop its bot is void. One from the lead, which holds a grant of hail.stop over its team, that names a STOP is void: where nothing is held, no STOP is named. One that names none stands: the session is ended."

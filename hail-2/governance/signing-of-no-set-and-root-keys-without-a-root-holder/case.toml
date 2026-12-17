@@ -1,0 +1,3 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "Signing is faulted and root keys are written: whatever the signing is, the record names them, and their holder is needed."

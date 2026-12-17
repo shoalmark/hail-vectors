@@ -1,0 +1,10 @@
+[[repository]]
+name = "docs"
+
+[[repository.commit]]
+id = "1111111111111111111111111111111111111111"
+parents = []
+tree = "t1"
+
+[repository.tree.t1]
+"a.md" = { kind = "file", text = "A.\n" }

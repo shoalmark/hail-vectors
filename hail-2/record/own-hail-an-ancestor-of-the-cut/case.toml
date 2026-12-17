@@ -1,0 +1,3 @@
+rule = "define.revocation"
+checks = ["record"]
+about = "The cut names a later hail, whose ancestor the signed hail is: kept."

@@ -1,0 +1,3 @@
+rule = "define.lands-once"
+checks = ["record"]
+about = "A second hail of the same sender states the id of the first and holds another text, rightly signed: void, whatever it holds."

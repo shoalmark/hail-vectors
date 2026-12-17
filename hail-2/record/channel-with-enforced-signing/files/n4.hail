@@ -1,0 +1,17 @@
+hail/2-draft
+id: 20261209T1005Z-rust.planner-3es4ft
+from: rust.planner sess-1
+to: person.ana
+re: none
+marker: INFORMATION
+written-at: 2026-12-09T10:05:00Z
+after: 20261209T1001Z-person.ana-7jx8ky d7b21110208f42c0e5aa2ad93d6d2951527917e6559caf1b2e035cb835fcf86d
+sources: 0
+The lane is open.
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgU7n8HSm93fcrBTkyt+RJsXFRPW
+5jxktYmD4VtkSu4F0AAAAEaGFpbAAAAAAAAAAGc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUx
+OQAAAECi1aLpBRJl/B1odtOwznQfe3iKivmOwb4T95ozgVBS/cxZqJ0fd/f5X0ooS1bJMU
+cc75gUSPL1K+ejTPyBlSII
+-----END SSH SIGNATURE-----

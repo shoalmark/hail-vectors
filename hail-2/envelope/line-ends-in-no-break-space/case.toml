@@ -1,0 +1,3 @@
+rule = "define.canonical"
+checks = ["envelope"]
+about = "A line that ends in U+00A0: only the space U+0020 may not end a line."

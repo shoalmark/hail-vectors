@@ -1,0 +1,6 @@
+rule = "rule.verdict"
+fact = "verdict-by"
+checks = ["record"]
+about = "A member who is no owner says ready to a submission. An owner reviews by rule; a member does not: void."
+carries = ["merges/045-decider-tag"]
+changed = "The roster let no decider sign a verdict tag. In hail/2 an owner reviews by rule and a member does not."

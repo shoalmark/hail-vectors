@@ -1,0 +1,3 @@
+entry = "check.checkpoints"
+checks = ["tree"]
+about = "The second profile is redacted: the first is the profile again, and the tree holds its body: allowed."

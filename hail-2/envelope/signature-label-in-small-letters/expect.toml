@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "c10517f781cba2f5bcd9b8fb9049747d4efee47bc6c27fb1bed6588eda245c89"
+reports = []
+
+[[faults]]
+code = "h-frame"
+location = "after frame"

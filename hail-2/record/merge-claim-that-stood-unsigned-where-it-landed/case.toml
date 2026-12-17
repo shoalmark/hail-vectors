@@ -1,0 +1,4 @@
+rule = "rule.merge-claim"
+fact = "merge-claim-signed"
+checks = ["record"]
+about = "The same commit, with a ready on the submission, and a WILCO of the owner that names the verdict in re and not in after. The WILCO, of an early path, lands before the governing hail that names the root keys: it needs no signature there and stands unsigned, whatever block it carries. By the turns it comes after the verdict and claims the merge. The rule merge-claim asks what the rule cover found: void."

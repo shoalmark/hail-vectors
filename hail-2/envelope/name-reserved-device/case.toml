@@ -1,0 +1,3 @@
+rule = "define.reserved"
+checks = ["envelope"]
+about = "con, a device name of Windows, as the home of a bot."

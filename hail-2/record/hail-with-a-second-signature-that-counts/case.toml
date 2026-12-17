@@ -1,0 +1,3 @@
+rule = "define.cover-falls"
+checks = ["record"]
+about = "The first hail is signed with the first key too. The own key is revoked: the hail stands by the signature that still counts."

@@ -1,0 +1,3 @@
+rule = "define.proof-of-possession"
+checks = ["record"]
+about = "The root holder adds a spare: the root key signs and the spare proves itself."

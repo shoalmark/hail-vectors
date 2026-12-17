@@ -1,0 +1,4 @@
+entry = "define.pointer-record"
+fact = "pointer-record"
+checks = ["code"]
+about = "The pointer file holds two keys, none twice: the first root key, and the second under another application than the record writes for it. The first root keys are compared each as it is written, with its application: these are not the keys of the record: refused."

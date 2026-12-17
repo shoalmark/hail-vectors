@@ -1,0 +1,3 @@
+rule = "define.landing"
+checks = ["record"]
+about = "The person's hail names the governing hail of its commit in after, and so lands after it."

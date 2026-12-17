@@ -1,0 +1,4 @@
+rule = "rule.matter"
+fact = "matter-act"
+checks = ["record"]
+about = "Who may open a matter may tag it on the opening hail, but not with security. That tag is set by one who may change the matter, here a lead with matter.triage, or by the principal of the audit team, on any matter. The audit team's principal sets no other tag. The organisation's principal names security, which the matter bears, and a new tag: it holds no grant, and the new tag is the fault."

@@ -1,0 +1,4 @@
+rule = "define.identities"
+checks = ["envelope", "vocabulary", "body"]
+about = "One identity on two bots."
+carries = ["grants/014-identity-two-bots"]

@@ -1,0 +1,3 @@
+rule = "define.matter-does"
+checks = ["record"]
+about = "A matter's parent fell with the key that had opened it, and the matter kept a parent that is not there. The lead says none: the word names no matter, so nothing is asked to be there, and the matter has no parent."

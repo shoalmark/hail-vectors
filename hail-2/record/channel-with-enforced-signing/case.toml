@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "A channel with enforced signing. The host signs with a root key, a member and a collaborator with their first keys, and the member's bot with its own key. The member's key does not cover the bot's hail, and a hail without a block is void."

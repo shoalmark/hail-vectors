@@ -1,0 +1,4 @@
+rule = "rule.redaction"
+fact = "redaction-names"
+checks = ["record"]
+about = "A REDACTION names the path of a picture and beside it another hash than the one in that path: void."

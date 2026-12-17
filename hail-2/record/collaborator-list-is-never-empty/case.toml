@@ -1,0 +1,4 @@
+rule = "rule.matter"
+fact = "collaborator-scope"
+checks = ["record"]
+about = "The host takes a collaborator in for no named matters, and then files a governing hail that gives the collaborator an empty list. That hail is void by its own reading, the first stays the head, and the collaborator is held to nothing. A governing hail with one matter in the list stands, and from there a hail of the collaborator without matter is void."

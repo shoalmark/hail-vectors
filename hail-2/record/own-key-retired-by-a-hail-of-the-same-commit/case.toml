@@ -1,0 +1,4 @@
+rule = "rule.self"
+fact = "self-keys-not-ended"
+checks = ["record"]
+about = "In one commit: an unsigned hail of a person, a governing hail that lists a key as retired, and a hail of the person that takes that key. The governing hail lands first."

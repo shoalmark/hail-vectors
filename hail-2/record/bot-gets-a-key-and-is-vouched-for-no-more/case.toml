@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "A bot is vouched for; then a governing hail gives it a signing key. What was vouched for stands. After it the filer's signature no longer covers the bot's hail, and the bot's own does."

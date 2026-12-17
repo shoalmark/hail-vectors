@@ -1,0 +1,3 @@
+rule = "define.has-cover"
+checks = ["record"]
+about = "A bot whose home is a person has no filer. Without a key it is heard unsigned; the key of the person it answers to covers no hail of it."

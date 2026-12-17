@@ -1,0 +1,3 @@
+rule = "define.later-version"
+checks = ["record"]
+about = "A governing hail states rules-version 2. The hail that landed before it stands. The hail after it is not judged, with the cause of the governing hail."

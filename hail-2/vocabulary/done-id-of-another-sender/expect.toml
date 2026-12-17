@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "17ef361c60f8f60bfebf01255ad990d23323cb82ae5e62bf880b466b57b633e8"
+reports = ["vocabulary-not-checked"]
+
+[[faults]]
+code = "h-id-sender"
+location = "header id"

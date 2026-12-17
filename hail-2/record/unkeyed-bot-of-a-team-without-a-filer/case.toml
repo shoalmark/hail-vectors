@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "A team names a lead and no filer. Its lead signs the hail of the team's bot without a key, and then the filer of another team does: nobody vouches for this bot."

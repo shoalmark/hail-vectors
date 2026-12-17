@@ -1,0 +1,11 @@
+hail/2-draft
+id: 20261209T1003Z-person.carol-n0bp1c
+from: person.carol
+to: person.bob
+re: 20261209T1002Z-rust.planner-es4ft5 cca9035298288362cba7d5dfd31af237d55411e8d42537a3f07f47dd87027a59
+marker: EXPIRE
+written-at: 2026-12-09T10:03:00Z
+after: 20261209T1002Z-rust.planner-es4ft5 cca9035298288362cba7d5dfd31af237d55411e8d42537a3f07f47dd87027a59
+sources: 0
+Nobody acted in time.
+end hail/2-draft

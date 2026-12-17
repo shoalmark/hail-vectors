@@ -1,0 +1,3 @@
+entry = "check.filing"
+checks = ["tree"]
+about = "The owner brings a governing hail and changes hail.toml to its body: allowed."

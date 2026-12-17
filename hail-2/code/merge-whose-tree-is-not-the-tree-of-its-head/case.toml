@@ -1,0 +1,4 @@
+entry = "define.merge-tree"
+fact = "merge-tree"
+checks = ["code"]
+about = "The tree of the merge commit holds a file that the tree of W does not hold: what was reviewed is not what lands. Refused."

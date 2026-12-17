@@ -1,0 +1,3 @@
+rule = "define.tombstone"
+checks = ["record"]
+about = "A hail is redacted, and a later commit turns its file into its tombstone: that path is not named. A commit after that changes the tombstone into a file of the same form with other after lines. The tombstone of a hail is one sequence of bytes: the second change is named among the paths that were changed."

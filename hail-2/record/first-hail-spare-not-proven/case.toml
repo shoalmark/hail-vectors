@@ -1,0 +1,4 @@
+rule = "rule.genesis"
+fact = "genesis-signed"
+checks = ["record"]
+about = "The root key signs; the spare does not: a root key nobody has shown to work."

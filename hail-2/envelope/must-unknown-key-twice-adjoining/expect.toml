@@ -1,0 +1,9 @@
+format = 3
+verdict = "not-judged"
+fault-count = 0
+file-sha256 = "a408cc29acdf0d7edc06c8bcf344b55d01522a56e13fa2c1cb721e9f1836c6e8"
+reports = []
+
+[[not-judged]]
+code = "h-must-unknown"
+location = "header must-x"

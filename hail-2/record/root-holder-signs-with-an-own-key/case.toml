@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "root-signed"
+checks = ["record"]
+about = "The root holder has given themself a key for every namespace and signs a governing hail with it: only a root key governs."

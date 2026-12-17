@@ -1,0 +1,895 @@
+# The roster cases sorted to stage 2, and the case of hail/2 that carries each. Written by make_body_cases.py.
+source = "sealanes-tests at a9f9ac1"
+
+[case."deciders/001-identity-bare"]
+manifest-sha256 = "863e8907ab65bf09def2f925774e2e924195a34ef6aaed068b0b24a3a172f54d"
+roster = "accept/ok"
+status = "carried"
+to = ["governance/org-governance"]
+
+[case."deciders/002-identity-unsigned"]
+manifest-sha256 = "849c543f11f7b0bf9e98f15f193a322f653ba0fa2d84f95fb5f78e21c166353b"
+roster = "refuse/core-value"
+status = "carried"
+to = ["governance/identities-as-tables"]
+
+[case."deciders/003-no-keys"]
+manifest-sha256 = "59285d0be71c7a1dedb2ce434e5513ca1e32975e587796e210d1abf966bc031b"
+roster = "refuse/core-required"
+status = "carried"
+to = ["governance/member-without-a-key"]
+
+[case."deciders/004-identity-bot"]
+manifest-sha256 = "0893112fd374e0ca38af74ff1ac55978412b2d372755b9c357d08e584c9382ab"
+roster = "refuse/identity-duplicate"
+status = "carried"
+to = ["governance/identity-of-a-bot-on-a-person"]
+
+[case."deciders/005-identity-owner"]
+manifest-sha256 = "35cb491ad4b4381294a7c2e7d34f7a69fe92fa957432d6dfcba1f66fef39de49"
+roster = "refuse/identity-duplicate"
+status = "carried"
+to = ["governance/identity-of-the-owner-on-a-member"]
+
+[case."deciders/006-id-owner"]
+manifest-sha256 = "8fd98789feb9b0b54cebce7da5073dff2fa7dcbaecd3e5fdd5cbd5a00fef9a26"
+roster = "refuse/core-value"
+status = "carried"
+to = ["governance/person-named-owner"]
+changed = "The roster gave its code for a wrong value; hail/2 names the reserved name."
+
+[case."deciders/007-scope-org"]
+manifest-sha256 = "0e6130c4531c04b042d85b4735c84d58e895739d610ef80400146ba8b29a0b1b"
+roster = "refuse/decider-scope"
+status = "carried"
+to = ["governance/member-of-the-organisation-team"]
+
+[case."deciders/008-scope-audit"]
+manifest-sha256 = "ba9470dfaca400f521911378f136e346170b54d9bf9460c024e93c9d8fe9f3f0"
+roster = "refuse/decider-scope"
+status = "carried"
+to = ["governance/member-of-the-audit-team"]
+
+[case."deciders/009-scope-undeclared"]
+manifest-sha256 = "5a424e4bda1ba48fbea9b8ce4304a080714f6956bcd54f24e592beff010686a6"
+roster = "refuse/decider-scope"
+status = "carried"
+to = ["governance/member-of-no-team"]
+
+[case."deciders/010-sees-self"]
+manifest-sha256 = "9fd1bd7e2e4bbda129fef04f6375970f60aa853652bef64bec43844ab1b22245"
+roster = "refuse/decider-scope"
+status = "carried"
+to = ["governance/member-sees-itself"]
+
+[case."deciders/011-sees-undeclared"]
+manifest-sha256 = "a33debaae7cbc31e3dfb5414845c041d239e7b9da01789d58bbed42d8be22a60"
+roster = "refuse/decider-scope"
+status = "carried"
+to = ["governance/member-seen-by-nobody-of-the-record"]
+
+[case."deciders/012-overseer-narrower"]
+manifest-sha256 = "ddec5eb14b2e32339a89f16a3b6f26da0d02a83131efd6d9d0b9868c1406af9d"
+roster = "refuse/decider-scope"
+status = "carried"
+to = ["governance/overseer-of-fewer-teams"]
+
+[case."deciders/013-overlap-no-order"]
+manifest-sha256 = "908d8661e8f18c2fb98585542393f8af723142cb117edf312971308e70783a7c"
+roster = "refuse/decider-scope"
+status = "carried"
+to = ["governance/two-members-one-team-no-order"]
+
+[case."deciders/014-cycle-two"]
+manifest-sha256 = "16cd4ad6cc5f17bd404fbdf77e515900e9ad4059a7779102525f16cf90a9f29e"
+roster = "refuse/decider-scope"
+status = "carried"
+to = ["governance/oversight-cycle-of-two"]
+
+[case."deciders/015-cycle-three"]
+manifest-sha256 = "10cc2e042fbe1e6c5b15dfd6b688cd402cfcf534c841ac1ca83da126bf1a34a2"
+roster = "refuse/decider-scope"
+status = "carried"
+to = ["governance/oversight-cycle-of-three"]
+
+[case."deciders/016-forge-push"]
+manifest-sha256 = "1178e6b4caa9bdfd1f0a0f000c3e04c73d24da9fa3acf140fc94586d3536b42d"
+roster = "refuse/role-act"
+status = "carried"
+to = ["governance/person-holds-forge-push"]
+
+[case."deciders/017-records-file"]
+manifest-sha256 = "4b1edd90bbd3c46e0012315c8a5c100b7fc3cbb8eacb3cbf0cc71f8b84569e88"
+roster = "refuse/role-act"
+status = "carried"
+to = ["governance/person-holds-hail-file"]
+
+[case."deciders/018-bot-answer"]
+manifest-sha256 = "a29905b3dae978a85b9ff6baeec05ec72d556d7e3bf3ff8bea0b3745d28cdaa8"
+roster = "refuse/role-act"
+status = "carried"
+to = ["governance/person-holds-hail-answer"]
+
+[case."deciders/019-decider-to"]
+manifest-sha256 = "0782fb62acee00d342ef40ca61bcf95aad5562e823e626e74739ff8a9e974504"
+roster = "refuse/grant-key-inapplicable"
+status = "carried"
+to = ["governance/merge-grant-with-to"]
+
+[case."deciders/042-in-outside-scope"]
+manifest-sha256 = "1cb133e81796f60be43b7f6083120a27730739ff6ddb994ff160e0ab66d8e160"
+roster = "refuse/grant-value"
+status = "carried"
+to = ["governance/member-grant-outside-its-teams"]
+
+[case."deciders/043-unknown-key"]
+manifest-sha256 = "f2ffc8186106296aa070da72df65ba02f8aaf54c78dd3211047383a90e3c5a12"
+roster = "accept/unknown-grant-key"
+status = "carried"
+to = ["governance/grant-with-an-unknown-key"]
+changed = "The roster let a bot read on where its check refused; hail/2 gives one result for every reader."
+
+[case."deciders/044-owner-no-effect"]
+manifest-sha256 = "b40aa73df8e90b6fc7cf9402d55e5ee04a6d6d9b43429c1b2b3661fb027cc647"
+roster = "accept/ok"
+status = "carried"
+to = ["governance/hail-owner-on-a-person"]
+changed = "The roster let this grant stand without effect on a principal, a lead and a decider; hail/2 refuses it on every holder."
+
+[case."discovery/025-places-names-private-record"]
+manifest-sha256 = "d2860508bea03837aaee7ba12d5a4c79cfbdb29cff9963f6811d82913e7212af"
+roster = "refuse/core-value"
+status = "carried"
+to = ["governance/place-of-no-repository"]
+
+[case."discovery/027-two-origins"]
+manifest-sha256 = "56f728f5b7c474c28476dda18ac762ecf19e0692e08be72bff24a905c9c86598"
+roster = "refuse/core-value"
+status = "carried"
+to = ["governance/org-governance"]
+changed = "The roster took the URLs of one origin alone; a record of hail/2 lists repositories of any origin."
+
+[case."grants/002-nonfiler-record"]
+manifest-sha256 = "6497447aed71b09cfd62171ce598c98acfd972a5c89f066ef48121c3fafb9d61"
+roster = "refuse/record-filer"
+status = "carried"
+to = ["governance/bot-files-and-is-no-filer"]
+
+[case."grants/005-filer-unknown-key"]
+manifest-sha256 = "0b1805d43feaf548bf6ddbdced0cf308e2b15247b84c78308b6ffada0084678b"
+roster = "accept/unknown-grant-key"
+status = "carried"
+to = ["governance/filer-grant-with-an-unknown-key"]
+changed = "The roster let a bot read on where its check refused; hail/2 gives one result for every reader."
+
+[case."grants/010-owner-on-builder"]
+manifest-sha256 = "96e1f8d2b69c30a889df77dd9f843c382d3f3b4a69d5d6ae593a3f8bdf55c9ab"
+roster = "refuse/role-act"
+status = "carried"
+to = ["governance/hail-owner-on-a-builder"]
+
+[case."grants/011-merge-unknown"]
+manifest-sha256 = "53ead5d3bb13845557f796c2fcec6852906591171289145b2464369ecfb99a4b"
+roster = "refuse/unknown-act"
+status = "carried"
+to = ["governance/grant-of-an-unknown-act"]
+
+[case."grants/012-bot-duplicate"]
+manifest-sha256 = "77edb00f47559397d2002a8f14def532f9ae8985406fd9aceae8c51fd3fd0886"
+roster = "refuse/syntax-file"
+status = "carried"
+to = ["governance/toml-table-twice"]
+
+[case."grants/013-bot-pattern-name"]
+manifest-sha256 = "9edec95072f57a0a44d13bc016caed862d3fa667e5e471bbbef49b3cd7c3831b"
+roster = "refuse/core-value"
+status = "carried"
+to = ["governance/bot-named-as-a-pattern"]
+
+[case."grants/014-identity-two-bots"]
+manifest-sha256 = "b6425d2d80fded8f24b81b6a65de39f620c8599e38054efe57175ac682e56602"
+roster = "refuse/identity-duplicate"
+status = "carried"
+to = ["governance/identity-on-two-bots"]
+
+[case."grants/015-identity-live-retired"]
+manifest-sha256 = "e514ff9208a138deea670eee3bce6e63141d1aef025c535704904c535d04acc1"
+roster = "refuse/identity-retired-live"
+status = "carried"
+to = ["governance/identity-of-a-bot-retired"]
+
+[case."grants/016-team-keys-absent"]
+manifest-sha256 = "82a26ad94795e111b10905c2c30f89160a1345e9f8ec3284a93d395f875b8bff"
+roster = "refuse/core-value"
+status = "carried"
+to = ["governance/bot-keys-given-as-a-word"]
+
+[case."grants/017-filer-no-grant"]
+manifest-sha256 = "a642418aafb90bf667675928ad1a2ca5e16d056f52b5eb27bce9a29f99532e30"
+roster = "refuse/record-filer"
+status = "carried"
+to = ["governance/filer-without-the-grant"]
+
+[case."grants/018-push-no-branches"]
+manifest-sha256 = "3a4153fa54ff397fc903efdc3e05fcc402d890461939aa6ac731398928959195"
+roster = "refuse/missing-grant-key"
+status = "carried"
+to = ["governance/push-grant-without-branches"]
+
+[case."grants/029-until-time-past"]
+manifest-sha256 = "4ccea00da23ad5cbc29eb4ee121e009fa83eed9ac6696f47fcff18662e873620"
+roster = "refuse/grant-value"
+status = "carried"
+to = ["governance/grant-until-a-time"]
+
+[case."grants/040-owner-no-effect-tool"]
+manifest-sha256 = "2a3650713c903af154109bfcd89bdcbe2d261f7c2a6e599fd12d514ee4a416d9"
+roster = "accept/ok"
+status = "carried"
+to = ["governance/hail-owner-on-a-lead"]
+changed = "The roster let this grant stand without effect on a principal, a lead and a decider; hail/2 refuses it on every holder."
+
+[case."grants/041-owner-no-effect-org"]
+manifest-sha256 = "c9493c4e3e64bd00bf28de095acddc22f057c19ddf59da26f376fc8dc6751297"
+roster = "accept/ok"
+status = "carried"
+to = ["governance/hail-owner-on-a-principal"]
+changed = "The roster let this grant stand without effect on a principal, a lead and a decider; hail/2 refuses it on every holder."
+
+[case."grants/046-in-undeclared"]
+manifest-sha256 = "778d9fc70128bcb6e601f719d749f11bdfc9e3552fb6cf2efdab29f3e1e60cb9"
+roster = "refuse/grant-value"
+status = "carried"
+to = ["governance/grant-in-no-team"]
+
+[case."grants/049-hail-brief-bot"]
+manifest-sha256 = "a632683b986fc670778b6b00e65d93e36808d0e6933914b711cbe22091afbf25"
+roster = "refuse/unknown-act"
+status = "carried"
+to = ["governance/builder-holds-hail-brief"]
+changed = "hail.brief was no act of the roster's edition; in hail/2 it is one, and a bot that is no principal and no lead may not hold it."
+
+[case."grants/050-hail-brief-decider"]
+manifest-sha256 = "f8839bf590a9f99f0cba97c6096a6a3a62131973d6b2bb7edc1817d95ca124ee"
+roster = "refuse/unknown-act"
+status = "carried"
+to = ["governance/member-holds-hail-brief"]
+changed = "hail.brief was no act of the roster's edition; it is one of hail/2, and a person may hold it."
+
+[case."identities/005-signed-no-key"]
+manifest-sha256 = "132965473d6e3b087e77529fa10ce8240bc71c7aebbd05a12d9b5fe36b251142"
+roster = "accept/signing-key-missing"
+status = "carried"
+to = ["governance/bot-signing-required-without-a-key"]
+changed = "The roster took the roster and refused what the bot then filed; hail/2 refuses the governing hail itself."
+
+[case."identities/021-key-shared-two-bots"]
+manifest-sha256 = "c8465f2097d258e0dc32635c7adc52409700a119e4f3846f53bf06c449b976aa"
+roster = "refuse/identity-duplicate"
+status = "carried"
+to = ["governance/key-on-two-bots"]
+
+[case."identities/022-key-shared-bot-decider"]
+manifest-sha256 = "b8adeb008069b9ceffde41e3ddbc27bb6910d0a66e7a2f8466815ec22816e76f"
+roster = "refuse/identity-duplicate"
+status = "carried"
+to = ["governance/key-on-a-bot-and-a-person"]
+
+[case."identities/023-key-shared-bot-owner-file"]
+manifest-sha256 = "c92fb76bc35fe71aafa2535ac2d82522e44450d6d3355018f756975f80520ca0"
+roster = "refuse/identity-duplicate"
+status = "carried"
+to = ["governance/key-on-a-bot-and-the-root"]
+
+[case."merges/019-no-after"]
+manifest-sha256 = "9ec2cac76bfc0be476286661e6bef85f41001cf04a1c78d86bf83485c27c999c"
+roster = "refuse/missing-grant-key"
+status = "carried"
+to = ["governance/merge-grant-without-after"]
+
+[case."merges/020-branches"]
+manifest-sha256 = "2ace4a645869185398617ef8d7fdc8f35b2008784d56c3135a382db369257f1b"
+roster = "refuse/grant-key-inapplicable"
+status = "carried"
+to = ["governance/merge-grant-with-branches"]
+
+[case."merges/022-earned"]
+manifest-sha256 = "bd5e393d696b858831a7b86ae167a5e838611702f336e3b499e49a505bf1d837"
+roster = "accept/ok"
+status = "carried"
+to = ["governance/grant-with-earned"]
+
+[case."names/007-name-not-string"]
+manifest-sha256 = "3c37c074327986da8efb9bcda287042e21117b80fd59f5261b533d35ffd7bb7c"
+roster = "refuse/core-value"
+status = "carried"
+to = ["governance/kind-name-not-a-string"]
+
+[case."names/008-two-word-name"]
+manifest-sha256 = "bfdf5378bbc9690d274160421b46adc80bccdb9fa3c3622fc417872cac3d1372"
+roster = "accept/ok"
+status = "carried"
+to = ["governance/kind-name-of-two-words"]
+
+[case."names/009-name-double-space"]
+manifest-sha256 = "4d12cddcbf0f4f7b6a772d520353e2635e3a5fe33d88af2a8b706fcab3afcbec"
+roster = "refuse/name-form"
+status = "carried"
+to = ["governance/kind-name-two-spaces"]
+
+[case."names/010-name-leading-hyphen"]
+manifest-sha256 = "58193bd468ca0cff54b0e9f622a5ef504adebcd5714b5012ec97516795a8d11e"
+roster = "refuse/name-form"
+status = "carried"
+to = ["governance/kind-name-leading-hyphen"]
+
+[case."names/011-name-non-ascii"]
+manifest-sha256 = "9ca8287070ee016ee9c4e49437c6e758bd18c5bcd0474411b3cf19aae91e08ee"
+roster = "refuse/name-form"
+status = "carried"
+to = ["governance/kind-name-not-ascii"]
+
+[case."names/012-name-no-letter"]
+manifest-sha256 = "c714bf84c99830b440c76b964d161451dc57862cb002c7686bf7f53e6f74cf91"
+roster = "refuse/name-form"
+status = "carried"
+to = ["governance/kind-name-without-a-letter"]
+
+[case."names/014-display-name-non-ascii"]
+manifest-sha256 = "8ee21c6b8f87fab6fbee19e902a91dbbd9eea3875a1bdbfc8f1f82742785c12d"
+roster = "accept/ok"
+status = "carried"
+to = ["governance/profile-display-name-not-ascii"]
+
+[case."names/030-lead-by-name"]
+manifest-sha256 = "3e780c6d11d1dc65754b1165d1f999c7763380767499271e300323fdf01036ae"
+roster = "refuse/team-shape"
+status = "carried"
+to = ["governance/lead-given-by-a-name"]
+
+[case."names/031-pattern-by-name"]
+manifest-sha256 = "c8ef26d137c9aaccf3765a2190aaf3cf79097825cf506280b784d2dffa1f59b3"
+roster = "accept/ok"
+status = "carried"
+to = ["governance/grant-to-a-name"]
+changed = "The roster asked whether the pattern matched; in hail/2 a word that is no address and no pattern is no value of to."
+
+[case."names/044-display-name-zero-width"]
+manifest-sha256 = "f3f0a3b5ea53f1f99462a56a85702130de27472fca99d5769fc06ed9e7868d35"
+roster = "accept/ok"
+status = "carried"
+to = ["governance/profile-display-name-zero-width"]
+
+[case."owner-keys/012-rsa-refused"]
+manifest-sha256 = "c4406af4a51434e425928b7954bdeef936e72ea9edf91ecf81ea260c3c8c8ae5"
+roster = "accept/owner-file"
+status = "carried"
+to = ["governance/root-key-rsa"]
+changed = "The roster judged the key file a later commit brought; hail/2 refuses the governing hail that names the key, with the code of a key's type."
+
+[case."owner-keys/013-ecdsa-refused"]
+manifest-sha256 = "bc1956e184522e220d194f68cbf6f730e2065ccb01b3407f32dd42c05d433145"
+roster = "accept/owner-file"
+status = "carried"
+to = ["governance/root-key-ecdsa"]
+changed = "The roster judged the key file a later commit brought; hail/2 refuses the governing hail that names the key, with the code of a key's type."
+
+[case."owner-keys/014-both-ed25519-types"]
+manifest-sha256 = "44480c8f82f17f55e68aaa6d2bbe37a028a4e9dfcd9b5dc77aad16e596f68420"
+roster = "accept/row-3"
+status = "carried"
+to = ["governance/org-governance"]
+
+[case."profile/001-unknown-value"]
+manifest-sha256 = "4597f3db852e2795f5e028fedd8e9666d359269b2ab4b72d2e7c064e21ecd9cc"
+roster = "refuse/core-value"
+status = "carried"
+to = ["governance/profile-of-no-isolation"]
+
+[case."profile/002-open-hosts"]
+manifest-sha256 = "63319db462123603fce65160e4f39503370c41e03c1ffe578a812c57e0ea348b"
+roster = "refuse/profile-hosts"
+status = "carried"
+to = ["governance/profile-hosts-with-open-network"]
+
+[case."profile/003-hosts-without-network"]
+manifest-sha256 = "60eb54bf570a283297fca352390a91d0a3156584e4efbbf5eca4256c52abc456"
+roster = "refuse/profile-hosts"
+status = "carried"
+to = ["governance/profile-hosts-without-network"]
+
+[case."profile/004-whole-bot-profile"]
+manifest-sha256 = "73dfc010e1e3d8a3632d28960d500e269d01e149d7a722f061449f98160e8ecf"
+roster = "accept/profile-replacement"
+status = "carried"
+to = ["governance/bot-profile-beside-its-kind"]
+changed = "The roster passed this with a remark; a reader of hail/2 gives no remark, a writing tool may."
+
+[case."reading-chain/011-second-owner"]
+manifest-sha256 = "f0ce197048c4900cb85f0a3d53aec7f05bbd62e16f13c4c2ea8fb5cacfb960c8"
+roster = "refuse/owner-only"
+status = "carried"
+to = ["governance/second-owner"]
+changed = "The roster knew one Owner; hail/2 says one owner at least."
+
+[case."sessions/013-builder-wake"]
+manifest-sha256 = "7749ef864bf599814f87c5c33e33b16eddc7e95883376cc2eebf5d49fa1fd6f3"
+roster = "refuse/role-act"
+status = "carried"
+to = ["governance/builder-holds-bot-wake"]
+
+[case."sessions/019-wake-in"]
+manifest-sha256 = "687fd74ffe0e862526b481bd11e5fbcd8880bc653ece2b80bc89edd15da99ac6"
+roster = "refuse/grant-key-inapplicable"
+status = "carried"
+to = ["governance/wake-grant-with-in-on-a-bot"]
+
+[case."sessions/020-wake-after"]
+manifest-sha256 = "3b16b71e66a461d277754ddbfc5f26d546a32e7253f909c824562207e58dd6f4"
+roster = "refuse/grant-key-inapplicable"
+status = "carried"
+to = ["governance/wake-grant-with-after"]
+
+[case."sessions/021-wake-tiers"]
+manifest-sha256 = "7fbb5e7b05c12d713dabd1a8093aeaa93246bb188f24fd7adc65a6627cbadeb0"
+roster = "accept/unknown-grant-key"
+status = "carried"
+to = ["governance/wake-grant-with-tiers"]
+changed = "The roster let a bot read on where its check refused; hail/2 gives one result for every reader."
+
+[case."syntax/001-duplicate-key"]
+manifest-sha256 = "8fdfa70cebac41dbf4621fc60709e32cdf4ffe8a730d201b26862e410de97074"
+roster = "refuse/syntax-file"
+status = "carried"
+to = ["governance/toml-key-twice"]
+
+[case."syntax/002-array-of-tables"]
+manifest-sha256 = "9252532219f43b18fb0a158fb0130abcb480c737e9c73a36f30a29bdd5d85349"
+roster = "refuse/syntax-file"
+status = "carried"
+to = ["governance/toml-array-of-tables"]
+
+[case."syntax/003-date-value"]
+manifest-sha256 = "1aaeacd929e31c15854e68f8de98a5b6c1b006cef51bda21df6f6fae7c111498"
+roster = "refuse/syntax-file"
+status = "carried"
+to = ["governance/toml-date-value"]
+
+[case."syntax/004-uppercase-sha"]
+manifest-sha256 = "6fcc180c2a9755747eb96b2cccfa9c6f98b5cbbd6f196199346c1e0c7b4737c8"
+roster = "refuse/hash-form"
+status = "carried"
+to = ["governance/hash-in-upper-case"]
+
+[case."syntax/007-empty-branches"]
+manifest-sha256 = "64112e6d6c378890a0ec350a06c43e9e60e905f410d796d98004993960d60de4"
+roster = "refuse/missing-grant-key"
+status = "carried"
+to = ["governance/push-grant-with-no-branch"]
+
+[case."syntax/008-equivalent-origins"]
+manifest-sha256 = "27acfa24f73976b3d0f4c597bf9bc1455899bc994b8b9d3bdc376a7d2e1a4be6"
+roster = "accept/origin-equal"
+status = "carried"
+to = ["governance/two-short-names-one-origin"]
+changed = "The roster asked whether two URLs have one origin; hail/2 shows it by refusing a second short name for it."
+
+[case."syntax/009-missing-signed"]
+manifest-sha256 = "a68f4037d3136ec819f041fdbc019b37b93b0e8d7f596c4307a9080a24e9c382"
+roster = "refuse/core-value"
+status = "carried"
+to = ["governance/identities-as-tables"]
+
+[case."syntax/010-identity-case-sensitive"]
+manifest-sha256 = "1796720ed6f249c99b4a4e20377ee86b4fafaf97e4d77e144ccc0460f3961fcc"
+roster = "accept/ok"
+status = "carried"
+to = ["governance/identity-differs-in-case"]
+
+[case."syntax/014-rsa-bot-key"]
+manifest-sha256 = "ea93bb0320e009e0281aadff1a50f046061af6a4858519a83fca6f812b87165f"
+roster = "refuse/public-key-type"
+status = "carried"
+to = ["governance/bot-key-rsa"]
+
+[case."syntax/016-host-ipv4"]
+manifest-sha256 = "47b76325a24418e5db13c6b2d0f5b00ad183b1fa63ed2a8ee5da5bc09af6a8c8"
+roster = "refuse/host-form"
+status = "carried"
+to = ["governance/profile-host-with-an-address"]
+
+[case."syntax/017-host-invalid-ipv4"]
+manifest-sha256 = "645c43cdc75a3473a6c998613bc39fb78cbb101fea827531daeeccba7a87b45c"
+roster = "refuse/host-form"
+status = "carried"
+to = ["governance/profile-host-with-an-address-out-of-range"]
+
+[case."syntax/018-host-digits-dots"]
+manifest-sha256 = "8c39b1ea6866dba07a7c483518e2089241db8247717cc5dcf67b93f12baa491b"
+roster = "refuse/host-form"
+status = "carried"
+to = ["governance/profile-host-with-digits-and-dots"]
+
+[case."syntax/019-host-underscore"]
+manifest-sha256 = "45f6bb45e4d0d9a149d3db1b4a92f0e875efaf77b40b9a1ac6fd01b1dca60504"
+roster = "refuse/host-form"
+status = "carried"
+to = ["governance/profile-host-with-an-underscore"]
+
+[case."syntax/020-host-trailing-dot"]
+manifest-sha256 = "6b7e4b1daebbd7c26c9e83882517943cdc9126b1236916606a41318067cc8cf3"
+roster = "refuse/host-form"
+status = "carried"
+to = ["governance/profile-host-with-a-trailing-dot"]
+
+[case."syntax/021-host-zero-port"]
+manifest-sha256 = "7c522c46382a2f12e0d4def69afcb8c98ed1014b3de0bff1c56213d88e1a47dc"
+roster = "refuse/host-form"
+status = "carried"
+to = ["governance/profile-host-with-a-port-with-a-zero"]
+
+[case."syntax/022-host-numeric-first-label"]
+manifest-sha256 = "3a1596d51c52ffcbb3c19a16c604ec26c3dcbf167c3918828988d1accafeda81"
+roster = "accept/ok"
+status = "carried"
+to = ["governance/profile-with-hosts"]
+
+[case."syntax/023-unused-kind"]
+manifest-sha256 = "d2d4a40f1926a911d403f3dbd84533c8d053f05203d48d11fefb2e8dc6bbac9d"
+roster = "accept/unused-kind"
+status = "carried"
+to = ["governance/kind-no-bot-uses"]
+changed = "The roster passed this with a remark; a reader of hail/2 gives no remark, a writing tool may."
+
+[case."syntax/027-two-false-org"]
+manifest-sha256 = "dfd429023acd3694a23631604470695df197a443382e38f0feb0be4d821561d9"
+roster = "accept/ok"
+status = "carried"
+to = ["governance/team-org-false"]
+
+[case."syntax/029-escape-in-file"]
+manifest-sha256 = "dd622a4c7d8bdbabae979c0edd124f53cda808620d9251826a32108c9158333c"
+roster = "refuse/syntax-file"
+status = "carried"
+to = ["governance/toml-later-escape"]
+
+[case."syntax/030-url-double-slash"]
+manifest-sha256 = "832386c8e8b2d1f007fa12f5eb7ee2fcad13d311b9472e41fa2ed8e2c9b9f8b6"
+roster = "refuse/url-form"
+status = "carried"
+to = ["governance/url-with-a-double-slash"]
+
+[case."syntax/031-url-underscore-host"]
+manifest-sha256 = "074ea34ffe73f7194bdb8f2df3456bf8121a461f2c4855ff98af9c1a18e793ef"
+roster = "refuse/url-form"
+status = "carried"
+to = ["governance/url-with-an-underscore-in-the-host"]
+
+[case."syntax/032-url-localhost"]
+manifest-sha256 = "05b4c3d6c01e158f87393b42e47a33dc30476af9f66922c0c26c82b0e13c7dcb"
+roster = "refuse/url-form"
+status = "carried"
+to = ["governance/url-with-localhost"]
+
+[case."syntax/033-url-ip-host"]
+manifest-sha256 = "5f454ef27989674668cbacf781b8266e40fe2634e6f5afcf510b240c57bb41d9"
+roster = "refuse/url-form"
+status = "carried"
+to = ["governance/url-with-an-address-as-host"]
+
+[case."syntax/034-url-bad-user"]
+manifest-sha256 = "07c762cac56d009eec51d00b9db9d5338e2222f4cf403683a2069ae15141e488"
+roster = "refuse/url-form"
+status = "carried"
+to = ["governance/url-with-a-bad-user"]
+
+[case."syntax/035-url-encoded-path"]
+manifest-sha256 = "a789962d2ba0aa09449cedd319c559597015fce08c79f4a58eda3ce924b8a319"
+roster = "refuse/url-form"
+status = "carried"
+to = ["governance/url-with-an-encoded-path"]
+
+[case."syntax/036-url-dot-path"]
+manifest-sha256 = "2b67b1666268379a7a2da836770c840a69f1f90d722a57ed6508973fdab22aa4"
+roster = "refuse/url-form"
+status = "carried"
+to = ["governance/url-with-a-dot-segment"]
+
+[case."syntax/037-url-high-port"]
+manifest-sha256 = "79a6cbc46b4b61d2a4e98d4c2af479753e2f907ade0c7296f04d7cacceffc31f"
+roster = "refuse/url-form"
+status = "carried"
+to = ["governance/url-with-a-port-too-high"]
+
+[case."syntax/038-url-zero-port"]
+manifest-sha256 = "08612a31762c1b6d8c27d64cd7d1c3532d9f75ef39718fb4f4ffb31ed9dbee86"
+roster = "refuse/url-form"
+status = "carried"
+to = ["governance/url-with-a-port-with-a-zero"]
+
+[case."syntax/039-url-query"]
+manifest-sha256 = "119d13d9e149f8e13ea545766de7752832cde2e6dad37993792a73d60aa60a24"
+roster = "refuse/url-form"
+status = "carried"
+to = ["governance/url-with-a-query"]
+
+[case."syntax/040-url-host-case"]
+manifest-sha256 = "a6e7e6030e14ef19d9e5a6f502dcbbc14d79a6ef07f1aa6a47215acd887d2384"
+roster = "accept/origin-equal"
+status = "carried"
+to = ["governance/two-short-names-host-in-upper-case"]
+changed = "The roster asked whether two URLs have one origin; hail/2 shows it by refusing a second short name for it."
+
+[case."syntax/041-nonempty-bot-pattern"]
+manifest-sha256 = "0a160ea6458176fdc4a0991d4630657bfd42691c541a1f06363b547361347d21"
+roster = "accept/bot-pattern"
+status = "later"
+stage = 3
+why = "Whether a pattern matches an address is asked where a grant is used: the rules of who may hail whom."
+
+[case."syntax/042-unknown-wake-kind"]
+manifest-sha256 = "0399fb978052efb4bc81fc04db7e5a564552f8fd2a4336ae6050047d1d1e165d"
+roster = "refuse/grant-value"
+status = "carried"
+to = ["governance/wake-grant-of-no-kind"]
+
+[case."syntax/043-embedded-double-star"]
+manifest-sha256 = "1b47841844add3e81ece00aba76d445e9ca4519cd414f1f139ffba8c6c6269ec"
+roster = "refuse/path-invalid"
+status = "carried"
+to = ["governance/critical-path-with-a-bad-glob"]
+
+[case."syntax/049-unicode-unassigned"]
+manifest-sha256 = "b5fac9b5a67b5f4b215293c0f6e836382d9899a22b0632a82676e15dd2aca27a"
+roster = "refuse/unicode-unassigned"
+status = "carried"
+to = ["governance/critical-path-unassigned"]
+
+[case."syntax/051-ed25519-declared-length"]
+manifest-sha256 = "f8ce777bda5be490b369838228eb12e261aab0eded47bb21dd56436f2b022685"
+roster = "refuse/public-key-type"
+status = "carried"
+to = ["governance/bot-key-of-a-wrong-length", "governance/person-key-of-a-wrong-length", "governance/root-key-of-a-wrong-length"]
+
+[case."teams/001-no-required"]
+manifest-sha256 = "8705ad7cec2eb740aa649e34759ad2cf61fe6d2c850a25b4ba7dce7be8572c4c"
+roster = "accept/ok"
+status = "carried"
+to = ["governance/org-governance"]
+
+[case."teams/002-required-missing"]
+manifest-sha256 = "2f9cb523bf3c5f9e25bf97cd41789259a9fb9c2831e704cdbe48508d1f10667a"
+roster = "refuse/team-shape"
+status = "carried"
+to = ["governance/required-kind-missing"]
+
+[case."teams/003-required-single-exempt"]
+manifest-sha256 = "52371b5f05be14d214dedbee045af08c7ca0130f3dd3f6bc6bae9226d9a05826"
+roster = "accept/ok"
+status = "carried"
+to = ["governance/kind-required-single-bot-team"]
+
+[case."teams/004-no-definition"]
+manifest-sha256 = "8633a8fd1e78d3b676e16e3f78fadb49f93325dcdb1a158073188af56536eb51"
+roster = "accept/missing-definition"
+status = "carried"
+to = ["governance/org-governance"]
+changed = "The roster passed this with a remark; a reader of hail/2 gives no remark, a writing tool may."
+
+[case."teams/005-two-org"]
+manifest-sha256 = "6740a9ea3c72a1a0fc3d570ef4db1bf2c0040e61a70cfc7bb8e77396b1c364d0"
+roster = "refuse/team-shape"
+status = "carried"
+to = ["governance/two-organisation-teams"]
+
+[case."teams/006-two-audit"]
+manifest-sha256 = "dbfd3a2c0eed9d919ff07dd02d0d26deeb01e1d9eff36c9694f227bd484a0170"
+roster = "refuse/team-shape"
+status = "carried"
+to = ["governance/two-audit-teams"]
+
+[case."teams/007-both-org-audit"]
+manifest-sha256 = "20203e21a361fa43e0b5a9de571e911674b78c6236eb4e7a5797eb1f16baddc8"
+roster = "refuse/team-shape"
+status = "carried"
+to = ["governance/team-both-organisation-and-audit"]
+
+[case."teams/008-neither-org-audit"]
+manifest-sha256 = "9e72c4643daf3638194064afaf11f0bfd95e02abf7d3a4018ff81b7730336c03"
+roster = "accept/ok"
+status = "carried"
+to = ["governance/org-without-an-organisation-team"]
+
+[case."teams/009-foreign-principal"]
+manifest-sha256 = "b9bf15bc65988ae33886b5f1f4aaa08170793b434fa70ba1c27ff21907bcb28f"
+roster = "refuse/team-shape"
+status = "carried"
+to = ["governance/principal-of-another-team"]
+
+[case."teams/010-foreign-lead"]
+manifest-sha256 = "9bc0dbf009338b9a10d55f37e6986cd6f908e6c59993ec2a1f368779b2b160c6"
+roster = "refuse/team-shape"
+status = "carried"
+to = ["governance/lead-of-another-team"]
+
+[case."teams/011-foreign-filer"]
+manifest-sha256 = "8958a2ac001173fb8559a5c986e3510b11d0de73eb8949baf98f92b09fea56bf"
+roster = "refuse/record-filer"
+status = "carried"
+to = ["governance/filer-of-another-team"]
+
+[case."teams/012-principal-ordinary"]
+manifest-sha256 = "33c0edc2773287f3f4add43acbac34882a2544b28aacca358b01fc8d9e21f1e4"
+roster = "refuse/team-shape"
+status = "carried"
+to = ["governance/principal-on-an-ordinary-team"]
+
+[case."teams/013-lead-org"]
+manifest-sha256 = "55e4cff7791bd6360c4536cf766f8381444d64f3c0cd8858eeb5c523ac7015ba"
+roster = "refuse/team-shape"
+status = "carried"
+to = ["governance/lead-on-the-organisation-team"]
+
+[case."teams/014-lead-audit"]
+manifest-sha256 = "798aa5343f0288c2abf1ce5f7c8a9d9435cca635414291a20e4d19675ca09dea"
+roster = "refuse/team-shape"
+status = "carried"
+to = ["governance/lead-on-the-audit-team"]
+
+[case."teams/015-no-role"]
+manifest-sha256 = "14958c1819903d066c0f4f648bae9cfe9117c68634a4beb984e4d070e1467fc7"
+roster = "refuse/core-required"
+status = "carried"
+to = ["governance/team-without-a-lead"]
+
+[case."teams/016-repo-only-place"]
+manifest-sha256 = "04f18eb9d02767205df6fd137860b9a0fb1074ca00ee750d407ebc41ac846b03"
+roster = "accept/ok"
+status = "carried"
+to = ["governance/org-governance"]
+
+[case."teams/018-two-repo-only"]
+manifest-sha256 = "8a11982c58d41aea39fc2ada03cd55a5205656fe412d4ec9da58050aa0b108f1"
+roster = "accept/ok"
+status = "carried"
+to = ["governance/org-governance"]
+
+[case."teams/021-owner-retired"]
+manifest-sha256 = "28a2f3d82ee0e51dee39285cba209a16c176f7890fc690124685dc1ba0d068f0"
+roster = "refuse/identity-retired-live"
+status = "carried"
+to = ["governance/identity-of-the-owner-retired"]
+
+[case."teams/040-team-keys"]
+manifest-sha256 = "8a2cbf1c8ba340ca6b26b6579840ec0f9edb57b4428e5848830568e721cd6dbb"
+roster = "refuse/core-key"
+status = "carried"
+to = ["governance/team-with-keys"]
+
+[case."tiers/013-foreign-critical-repo"]
+manifest-sha256 = "59fb51c181a3fb86ffc65e2ff3682746acf1243408364da126fe74dd9d7d7693"
+roster = "refuse/core-value"
+status = "carried"
+to = ["governance/critical-path-of-no-repository"]
+changed = "The roster refused a repository other than its own; hail/2 refuses one the record does not list."
+
+[case."unknowns/001-edition"]
+manifest-sha256 = "d58a153ad277f650041809bd3bb250dd7a061ba16a61aab9789875bb76b00ae4"
+roster = "refuse/core-value"
+status = "carried"
+to = ["governance/rules-version-unknown"]
+changed = "The roster refused an edition it did not know; hail/2 does not judge a version it does not know."
+
+[case."unknowns/002-core-key"]
+manifest-sha256 = "c4c82d9abe2a8471f5040f717103b3696016d2eecd32fa4c18505c6336d5b2a6"
+roster = "refuse/core-key"
+status = "carried"
+to = ["governance/record-unknown-key"]
+
+[case."unknowns/003-core-value"]
+manifest-sha256 = "f539409c0c88ac864604716cc6c76a069b7e3516e70e6eb238a1005f7ebc088c"
+roster = "refuse/core-value"
+status = "carried"
+to = ["governance/record-unknown-word"]
+
+[case."unknowns/004-required-core-key"]
+manifest-sha256 = "d6a5532691a272674369d67bd6ca5e1a94e84f7bd5afa8b3795500c5127d955e"
+roster = "refuse/core-required"
+status = "carried"
+to = ["governance/record-needed-key-missing"]
+
+[case."unknowns/005-act-check"]
+manifest-sha256 = "7f9c80a0706d0f21b8a20dddd09aa413e9aeb995c462db5b407a639ccf43a669"
+roster = "refuse/unknown-act"
+status = "carried"
+to = ["governance/grant-of-an-unknown-act"]
+
+[case."unknowns/006-act-bot"]
+manifest-sha256 = "82746bfcc22e762adce6232f3e43c3c2e6b206cda02a880c00937b9f6365838c"
+roster = "accept/unknown-act"
+status = "carried"
+to = ["governance/grant-of-an-unknown-act"]
+changed = "The roster let a bot read on where its check refused; hail/2 gives one result for every reader."
+
+[case."unknowns/007-grant-key-check"]
+manifest-sha256 = "4a7df3ff506aaa5365f4f1f90e9489ecc09d5440b9480ee0cfa93923e5b8ce1d"
+roster = "accept/unknown-grant-key"
+status = "carried"
+to = ["governance/grant-with-an-unknown-key"]
+changed = "The roster let a bot read on where its check refused; hail/2 gives one result for every reader."
+
+[case."unknowns/008-grant-key-bot"]
+manifest-sha256 = "bfcfac45d24e7a35be749c8a8a29105ec5856f1e0003aba0c32d0a998da393a6"
+roster = "accept/unknown-grant-key"
+status = "carried"
+to = ["governance/grant-with-an-unknown-key"]
+changed = "The roster let a bot read on where its check refused; hail/2 gives one result for every reader."
+
+[case."unknowns/009-inapplicable-check"]
+manifest-sha256 = "05fda9b50321f3a182e0597b9436f1f663f80953cef0daab8a61438863c3afd3"
+roster = "refuse/grant-key-inapplicable"
+status = "carried"
+to = ["governance/merge-grant-with-to"]
+
+[case."unknowns/010-inapplicable-bot"]
+manifest-sha256 = "3c033b334ac24a32e02e714ad617f1ab9257bff02ee77f168e53363d297d165a"
+roster = "accept/grant-key-inapplicable"
+status = "carried"
+to = ["governance/merge-grant-with-to"]
+changed = "The roster let a bot read on where its check refused; hail/2 gives one result for every reader."
+
+[case."unknowns/011-value-type-check"]
+manifest-sha256 = "c27d886c8ef9b53254fd5fc165f6801039510fda3d518485b6f0e147713eace8"
+roster = "refuse/grant-value"
+status = "carried"
+to = ["governance/grant-to-as-one-string"]
+
+[case."unknowns/012-value-type-bot"]
+manifest-sha256 = "bb710740c7524e5556a608b00a512db31deb0175f699aebd4cfa39fa3cedd9d8"
+roster = "accept/grant-value"
+status = "carried"
+to = ["governance/grant-to-as-one-string"]
+changed = "The roster let a bot read on where its check refused; hail/2 gives one result for every reader."
+
+[case."unknowns/017-act-malformed-branch"]
+manifest-sha256 = "27bbf095ea90dc3775fb34cb265bc99711c41d266c7d5a407478343a42bcf285"
+roster = "refuse/path-invalid"
+status = "carried"
+to = ["governance/unknown-act-with-a-bad-glob"]
+changed = "hail/2 gives both faults."
+
+[case."unknowns/018-bot-effort-value"]
+manifest-sha256 = "e84c6564e0c853c9326e6ab5a29e55fea8b7a9646d2b8a87205abe0f610d167e"
+roster = "refuse/core-value"
+status = "carried"
+to = ["governance/bot-effort-of-no-class"]
+
+[case."unknowns/019-effort-each-class"]
+manifest-sha256 = "303f1cc27a759326cb339132aa7b45b2e4d793759cd6c32d5dbc85c0c3302910"
+roster = "accept/ok"
+status = "carried"
+to = ["governance/effort-of-each-class"]
+
+[case."unknowns/020-owner-acts-list"]
+manifest-sha256 = "e874025e765d24aca2c8022c3391a80a41f3b118d91771b108302a7ad6f73f4a"
+roster = "accept/ok"
+status = "carried"
+to = ["governance/org-governance"]
+
+[case."unknowns/021-owner-acts-string"]
+manifest-sha256 = "ba2081f398d361ed0a36742ffc04768e76bc56612a2df1702c7bccfc10c11c98"
+roster = "refuse/core-value"
+status = "carried"
+to = ["governance/owner-acts-as-one-string"]
+
+[case."unknowns/022-owner-acts-non-string"]
+manifest-sha256 = "0275558a04ce67e6394371b53d8f250f8cd3f17976ea53ee7fd5fec60a1cad52"
+roster = "refuse/core-value"
+status = "carried"
+to = ["governance/owner-acts-with-a-number"]
+
+[case."unknowns/023-owner-acts-unknown-key"]
+manifest-sha256 = "5ea6ffd12da2e6c54263e35319e30cac9e8f7bb274e966fc432239de26ed1fd9"
+roster = "refuse/core-key"
+status = "carried"
+to = ["governance/owner-acts-with-an-unknown-key"]

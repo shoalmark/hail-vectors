@@ -1,0 +1,3 @@
+rule = "define.public-key"
+checks = ["envelope", "vocabulary", "body"]
+about = "Optional signing and faulted root keys: the filer is asked for its key only where root keys are named, and that is not known."

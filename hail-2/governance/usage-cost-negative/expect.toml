@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "41d3efeb2011e70570decbab66061724693fe0bbb2b51d5867f61e8ac5829604"
+reports = []
+
+[[faults]]
+code = "h-gov-value"
+location = "body models/model-a/cost-microusd"

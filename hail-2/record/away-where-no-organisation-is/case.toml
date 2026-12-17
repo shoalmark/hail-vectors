@@ -1,0 +1,4 @@
+rule = "rule.presence"
+fact = "presence-may"
+checks = ["record"]
+about = "A personal record has no organisation's team and no principal to be away: the owner's AWAY is void."

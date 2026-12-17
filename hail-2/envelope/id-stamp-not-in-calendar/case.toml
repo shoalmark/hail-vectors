@@ -1,0 +1,4 @@
+rule = "slot.id"
+checks = ["envelope"]
+about = "A time that is no calendar time."
+carries = ["id-stamp-invalid-calendar"]

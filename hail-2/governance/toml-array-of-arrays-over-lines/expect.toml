@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "a6315ea0969df5bba1ad8e3d4e6ee511a6fe938f230dc857f1dac1c2a996a598"
+reports = []
+
+[[faults]]
+code = "h-gov-value"
+location = "body owner-acts/acts"

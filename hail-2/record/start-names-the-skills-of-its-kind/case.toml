@@ -1,0 +1,5 @@
+rule = "rule.start"
+fact = "start-skills"
+checks = ["record"]
+about = "The kind builder names one skill. A START of a builder that carries no skills is void; one that names that skill stands. The kind planner names none: a START of a planner that carries a skill is void."
+carries = ["skills/054-skill-from-state-in-force"]

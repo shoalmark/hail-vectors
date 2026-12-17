@@ -1,0 +1,3 @@
+rule = "rule.self"
+checks = ["record"]
+about = "A member who has a first key gives themselves a second key by their own hail, signed with the first, and signs a hail with it."

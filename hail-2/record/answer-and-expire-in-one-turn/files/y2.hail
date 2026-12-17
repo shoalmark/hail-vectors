@@ -1,0 +1,11 @@
+hail/2-draft
+id: 20261209T1006Z-rust.helper-an0bp1
+from: rust.helper sess-1
+to: rust.planner
+re: 20261209T1005Z-rust.planner-3es4ft 6953d22222ba832c391a0e281dbbfc7d8239d325ea3b9eb84a14f5cfc31e5106
+marker: DONE
+written-at: 2026-12-09T10:06:00Z
+after: 20261209T1005Z-rust.planner-3es4ft 6953d22222ba832c391a0e281dbbfc7d8239d325ea3b9eb84a14f5cfc31e5106
+sources: 0
+Noted.
+end hail/2-draft

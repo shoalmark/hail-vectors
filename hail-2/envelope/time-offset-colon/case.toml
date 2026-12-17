@@ -1,0 +1,4 @@
+rule = "define.time"
+checks = ["envelope"]
+about = "written-at with the offset +01:00."
+carries = ["edition-3/time-colon"]

@@ -1,0 +1,4 @@
+rule = "charset.frame-text"
+checks = ["envelope"]
+about = "A tab inside a line of the signature block."
+carries = ["control-in-signature-block"]

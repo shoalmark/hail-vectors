@@ -1,0 +1,4 @@
+entry = "define.merge-trailers"
+fact = "merge-trailers"
+checks = ["code"]
+about = "The trailer Hail-Merge holds the id of the claim and the hash of its file in capital hex digits. A reference is written with lower-case digits: refused."

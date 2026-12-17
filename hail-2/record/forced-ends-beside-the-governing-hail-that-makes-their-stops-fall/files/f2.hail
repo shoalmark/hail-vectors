@@ -1,0 +1,19 @@
+hail/2-draft
+id: 20261209T1012Z-person.morgan-mzan0b
+from: person.morgan
+to: rust.builder
+re: 20261209T1009Z-person.alex-zan0bp 1e4a35964a5b363f9904a17ca906c3fa0cd61f5df107f1fe6cfdc5aeb8d6c1fc
+marker: FORCED END
+written-at: 2026-12-09T10:12:00Z
+after: 20261209T1009Z-person.alex-zan0bp 1e4a35964a5b363f9904a17ca906c3fa0cd61f5df107f1fe6cfdc5aeb8d6c1fc
+bot: rust.builder
+session: sess-b2
+sources: 0
+The session is ended.
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAg6u9GQzqYovRS/HIAcidSGB5lIu
+K1F5RPghHfU8WSmD0AAAAEaGFpbAAAAAAAAAAGc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUx
+OQAAAEB2Ls8XFkVT8bcb6oZ2ufiYpicdGuhq0RTq+dO86CeHd1tLRMo/KtUSAxXp8c8ecy
+9oRfiBzWO5nsoJtOx4/QYP
+-----END SSH SIGNATURE-----

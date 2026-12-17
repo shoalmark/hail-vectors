@@ -1,0 +1,4 @@
+rule = "define.decision-reason"
+checks = ["envelope", "vocabulary"]
+about = "A no gives its reason in the body."
+carries = ["decision-no-without-reason"]

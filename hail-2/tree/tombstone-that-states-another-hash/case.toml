@@ -1,0 +1,4 @@
+entry = "check.filing"
+fact = "filing-adds"
+checks = ["tree"]
+about = "The tombstone states a hash that is not the hash of the file it replaces: refused."

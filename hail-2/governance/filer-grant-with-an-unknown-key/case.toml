@@ -1,0 +1,5 @@
+rule = "define.grants"
+checks = ["envelope", "vocabulary", "body"]
+about = "The same on a filer."
+carries = ["grants/005-filer-unknown-key"]
+changed = "The roster let a bot read on where its check refused; hail/2 gives one result for every reader."

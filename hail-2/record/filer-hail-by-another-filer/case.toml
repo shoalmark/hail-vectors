@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "One filer signs the hail of the other filer of its team, and nobody else does: a filer has a key of its own, and nobody vouches for it. Beside the sender's own block the block of the other filer changes nothing. And the other way round as the first."

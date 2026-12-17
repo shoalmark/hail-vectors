@@ -1,0 +1,3 @@
+rule = "set.to-all-marker"
+checks = ["envelope", "vocabulary"]
+about = "An ADVICE to everybody, of a matter."

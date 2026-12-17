@@ -1,0 +1,60 @@
+format = "record-1"
+inputs-sha256 = "d91ad02faefd2b4889926f8c745353319bde4d877f16f1bcad3d1d6a65b7f85f"
+verdict = "read"
+record-id = "d70ad441fe67274efff05429d4f1822d717fd14eaf430a27361e9fb2d528545f"
+head = "20261209T1004Z-person.morgan-w7jx8k"
+submissions = 1
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "d70ad441fe67274efff05429d4f1822d717fd14eaf430a27361e9fb2d528545f"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "a53d458f9d82dfc37b46b099669ad3af78c8d3396665161b1c8cd93c0a202c5c"
+result = "stands"
+cover = "signed"
+signer = "person.morgan"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9"]
+
+[[hail]]
+id = "20261209T1003Z-person.morgan-n0bp1c"
+sha256 = "576ec3a65200845368a35ac4f26746ef757cbaf8eff443f25ce2bdd28d91cb48"
+result = "stands"
+cover = "signed"
+signer = "person.morgan"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9"]
+
+[[hail]]
+id = "20261209T1004Z-person.morgan-w7jx8k"
+sha256 = "285eb44007303a63d225aa73bbbe56a5ad67ef0e4db0d806f1433a917f21a150"
+result = "stands"
+
+[[hail]]
+id = "20261209T1005Z-rust.builder-3es4ft"
+sha256 = "99f8f34d9a394e43a00d81d3181be19a6fc7c76978c31d38f7ee70ad0e0c40ba"
+result = "stands"
+cover = "signed"
+signer = "rust.builder"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKrF/WDxWYILMx3QRo76oSWakfbhAFqdZcmxHeo1+4Ij"]
+
+[[hail]]
+id = "20261209T1006Z-person.morgan-an0bp1"
+sha256 = "bbe0cd55040de03a166e7e638348fb0c24223cb57bfdef235a2ec7c396a0969b"
+result = "stands"
+cover = "signed"
+signer = "person.morgan"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9"]
+
+[[hail]]
+id = "20261209T1007Z-org.reviewer-hw7jx8"
+sha256 = "c87292ff2b0c608a9bed96eaa32fa5ba16348a04fb1b4f6ea18fca6d917befb6"
+result = "void"
+code = "h-grant-ended"
+
+[[submission]]
+id = "20261209T1005Z-rust.builder-3es4ft"
+sha256 = "99f8f34d9a394e43a00d81d3181be19a6fc7c76978c31d38f7ee70ad0e0c40ba"
+head = "rust@1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a"
+matter = "20261209T1002Z-person.morgan-es4ft5 a53d458f9d82dfc37b46b099669ad3af78c8d3396665161b1c8cd93c0a202c5c"

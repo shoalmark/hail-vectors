@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "2ea1d20eed532f0b49f0f211a3964574a5b704ddfcfee07b8e94e6c3a1c4bf2e"
+reports = []
+
+[[faults]]
+code = "h-record-marker"
+location = "header to"

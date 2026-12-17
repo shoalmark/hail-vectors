@@ -1,0 +1,3 @@
+rule = "slot.written-at"
+checks = ["envelope"]
+about = "29 February 1900: 1900 is no leap year."

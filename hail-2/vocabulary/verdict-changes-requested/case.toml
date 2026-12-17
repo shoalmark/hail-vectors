@@ -1,0 +1,3 @@
+rule = "define.verdict-tier"
+checks = ["envelope", "vocabulary"]
+about = "No tier beside another verdict."

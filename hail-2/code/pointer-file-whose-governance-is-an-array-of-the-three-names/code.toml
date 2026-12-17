@@ -1,0 +1,14 @@
+name = "rust"
+default-branch = "main"
+head = "h"
+
+[[commit]]
+id = "h"
+parents = []
+tree = "t"
+author = "Sam Builder <sam@builders.example>"
+committer = "Sam Builder <sam@builders.example>"
+
+[tree."t"]
+"src/lib.rs" = { kind = "file", text = "pub fn one() -> u32 { 1 }\n" }
+".hail-record.toml" = { kind = "file", text = "governance = [\"record\", \"record-id\", \"root-keys\"]\n" }

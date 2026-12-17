@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "815fe4be25ab12e25a1360543ce52878cd5e7b150bbab9bae5ba77f4917cf7d9"
+reports = []
+
+[[faults]]
+code = "h-citation"
+location = "body line 1"

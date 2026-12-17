@@ -1,0 +1,11 @@
+hail/2-draft
+id: 20261209T1004Z-person.zoe-w7jx8k
+from: person.zoe
+to: rust.planner
+re: 20261209T1002Z-rust.planner-es4ft5 d2040dfead53acc0b0f936a19b04ae5428027e4ac5fc26e62d2c02a3561a21bb
+marker: DECISION
+written-at: 2026-12-09T10:04:00Z
+after: 20261209T1003Z-person.zoe-n0bp1c 21568872c60145e0cfeb5836ba019b00e1f713fee17d2135e34eb0d69fae0c92
+answer: option A
+sources: 0
+end hail/2-draft

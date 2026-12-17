@@ -1,0 +1,24 @@
+format = "record-1"
+inputs-sha256 = "9269dfd6f35b2044a14506b382e7195b9832bab78db0391c7c4353c5376403ab"
+verdict = "read"
+record-id = "0d617183ac475656f8403054d2b70593e203b7a8bd6b7731479dc4a4e45884dc"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "0d617183ac475656f8403054d2b70593e203b7a8bd6b7731479dc4a4e45884dc"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-org.coordinator-es4ft5"
+sha256 = "6f190401f613ea9aa788ee169b53842eb373781d2cafb58bd3d3d951dcf46e6a"
+result = "stands"
+cover = "signed"
+signer = "org.coordinator"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIH3PNwPVUIFuq44NQnoyaPVxndm9ZAquDuVwvU4W6cD2"]
+
+[[hail]]
+id = "20261209T1003Z-person.bo-n0bp1c"
+sha256 = "aadd246e248d2abcfc70e2bcd4800d13050e82edd743e556cf57ce60b81ccf4b"
+result = "void"
+code = "h-signature-required"

@@ -1,0 +1,22 @@
+[[repository]]
+name = "rust"
+
+[[repository.commit]]
+id = "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+parents = []
+tree = "t1"
+
+[[repository.commit]]
+id = "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+parents = ["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"]
+tree = "t1"
+
+[repository.tree.t1]
+"src/lib.rs" = { kind = "file", text = "fn main() {\n    run();\n}\n" }
+"src/gen.rs" = { kind = "file", text = "// made\n" }
+"notes/plan.md" = { kind = "file", text = "# Plan\nfirst step\nlast step" }
+"bin/tool" = { kind = "link" }
+"vendor/dep" = { kind = "submodule" }
+"data/blob.bin" = { kind = "file", hex = "fffe0a41" }
+"data/nul.txt" = { kind = "file", hex = "6100620a" }
+"empty.txt" = { kind = "file", text = "" }

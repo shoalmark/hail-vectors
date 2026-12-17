@@ -1,0 +1,3 @@
+rule = "define.rules-version"
+checks = ["envelope", "vocabulary", "body"]
+about = "A number that 64 bits do not hold is a number all the same: a version this reader holds no file for, and no rule of this version is applied."

@@ -1,0 +1,3 @@
+rule = "define.kinds"
+checks = ["envelope", "vocabulary", "body"]
+about = "A kind with its pinned definition and a skill."

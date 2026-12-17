@@ -1,0 +1,3 @@
+rule = "define.names"
+checks = ["envelope", "vocabulary", "body"]
+about = "The word asset is reserved: no store bears it."

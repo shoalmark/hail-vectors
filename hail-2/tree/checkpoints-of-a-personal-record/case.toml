@@ -1,0 +1,3 @@
+entry = "check.checkpoints"
+checks = ["tree"]
+about = "A personal record: its governing hail, a hail of the owner and the owner's profile. hail.toml holds the body of the governing hail, byte for byte, and under profiles lies the body of the profile: allowed."

@@ -1,0 +1,4 @@
+rule = "key.supersedes"
+checks = ["envelope", "vocabulary"]
+about = "The value of supersedes does not fit its form."
+carries = ["supersedes-not-an-id"]

@@ -1,0 +1,3 @@
+rule = "define.sandbox"
+checks = ["envelope", "vocabulary", "body"]
+about = "The network decides whether hosts may stand, and it is faulted: hosts are not refused."

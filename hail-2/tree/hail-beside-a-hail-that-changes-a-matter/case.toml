@@ -1,0 +1,4 @@
+entry = "check.filing"
+fact = "filing-named-in-after"
+checks = ["tree"]
+about = "One commit brings the owner's hail that closes a matter and a hail of the owner that names no matter, and neither names the other in after: refused. Every other hail of a commit leans on a hail that opens or changes a matter, whatever it reads."

@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "A bot has a signing key and signs its hail. Then the key is retired and the bot has none. The hail it signed stands. After it the old key covers nothing, and the filer of its team vouches again."

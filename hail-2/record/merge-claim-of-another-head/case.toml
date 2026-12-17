@@ -1,0 +1,4 @@
+rule = "rule.merge-claim"
+fact = "merge-claim-fits"
+checks = ["record"]
+about = "The claim names the verdict, and its first source is another commit: void."

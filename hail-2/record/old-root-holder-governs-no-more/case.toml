@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "may-govern"
+checks = ["record"]
+about = "The old root holder, still an owner, sends the next hail and signs with the first key he now has."

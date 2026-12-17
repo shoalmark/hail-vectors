@@ -1,0 +1,4 @@
+rule = "rule.matter"
+fact = "matter-act"
+checks = ["record"]
+about = "A member of a channel opens a matter and may not close it: who opened a matter has no right over it by that. The host closes it."

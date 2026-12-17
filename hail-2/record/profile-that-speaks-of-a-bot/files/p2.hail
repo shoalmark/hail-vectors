@@ -1,0 +1,21 @@
+hail/2-draft
+id: 20261209T1003Z-person.alex-n0bp1c
+from: person.alex
+to: record
+re: none
+marker: PROFILE
+written-at: 2026-12-09T10:03:00Z
+after: 20261209T1002Z-person.alex-es4ft5 49570dfd2a11762be1903c5ff71f7deb3905bf8154aef17cfc1a33c0643e4d2b
+supersedes: 20261209T1002Z-person.alex-es4ft5 49570dfd2a11762be1903c5ff71f7deb3905bf8154aef17cfc1a33c0643e4d2b
+profile-for: person.alex
+sources: 0
+display-name = "Alex"
+[bots."rust.builder"]
+display-name = "Helper"
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAghjYTv56jkj123kMU1B37PRP5Uq
+fdQs2Uxe/q8A5SkHgAAAAEaGFpbAAAAAAAAAAGc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUx
+OQAAAEDBWYbj80aJHJVwlqAOJrsPYzBEyRUbBbwlE569RTnJJP+2wyd8vfXIpcDX10YPuP
+NxrXblti18RDd4BuhesFkM
+-----END SSH SIGNATURE-----

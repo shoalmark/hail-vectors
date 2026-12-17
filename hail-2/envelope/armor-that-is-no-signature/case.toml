@@ -1,0 +1,3 @@
+rule = "define.file"
+checks = ["envelope"]
+about = "Another armor after the closing line: only a signature block stands there."

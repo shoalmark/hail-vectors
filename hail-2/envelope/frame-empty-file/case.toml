@@ -1,0 +1,5 @@
+rule = "define.first-line"
+checks = ["envelope"]
+about = "A file of no bytes."
+carries = ["frame-no-span"]
+changed = "hail/1 read a hail out of a message and rebuilt its canonical form first; a hail/2 file is canonical as filed and holds nothing else. hail/1 gave no verdict; an empty file is refused."

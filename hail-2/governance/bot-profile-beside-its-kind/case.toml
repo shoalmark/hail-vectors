@@ -1,0 +1,5 @@
+rule = "define.sandbox"
+checks = ["envelope", "vocabulary", "body"]
+about = "A bot's own profile stands in place of its kind's."
+carries = ["profile/004-whole-bot-profile"]
+changed = "The roster passed this with a remark; a reader of hail/2 gives no remark, a writing tool may."

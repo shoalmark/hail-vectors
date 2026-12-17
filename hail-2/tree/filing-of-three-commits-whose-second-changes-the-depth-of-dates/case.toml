@@ -1,0 +1,3 @@
+entry = "check.filing"
+checks = ["tree"]
+about = "A filing of three commits by the owner: a hail, then a governing hail that sets the depth of dates to the month, then a hail that lies at the path of the month. The third is held to the governing state as the second leaves it: allowed."

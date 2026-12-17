@@ -1,0 +1,3 @@
+rule = "define.once"
+checks = ["envelope", "vocabulary"]
+about = "The key stands on one line."

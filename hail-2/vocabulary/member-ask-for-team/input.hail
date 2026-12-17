@@ -1,0 +1,17 @@
+hail/2-draft
+id: 20261209T1100Z-person.morgan-s8t9v2
+from: person.morgan
+to: owner
+re: none
+marker: QUESTION
+written-at: 2026-12-09T11:00:00Z
+after: 20261209T1010Z-person.bob-p5q6r7 5555555555555555555555555555555555555555555555555555555555555555
+kind: owner-act
+why: The owner sets which of two tasks comes first.
+clarify: person.morgan
+decide-by: 2026-12-10T10:00:00+00:00
+for-team: rust
+sources: 0
+The lane is open.
+ask: May the team take lane 5?
+end hail/2-draft

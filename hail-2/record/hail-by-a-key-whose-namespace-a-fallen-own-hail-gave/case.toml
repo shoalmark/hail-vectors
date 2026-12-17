@@ -1,0 +1,3 @@
+rule = "define.cover-falls"
+checks = ["record"]
+about = "The first own hail gives the phone's key for the namespace hail. The second, signed with the laptop's key alone, gives it for hail-decision too, and the phone's key signs a DECISION. The laptop's key is revoked and the second own hail falls: the phone's key is the person's still, but not for decisions, and the DECISION falls. The person is an owner here, for an owner decides."

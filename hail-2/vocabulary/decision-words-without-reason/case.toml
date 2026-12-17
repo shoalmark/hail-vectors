@@ -1,0 +1,4 @@
+rule = "define.decision-reason"
+checks = ["envelope", "vocabulary"]
+about = "Words are in the body."
+carries = ["decision-words-without-reason"]

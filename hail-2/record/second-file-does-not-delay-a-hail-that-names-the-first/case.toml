@@ -1,0 +1,3 @@
+rule = "define.landing"
+checks = ["record"]
+about = "One commit brings a member's own hail, a governing hail that retires the key which signed it, and a second file of an earlier hail that the own hail names in after. An after line names the file that holds the id, of the commit before: the own hail does not wait for the second file. It lands before the governing hail, by its path, and its signature counts where it lands."

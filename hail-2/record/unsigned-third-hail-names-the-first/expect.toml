@@ -1,0 +1,21 @@
+format = "record-1"
+inputs-sha256 = "653575ef4ce24b275bc45d77789f004b09a2f2dbdc1c4f9c36b2b624df0d8df3"
+verdict = "read"
+record-id = "30b99828230968137cb7e9100d22c8c9fb3c8a6443d6d548b5de51c5a1d0de55"
+head = "20261209T1002Z-person.morgan-es4ft5"
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "30b99828230968137cb7e9100d22c8c9fb3c8a6443d6d548b5de51c5a1d0de55"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "42e2508c1395bcfad90e73aa0233f38346d4a82a99fd1a321f4ce55fd399d886"
+result = "stands"
+
+[[hail]]
+id = "20261209T1003Z-person.morgan-n0bp1c"
+sha256 = "31143877d62dfbfef454634845655613fac032f5e32460960c28f2148724769c"
+result = "void"
+code = "h-gov-chain-fork"

@@ -1,0 +1,4 @@
+rule = "rule.matter"
+fact = "collaborator-scope"
+checks = ["record"]
+about = "A channel with enforced signing. A collaborator who is held to one matter files a hail of their own that gives them a second key. It carries no matter and stands: the rule of matters does not judge it. With the new key the collaborator signs a hail of the listed matter, which stands, and one of no matter, which is void."

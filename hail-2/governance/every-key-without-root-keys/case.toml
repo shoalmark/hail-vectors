@@ -1,0 +1,3 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "Every place a key may stand, in a record that names no root keys: one fault at each."

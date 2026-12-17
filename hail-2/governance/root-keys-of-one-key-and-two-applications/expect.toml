@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "9a0ce62c3456cb48d696205107bc1d96167275a3d35d150b1fb34df5b625c9c7"
+reports = []
+
+[[faults]]
+code = "h-identity-duplicate"
+location = "body record/root-keys"

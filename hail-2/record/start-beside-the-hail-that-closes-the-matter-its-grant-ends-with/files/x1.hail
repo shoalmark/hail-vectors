@@ -1,0 +1,14 @@
+hail/2-draft
+id: 20261209T1005Z-person.morgan-3es4ft
+from: person.morgan
+to: org.coordinator
+re: none
+marker: INFORMATION
+written-at: 2026-12-09T10:05:00Z
+after: 20261209T1004Z-person.morgan-w7jx8k 43c8a0a415fbcd7e5dc8130cf05ef0857fd6122a90d669fe220653846238d7df
+after: 20261209T1002Z-person.morgan-es4ft5 1b6e0a7f216561023be577a1aa312db97181d607fe6b72fcd88746d69bb8e4f4
+matter: 20261209T1002Z-person.morgan-es4ft5 1b6e0a7f216561023be577a1aa312db97181d607fe6b72fcd88746d69bb8e4f4
+matter-status: closed
+sources: 0
+The lane is open.
+end hail/2-draft

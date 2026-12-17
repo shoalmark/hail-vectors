@@ -1,0 +1,3 @@
+rule = "use.bot"
+checks = ["envelope", "vocabulary"]
+about = "What is counted is a session of a bot."

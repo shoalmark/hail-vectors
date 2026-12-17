@@ -1,0 +1,3 @@
+entry = "define.holds-push"
+checks = ["code"]
+about = "A member of the team rust pushes refs/heads/fix/a to a repository that the team lists among its places: held, as the member may submit there."

@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "The team names another bot as its filer: the bot without a key keeps cover, and the new filer vouches."

@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "A channel with optional signing. The host holds the root keys and signs, and so does the host's bot, which has its key. A member, a collaborator and the member's bot have no key yet: their hails stand unsigned. A hail in the host's name or in the name of the host's bot without a block is void."

@@ -1,0 +1,4 @@
+entry = "define.record-whole"
+fact = "record-whole"
+checks = ["code"]
+about = "The record that is given is not whole, and replay halts. Nothing of it is known, and the check refuses."

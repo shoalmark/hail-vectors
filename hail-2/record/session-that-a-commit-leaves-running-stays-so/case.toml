@@ -1,0 +1,3 @@
+rule = "define.session-ends-with"
+checks = ["record"]
+about = "Two sessions of a bot run. One commit brings a plain hail, a governing hail that names it in after and states one session no more, the END of the first session and a CLAIM of the second. Inside the commit the governing hail ends no session: the CLAIM stands. At the end of the commit one session runs, and the bot has no more than stated: none ends. In the next commit that session claims the matter again, and holds it."

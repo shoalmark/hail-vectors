@@ -1,0 +1,30 @@
+hail/2-draft
+id: 20261209T1001Z-person.alex-7jx8ky
+from: person.alex
+to: record
+re: none
+marker: GOVERNANCE
+written-at: 2026-12-09T10:01:00Z
+after: none
+sources: 0
+[record]
+spec = "hail/2-draft"
+rules-version = 1
+kind = "org"
+name = "Example org"
+signing = "optional"
+date-depth = "day"
+[people]
+[people.morgan]
+role = "owner"
+[people.alex]
+role = "member"
+[teams]
+[teams.org]
+org = true
+principal = "org.coordinator"
+[bots]
+[bots."org.coordinator"]
+answered-by = "org"
+role = "principal"
+end hail/2-draft

@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "ff33b6f7a70ed81a7527547acc0cdb738dcae5dce49a9165c71ef81bbeb6a5e2"
+reports = []
+
+[[faults]]
+code = "h-gov-key"
+location = "body record/deep"

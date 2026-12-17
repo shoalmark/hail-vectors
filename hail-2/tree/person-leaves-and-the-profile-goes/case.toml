@@ -1,0 +1,3 @@
+entry = "check.filing"
+checks = ["tree"]
+about = "The owner brings a governing hail by which a person leaves, changes hail.toml and takes the file of that person's profile away: allowed."

@@ -1,0 +1,3 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "Were the team the organisation's, there would be two of them; were it not, it would lack a required kind. Two rules, one place, one code: neither rule gives its fault whatever the key holds."

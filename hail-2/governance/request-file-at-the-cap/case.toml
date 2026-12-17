@@ -1,0 +1,3 @@
+rule = "limit.body-other"
+checks = ["envelope", "vocabulary", "body"]
+about = "A REQUEST whose file holds 65,536 bytes: at the cap. The limit is of every marker but GOVERNANCE."

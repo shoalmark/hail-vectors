@@ -1,0 +1,3 @@
+rule = "define.needed"
+checks = ["envelope", "vocabulary"]
+about = "A checkpoint names the bot it counts."

@@ -1,0 +1,3 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "Signing is faulted and no root keys are written. Optional, the record would hold no key: the bot that pushes is asked for none."

@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "cover-kept"
+checks = ["record"]
+about = "In a channel the host's bot had a key. The host takes the bot out and retires the key, then brings the bot back without one: void."

@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "68c6a779f3db6547bd16f5c342552667217510efd4168f9a52f884c2eb52fddc"
+reports = []
+
+[[faults]]
+code = "h-gov-required"
+location = "body self/morgan"

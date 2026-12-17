@@ -1,0 +1,3 @@
+rule = "slot.written-at"
+checks = ["envelope"]
+about = "Second 60: no leap second is written."

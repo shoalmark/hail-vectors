@@ -1,0 +1,4 @@
+entry = "define.merge-trailers"
+fact = "merge-trailers"
+checks = ["code"]
+about = "The merge commit carries two of the three trailers; none names the commit of the record it was made against. Refused."

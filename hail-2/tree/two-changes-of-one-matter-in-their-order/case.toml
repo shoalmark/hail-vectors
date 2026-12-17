@@ -1,0 +1,3 @@
+entry = "check.filing"
+checks = ["tree"]
+about = "The same two hails, and the second names the first in after. Each leans on the other, and one names the other: allowed."

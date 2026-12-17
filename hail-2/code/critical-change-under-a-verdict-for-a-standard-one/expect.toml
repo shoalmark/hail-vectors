@@ -1,0 +1,6 @@
+format = "code-1"
+inputs-sha256 = "c4937bce550205cee99850f98d9f3104eb16c0ac8864a4622f33b5029fd7c347"
+verdict = "refused"
+check = "merge"
+fact = "merge-tier"
+code = "h-tier-critical"

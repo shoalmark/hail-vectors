@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "064a8bc28254fa981bcac3f6c82e929c75e7468b40c41ef1b2a3be3fdee67366"
+reports = []
+
+[[faults]]
+code = "h-gov-key"
+location = "body revoked-keys"

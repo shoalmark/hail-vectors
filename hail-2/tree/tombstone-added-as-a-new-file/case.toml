@@ -1,0 +1,4 @@
+entry = "check.filing"
+fact = "filing-reads"
+checks = ["tree"]
+about = "A commit adds a tombstone at a path where no file lay: refused, a tombstone is never added."

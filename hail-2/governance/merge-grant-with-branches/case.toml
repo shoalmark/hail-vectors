@@ -1,0 +1,4 @@
+rule = "define.grants"
+checks = ["envelope", "vocabulary", "body"]
+about = "forge.merge takes no branches."
+carries = ["merges/020-branches"]

@@ -1,0 +1,4 @@
+rule = "define.address"
+checks = ["envelope"]
+about = "A bot in from without its session."
+carries = ["from-without-session"]

@@ -1,0 +1,4 @@
+rule = "rule.matter"
+fact = "matter-new"
+checks = ["record"]
+about = "A member gives the matter gamma the name delta, and the matter kappa the name lambda, with a key of their own; the lead then opens a second gamma and a second kappa, and both names are free. The key is revoked: the two new names fall, and the record has two matters gamma and two matters kappa. A hail that gives the first gamma its own name again changes nothing and stands. A third gamma is void. The lead gives the second kappa the name lambda, which is free again: that pair is put right, and the two matters gamma stay until a hail renames one."

@@ -1,0 +1,5 @@
+rule = "slot.to"
+checks = ["envelope"]
+about = "A remark in parentheses after an address: hail/2 has no remark."
+carries = ["header-remark-on-pointer", "header-remark-nested"]
+changed = "hail/2 has no remark."

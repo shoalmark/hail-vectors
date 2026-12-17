@@ -1,0 +1,3 @@
+rule = "define.body"
+checks = ["envelope"]
+about = "The second body line is -----END PQ SIGNATURE-----."

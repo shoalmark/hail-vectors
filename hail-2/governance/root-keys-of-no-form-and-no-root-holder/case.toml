@@ -1,0 +1,3 @@
+rule = "define.public-key"
+checks = ["envelope", "vocabulary", "body"]
+about = "Optional signing, and the root keys are faulted: whether the record names root keys is not known. The holder is not asked for, and the keys of the record are not refused."

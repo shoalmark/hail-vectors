@@ -1,0 +1,3 @@
+rule = "define.body-toml"
+checks = ["envelope", "vocabulary", "body"]
+about = "A counter one above the greatest integer: the body is no TOML of the subset."

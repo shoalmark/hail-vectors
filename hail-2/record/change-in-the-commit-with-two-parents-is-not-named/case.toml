@@ -1,0 +1,3 @@
+rule = "define.never-changes"
+checks = ["record"]
+about = "The commit with two parents also changes the file of a hail that stood. The reading stops before that commit: its change is not named."

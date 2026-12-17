@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "root-keys-proven"
+checks = ["record"]
+about = "The new root key does not prove itself."

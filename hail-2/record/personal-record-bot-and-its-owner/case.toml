@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "In a personal record with enforced signing the owner's bot signs its own hail. The owner's root key does not cover it."

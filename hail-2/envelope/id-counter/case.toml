@@ -1,0 +1,4 @@
+rule = "slot.id"
+checks = ["envelope"]
+about = "A counter in place of the random key."
+carries = ["id-date-and-counter"]

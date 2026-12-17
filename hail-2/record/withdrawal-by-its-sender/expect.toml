@@ -1,0 +1,88 @@
+format = "record-1"
+inputs-sha256 = "b96c7846b6289a3280a12b8e1f10eb52b3fd891def149f6a2536f0a2685b31e1"
+verdict = "read"
+record-id = "ddffa035788fc58fd71a5e6273456a46bd05306e0cf8db6cb955980ffa6d0037"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+asks = 2
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "ddffa035788fc58fd71a5e6273456a46bd05306e0cf8db6cb955980ffa6d0037"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-rust.planner-es4ft5"
+sha256 = "a76957315536189eafff3b463d607c4c5b80a399159b1a7f2ce3550bff218e80"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-rust.helper-n0bp1c"
+sha256 = "2eabf39b217655cfeb573c02ad03a91ea72984ea9853895c27541b8de2a31a66"
+result = "void"
+code = "h-withdrawal"
+
+[[hail]]
+id = "20261209T1004Z-rust.planner-w7jx8k"
+sha256 = "12569961ff5bf69cfa1596ea68da2639c55daed3f23b7411e3212a3f7a903746"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1005Z-rust.planner-3es4ft"
+sha256 = "258c047fcda3aadb7ea9ab346c773c66f6746a5d22fc12496e44525af070419a"
+result = "void"
+code = "h-withdrawal"
+
+[[hail]]
+id = "20261209T1006Z-rust.planner-an0bp1"
+sha256 = "6891c0709e4bc92672391b703145ceb6a3bef505fb9d198514f712ca5097f7ef"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1007Z-rust.planner-hw7jx8"
+sha256 = "1359aed74a1e2bb186cfdbd16fa489ae8c84b0eb82702b2156ef410fc08e655c"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1008Z-person.morgan-r3es4f"
+sha256 = "b80de39972a9941977b508e6b0e9f6b445a969aefe9526a04a9ac3c945edbde4"
+result = "void"
+code = "h-decision-closed"
+
+[[hail]]
+id = "20261209T1009Z-person.morgan-zan0bp"
+sha256 = "0ca92030ba2392220340b0b9ddb6df87e4363685704679c49df57a7b4d44dca1"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1010Z-rust.planner-6hw7jx"
+sha256 = "a221cf1c6e49d3bf1f8d8f4fac3bf4a3646fa1d57fd9cb4724a2987746e502af"
+result = "void"
+code = "h-withdrawal"
+
+[[hail]]
+id = "20261209T1011Z-rust.planner-dr3es4"
+sha256 = "fe75e8e738fe301416748a3852e38e1884a33be6db7c7ed09a332a63c09f944a"
+result = "void"
+code = "h-withdrawal"
+
+[[hail]]
+id = "20261209T1012Z-person.morgan-mzan0b"
+sha256 = "dcab8925dc9542ca4cc7eea283f98fd1a678012ba2a9931c193242a1fa330164"
+result = "void"
+code = "h-withdrawal"
+
+[[ask]]
+id = "20261209T1006Z-rust.planner-an0bp1"
+sha256 = "6891c0709e4bc92672391b703145ceb6a3bef505fb9d198514f712ca5097f7ef"
+state = "withdrawn"
+
+[[ask]]
+id = "20261209T1007Z-rust.planner-hw7jx8"
+sha256 = "1359aed74a1e2bb186cfdbd16fa489ae8c84b0eb82702b2156ef410fc08e655c"
+state = "closed"
+decision = "20261209T1009Z-person.morgan-zan0bp 0ca92030ba2392220340b0b9ddb6df87e4363685704679c49df57a7b4d44dca1"

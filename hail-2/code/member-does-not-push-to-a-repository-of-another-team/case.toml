@@ -1,0 +1,3 @@
+entry = "define.holds-push"
+checks = ["code"]
+about = "The same member pushes to the repository that the organisation's team lists, which is no place of a team of the member: not held."

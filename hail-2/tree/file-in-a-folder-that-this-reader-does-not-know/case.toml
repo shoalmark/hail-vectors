@@ -1,0 +1,3 @@
+entry = "check.filing"
+checks = ["tree"]
+about = "The commit adds a file under events/sealed whose first line names a later edition and whose other bytes are no text. Nothing is asked of the folder or of the bytes; the file is not judged, and so is the check."

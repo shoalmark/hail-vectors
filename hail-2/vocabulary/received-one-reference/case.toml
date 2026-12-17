@@ -1,0 +1,3 @@
+rule = "marker.RECEIVED"
+checks = ["envelope", "vocabulary"]
+about = "A receipt names what it answers."

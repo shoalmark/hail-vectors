@@ -1,0 +1,5 @@
+rule = "define.holds-answer"
+checks = ["record"]
+about = "An owner sends a request to a builder. The builder answers that hail, naming it: by rule, with no grant. A bot the request was not to does not, and the builder holds no answer to the owner that names nothing. By grant a helper answers its lead, and no other bot."
+carries = ["grants/053-builder-answers-owner-request"]
+changed = "The roster answered such a question at a gate, for one filing. In hail/2 replay asks it of no ordinary hail: the tool that sends and a reader ask it by the same entry, and a case asks it at the end of its record."

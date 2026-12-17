@@ -1,0 +1,3 @@
+rule = "define.reserved"
+checks = ["envelope", "vocabulary"]
+about = "A reference in a key of this file is held to the envelope's rules of an address."

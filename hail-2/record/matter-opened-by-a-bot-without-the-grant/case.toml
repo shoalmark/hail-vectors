@@ -1,0 +1,4 @@
+rule = "rule.matter"
+fact = "matter-act"
+checks = ["record"]
+about = "In an organisation's record a lead opens a matter of its own team and holds no grant of matter.open: void. A hail of that matter is of a matter that is not there."

@@ -1,0 +1,4 @@
+entry = "check.filing"
+fact = "filing-adds"
+checks = ["tree"]
+about = "A REDACTION takes a hail, and a commit takes its file away where it should become its tombstone: refused. The file of a hail never leaves its path."

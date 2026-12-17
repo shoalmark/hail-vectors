@@ -1,0 +1,3 @@
+rule = "define.owed-closes"
+checks = ["record"]
+about = "Two asks to the owner ask for a receipt too. The owner answers the first with talk: the ask stays open and the decision is still owed, the receipt no more. The owner's yes closes the second: nothing is owed for it."

@@ -1,0 +1,57 @@
+format = "record-1"
+inputs-sha256 = "c0a57656d640856b87c07242157450416deeaec7481d0a91c5dcba7697c0615d"
+verdict = "read"
+record-id = "b762bf80e1827dffbceffaa80a33f4ade615e2ca38fa67878ce25218bd3c84f5"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+changed = 1
+redactions = 2
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "b762bf80e1827dffbceffaa80a33f4ade615e2ca38fa67878ce25218bd3c84f5"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.alex-es4ft5"
+sha256 = "4114842a7c54994eec3903247d3679c72d36b1c3acb03a29f5cee5fef8628b19"
+result = "void"
+code = "h-redacted"
+by = "20261209T1004Z-person.morgan-w7jx8k"
+
+[[hail]]
+id = "20261209T1003Z-person.alex-n0bp1c"
+sha256 = "cd6d881736e86baf8a00cce02197bbac24b74467eb50b71f5a963abed2c5de2b"
+result = "void"
+code = "h-redacted"
+by = "20261209T1005Z-person.morgan-3es4ft"
+
+[[hail]]
+id = "20261209T1004Z-person.morgan-w7jx8k"
+sha256 = "2a010a4dc5bca48943ccba813a0eabcbd1b6a62a17e8feb56a9935a51faa168f"
+result = "stands"
+cover = "signed"
+signer = "person.morgan"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9"]
+
+[[hail]]
+id = "20261209T1005Z-person.morgan-3es4ft"
+sha256 = "fdfc40dceae6f5c5bf8dcc223b9749fe0e6f50073cf6b4a6c9ac28fd3ed0b136"
+result = "stands"
+cover = "signed"
+signer = "person.morgan"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9"]
+
+[[redaction]]
+id = "20261209T1004Z-person.morgan-w7jx8k"
+sha256 = "2a010a4dc5bca48943ccba813a0eabcbd1b6a62a17e8feb56a9935a51faa168f"
+takes = "20261209T1002Z-person.alex-es4ft5 4114842a7c54994eec3903247d3679c72d36b1c3acb03a29f5cee5fef8628b19"
+
+[[redaction]]
+id = "20261209T1005Z-person.morgan-3es4ft"
+sha256 = "fdfc40dceae6f5c5bf8dcc223b9749fe0e6f50073cf6b4a6c9ac28fd3ed0b136"
+takes = "20261209T1003Z-person.alex-n0bp1c cd6d881736e86baf8a00cce02197bbac24b74467eb50b71f5a963abed2c5de2b"
+
+[[mutated]]
+path = "events/hails/2026/12/09/20261209T1002Z-person.alex-es4ft5.txt"
+commit = "c6"
+what = "changed"

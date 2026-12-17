@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "e8574d6d1b5af479fdf856564a001e26060888faa1f2a0810f0f737540eaf735"
+reports = []
+
+[[faults]]
+code = "h-after-ask"
+location = "body line 3"

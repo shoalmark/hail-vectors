@@ -1,0 +1,3 @@
+rule = "define.ask-teams"
+checks = ["record"]
+about = "A member sends an ask that names in raised-by the lead of the team rust, and no for-team: the team of the ask is the home of that bot. A member of that team who oversees the sender takes it up and decides it. An ask of the member that names neither has no team: nobody takes it up."

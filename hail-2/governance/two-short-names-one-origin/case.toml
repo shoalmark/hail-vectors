@@ -1,0 +1,5 @@
+rule = "define.origins"
+checks = ["envelope", "vocabulary", "body"]
+about = "The same repository by two other forms of URL: scheme, user, port and a last .git are no part of the origin."
+carries = ["syntax/008-equivalent-origins"]
+changed = "The roster asked whether two URLs have one origin; hail/2 shows it by refusing a second short name for it."

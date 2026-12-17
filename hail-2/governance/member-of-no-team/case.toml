@@ -1,0 +1,4 @@
+rule = "define.member-scope"
+checks = ["envelope", "vocabulary", "body"]
+about = "A team the record does not have."
+carries = ["deciders/009-scope-undeclared"]

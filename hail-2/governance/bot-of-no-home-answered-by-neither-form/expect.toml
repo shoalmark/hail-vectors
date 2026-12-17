@@ -1,0 +1,13 @@
+format = 3
+verdict = "refuse"
+fault-count = 2
+file-sha256 = "54321bc2947ba595aca0bed19b4bb49072a9688e2a9bf6d6ed48d3befeecf5d1"
+reports = []
+
+[[faults]]
+code = "h-gov-value"
+location = "body bots/ghost.helper"
+
+[[faults]]
+code = "h-gov-value"
+location = "body bots/ghost.helper/answered-by"

@@ -1,0 +1,13 @@
+hail/2-draft
+id: 20261209T1004Z-rust.planner-w7jx8k
+from: rust.planner sess-1
+to: rust.helper
+re: none
+marker: QUESTION
+written-at: 2026-12-09T10:04:00Z
+after: 20261209T1002Z-rust.planner-es4ft5 6e5601d746fd2d4fce4cae00e5de5e38d4da626e7d28b97e93ad2c08441f5f10
+supersedes: 20261209T1002Z-rust.planner-es4ft5 6e5601d746fd2d4fce4cae00e5de5e38d4da626e7d28b97e93ad2c08441f5f10
+sources: 0
+The lane is open.
+ask: Is lane 4 built?
+end hail/2-draft

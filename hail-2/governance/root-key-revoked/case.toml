@@ -1,0 +1,3 @@
+rule = "define.key-unique"
+checks = ["envelope", "vocabulary", "body"]
+about = "A root key is retired, never revoked: one fault alone, at the entry of the table of revoked keys."

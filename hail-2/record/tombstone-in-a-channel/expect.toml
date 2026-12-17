@@ -1,0 +1,31 @@
+format = "record-1"
+inputs-sha256 = "ff4c01b02ce44fba9f1f0b4c44c740abb8cfceb2c90185ac9b0ef3a90c96e665"
+verdict = "read"
+record-id = "768a4db5f6840765070f013e1a5ee05e26543db04e9d4c8526d8fd8cb3485ec6"
+head = "20261209T1001Z-person.ana-7jx8ky"
+redactions = 1
+
+[[hail]]
+id = "20261209T1001Z-person.ana-7jx8ky"
+sha256 = "768a4db5f6840765070f013e1a5ee05e26543db04e9d4c8526d8fd8cb3485ec6"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-rust.planner-es4ft5"
+sha256 = "497f1f5990f1ad14ed9e5dc7e33d89b31b74b93a45d50d88c90362c805d61b38"
+result = "void"
+code = "h-redacted"
+by = "20261209T1003Z-person.ana-n0bp1c"
+
+[[hail]]
+id = "20261209T1003Z-person.ana-n0bp1c"
+sha256 = "fc048b108d0632bb9934c5b9b33b42148045d70c8e2360e4a028c241603bad8c"
+result = "stands"
+cover = "signed"
+signer = "person.ana"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9"]
+
+[[redaction]]
+id = "20261209T1003Z-person.ana-n0bp1c"
+sha256 = "fc048b108d0632bb9934c5b9b33b42148045d70c8e2360e4a028c241603bad8c"
+takes = "20261209T1002Z-rust.planner-es4ft5 497f1f5990f1ad14ed9e5dc7e33d89b31b74b93a45d50d88c90362c805d61b38"

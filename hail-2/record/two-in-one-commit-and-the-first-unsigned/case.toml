@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "root-signed"
+checks = ["record"]
+about = "Here the unsigned hail lands first: it is void for its missing signature, and the second stands."

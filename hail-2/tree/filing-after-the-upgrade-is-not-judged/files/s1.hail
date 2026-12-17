@@ -1,0 +1,19 @@
+hail/2-draft
+id: 20261209T1004Z-person.alex-w7jx8k
+from: person.alex
+to: record
+re: none
+marker: SELF-GOVERNANCE
+written-at: 2026-12-09T10:04:00Z
+after: 20261209T1003Z-person.morgan-n0bp1c f877a883e7c4607a65fe649071e40875f79f84eb430f5ae2cca56b81975e6b6a
+sources: 0
+[self]
+[self.alex]
+keys = { vault = { public = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICAvEPOo7B4QLchmH0uopMe27BVaSm+nq9xxrrYw+2C9", kind = "encryption", namespaces = ["hail"], label = "vault", added = "2026-12-09" } }
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAghjYTv56jkj123kMU1B37PRP5Uq
+fdQs2Uxe/q8A5SkHgAAAAPaGFpbC1nb3Zlcm5hbmNlAAAAAAAAAAZzaGE1MTIAAABTAAAA
+C3NzaC1lZDI1NTE5AAAAQM5TKNw5mO6n3sUmivLdsNIR/TkRSNjyuO4L+T5AUulWny49kL
+76HkZ9LVagzbZtvAkzIiNrbscsJXwWEitaqQE=
+-----END SSH SIGNATURE-----

@@ -1,0 +1,3 @@
+rule = "define.options"
+checks = ["envelope", "vocabulary"]
+about = "Options c, a, b: a and b both stand after a later letter."

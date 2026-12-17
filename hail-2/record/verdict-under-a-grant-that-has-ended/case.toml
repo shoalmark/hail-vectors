@@ -1,0 +1,4 @@
+rule = "rule.verdict"
+fact = "verdict-by-in-force"
+checks = ["record"]
+about = "The reviewer's grant of forge.review runs until a matter that is closed before the VERDICT lands: void."

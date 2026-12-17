@@ -1,0 +1,66 @@
+format = "record-1"
+inputs-sha256 = "df94099266489c9fdadcc79ef5ba5c93eabf699843b4e0287ed52e732371ba8d"
+verdict = "read"
+record-id = "4ce92f7e7f6e7b8170609bc9a1f0909390e1ac00d7331b9876e689d26bd2cd52"
+head = "20261209T1004Z-person.ana-w7jx8k"
+matters = 2
+
+[[hail]]
+id = "20261209T1001Z-person.ana-7jx8ky"
+sha256 = "4ce92f7e7f6e7b8170609bc9a1f0909390e1ac00d7331b9876e689d26bd2cd52"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.ana-es4ft5"
+sha256 = "57eb5b4a5e82e91e098550389951cdb03e504caa0442765c06c8ddb0d96016b8"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-person.ana-n0bp1c"
+sha256 = "99bcae7687aac970f752b8ac6999f9ecd12a5d227d57a38f6a1aa177fa9364db"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1004Z-person.ana-w7jx8k"
+sha256 = "323cff4f84af067bcfd6f2a2bae1488ecad006c2894fe1162d09d1c2bed48f82"
+result = "stands"
+
+[[hail]]
+id = "20261209T1005Z-person.carol-3es4ft"
+sha256 = "b955c2882682ae746baaf46d2c9bc18e1e4a5dbffd901e835931563c8645dbe2"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1006Z-person.carol-an0bp1"
+sha256 = "5d65f4446155400f77fb7cef25d5802e9ee551c4a6a5f12c184a225f74316b0d"
+result = "void"
+code = "h-collaborator-scope"
+
+[[hail]]
+id = "20261209T1007Z-person.carol-hw7jx8"
+sha256 = "4bb5b43ddad0c028d7af354ad049d06d35e58200de6b3de9167460adce192959"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1008Z-person.carol-r3es4f"
+sha256 = "25b624f1a04bcf4bdaddfd061f0c684f773a258672633062c86e8fa4dbd4181e"
+result = "void"
+code = "h-collaborator-scope"
+
+[[matter]]
+id = "20261209T1002Z-person.ana-es4ft5"
+sha256 = "57eb5b4a5e82e91e098550389951cdb03e504caa0442765c06c8ddb0d96016b8"
+name = "m1"
+title = "The lane"
+status = "open"
+
+[[matter]]
+id = "20261209T1003Z-person.ana-n0bp1c"
+sha256 = "99bcae7687aac970f752b8ac6999f9ecd12a5d227d57a38f6a1aa177fa9364db"
+name = "m2"
+title = "The lane"
+status = "open"

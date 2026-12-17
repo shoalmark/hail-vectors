@@ -1,0 +1,3 @@
+rule = "define.values"
+checks = ["envelope", "vocabulary", "body"]
+about = "A collaborator who is held to no matters has no key matters. An empty list is refused: it could be read as nothing allowed or as everything allowed."

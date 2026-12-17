@@ -1,0 +1,3 @@
+rule = "rule.governance"
+checks = ["record"]
+about = "The entry stands unchanged in the next hail, which does not descend from the hail the cut names: a cut is held where its entry is added."

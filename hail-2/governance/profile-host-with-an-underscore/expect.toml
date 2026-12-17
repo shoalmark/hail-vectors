@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "a65397baf97b1400c42f57da8115cc6e39ba006f172accae720b3208c1dfc0fa"
+reports = []
+
+[[faults]]
+code = "h-host-form"
+location = "body kinds/planner/profile/hosts"

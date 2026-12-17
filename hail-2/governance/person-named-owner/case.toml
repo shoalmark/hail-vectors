@@ -1,0 +1,5 @@
+rule = "define.names"
+checks = ["envelope", "vocabulary", "body"]
+about = "A person named as a word of the protocol."
+carries = ["deciders/006-id-owner"]
+changed = "The roster gave its code for a wrong value; hail/2 names the reserved name."

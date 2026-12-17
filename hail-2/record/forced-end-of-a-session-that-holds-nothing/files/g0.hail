@@ -1,0 +1,83 @@
+hail/2-draft
+id: 20261209T1001Z-person.morgan-7jx8ky
+from: person.morgan
+to: record
+re: none
+marker: GOVERNANCE
+written-at: 2026-12-09T10:01:00Z
+after: none
+sources: 0
+[record]
+spec = "hail/2-draft"
+rules-version = 1
+kind = "org"
+name = "Example org"
+signing = "optional"
+date-depth = "day"
+[repositories]
+org = "https://forge.example.org/example/org"
+rust = "https://forge.example.org/example/rust"
+[people]
+[people.morgan]
+role = "owner"
+identities = ["morgan@forge.example.org"]
+[people.alex]
+role = "member"
+identities = ["alex@forge.example.org"]
+teams = ["rust"]
+grants = [{ act = "forge.merge", in = ["rust"], after = "ready" }]
+[teams]
+[teams.org]
+org = true
+places = ["org"]
+principal = "org.coordinator"
+filers = ["org.coordinator"]
+[teams.rust]
+places = ["rust"]
+lead = "rust.planner"
+filers = ["rust.planner"]
+[teams.docs]
+lead = "docs.lead"
+[teams.audit]
+audit = true
+principal = "audit.auditor"
+[kinds]
+[kinds.planner]
+name = "Planner"
+model = "standard"
+effort = "high"
+[kinds.builder]
+name = "Builder"
+[bots]
+[bots."org.coordinator"]
+answered-by = "org"
+role = "principal"
+kind = "planner"
+signing-required = true
+identities = ["coordinator@bots.example.org"]
+grants = [{ act = "hail.file", teams = ["org"] }]
+[bots."rust.planner"]
+answered-by = "rust"
+role = "lead"
+kind = "planner"
+signing-required = true
+grants = [{ act = "hail.file", teams = ["rust"] }, { act = "hail.message", to = ["rust.*"] }, { act = "bot.wake" }, { act = "hail.stop", to = ["rust.*"] }]
+[bots."rust.builder"]
+answered-by = "rust"
+kind = "builder"
+grants = [{ act = "forge.push", in = ["rust"], branches = ["lane/*"] }]
+[bots."rust.helper"]
+answered-by = "rust"
+kind = "builder"
+grants = [{ act = "hail.message", to = ["rust.planner"] }]
+[bots."docs.lead"]
+answered-by = "docs"
+role = "lead"
+kind = "planner"
+[bots."audit.auditor"]
+answered-by = "audit"
+role = "principal"
+kind = "planner"
+[owner-acts]
+acts = ["release"]
+end hail/2-draft

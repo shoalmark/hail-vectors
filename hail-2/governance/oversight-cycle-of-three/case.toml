@@ -1,0 +1,4 @@
+rule = "define.member-scope"
+checks = ["envelope", "vocabulary", "body"]
+about = "A ring of three."
+carries = ["deciders/015-cycle-three"]

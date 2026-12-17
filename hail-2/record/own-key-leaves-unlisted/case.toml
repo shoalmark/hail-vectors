@@ -1,0 +1,4 @@
+rule = "rule.self"
+fact = "self-leaves-listed"
+checks = ["record"]
+about = "The next hail no longer gives the laptop's key and does not list it as retired."

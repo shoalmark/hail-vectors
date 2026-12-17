@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "cover-kept"
+checks = ["record"]
+about = "The bot that had a key left three governing hails ago. Neither the head nor the hail before the head holds it. Cover is read off every governing hail that stood: the bot comes back with cover or not at all."

@@ -1,0 +1,28 @@
+hail/2-draft
+id: 20261209T1100Z-rust.planner-s8t9v2
+from: rust.planner sess-alpha-01
+to: record
+re: none
+marker: USAGE
+written-at: 2026-12-09T11:00:00Z
+after: 20261209T1010Z-person.bob-p5q6r7 5555555555555555555555555555555555555555555555555555555555555555
+bot: rust.planner
+session: sess-alpha-01
+sources: 0
+[usage]
+mode = "delta"
+harness = "harness-a 2.1"
+window-start = "2026-12-09T09:00:00Z"
+window-end = "2026-12-09T11:00:00+01:00"
+[models.model-a]
+input = 1200
+output = 340
+cache-read = 90000
+cache-write = 4000
+reasoning = 2100
+requests = 12
+cost-microusd = 184000
+[models."vendor/model-4.1"]
+input = 0
+output = 0
+end hail/2-draft

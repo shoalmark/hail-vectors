@@ -1,0 +1,5 @@
+rule = "define.grants"
+checks = ["envelope", "vocabulary", "body"]
+about = "A grant key the act does not take."
+carries = ["deciders/019-decider-to", "unknowns/009-inapplicable-check", "unknowns/010-inapplicable-bot"]
+changed = "unknowns/010: The roster let a bot read on where its check refused; hail/2 gives one result for every reader."

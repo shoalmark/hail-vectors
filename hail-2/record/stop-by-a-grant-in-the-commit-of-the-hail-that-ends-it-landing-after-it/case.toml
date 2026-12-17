@@ -1,0 +1,4 @@
+rule = "rule.stop"
+fact = "stop-act-in-force"
+checks = ["record"]
+about = "A member holds hail.stop until a matter is closed, and may close matters of that team. One commit brings the member's hail that closes the matter and the member's STOP, which names that hail in after and lands after it. Where the STOP lands the matter is closed: the grant is not in force, and the STOP is void. A hail of one commit is judged where it lands, as a hail of a later commit is."

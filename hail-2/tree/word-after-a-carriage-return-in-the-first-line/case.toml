@@ -1,0 +1,3 @@
+entry = "check.sources"
+checks = ["tree"]
+about = "The same file. The source names line 1 with the word that follows the carriage return: allowed, it stands in line 1."

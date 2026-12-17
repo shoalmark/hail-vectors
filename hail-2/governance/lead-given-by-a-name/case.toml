@@ -1,0 +1,4 @@
+rule = "define.teams"
+checks = ["envelope", "vocabulary", "body"]
+about = "The lead given by a kind's name, not by an address."
+carries = ["names/030-lead-by-name"]

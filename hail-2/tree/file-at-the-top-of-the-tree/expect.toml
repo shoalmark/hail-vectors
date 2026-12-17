@@ -1,0 +1,6 @@
+format = "tree-1"
+inputs-sha256 = "c2feb40080f66e1f002a1795edf24077db1cc30db16048a5a61024b404b944c5"
+verdict = "refused"
+check = "filing"
+fact = "filing-places"
+code = "h-record-tree"

@@ -1,0 +1,4 @@
+entry = "define.merge-in-force"
+fact = "merge-in-force"
+checks = ["code"]
+about = "After the owner's claim a governing hail revoked the key that signed the submission, with no cut: the submission has fallen. The claim stays the merge claim. A guard asks at the head of the record as it is: the submission of the claim stands no more. Refused."

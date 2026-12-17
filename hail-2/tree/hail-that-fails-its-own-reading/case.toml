@@ -1,0 +1,4 @@
+entry = "check.filing"
+fact = "filing-reads"
+checks = ["tree"]
+about = "The hail of the commit names a source that no line cites: its own reading gives a fault, and it is not filed: refused."

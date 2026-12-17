@@ -1,0 +1,4 @@
+rule = "define.turns"
+fact = "start-may"
+checks = ["record"]
+about = "The lead's grant of bot.wake ends with a matter, and a second owner has closed that matter with a hail signed by their first key. One commit brings a plain hail; a governing hail that names it in after and revokes that key; and two STARTs from the lead. The first names nothing of the commit: for it the closing hail has not fallen, the grant has ended, and it is void, though its file landed after the governing hail. The second names the governing hail in after: for it the closing hail has fallen, the matter is open, the grant is in force, and it stands."

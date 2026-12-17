@@ -1,0 +1,20 @@
+hail/2-draft
+id: 20261209T1004Z-person.morgan-w7jx8k
+from: person.morgan
+to: org.coordinator
+re: none
+marker: INFORMATION
+written-at: 2026-12-09T10:04:00Z
+after: 20261209T1002Z-person.morgan-es4ft5 e19c164dfc91818c38cfb8e7dba465d275d7d62ea806ae2bb6c47babb7053b90
+after: 20261209T1003Z-person.morgan-n0bp1c 021134a998b0ac6fd2f663f20d933d8390eaf5fb4178a06735f37963bf0ae812
+matter: 20261209T1002Z-person.morgan-es4ft5 e19c164dfc91818c38cfb8e7dba465d275d7d62ea806ae2bb6c47babb7053b90
+matter-title: The second lane
+sources: 0
+The lane is open.
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAg6u9GQzqYovRS/HIAcidSGB5lIu
+K1F5RPghHfU8WSmD0AAAAEaGFpbAAAAAAAAAAGc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUx
+OQAAAEAr2ul5YrELZKmzLcDbQdUIcqw82rWX/2xJt3e1Om4Kri+98do/6GcMI9tqBh+z4I
+6hvoPHFW0R/HX15KvsNG4C
+-----END SSH SIGNATURE-----

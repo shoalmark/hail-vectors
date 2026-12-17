@@ -1,0 +1,19 @@
+hail/2-draft
+id: 20261209T1006Z-rust.merger-an0bp1
+from: rust.merger sess-1
+to: org.reviewer
+re: 20261209T1005Z-org.reviewer-3es4ft 45a872f3d60a40ecec7cb02db210b030817273cb6951f8d6b77d58355f1b8ee5
+marker: WILCO
+written-at: 2026-12-09T10:06:00Z
+after: 20261209T1005Z-org.reviewer-3es4ft 45a872f3d60a40ecec7cb02db210b030817273cb6951f8d6b77d58355f1b8ee5
+matter: 20261209T1002Z-person.morgan-es4ft5 6bb53804d1c45354370db6c0b6aa523bc0ddb329d9ad417d759ea6087a6f54d4
+sources: 1
+[src#1] rust@1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a
+The change is at [src#1].
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgNvHIPc//Nt4pzElk2/zLJUTx4Q
+1N/du43TpsroHJHlkAAAAEaGFpbAAAAAAAAAAGc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUx
+OQAAAECZ92N2XfDiRfD/+/5FszR504P/1zpGuLQ2fgZquh8hAsYwlXrlUissa4bBQ9ntS0
+Z82ti3jXHfbjCNOCq5ZqgG
+-----END SSH SIGNATURE-----

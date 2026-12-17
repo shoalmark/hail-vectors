@@ -1,0 +1,4 @@
+rule = "rule.matter"
+fact = "matter-act"
+checks = ["record"]
+about = "Two opening hails of two senders, written in the same minute, end in the same six characters. The second would give the record two matters with one short name. Its sender holds no grant to open either; the first fault of the rule is that one."

@@ -1,0 +1,4 @@
+entry = "define.merge-tier"
+fact = "merge-tier"
+checks = ["code"]
+about = "The change touches a file under .github: it is critical. The verdict states the tier standard: refused."

@@ -1,0 +1,478 @@
+# The roster cases on what is read off a code repository, and where each went. Written by make_code_cases.py.
+
+[case."carried-signatures/107-rev66-c2-07"]
+status = "carried"
+to = ["code/reviewer-that-wrote-a-commit-under-an-identity-since-retired"]
+changed = "The roster carried commits of a lane in and judged their signatures where they landed. hail/2 carries nothing in: a commit of a change that states a retired identity is tied to the holder whose it was, and the merge is refused where that breaks a fact."
+
+[case."carried-signatures/108-rev66-c2-08"]
+status = "carried"
+to = ["code/change-signed-by-a-key-of-its-builder-that-was-retired"]
+changed = "The roster carried commits of a lane in and judged their signatures where they landed. hail/2 carries nothing in: a commit of a change that an ended key signed is tied to the holder of that key, and breaks no fact by itself."
+
+[case."carried-signatures/109-rev66-c2-09"]
+status = "carried"
+to = ["code/later-check-of-a-merge-made-before-its-claim-fell"]
+changed = "The roster carried commits of a lane in and judged their signatures where they landed. hail/2 carries nothing in: a merge is held to the head of the record that it names, and what stood there stays what it was made against."
+
+[case."carried-signatures/204-historical-retirement"]
+status = "carried"
+to = ["code/later-check-of-a-merge-made-before-its-claim-fell"]
+changed = "The roster carried commits of a lane in and judged their signatures where they landed. hail/2 carries nothing in: a merge is held to the head of the record that it names, and what stood there stays what it was made against."
+
+[case."carrying-filings/109-rev66-c1-09"]
+status = "carried"
+to = ["code/merge-whose-head-brings-another-pointer-file"]
+changed = "The roster asked which tool's check had passed. hail/2 asks one check, of the pointer file at the head of the default branch and the record; that a guard runs it as set up before the change is the guard's duty (define.guard)."
+
+[case."carrying-permission/111-rev66-c6-11"]
+status = "later"
+why = "hail/2 brings no hail into a record by a merge: the commits of a record have one parent each (define.record), a hail is judged where it lands, and a merge commit of a code repository brings code alone. Nothing is left to carry."
+
+[case."deciders/066-approval-not-review"]
+status = "carried"
+to = ["code/critical-change-under-a-verdict-for-a-standard-one"]
+changed = "The roster let a deciding person approve a change, which met no review. hail/2 knows a VERDICT alone: nothing but a verdict that says ready for the tier of the change lets it be merged."
+
+[case."deciders/076-rev66-c7-06"]
+status = "later"
+why = "hail/2 brings no hail into a record by a merge: the commits of a record have one parent each (define.record), a hail is judged where it lands, and a merge commit of a code repository brings code alone. Nothing is left to carry."
+
+[case."deciders/077-rev66-c7-07"]
+status = "later"
+why = "hail/2 brings no hail into a record by a merge: the commits of a record have one parent each (define.record), a hail is judged where it lands, and a merge commit of a code repository brings code alone. Nothing is left to carry."
+
+[case."deciders/201-rev66-owner-merged-answer"]
+status = "later"
+why = "hail/2 brings no hail into a record by a merge: the commits of a record have one parent each (define.record), a hail is judged where it lands, and a merge commit of a code repository brings code alone. Nothing is left to carry."
+
+[case."deciders/203-decider-merge-own-commit"]
+status = "carried"
+to = ["code/member-that-merges-a-change-with-a-commit-of-their-own"]
+
+[case."deciders/205-decider-commit-merged"]
+status = "carried"
+to = ["code/merge-by-a-bot-of-a-change-that-a-member-wrote"]
+
+[case."discovery/003-folded-beside"]
+status = "carried"
+to = ["code/second-path-that-folds-to-the-pointer-file"]
+changed = "The roster kept its governing file in the repository it governed. In hail/2 the governance lies in the record, and the one file of a code repository that names it is the pointer file."
+
+[case."discovery/004-folded-instead"]
+status = "carried"
+to = ["code/folded-name-in-place-of-the-pointer-file"]
+changed = "The roster kept its governing file in the repository it governed. In hail/2 the governance lies in the record, and the one file of a code repository that names it is the pointer file."
+
+[case."discovery/007-no-place"]
+status = "carried"
+to = ["code/repository-that-no-team-lists"]
+changed = "The roster kept its governing file in the repository it governed. In hail/2 the governance lies in the record, and the one file of a code repository that names it is the pointer file."
+
+[case."discovery/008-unknown-default"]
+status = "carried"
+to = ["code/default-branch-that-cannot-be-told", "code/push-where-the-default-branch-cannot-be-told"]
+
+[case."discovery/015-not-toml-no-roster"]
+status = "carried"
+to = ["code/pointer-file-that-is-no-toml"]
+changed = "The roster kept its governing file in the repository it governed. In hail/2 the governance lies in the record, and the one file of a code repository that names it is the pointer file."
+
+[case."discovery/016-roster-not-table"]
+status = "carried"
+to = ["code/pointer-file-whose-governance-is-no-table"]
+changed = "The roster kept its governing file in the repository it governed. In hail/2 the governance lies in the record, and the one file of a code repository that names it is the pointer file."
+
+[case."discovery/018-roster-file-link"]
+status = "carried"
+to = ["code/pointer-file-that-is-a-link"]
+changed = "The roster kept its governing file in the repository it governed. In hail/2 the governance lies in the record, and the one file of a code repository that names it is the pointer file."
+
+[case."discovery/019-roster-file-submodule"]
+status = "carried"
+to = ["code/pointer-file-that-is-a-submodule"]
+changed = "The roster kept its governing file in the repository it governed. In hail/2 the governance lies in the record, and the one file of a code repository that names it is the pointer file."
+
+[case."discovery/023-empty-places-principal-push"]
+status = "carried"
+to = ["code/bot-of-another-team-pushes-by-a-grant-in-this-team"]
+
+[case."discovery/024-empty-places-own-team-in"]
+status = "carried"
+to = ["code/grant-in-a-team-that-does-not-list-the-repository"]
+
+[case."grants/007-branch-case"]
+status = "carried"
+to = ["code/push-to-a-lane-written-in-other-letters"]
+
+[case."grants/008-branch-unassigned"]
+status = "carried"
+to = ["code/push-to-a-lane-named-with-an-unassigned-code-point"]
+
+[case."grants/019-default-main"]
+status = "carried"
+to = ["code/default-branch-is-pushed-under-no-grant"]
+
+[case."grants/020-default-Main"]
+status = "carried"
+to = ["code/branch-that-folds-to-the-default-branch"]
+
+[case."grants/021-default-MAIN"]
+status = "carried"
+to = ["code/branch-in-capitals-that-folds-to-the-default-branch"]
+
+[case."grants/022-same-short-name-heads"]
+status = "carried"
+to = ["code/push-to-a-branch-that-the-grant-names-whole"]
+
+[case."grants/023-same-short-name-tags"]
+status = "carried"
+to = ["code/tag-of-the-name-of-a-branch"]
+
+[case."grants/034-unlisted-forge"]
+status = "later"
+why = "The roster refused a request for an act it did not list. In hail/2 nobody can hold such an act: a governing hail that grants one is not judged (the rules of a body), and this part asks for forge.push and the merge alone. Nothing is left to carry."
+
+[case."merges/002-parents-reversed"]
+status = "carried"
+to = ["code/merge-with-its-parents-the-other-way-round"]
+
+[case."merges/003-third-parent"]
+status = "carried"
+to = ["code/merge-with-a-third-parent"]
+
+[case."merges/004-head-not-ancestor"]
+status = "carried"
+to = ["code/merge-of-a-head-that-does-not-descend-from-the-branch"]
+
+[case."merges/005-no-change"]
+status = "carried"
+to = ["code/merge-of-nothing"]
+
+[case."merges/006-tree-differs"]
+status = "carried"
+to = ["code/merge-whose-tree-is-not-the-tree-of-its-head"]
+
+[case."merges/007-head-moved"]
+status = "carried"
+to = ["code/merge-made-on-a-head-that-the-branch-has-left"]
+
+[case."merges/008-own-tool-check"]
+status = "carried"
+to = ["code/merge-whose-head-brings-another-pointer-file"]
+changed = "The roster asked which tool's check had passed. hail/2 asks one check, of the pointer file at the head of the default branch and the record; that a guard runs it as set up before the change is the guard's duty (define.guard)."
+
+[case."merges/009-github-path"]
+status = "carried"
+to = ["code/critical-change-claimed-by-a-holder-of-the-grant"]
+
+[case."merges/010-security-trailer"]
+status = "carried"
+to = ["code/tier-of-a-change-under-a-matter-tagged-security"]
+changed = "The roster read the tag security off a tracker that a trailer of a commit named. In hail/2 the tag is of the matter of the submission, a matter of the organisation's own record."
+
+[case."merges/012-tag-lower-tier"]
+status = "carried"
+to = ["code/critical-change-under-a-verdict-for-a-standard-one"]
+
+[case."merges/013-commit-by-holder"]
+status = "carried"
+to = ["code/merger-that-signed-a-commit-of-the-change"]
+
+[case."merges/014-tag-by-holder"]
+status = "carried"
+to = ["record/merge-claim-by-the-reviewer"]
+changed = "The roster read a READY off a tag and refused a merge whose holder had signed it. In hail/2 the claim of a merger who gave the verdict is void where it lands, in the record."
+
+[case."merges/015-merge-unsigned"]
+status = "carried"
+to = ["code/merge-that-nobody-signed"]
+
+[case."merges/016-merge-signed-by-other"]
+status = "carried"
+to = ["code/merge-signed-by-another-than-the-merger"]
+
+[case."merges/018-until-ended"]
+status = "carried"
+to = ["code/guard-finds-the-grant-to-merge-ended-with-its-matter"]
+
+[case."merges/023-critical-merge-on-chain"]
+status = "carried"
+to = ["code/critical-change-claimed-by-a-holder-of-the-grant"]
+changed = "The roster let a merge that was on the chain already count. hail/2 asks the check of every merge whenever it is asked: a critical change that a holder of the grant merged is refused, before the branch moves and after."
+
+[case."merges/024-record-folder-here"]
+status = "later"
+why = "The tier records is of a change to the files of a record and is said with the layout of a record, the fifth area."
+
+[case."merges/029-builder-own-tag"]
+status = "carried"
+to = ["record/verdict-by-the-submitter"]
+changed = "The roster read a READY off a tag. In hail/2 a verdict by the sender of the submission is void where it lands, in the record."
+
+[case."merges/030-commit-unattributed"]
+status = "carried"
+to = ["code/merge-that-a-standing-claim-allows", "code/change-with-an-unsigned-commit-of-an-unknown-name"]
+changed = "The roster refused a merge that held a commit which no signature tied to a bot. hail/2 lets the commits of bots without a key in: the sender of the submission answers for every commit of the head (define.pins-a-head), an unsigned commit is tied by the identity it states, and one that states an identity of nobody breaks no fact (the Owner's word of 12 Dec 2026)."
+
+[case."merges/034-security-tracker-elsewhere"]
+status = "later"
+why = "The roster read trackers of other repositories for a tag or a tier. In hail/2 the matter of a submission is a matter of the organisation's own record (define.submission-matter) and its tag is read there: no other record is read for the tier, and nothing is left to carry."
+
+[case."merges/035-security-tracker-elsewhere-unreadable"]
+status = "later"
+why = "The roster read trackers of other repositories for a tag or a tier. In hail/2 the matter of a submission is a matter of the organisation's own record (define.submission-matter) and its tag is read there: no other record is read for the tier, and nothing is left to carry."
+
+[case."merges/036-security-elsewhere-tier-critical"]
+status = "carried"
+to = ["code/tier-of-a-change-with-the-trailer-critical"]
+
+[case."merges/037-tier-records-trailer"]
+status = "carried"
+to = ["code/tier-of-a-change-with-a-trailer-of-another-value"]
+
+[case."merges/038-brief-tier-elsewhere"]
+status = "later"
+why = "The roster read trackers of other repositories for a tag or a tier. In hail/2 the matter of a submission is a matter of the organisation's own record (define.submission-matter) and its tag is read there: no other record is read for the tier, and nothing is left to carry."
+
+[case."merges/043-two-builders-one-signs"]
+status = "carried"
+to = ["code/reviewer-that-wrote-a-commit-of-the-change"]
+
+[case."merges/044-records-builder-tag"]
+status = "later"
+why = "The tier records is of a change to the files of a record and is said with the layout of a record, the fifth area."
+
+[case."merges/046-builder-key-replaced"]
+status = "carried"
+to = ["code/change-signed-by-a-key-of-its-builder-that-was-retired"]
+changed = "The roster judged the commits of a change with the keys in force where the merge landed, and refused a commit whose key had been replaced. In hail/2 an ended key still ties a commit to its holder, and the sender of the submission answers for every commit: the merge is allowed."
+
+[case."merges/047-reviewer-key-replaced"]
+status = "carried"
+to = ["code/merge-under-a-verdict-whose-key-was-retired-since"]
+changed = "The roster read a READY off a tag and judged its signer where the merge landed. In hail/2 a verdict is a hail, judged where it lands: a key that is retired later takes nothing from it, and the merge is allowed."
+
+[case."reading-chain/006-lane-roster-ignored"]
+status = "carried"
+to = ["code/merge-whose-head-brings-another-pointer-file"]
+changed = "The roster kept its governing file in the repository it governed. In hail/2 the governance lies in the record, and the one file of a code repository that names it is the pointer file."
+
+[case."reading-chain/032-h5-owner-squash"]
+status = "carried"
+to = ["code/move-by-a-commit-with-one-parent"]
+changed = "The roster let the Owner land a change by a squash. In hail/2 the default branch moves by the merge commit alone, an owner's change too (the Owner's word: one merge claim before every merge)."
+
+[case."reading-chain/033-h5-owner-rebase"]
+status = "carried"
+to = ["code/move-by-a-commit-with-one-parent"]
+changed = "The roster let the Owner land a change by a rebase. In hail/2 the default branch moves by the merge commit alone, an owner's change too (the Owner's word: one merge claim before every merge)."
+
+[case."sessions/022-start-before-critical-work"]
+status = "later"
+why = "Who may start a session is asked where its START lands (rule.start); what a session changes later is asked where its change is merged. Nothing ties the two, and nothing is left to carry."
+
+[case."skills/001-absent-local"]
+status = "carried"
+to = ["code/skill-folder-that-is-not-there"]
+
+[case."skills/003-missing-skill-md-local"]
+status = "carried"
+to = ["code/skill-folder-that-holds-no-skill-file", "code/skill-folder-without-its-skill-file"]
+
+[case."skills/005-outside-local"]
+status = "later"
+why = "The roster held skill folders to a fixed place. hail/2 lets a kind name a skill folder anywhere in a repository of the record (define.skills), and it is a critical path wherever it lies. Nothing is left to carry."
+
+[case."skills/007-symlink-local"]
+status = "carried"
+to = ["code/skill-folder-that-is-itself-a-link"]
+
+[case."skills/009-submodule-local"]
+status = "carried"
+to = ["code/skill-folder-that-is-itself-a-submodule"]
+
+[case."skills/011-duplicate-local"]
+status = "later"
+why = "The roster refused a kind that listed one folder twice. hail/2 holds every entry of the list to the same facts; a folder listed twice is asked twice and answers alike. Nothing is left to carry."
+
+[case."skills/013-linked-skill-md-local"]
+status = "carried"
+to = ["code/skill-folder-whose-skill-file-is-a-link"]
+
+[case."skills/015-linked-support-local"]
+status = "carried"
+to = ["code/skill-folder-with-a-link-in-it"]
+
+[case."skills/017-target-only-local"]
+status = "carried"
+to = ["code/skill-folder-whose-skill-file-is-a-link"]
+
+[case."skills/019-filing-named-folder"]
+status = "carried"
+to = ["code/tier-of-a-change-in-a-skill-folder-of-a-kind"]
+
+[case."skills/028-folded-regular-folder"]
+status = "carried"
+to = ["code/skill-folder-under-another-spelling"]
+
+[case."tiers/001-protected"]
+status = "carried"
+to = ["code/tier-of-a-change-to-the-pointer-file"]
+changed = "The roster kept its governing file in the repository it governed. In hail/2 the governance lies in the record, and the one file of a code repository that names it is the pointer file."
+
+[case."tiers/002-trusted"]
+status = "carried"
+to = ["code/tier-of-a-change-to-the-pinned-definition-of-a-kind"]
+
+[case."tiers/003-roster-file-comment"]
+status = "carried"
+to = ["code/tier-of-a-change-to-the-pointer-file"]
+changed = "The roster kept its governing file in the repository it governed. In hail/2 the governance lies in the record, and the one file of a code repository that names it is the pointer file."
+
+[case."tiers/004-github"]
+status = "carried"
+to = ["code/tier-of-a-change-under-github"]
+
+[case."tiers/005-other-team-tag"]
+status = "carried"
+to = ["code/tier-of-a-change-under-a-matter-tagged-security"]
+changed = "The roster read the tag security off a tracker that a trailer of a commit named. In hail/2 the tag is of the matter of the submission, a matter of the organisation's own record."
+
+[case."tiers/006-view-only-source"]
+status = "carried"
+to = ["code/tier-of-a-change-to-a-critical-path-of-the-record"]
+changed = "The roster made the source of its own tool critical by rule. hail/2 names no tool: a deployment lists such paths among the critical paths of the record."
+
+[case."tiers/007-source-case-alias"]
+status = "carried"
+to = ["code/tier-of-a-change-to-a-path-that-folds-to-a-critical-one"]
+
+[case."tiers/008-full-case-fold"]
+status = "carried"
+to = ["code/tier-of-a-path-that-folds-to-a-critical-one-by-a-full-folding"]
+
+[case."tiers/009-squash-revert-contract"]
+status = "carried"
+to = ["code/tier-of-a-change-that-touched-a-critical-path-and-put-it-back"]
+
+[case."tiers/010-rename-out"]
+status = "carried"
+to = ["code/tier-of-a-change-that-moves-a-file-out-of-a-critical-path"]
+
+[case."tiers/011-team-glob"]
+status = "carried"
+to = ["code/tier-of-a-change-to-a-critical-path-of-the-team"]
+
+[case."tiers/012-team-repo-path"]
+status = "carried"
+to = ["code/tier-of-a-change-to-a-critical-path-that-a-team-names-for-this-repository"]
+
+[case."tiers/014-tagged-trailer"]
+status = "carried"
+to = ["code/tier-of-a-change-under-a-matter-tagged-security"]
+changed = "The roster read the tag security off a tracker that a trailer of a commit named. In hail/2 the tag is of the matter of the submission, a matter of the organisation's own record."
+
+[case."tiers/015-removes-security-tag"]
+status = "later"
+why = "The roster kept the tag security in a tracker file that a change could edit. In hail/2 the tag is set by a hail of the record and stays (the rules of matters): no change of code takes it away. Nothing is left to carry."
+
+[case."tiers/016-brief-raises"]
+status = "carried"
+to = ["code/tier-of-a-change-with-the-trailer-critical"]
+
+[case."tiers/017-brief-cannot-lower"]
+status = "carried"
+to = ["code/tier-is-lowered-by-no-trailer"]
+
+[case."tiers/018-check-computed-base"]
+status = "carried"
+to = ["code/tier-of-a-change-to-the-pointer-file", "code/merge-whose-head-brings-another-pointer-file"]
+changed = "The roster kept its governing file in the repository it governed. In hail/2 the governance lies in the record, and the one file of a code repository that names it is the pointer file."
+
+[case."tiers/019-tracker-only"]
+status = "later"
+why = "The tier records is of a change to the files of a record and is said with the layout of a record, the fifth area."
+
+[case."tiers/020-adjacent-module"]
+status = "carried"
+to = ["code/tier-of-an-ordinary-change"]
+
+[case."tiers/021-own-build-script"]
+status = "carried"
+to = ["code/tier-of-a-change-to-a-critical-path-of-the-team"]
+
+[case."tiers/022-own-entry-removed"]
+status = "carried"
+to = ["code/tier-of-a-path-that-the-team-lists-no-more", "code/tier-of-that-path-while-the-team-listed-it"]
+
+[case."tiers/023-touch-and-revert"]
+status = "carried"
+to = ["code/tier-of-a-change-that-touched-a-critical-path-and-put-it-back"]
+
+[case."tiers/024-merge-bases-0"]
+status = "carried"
+to = ["code/tier-of-a-head-without-a-merge-base"]
+
+[case."tiers/025-merge-bases-2"]
+status = "carried"
+to = ["code/tier-of-a-head-with-two-merge-bases"]
+
+[case."tiers/026-review-same-bot"]
+status = "carried"
+to = ["code/reviewer-that-wrote-a-commit-of-the-change", "record/verdict-by-the-submitter"]
+
+[case."tiers/027-review-different-bot"]
+status = "carried"
+to = ["code/merge-that-a-standing-claim-allows"]
+
+[case."tiers/028-review-lead-started"]
+status = "carried"
+to = ["code/critical-change-reviewed-in-a-session-that-a-writer-started", "code/critical-change-reviewed-in-a-session-that-its-submitter-started"]
+
+[case."tiers/029-review-owner-started"]
+status = "carried"
+to = ["code/critical-change-reviewed-in-a-session-that-an-owner-started"]
+
+[case."tiers/030-review-lead-own-session"]
+status = "carried"
+to = ["code/reviewer-that-wrote-a-commit-of-the-change"]
+
+[case."tiers/031-nested-settings"]
+status = "carried"
+to = ["code/tier-of-a-nested-path-under-a-pattern-that-begins-with-two-asterisks"]
+changed = "The roster made the settings folders of the harnesses it knew critical by rule. hail/2 names no harness: a deployment lists such patterns among the critical paths of the record."
+
+[case."tiers/032-unicode-unassigned"]
+status = "carried"
+to = ["code/tier-of-a-path-with-an-unassigned-code-point"]
+
+[case."tiers/033-empty-places-critical-paths"]
+status = "carried"
+to = ["code/tier-of-a-path-that-is-critical-in-the-places-of-another-team", "code/tier-of-the-same-path-in-a-place-of-that-team"]
+changed = "In the roster the repository of the governing file was a place for the critical paths of every team. In hail/2 the record governs code repositories from outside: a plain pattern of a team holds in the places of that team, and a team names another repository in a table."
+
+[case."trusted-files/002-folded-collision"]
+status = "later"
+why = "Revision 4 pins the definition of a kind by a hash and says of no check that it holds the file to that hash. This part makes the file a critical path and adds no rule; who holds the file to its hash is open and is named in the note of this part."
+
+[case."trusted-files/004-kind-mismatch"]
+status = "later"
+why = "Revision 4 pins the definition of a kind by a hash and says of no check that it holds the file to that hash. This part makes the file a critical path and adds no rule; who holds the file to its hash is open and is named in the note of this part."
+
+[case."trusted-files/005-absent"]
+status = "later"
+why = "Revision 4 pins the definition of a kind by a hash and says of no check that it holds the file to that hash. This part makes the file a critical path and adds no rule; who holds the file to its hash is open and is named in the note of this part."
+
+[case."trusted-files/006-symlink"]
+status = "later"
+why = "Revision 4 pins the definition of a kind by a hash and says of no check that it holds the file to that hash. This part makes the file a critical path and adds no rule; who holds the file to its hash is open and is named in the note of this part."
+
+[case."trusted-files/007-submodule"]
+status = "later"
+why = "Revision 4 pins the definition of a kind by a hash and says of no check that it holds the file to that hash. This part makes the file a critical path and adds no rule; who holds the file to its hash is open and is named in the note of this part."
+
+[case."trusted-files/024-unused-kind-document"]
+status = "carried"
+to = ["code/tier-of-a-change-to-the-pinned-definition-of-a-kind"]
+changed = "The roster asked whether a bot used the kind. hail/2 makes the file of every kind's pinned definition a critical path, whoever uses the kind."

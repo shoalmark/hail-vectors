@@ -1,0 +1,3 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "Two keys that may not stand are not there for the second step: that they are one key is not asked."

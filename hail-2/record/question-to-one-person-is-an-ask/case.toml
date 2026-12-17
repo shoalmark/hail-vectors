@@ -1,0 +1,3 @@
+rule = "define.ask-for-a-decision"
+checks = ["record"]
+about = "Two asks for a decision: a question to the word owner, and a question to one person that carries kind. In an organisation's record an owner decides both."

@@ -1,0 +1,22 @@
+format = "record-1"
+inputs-sha256 = "60b824de297b2342128e5751389d712932b6d64bbb9bcb574fe8cdb39b29e890"
+verdict = "read"
+record-id = "1318ac7cbacbe0896279e5411688e5e8bf9078e3d736a371f9ad98352c516352"
+head = "20261209T1001Z-person.ana-7jx8ky"
+
+[[hail]]
+id = "20261209T1001Z-person.ana-7jx8ky"
+sha256 = "1318ac7cbacbe0896279e5411688e5e8bf9078e3d736a371f9ad98352c516352"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-rust.planner-es4ft5"
+sha256 = "d246d293353492674d19f5c7071a99090efa9ab6deccc922f60c6dbba6827580"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-person.ana-n0bp1c"
+sha256 = "b1caebd571e9904955d44bc43d51c456f25c6bb19c3aa6e46d049e817ad53eb4"
+result = "void"
+code = "h-root-protected"

@@ -1,0 +1,4 @@
+entry = "define.change"
+fact = "merge-independent"
+checks = ["code"]
+about = "The change is two commits. The first states an identity of the reviewer as its author; the second, the head W, is the builder's. Every commit of the change is read, not its head alone: the reviewer reviewed its own work. Refused."

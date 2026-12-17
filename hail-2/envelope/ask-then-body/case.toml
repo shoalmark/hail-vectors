@@ -1,0 +1,4 @@
+rule = "define.ask"
+checks = ["envelope"]
+about = "A body line after the ask."
+carries = ["ask-then-body"]

@@ -1,0 +1,12 @@
+complete = true
+
+[[commit]]
+id = "c1"
+
+[[commit.adds]]
+path = "events/governance/2026/12/09/20261209T1001Z-person.morgan-7jx8ky.txt"
+file = "files/g0.hail"
+
+[[commit.adds]]
+path = "events/governance/2026/12/09/20261209T1002Z-person.morgan-es4ft5.txt"
+file = "files/g1.hail"

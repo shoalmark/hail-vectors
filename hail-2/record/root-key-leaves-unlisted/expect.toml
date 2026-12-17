@@ -1,0 +1,16 @@
+format = "record-1"
+inputs-sha256 = "706e245fb2d5ce423cac28f405756e7ff4c9ad05cf1198f743c8e219e38fc198"
+verdict = "read"
+record-id = "b762bf80e1827dffbceffaa80a33f4ade615e2ca38fa67878ce25218bd3c84f5"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "b762bf80e1827dffbceffaa80a33f4ade615e2ca38fa67878ce25218bd3c84f5"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "04eca80b6eb93fbe69c3bb7726fda76dfe45f8a03a914ea08b816a843949abd5"
+result = "void"
+code = "h-gov-not-retired"

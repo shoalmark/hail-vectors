@@ -1,0 +1,4 @@
+entry = "check.checkpoints"
+fact = "checkpoint-profiles"
+checks = ["tree"]
+about = "The same record, and the tree still holds the profile of the person who left: refused."

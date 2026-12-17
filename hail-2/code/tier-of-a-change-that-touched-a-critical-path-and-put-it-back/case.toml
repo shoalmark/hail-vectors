@@ -1,0 +1,3 @@
+entry = "define.change"
+checks = ["code"]
+about = "The first commit of the change adds a file under .github and the second takes it away again. Between the merge base and W nothing differs there, but a commit of the change touched the path: critical."

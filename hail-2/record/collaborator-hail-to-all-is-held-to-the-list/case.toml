@@ -1,0 +1,4 @@
+rule = "rule.matter"
+fact = "collaborator-scope"
+checks = ["record"]
+about = "A collaborator who is held to one matter sends a hail to everybody. Of the listed matter it stands; of no matter it is void, as any hail of theirs is. A copy to everybody changes neither: of the listed matter the hail stands, of no matter it is void."

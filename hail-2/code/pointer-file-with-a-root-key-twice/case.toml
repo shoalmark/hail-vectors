@@ -1,0 +1,4 @@
+entry = "define.pointer-form"
+fact = "pointer-form"
+checks = ["code"]
+about = "The pointer file holds the two first root keys of the record and one of them a second time: refused. The file names no key twice."

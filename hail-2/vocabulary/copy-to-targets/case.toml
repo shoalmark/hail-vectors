@@ -1,0 +1,3 @@
+rule = "define.copy"
+checks = ["envelope", "vocabulary"]
+about = "A person, a team, the owners, the host and a bot are shown a request that is to another."

@@ -1,0 +1,4 @@
+entry = "check.sources"
+fact = "source-range"
+checks = ["tree"]
+about = "The same file, lines 1 to 4: refused."

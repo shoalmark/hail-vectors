@@ -1,0 +1,3 @@
+rule = "define.sources"
+checks = ["envelope"]
+about = "A source line without its label, holding a tab: the line is still checked as a line."

@@ -1,0 +1,3 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "Root keys of a wrong type are faulted like those of no form: nothing that hangs on them is asked or refused."

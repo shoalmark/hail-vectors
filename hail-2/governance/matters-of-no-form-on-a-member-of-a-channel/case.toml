@@ -1,0 +1,3 @@
+rule = "define.collaborator"
+checks = ["envelope", "vocabulary", "body"]
+about = "Matters on a member may not stand: that is the one fault, whatever they hold."

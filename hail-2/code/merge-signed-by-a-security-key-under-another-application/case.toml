@@ -1,0 +1,4 @@
+entry = "define.merge-signed"
+fact = "merge-signed"
+checks = ["code"]
+about = "The same key of a security key signs the merge commit under another application than the record writes for it. It is not the key as the record writes it: refused."

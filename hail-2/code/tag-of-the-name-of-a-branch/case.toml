@@ -1,0 +1,3 @@
+entry = "define.holds-push"
+checks = ["code"]
+about = "The builder pushes refs/tags/release. forge.push is of branches alone: nobody holds it for a name that does not begin with refs/heads/."

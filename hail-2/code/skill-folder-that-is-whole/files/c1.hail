@@ -1,0 +1,19 @@
+hail/2-draft
+id: 20261209T1005Z-person.morgan-3es4ft
+from: person.morgan
+to: org.reviewer
+re: 20261209T1004Z-org.reviewer-w7jx8k cbf735fedeb5a2eb2fcfaebce1deefaef089dc52354c4560fe7321d1fde51b6f
+marker: WILCO
+written-at: 2026-12-09T10:05:00Z
+after: 20261209T1004Z-org.reviewer-w7jx8k cbf735fedeb5a2eb2fcfaebce1deefaef089dc52354c4560fe7321d1fde51b6f
+matter: 20261209T1002Z-person.morgan-es4ft5 476602c11404bc868cc256a756ef197e31c242e655e3730df27d0682b35acc2e
+sources: 1
+[src#1] rust@1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a
+The change is at [src#1].
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAg6u9GQzqYovRS/HIAcidSGB5lIu
+K1F5RPghHfU8WSmD0AAAAEaGFpbAAAAAAAAAAGc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUx
+OQAAAEBJwOiuKdvB0xUZlNdAkJkJVkiJngRnQnAHpEnZAb7lHRg9XYyx4h4IZHXrfIW8ci
+/ivBdC9Xp8zTbe1uMck4oC
+-----END SSH SIGNATURE-----

@@ -1,0 +1,35 @@
+name = "rust"
+default-branch = "main"
+head = "0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a"
+
+[[commit]]
+id = "0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a"
+parents = []
+tree = "t-h"
+author = "morgan@forge.example.org"
+committer = "morgan@forge.example.org"
+
+[[commit]]
+id = "1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a"
+parents = ["0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a"]
+tree = "t-w"
+author = "pat@nowhere.example"
+committer = "pat@nowhere.example"
+signed-by = "sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIOjQlt313+vcuTlcJ99sSB6If4b7UlSJuMYGBuRXX3kHAAAACXNzaDpvdGhlcg=="
+
+[[commit]]
+id = "2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c"
+parents = ["0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a", "1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a"]
+tree = "t-w"
+author = "morgan@forge.example.org"
+committer = "morgan@forge.example.org"
+signed-by = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9"
+trailers = ["Hail-Record: 8e3f66a357beae0c4299333e70ce03fddd84ab51457f8fc9b9e682d1e29a9175", "Hail-Merge: 20261209T1005Z-person.morgan-3es4ft 26fe9341036338b4037ae0010387510a18675231840f46d0c71682cfdebe12e9", "Hail-Head: c5"]
+
+[tree."t-h"]
+"src/lib.rs" = { kind = "file", text = "pub fn one() -> u32 { 1 }\n" }
+".hail-record.toml" = { kind = "file", text = "[governance]\nrecord = \"https://forge.example/example-org/org-record\"\nrecord-id = \"8e3f66a357beae0c4299333e70ce03fddd84ab51457f8fc9b9e682d1e29a9175\"\nroot-keys = [\"ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9\", \"sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIBitotetTc8KfFMuMhQjbl11nQUC1m2EooUGU6vm1NWOAAAABHNzaDo=\"]\n" }
+
+[tree."t-w"]
+"src/lib.rs" = { kind = "file", text = "pub fn one() -> u32 { 2 }\n" }
+".hail-record.toml" = { kind = "file", text = "[governance]\nrecord = \"https://forge.example/example-org/org-record\"\nrecord-id = \"8e3f66a357beae0c4299333e70ce03fddd84ab51457f8fc9b9e682d1e29a9175\"\nroot-keys = [\"ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9\", \"sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIBitotetTc8KfFMuMhQjbl11nQUC1m2EooUGU6vm1NWOAAAABHNzaDo=\"]\n" }

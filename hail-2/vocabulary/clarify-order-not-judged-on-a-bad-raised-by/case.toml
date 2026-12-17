@@ -1,0 +1,3 @@
+rule = "use.raised-by"
+checks = ["envelope", "vocabulary"]
+about = "raised-by does not fit its form: the order of clarify is not judged."

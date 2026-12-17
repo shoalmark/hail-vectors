@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "sender-listed"
+checks = ["record"]
+about = "A hail in the name of a person the record does not list is void, with optional signing too."

@@ -1,0 +1,20 @@
+hail/2-draft
+id: 20261209T1004Z-person.morgan-w7jx8k
+from: person.morgan
+to: record
+re: 20261209T1002Z-rust.planner-es4ft5 378afd4cd12485a65b15d2cfb30ab80d2e4756dac020042c31d18e62eb71a41b
+marker: REDACTION
+written-at: 2026-12-09T10:04:00Z
+after: 20261209T1002Z-rust.planner-es4ft5 378afd4cd12485a65b15d2cfb30ab80d2e4756dac020042c31d18e62eb71a41b
+after: 20261209T1003Z-person.alex-n0bp1c 02f422627f07d9847c6aa92f12e1db2d8ebe320c7cd1b6c2c322f4a99d38822f
+reason: secret-leak
+original-after: 20261209T1001Z-person.morgan-7jx8ky a746d0df1c624d7a43c354eb5639ecf1ea39f46a522c4d244b9a8ca08c0130b9
+sources: 0
+A key was pasted into this hail.
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAg6u9GQzqYovRS/HIAcidSGB5lIu
+K1F5RPghHfU8WSmD0AAAAPaGFpbC1nb3Zlcm5hbmNlAAAAAAAAAAZzaGE1MTIAAABTAAAA
+C3NzaC1lZDI1NTE5AAAAQFuC9vyDGTA0Ar8Gy5JkoKxE/z2KYXXc5jGvoYSlmbjk3tx0VI
+jvFDcuaCqQle/z6LeID+G8NwQn/elLOaEqfAM=
+-----END SSH SIGNATURE-----

@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "The DECISION is signed with the root key in the namespace hail: a signature made to send a message is no decision."

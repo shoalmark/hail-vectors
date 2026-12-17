@@ -1,0 +1,3 @@
+rule = "key.written-against"
+checks = ["envelope", "vocabulary"]
+about = "The keys that say what a hail was written against, by what, and under which brief."

@@ -1,0 +1,4 @@
+entry = "define.pointer-form"
+fact = "pointer-form"
+checks = ["code"]
+about = "The key record is written as a string between three quotation marks. A library reads it as TOML; it is no TOML of the subset that this contract reads: refused. Every reader reads the file alike, whatever its library takes."

@@ -1,0 +1,4 @@
+entry = "define.merge-claim-named"
+fact = "merge-claim-named"
+checks = ["code"]
+about = "The claim names the head W in the repository rust. The merge commit is asked of the repository org, which names the same record and holds the same commits: the first source of the claim names another repository. Refused."

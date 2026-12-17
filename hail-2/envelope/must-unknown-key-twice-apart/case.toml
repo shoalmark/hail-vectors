@@ -1,0 +1,3 @@
+rule = "define.repeat"
+checks = ["envelope"]
+about = "The same standing again after another key: a proven fault comes before not judged."

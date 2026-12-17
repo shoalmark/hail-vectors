@@ -1,0 +1,3 @@
+rule = "define.rules-version"
+checks = ["envelope", "vocabulary", "body"]
+about = "Too long and of a later version: the limit is a rule of this version, and none of them is applied."

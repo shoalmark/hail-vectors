@@ -1,0 +1,3 @@
+rule = "define.usage-adds"
+checks = ["record"]
+about = "Three checkpoints of running totals of one session. The second leaves out a counter that the first stated. The third states it again: that counter adds what it has grown since the last checkpoint that stated it, the others what they have grown since the second, and no checkpoint is marked."

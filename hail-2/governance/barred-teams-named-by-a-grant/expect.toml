@@ -1,0 +1,13 @@
+format = 3
+verdict = "refuse"
+fault-count = 2
+file-sha256 = "f9369d17e03a0f94ff26682b418d92930c719bde38b5c5f89bca491d7f38c65a"
+reports = []
+
+[[faults]]
+code = "h-grant-value"
+location = "body people/morgan/grants/1/in"
+
+[[faults]]
+code = "h-gov-key"
+location = "body teams"

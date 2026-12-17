@@ -1,0 +1,17 @@
+hail/2-draft
+id: 20261209T1006Z-person.alex-an0bp1
+from: person.alex
+to: record
+re: none
+marker: USAGE
+written-at: 2026-12-09T10:06:00Z
+after: 20261209T1004Z-person.morgan-w7jx8k e02069b22dcbddc2b2768aee127b09e2bf5071028f6927420b7e12f1688c42e1
+bot: rust.builder
+session: sess-b1
+sources: 0
+[usage]
+mode = "delta"
+[models.model-a]
+input = 1
+output = 1
+end hail/2-draft

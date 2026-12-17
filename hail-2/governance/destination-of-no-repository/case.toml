@@ -1,0 +1,3 @@
+rule = "define.urls"
+checks = ["envelope", "vocabulary", "body"]
+about = "A short name the record does not list."

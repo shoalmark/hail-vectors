@@ -1,0 +1,4 @@
+entry = "define.merge-signed"
+fact = "merge-signed"
+checks = ["code"]
+about = "The owner claimed the merge; the builder's key signed the merge commit. Refused."

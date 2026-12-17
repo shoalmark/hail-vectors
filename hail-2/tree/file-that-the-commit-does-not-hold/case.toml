@@ -1,0 +1,4 @@
+entry = "check.sources"
+fact = "source-path"
+checks = ["tree"]
+about = "The source names a file that the tree of the commit does not hold, though the tree of the next commit does: refused."

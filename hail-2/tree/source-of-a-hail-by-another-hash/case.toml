@@ -1,0 +1,4 @@
+entry = "check.sources"
+fact = "source-hail"
+checks = ["tree"]
+about = "The source names a hail of the record by a hash that is not the hash of its file: refused."

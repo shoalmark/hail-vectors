@@ -1,0 +1,3 @@
+rule = "define.rules-version"
+checks = ["envelope", "vocabulary"]
+about = "A rules-version is a number from 1."

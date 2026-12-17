@@ -1,0 +1,28 @@
+format = "record-1"
+inputs-sha256 = "9d6ac39e551dbcb08535f8057c99feeba9de7d1807ffd627fc95b58c53a52bb7"
+verdict = "read"
+record-id = "1318ac7cbacbe0896279e5411688e5e8bf9078e3d736a371f9ad98352c516352"
+head = "20261209T1001Z-person.ana-7jx8ky"
+
+[[hail]]
+id = "20261209T1001Z-person.ana-7jx8ky"
+sha256 = "1318ac7cbacbe0896279e5411688e5e8bf9078e3d736a371f9ad98352c516352"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.bob-es4ft5"
+sha256 = "73ebc75d01d2079ffdd96d40dd927720e344c61ace9da808e35970a01991c773"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-rust.planner-n0bp1c"
+sha256 = "f89deba17a4ca8c423afbc7426bb576d5ba83f7b5ac487cd5e52bc1d4c27df47"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1004Z-person.dave-w7jx8k"
+sha256 = "6c55003c971f694b5dca70fccce5f537bd694543994edee66a5480024b1308a0"
+result = "void"
+code = "h-address-listed"

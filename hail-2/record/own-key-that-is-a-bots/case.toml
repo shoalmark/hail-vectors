@@ -1,0 +1,4 @@
+rule = "rule.self"
+fact = "self-keys-new"
+checks = ["record"]
+about = "The person gives themself the signing key of a bot."

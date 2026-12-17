@@ -1,0 +1,3 @@
+rule = "define.unknown-key-refused"
+checks = ["envelope", "vocabulary"]
+about = "On a message a key no file names is skipped."

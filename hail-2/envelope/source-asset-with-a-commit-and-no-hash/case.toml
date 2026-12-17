@@ -1,0 +1,3 @@
+rule = "define.source-value"
+checks = ["envelope"]
+about = "A value that begins with asset and a colon is of that form or of none: not a whole file without its sha256."

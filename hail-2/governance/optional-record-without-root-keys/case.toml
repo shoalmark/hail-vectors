@@ -1,0 +1,3 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "Optional signing and no root keys: the record holds no key at all. Its filers, its lead and the bot that pushes say that they must sign, and nothing is asked of them yet."

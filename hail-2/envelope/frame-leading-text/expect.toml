@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "8861bc3b71f2c08eb0641413fad5ea07dd11595b792a569032db003978fb0366"
+reports = ["frame-not-checked"]
+
+[[faults]]
+code = "h-frame"
+location = "frame"

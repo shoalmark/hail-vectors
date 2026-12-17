@@ -1,0 +1,10 @@
+[[repository]]
+name = "rust"
+
+[[repository.commit]]
+id = "1111111111111111111111111111111111111111"
+parents = []
+tree = "t1"
+
+[repository.tree.t1]
+"notes/obst.txt" = { kind = "file", text = "Gr\u00fc\u00dfe\n\u00c4pfel und Birnen\n" }

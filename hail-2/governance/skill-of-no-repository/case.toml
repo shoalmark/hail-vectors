@@ -1,0 +1,3 @@
+rule = "define.skills"
+checks = ["envelope", "vocabulary", "body"]
+about = "A skill in a repository the record does not name."

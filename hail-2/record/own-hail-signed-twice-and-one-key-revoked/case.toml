@@ -1,0 +1,3 @@
+rule = "define.revocation"
+checks = ["record"]
+about = "Two keys of the person sign the hail; one is revoked later with an empty cut. The other signature counts, and the hail stands."

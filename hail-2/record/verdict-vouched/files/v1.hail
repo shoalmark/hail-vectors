@@ -1,0 +1,19 @@
+hail/2-draft
+id: 20261209T1003Z-rust.helper-n0bp1c
+from: rust.helper sess-1
+to: rust.planner
+re: 20261209T1002Z-rust.planner-es4ft5 ef8fd00c8b7ef5f4f23d2c390d2260fc307890e5d0492c869ddd60d71945160c
+marker: VERDICT
+written-at: 2026-12-09T10:03:00Z
+after: 20261209T1002Z-rust.planner-es4ft5 ef8fd00c8b7ef5f4f23d2c390d2260fc307890e5d0492c869ddd60d71945160c
+verdict: ready
+tier: standard
+sources: 0
+The lane is open.
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgA8AJxdon19BLMpqmjuLvhqP1MB
+Uin+WorVSwRkJzsEMAAAAEaGFpbAAAAAAAAAAGc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUx
+OQAAAEAx8/m4xNa0H94ZkxXoySe8ElvkkE4nzibLGPUfee6oLMR9w87bc4w5teVIO1Wjrt
+q07NgS0nYBfS6ZXkeXA9cP
+-----END SSH SIGNATURE-----

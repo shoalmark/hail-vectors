@@ -1,0 +1,4 @@
+entry = "check.filing"
+fact = "filing-by"
+checks = ["tree"]
+about = "The filer of the organisation's team brings the same commit: refused, it does not bring the hails of a member of the team rust."

@@ -1,0 +1,5 @@
+rule = "rule.start"
+fact = "start-may"
+checks = ["record"]
+about = "A member of the team rust holds a grant of bot.wake. The member starts a session of that team's lead: the START stands. The member starts one of another team's lead, and one of the organisation's principal: each is void."
+carries = ["deciders/020-wake-tool-planner", "deciders/021-wake-org-coordinator", "deciders/022-wake-brand-builder"]

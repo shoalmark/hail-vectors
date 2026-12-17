@@ -1,0 +1,17 @@
+hail/2-draft
+id: 20261209T1006Z-person.morgan-an0bp1
+from: person.morgan
+to: rust.planner
+re: 20261209T1002Z-rust.planner-es4ft5 959f2cc4ad5e7a1bb59a19ce6b828e4e6efc7fa6b9a38bf72ed674a4292545f5
+marker: DECISION
+written-at: 2026-12-09T10:06:00Z
+after: 20261209T1002Z-rust.planner-es4ft5 959f2cc4ad5e7a1bb59a19ce6b828e4e6efc7fa6b9a38bf72ed674a4292545f5
+answer: option B
+sources: 0
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAg6u9GQzqYovRS/HIAcidSGB5lIu
+K1F5RPghHfU8WSmD0AAAANaGFpbC1kZWNpc2lvbgAAAAAAAAAGc2hhNTEyAAAAUwAAAAtz
+c2gtZWQyNTUxOQAAAEDfRMwwKS2sBxdR+j/nUIVmnEkMT79V/CvpO6ayG/h1BZAEyqU2L4
+Aqw6cX9qaUELa8A1NG6Z+k8kYuP3jOoK4A
+-----END SSH SIGNATURE-----

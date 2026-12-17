@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "The same, and the bot comes back with another key: it has cover, and is held to a signature as before."

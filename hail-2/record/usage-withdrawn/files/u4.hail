@@ -1,0 +1,18 @@
+hail/2-draft
+id: 20261209T1005Z-person.morgan-3es4ft
+from: person.morgan
+to: record
+re: none
+marker: USAGE
+written-at: 2026-12-09T10:05:00Z
+after: 20261209T1003Z-rust.builder-n0bp1c de30fa204709b41042e802f25bd4eb3a1b4bdfe9394befee954243083892f558
+supersedes: 20261209T1003Z-rust.builder-n0bp1c de30fa204709b41042e802f25bd4eb3a1b4bdfe9394befee954243083892f558
+bot: rust.builder
+session: sess-b1
+sources: 0
+[usage]
+mode = "cumulative"
+[models.model-a]
+input = 95
+output = 9
+end hail/2-draft

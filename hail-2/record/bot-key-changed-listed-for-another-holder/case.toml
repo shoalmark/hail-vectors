@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "leaves-listed"
+checks = ["record"]
+about = "The old key is listed as a key of another bot."

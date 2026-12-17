@@ -1,0 +1,4 @@
+rule = "define.urls"
+checks = ["envelope", "vocabulary", "body"]
+about = "The URL https://forge.example.org:70000/cases/shoalmark."
+carries = ["syntax/037-url-high-port"]

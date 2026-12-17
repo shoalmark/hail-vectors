@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "d038b376b195e5275ed1390d16167d0ed92525525522aac2c59752ac5f1accee"
+reports = ["sources-delimiter-not-checked"]
+
+[[faults]]
+code = "h-key-missing"
+location = "header sources"

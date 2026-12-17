@@ -1,0 +1,4 @@
+entry = "check.checkpoints"
+fact = "checkpoint-profiles"
+checks = ["tree"]
+about = "The same record. The tree holds no file for the profile of the owner: refused."

@@ -1,0 +1,3 @@
+rule = "define.first-line"
+checks = ["envelope"]
+about = "A space after hail/3: the first line is checked as a line, and it is no opening line."

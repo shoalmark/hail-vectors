@@ -1,0 +1,3 @@
+rule = "rule.submission"
+checks = ["record"]
+about = "A bot that holds a grant of forge.push for the team of the repository asks a change in: a REQUEST whose first source is the head, under a matter of the record, signed with the bot's own key. It is a submission."

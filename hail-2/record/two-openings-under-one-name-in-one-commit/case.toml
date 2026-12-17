@@ -1,0 +1,4 @@
+rule = "rule.matter"
+fact = "matter-new"
+checks = ["record"]
+about = "One commit brings two hails that open a matter under one name, and a hail of the first. The files land in the order of their paths, a file after those it names in after: the first opening stands, the second is void for the name, and the hail of the first matter stands."

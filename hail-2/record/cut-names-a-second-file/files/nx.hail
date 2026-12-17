@@ -1,0 +1,17 @@
+hail/2-draft
+id: 20261209T1002Z-org.coordinator-es4ft5
+from: org.coordinator sess-1
+to: rust.planner
+re: none
+marker: INFORMATION
+written-at: 2026-12-09T10:02:00Z
+after: 20261209T1001Z-person.morgan-7jx8ky b762bf80e1827dffbceffaa80a33f4ade615e2ca38fa67878ce25218bd3c84f5
+sources: 0
+Another text.
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgfc83A9VQgW6rjg1CejJo9XGd2b
+1kCq4O5XC9ThbpwPYAAAAEaGFpbAAAAAAAAAAGc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUx
+OQAAAEAzAcPc5FGWBebFZJ/VpETV7K+fa0h5pJcNWVd8q9hkShXRATjTH0M6juKdTm+L7b
+GH4hCBbkWO1G3Ck8ibJKMD
+-----END SSH SIGNATURE-----

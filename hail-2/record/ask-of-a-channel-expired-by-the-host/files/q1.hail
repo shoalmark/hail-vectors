@@ -1,0 +1,16 @@
+hail/2-draft
+id: 20261209T1002Z-rust.planner-es4ft5
+from: rust.planner sess-1
+to: person.bob
+re: none
+marker: QUESTION
+written-at: 2026-12-09T10:02:00Z
+after: 20261209T1001Z-person.ana-7jx8ky 632636623fb5a59ac7d12bfdacd861cbb81348671f7fbcb4d7843fddc01f4d1a
+kind: allow-once
+why: Two lanes wait for one builder.
+clarify: rust.planner
+decide-by: 2026-12-09T10:00:00Z
+sources: 0
+The lane is open.
+ask: Which lane comes first?
+end hail/2-draft

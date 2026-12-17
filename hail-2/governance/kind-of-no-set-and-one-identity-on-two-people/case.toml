@@ -1,0 +1,3 @@
+rule = "define.identities"
+checks = ["envelope", "vocabulary", "body"]
+about = "The kind of the record is faulted. Identities stand in every kind, so the kind decides nothing of them: that one identity is on two people is a fault whatever the kind is."

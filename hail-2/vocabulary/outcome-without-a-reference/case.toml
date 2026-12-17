@@ -1,0 +1,3 @@
+rule = "define.outcome"
+checks = ["envelope", "vocabulary"]
+about = "An outcome speaks of a decision the warning names."

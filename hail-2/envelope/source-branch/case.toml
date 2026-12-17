@@ -1,0 +1,4 @@
+rule = "define.source-value"
+checks = ["envelope"]
+about = "A branch name in place of a commit id."
+carries = ["edition-3/source-branch", "edition-3/source-tag", "edition-3/source-note"]

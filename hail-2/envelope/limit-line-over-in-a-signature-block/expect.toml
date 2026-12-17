@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "09055cbce4a2785b23868a20ee4c5050da1bc7b32e0d263d9d31460714d4709a"
+reports = []
+
+[[faults]]
+code = "h-limit-exceeded"
+location = "signature 1"

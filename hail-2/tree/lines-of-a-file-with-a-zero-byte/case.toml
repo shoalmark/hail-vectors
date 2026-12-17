@@ -1,0 +1,4 @@
+entry = "check.sources"
+fact = "source-text"
+checks = ["tree"]
+about = "The source names lines of a file that holds a byte of the value zero: refused."

@@ -1,0 +1,14 @@
+hail/2-draft
+id: 20261209T1100Z-org.coordinator-s8t9v2
+from: org.coordinator sess-1
+to: bob.pm
+re: none
+marker: FORCED END
+written-at: 2026-12-09T11:00:00Z
+after: 20261209T1010Z-person.bob-p5q6r7 5555555555555555555555555555555555555555555555555555555555555555
+bot: rust.builder
+session: sess-beta-02
+copy: rust
+sources: 0
+The lane is open.
+end hail/2-draft

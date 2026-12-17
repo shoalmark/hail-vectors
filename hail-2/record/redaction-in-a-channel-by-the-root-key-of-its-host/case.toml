@@ -1,0 +1,3 @@
+rule = "define.redaction-does"
+checks = ["record"]
+about = "A channel names one root key, and its host holds it. The host files a REDACTION of a hail of a member's bot, signed with the root key in the namespace of governing. The REDACTION stands, and the hail is redacted from there on: void, by that REDACTION."

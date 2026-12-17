@@ -1,0 +1,3 @@
+rule = "use.raised-by"
+checks = ["envelope", "vocabulary"]
+about = "The value of raised-by is no word the rules give it."

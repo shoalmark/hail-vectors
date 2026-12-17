@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "69922c327966308b727f8b204ce530d61ec70a8a6e9ab4dc4d7665d1d61e5625"
+reports = []
+
+[[faults]]
+code = "h-value-form"
+location = "header profile-for"

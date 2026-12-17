@@ -1,0 +1,3 @@
+rule = "define.never-changes"
+checks = ["record"]
+about = "A REDACTION names a picture and stands. A later commit puts other bytes at the path of that picture: the path is named as changed. A REDACTION lets a picture go; it does not let it become another."

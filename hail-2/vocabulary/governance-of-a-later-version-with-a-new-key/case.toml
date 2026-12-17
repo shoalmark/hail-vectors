@@ -1,0 +1,3 @@
+rule = "define.rules-version"
+checks = ["envelope", "vocabulary"]
+about = "No rule of this version is applied to it: a header key that a later version may know is not refused."

@@ -1,0 +1,3 @@
+rule = "define.usage-counters"
+checks = ["envelope", "vocabulary", "body"]
+about = "A checkpoint of differences with every key: the program that counted, a window, two models, all seven counters."

@@ -1,0 +1,4 @@
+rule = "rule.take-up"
+fact = "take-up-scope"
+checks = ["record"]
+about = "An owner whose entry names a team sends a take-up of an ask of that team: void. A take-up is a member's; an owner decides without it."

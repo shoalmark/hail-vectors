@@ -1,0 +1,3 @@
+rule = "key.due-by"
+checks = ["envelope", "vocabulary"]
+about = "The value of due-by does not fit its form."

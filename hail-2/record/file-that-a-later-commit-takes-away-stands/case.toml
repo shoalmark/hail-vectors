@@ -1,0 +1,3 @@
+rule = "define.never-changes"
+checks = ["record"]
+about = "A later commit takes the file of a hail away. The hail stands as it landed, and the hail that names it in after stands. What replay gives names the path as taken away."

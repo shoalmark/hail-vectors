@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "e313910a5f136941857e103b06a1369750a7b3424890c6f7e22751e0ebdb9f3d"
+reports = []
+
+[[faults]]
+code = "h-limit-exceeded"
+location = "header re"

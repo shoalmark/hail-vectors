@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "1798c52048ae986fd6c4066c84b0162a444bbc046b5b5e2fdbd18354205d1687"
+reports = ["file-not-checked"]
+
+[[faults]]
+code = "h-encoding"
+location = "file"

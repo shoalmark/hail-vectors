@@ -1,0 +1,4 @@
+rule = "slot.marker"
+checks = ["envelope"]
+about = "A marker in upper case that no file defines yet has the form of a marker."
+carries = ["marker-unknown"]

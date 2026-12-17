@@ -1,0 +1,11 @@
+hail/2-draft
+id: 20261209T1006Z-person.morgan-an0bp1
+from: person.morgan
+to: rust.planner
+re: 20261209T1003Z-rust.planner-n0bp1c 0666c57451271771c719454a625e39b9f3397b11ee432aa16a19f0f811774e4c
+marker: RECEIVED
+written-at: 2026-12-09T10:06:00Z
+after: 20261209T1003Z-rust.planner-n0bp1c 0666c57451271771c719454a625e39b9f3397b11ee432aa16a19f0f811774e4c
+sources: 0
+Noted.
+end hail/2-draft

@@ -1,0 +1,24 @@
+format = "record-1"
+inputs-sha256 = "73ed932d79cf8a3bcd75584e4e9e842f82badbf5b429ec929f71e57b2463f955"
+verdict = "read"
+record-id = "b762bf80e1827dffbceffaa80a33f4ade615e2ca38fa67878ce25218bd3c84f5"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "b762bf80e1827dffbceffaa80a33f4ade615e2ca38fa67878ce25218bd3c84f5"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.alex-es4ft5"
+sha256 = "c4066624be86aeeb1380c6d60da1c96f1971da713da1a912b9f675d41c718b2f"
+result = "stands"
+
+[[hail]]
+id = "20261209T1003Z-person.alex-n0bp1c"
+sha256 = "bcecc37c2842cca6a3e67c840570c44f51c3f6abfc323382b9c9120b8c4b7067"
+result = "void"
+code = "h-pop-missing"
+
+[own]
+alex = "20261209T1002Z-person.alex-es4ft5"

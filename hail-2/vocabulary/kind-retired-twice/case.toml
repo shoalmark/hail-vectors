@@ -1,0 +1,3 @@
+rule = "define.retired-kind"
+checks = ["envelope", "vocabulary"]
+about = "A retired word takes the place of the fault of a word of no set; a key twice is still a key twice."

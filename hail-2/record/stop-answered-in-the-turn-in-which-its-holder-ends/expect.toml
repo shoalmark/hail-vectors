@@ -1,0 +1,72 @@
+format = "record-1"
+inputs-sha256 = "19dfb709097b68fc312214c2ce4a23fdc68512a0f20af75b121841900e526c54"
+verdict = "read"
+record-id = "a5978ee6e4bba02633b1306de72458525ae2850c0c6a8028ca4357945a24fc01"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+sessions = 1
+stops = 1
+owed = 1
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "a5978ee6e4bba02633b1306de72458525ae2850c0c6a8028ca4357945a24fc01"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "fea6f73be7fdf19e15f7b6574cf0706a6862f19b3b0e8d4d63c825e2b4f5d939"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-rust.planner-n0bp1c"
+sha256 = "028ca8f0af4bac7251a3100ba93959603e97859809d6f81471eeba2b2ce5a0d8"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1004Z-rust.planner-w7jx8k"
+sha256 = "504f1c1f4cc8467ece1862b6821fb7250917022139cbad083cee3fbfd2041a53"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1005Z-rust.builder-3es4ft"
+sha256 = "25cef6eca67147db9963fd982ce9e833b5396f98ab0abb43f031e7b77e38fe5d"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1006Z-person.morgan-an0bp1"
+sha256 = "44f4b66e99751d9d3f68f43289f9c254c0048e0b535f9ca7ade8eae54691b6fa"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1007Z-rust.builder-hw7jx8"
+sha256 = "ef190b218f84918a8359d9736ebace8d47f29113877730fe732dadcd670618fa"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1008Z-rust.builder-r3es4f"
+sha256 = "6e6d9e034bc1ed44b990206c0a6a7fe987f072beb56e23f77f6b17e2ffd23dd9"
+result = "stands"
+cover = "unsigned"
+
+[[due]]
+id = "20261209T1006Z-person.morgan-an0bp1"
+sha256 = "44f4b66e99751d9d3f68f43289f9c254c0048e0b535f9ca7ade8eae54691b6fa"
+by = "rust.builder"
+what = "done"
+
+[[stop]]
+id = "20261209T1006Z-person.morgan-an0bp1"
+sha256 = "44f4b66e99751d9d3f68f43289f9c254c0048e0b535f9ca7ade8eae54691b6fa"
+
+[[session]]
+bot = "rust.builder"
+session = "sess-b2"
+id = "20261209T1004Z-rust.planner-w7jx8k"
+sha256 = "504f1c1f4cc8467ece1862b6821fb7250917022139cbad083cee3fbfd2041a53"
+holds = []

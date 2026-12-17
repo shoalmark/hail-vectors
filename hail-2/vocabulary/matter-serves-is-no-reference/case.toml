@@ -1,0 +1,3 @@
+rule = "key.matter-serves"
+checks = ["envelope", "vocabulary"]
+about = "The value of matter-serves does not fit its form."

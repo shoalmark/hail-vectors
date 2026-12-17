@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "root-keys-proven"
+checks = ["record"]
+about = "The spare is added and does not prove itself."

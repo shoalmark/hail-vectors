@@ -1,0 +1,4 @@
+rule = "slot.id"
+checks = ["envelope"]
+about = "The key is in upper case."
+carries = ["id-key-upper-case"]

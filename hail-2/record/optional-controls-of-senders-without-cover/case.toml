@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "AWAY, BACK, FORCED END and EXPIRE are of the set always-covered: where root keys are named, none of them stands unsigned, from a sender without cover neither."

@@ -1,0 +1,3 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "Signing is missing and root keys are written. Signing decides only whether root keys are needed, never whether they may stand: they stand, the record names them whatever its signing is, and their holder is needed."

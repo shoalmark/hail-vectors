@@ -1,0 +1,3 @@
+entry = "check.sources"
+checks = ["tree"]
+about = "The source names the change of a file that the first commit does not hold and the second does: allowed."

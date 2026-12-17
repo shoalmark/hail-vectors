@@ -1,0 +1,65 @@
+format = "record-1"
+inputs-sha256 = "fbdc645ff928efdc50f1b395fc2476256a32cd7f259f8c0cb2f22641c4175cb6"
+verdict = "read"
+record-id = "a5978ee6e4bba02633b1306de72458525ae2850c0c6a8028ca4357945a24fc01"
+head = "20261209T1006Z-person.morgan-an0bp1"
+sessions = 1
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "a5978ee6e4bba02633b1306de72458525ae2850c0c6a8028ca4357945a24fc01"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "fea6f73be7fdf19e15f7b6574cf0706a6862f19b3b0e8d4d63c825e2b4f5d939"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-person.morgan-n0bp1c"
+sha256 = "72af0d9504409fc21584987e58ba065d72552c8beec0cde91a9daa64c080f5c7"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1004Z-person.morgan-w7jx8k"
+sha256 = "b90eb11fc2d2d33133b47d81e609f7b1d36391c2eeaf2bb07bed887eb5a26f3b"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1005Z-rust.planner-3es4ft"
+sha256 = "eb7f9a5fb553664843d7b2bb330f37d83fe04d3dccacc5dbcf3171fa3bb58291"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1006Z-person.morgan-an0bp1"
+sha256 = "8636452335c09ad160ba747047186cc8568b0d25c13cfaa6ccb298794417ae45"
+result = "stands"
+
+[[hail]]
+id = "20261209T1007Z-rust.builder-hw7jx8"
+sha256 = "ad2faa7ed3d04f53eb64aa22564c7c27c75c7b1aba85a62b91a74383d4618aa4"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1008Z-rust.builder-r3es4f"
+sha256 = "aa15e42249e355c8eaed561c6056c2f4006d6b8b6914bc96624b53a8a319d056"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1009Z-rust.builder-zan0bp"
+sha256 = "400fb199d291a8c1a2c6c8c6bced7b3ddb2407a384e43ac42202433ec9f29907"
+result = "stands"
+cover = "unsigned"
+
+[[session]]
+bot = "rust.builder"
+session = "sess-b1"
+id = "20261209T1004Z-person.morgan-w7jx8k"
+sha256 = "b90eb11fc2d2d33133b47d81e609f7b1d36391c2eeaf2bb07bed887eb5a26f3b"
+holds = ["20261209T1002Z-person.morgan-es4ft5 fea6f73be7fdf19e15f7b6574cf0706a6862f19b3b0e8d4d63c825e2b4f5d939"]

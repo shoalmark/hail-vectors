@@ -1,0 +1,3 @@
+rule = "define.calendar"
+checks = ["envelope"]
+about = "The first second of year 0001."

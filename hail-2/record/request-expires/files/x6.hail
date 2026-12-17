@@ -1,0 +1,11 @@
+hail/2-draft
+id: 20261209T1013Z-person.morgan-v6hw7j
+from: person.morgan
+to: rust.helper
+re: 20261209T1011Z-rust.planner-dr3es4 6750cb4e856b4b746b47bbee4a1ff77de1ffbf6e47d12dbc17e01ca3d74af875
+marker: EXPIRE
+written-at: 2026-12-09T10:13:00Z
+after: 20261209T1011Z-rust.planner-dr3es4 6750cb4e856b4b746b47bbee4a1ff77de1ffbf6e47d12dbc17e01ca3d74af875
+sources: 0
+Nobody acted in time.
+end hail/2-draft

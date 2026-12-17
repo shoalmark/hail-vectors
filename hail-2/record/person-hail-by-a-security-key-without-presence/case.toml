@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "The spare signs without the mark that somebody touched the key: the block does not verify."

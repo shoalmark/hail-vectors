@@ -1,0 +1,4 @@
+entry = "define.merge-tier"
+fact = "merge-tier"
+checks = ["code"]
+about = "The verdict said ready for the standard tier and the owner claimed the merge. Then the owner tagged the matter security. The merge names the commit of the record that brought the claim, where the change was standard. A guard asks at the head of the record as it is as well: there the matter carries the tag and the change is critical, and the verdict states standard. Refused."

@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "23a8fdab5d60da7ca6880f6c3822625f0bcf47d33765949499b35dd3e068c30f"
+reports = []
+
+[[faults]]
+code = "h-gov-value"
+location = "body kinds/planner/profile/isolation"

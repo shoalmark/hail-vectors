@@ -1,0 +1,68 @@
+format = "record-1"
+inputs-sha256 = "24f2f2f3c9084eb5505cd05723f13ba5e094d744920e1110138944f4d5e4d0b6"
+verdict = "read"
+record-id = "ddffa035788fc58fd71a5e6273456a46bd05306e0cf8db6cb955980ffa6d0037"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+checkpoints = 2
+owed = 1
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "ddffa035788fc58fd71a5e6273456a46bd05306e0cf8db6cb955980ffa6d0037"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "1b6e0a7f216561023be577a1aa312db97181d607fe6b72fcd88746d69bb8e4f4"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-rust.planner-n0bp1c"
+sha256 = "5002d0651a8d243ace8b10886febfc6b7e9e7b033e4d139c3ff0194690316c96"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1004Z-rust.builder-w7jx8k"
+sha256 = "e0fd074c94f50309451f01396bde7d11b927796486a5977a16c612abf345f90f"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1005Z-rust.helper-3es4ft"
+sha256 = "4fae6c88d0151a0f8bffb7a8a5c5d4409d48335b6e07ef5e9e757d3e26ec5aa4"
+result = "stands"
+cover = "unsigned"
+
+[[due]]
+id = "20261209T1003Z-rust.planner-n0bp1c"
+sha256 = "5002d0651a8d243ace8b10886febfc6b7e9e7b033e4d139c3ff0194690316c96"
+by = "rust.helper"
+what = "wilco"
+
+[[checkpoint]]
+id = "20261209T1004Z-rust.builder-w7jx8k"
+sha256 = "e0fd074c94f50309451f01396bde7d11b927796486a5977a16c612abf345f90f"
+bot = "rust.builder"
+session = "sess-b1"
+by = "rust.builder"
+mode = "delta"
+matter = "20261209T1002Z-person.morgan-es4ft5 1b6e0a7f216561023be577a1aa312db97181d607fe6b72fcd88746d69bb8e4f4"
+re = ["20261209T1003Z-rust.planner-n0bp1c 5002d0651a8d243ace8b10886febfc6b7e9e7b033e4d139c3ff0194690316c96"]
+at = "2026-12-09T10:04:00Z"
+adds = { "model-a" = { input = 10, output = 1 } }
+marks = []
+
+[[checkpoint]]
+id = "20261209T1005Z-rust.helper-3es4ft"
+sha256 = "4fae6c88d0151a0f8bffb7a8a5c5d4409d48335b6e07ef5e9e757d3e26ec5aa4"
+bot = "rust.helper"
+session = "sess-h7"
+by = "rust.helper"
+mode = "delta"
+matter = "20261209T1002Z-person.morgan-es4ft5 1b6e0a7f216561023be577a1aa312db97181d607fe6b72fcd88746d69bb8e4f4"
+re = ["20261209T1003Z-rust.planner-n0bp1c 5002d0651a8d243ace8b10886febfc6b7e9e7b033e4d139c3ff0194690316c96"]
+at = "2026-12-09T10:05:00Z"
+adds = { "model-a" = { input = 20, output = 2 } }
+marks = []

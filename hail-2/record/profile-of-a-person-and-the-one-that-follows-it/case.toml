@@ -1,0 +1,3 @@
+rule = "define.profile-does"
+checks = ["record"]
+about = "A member sends a profile of themselves, and then another that names the first in supersedes. Both stand, and the second is the profile of that person."

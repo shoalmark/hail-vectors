@@ -1,0 +1,4 @@
+rule = "rule.genesis"
+fact = "genesis-signed"
+checks = ["record"]
+about = "The root key's block is a good signature of other bytes than this frame."

@@ -1,0 +1,4 @@
+rule = "define.holders"
+checks = ["envelope", "vocabulary", "body"]
+about = "hail.owner is held by rule and stands in no grant."
+carries = ["grants/010-owner-on-builder"]

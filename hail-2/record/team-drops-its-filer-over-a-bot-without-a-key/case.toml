@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "cover-kept"
+checks = ["record"]
+about = "A team names no filer any more. Its bot without a key was vouched for and would be heard unsigned."

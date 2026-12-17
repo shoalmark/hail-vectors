@@ -1,0 +1,4 @@
+rule = "define.filer"
+checks = ["envelope", "vocabulary", "body"]
+about = "A bot holds hail.file for a team whose filer is another."
+carries = ["grants/002-nonfiler-record"]

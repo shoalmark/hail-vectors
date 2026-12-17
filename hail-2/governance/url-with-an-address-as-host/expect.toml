@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "b2f2ad05c9496913baf2b01af5328cf5bdff76d8c295510a1981260b97976d0e"
+reports = []
+
+[[faults]]
+code = "h-url-form"
+location = "body repositories/rust"

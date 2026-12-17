@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "e407f6591d8c2c50a73ee95b2059adf0696833b661f59228149ae78cf77c3cd5"
+reports = []
+
+[[faults]]
+code = "h-ask-forbidden"
+location = "ask"

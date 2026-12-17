@@ -1,0 +1,73 @@
+format = "record-1"
+inputs-sha256 = "20bd899b2779be60589ec753c4dc96decef717978b42c3f5939305c02d4deba6"
+verdict = "read"
+record-id = "b762bf80e1827dffbceffaa80a33f4ade615e2ca38fa67878ce25218bd3c84f5"
+head = "20261209T1005Z-person.morgan-3es4ft"
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "b762bf80e1827dffbceffaa80a33f4ade615e2ca38fa67878ce25218bd3c84f5"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.alex-es4ft5"
+sha256 = "795457cfa80aa18a9678c4a6bb6e53636348a6b29903c6a8e4a2cebc5fa89ac1"
+result = "stands"
+
+[[hail]]
+id = "20261209T1003Z-person.alex-n0bp1c"
+sha256 = "17b4df2ccc4a9b56f91bf0cfd99772093f4d57054651f681ebc5662eab68a8b3"
+result = "void"
+code = "h-key-revoked"
+by = "20261209T1005Z-person.morgan-3es4ft"
+
+[[hail]]
+id = "20261209T1004Z-person.alex-w7jx8k"
+sha256 = "ac8a0542d64fd07e301f66d39fe9038947fbfc3887ae8b641d9c63cd24889990"
+result = "void"
+code = "h-gov-chain-fork"
+by = "20261209T1003Z-person.alex-n0bp1c"
+
+[[hail]]
+id = "20261209T1005Z-person.morgan-3es4ft"
+sha256 = "b06ae01266852c59a5754d60d9de3eb7ace0132014f6def8dc9effa1a16573e0"
+result = "stands"
+
+[[hail]]
+id = "20261209T1006Z-person.alex-an0bp1"
+sha256 = "49fc929e315b5695a0dd54fc292a783d2cc52f223860b7e41333ef3ff9bbf35c"
+result = "void"
+code = "h-gov-chain-fork"
+
+[own]
+alex = "20261209T1002Z-person.alex-es4ft5"
+
+[[key]]
+holder = "org.coordinator"
+public = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIH3PNwPVUIFuq44NQnoyaPVxndm9ZAquDuVwvU4W6cD2"
+namespaces = ["hail"]
+
+[[key]]
+holder = "person.alex"
+public = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIIY2E7+eo5I9dt5DFNQd+z0T+VKn3ULNlMXv6vAOUpB4"
+namespaces = ["hail", "hail-decision", "hail-governance"]
+
+[[key]]
+holder = "person.morgan"
+public = "sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIBitotetTc8KfFMuMhQjbl11nQUC1m2EooUGU6vm1NWOAAAABHNzaDo="
+namespaces = ["hail", "hail-decision", "hail-governance"]
+
+[[key]]
+holder = "person.morgan"
+public = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9"
+namespaces = ["hail", "hail-decision", "hail-governance"]
+
+[[key]]
+holder = "rust.builder"
+public = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKrF/WDxWYILMx3QRo76oSWakfbhAFqdZcmxHeo1+4Ij"
+namespaces = ["hail"]
+
+[[key]]
+holder = "rust.planner"
+public = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAPACcXaJ9fQSzKapo7i74aj9TAVIp/lqK1UsEZCc7BD"
+namespaces = ["hail"]

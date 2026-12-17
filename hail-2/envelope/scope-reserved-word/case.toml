@@ -1,0 +1,3 @@
+rule = "define.reserved"
+checks = ["envelope"]
+about = "The scope is a name: owner is reserved there too. A proven fault comes before not judged."

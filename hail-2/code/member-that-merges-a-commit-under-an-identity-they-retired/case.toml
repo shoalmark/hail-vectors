@@ -1,0 +1,4 @@
+entry = "define.commit-tied"
+fact = "merge-own-commits"
+checks = ["code"]
+about = "The commit of the change states as its author an identity that the record lists as retired and as a member's. That member claimed the merge and made it under the identity the member has now. The retired identity ties the commit to the member: refused."

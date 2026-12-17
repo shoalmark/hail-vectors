@@ -1,0 +1,4 @@
+rule = "define.reserved-marker"
+checks = ["envelope", "vocabulary"]
+about = "A decision is a person's."
+carries = ["decision-from-a-bot"]

@@ -1,0 +1,3 @@
+rule = "define.picture"
+checks = ["envelope", "vocabulary", "body"]
+about = "The hash beside the path is the one in the path."

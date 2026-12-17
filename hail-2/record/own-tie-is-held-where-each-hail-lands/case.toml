@@ -1,0 +1,3 @@
+rule = "define.self-no-tie"
+checks = ["record"]
+about = "One commit: a hail of a person that names their first hail; a governing hail that revokes the key behind their second, which falls; and another hail that names the first. Where the first of the three lands the second hail still stands, so it names the wrong hail and is void. It ties with nobody, and the last stands."

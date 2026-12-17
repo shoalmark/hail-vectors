@@ -1,0 +1,3 @@
+rule = "define.expires"
+checks = ["record"]
+about = "The owner allows a thing once, and the bot does not act. No bot ends a decision: the bot's EXPIRE of it is void. The owner's stands, and the decision has lapsed: the bot's claim comes too late and is void, and a second EXPIRE finds nothing to end."

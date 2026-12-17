@@ -1,0 +1,4 @@
+rule = "rule.governance"
+checks = ["record"]
+about = "A new root key takes the place of the old: the old key signs, the new key proves itself, the old is listed as retired."
+carries = ["identities/008-owner-replacement-old", "owner-keys/005-revoke-key"]

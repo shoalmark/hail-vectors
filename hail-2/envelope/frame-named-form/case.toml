@@ -1,0 +1,3 @@
+rule = "form.named"
+checks = ["envelope"]
+about = "A named form: this file defines none."

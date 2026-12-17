@@ -1,0 +1,4 @@
+rule = "define.urls"
+checks = ["envelope", "vocabulary", "body"]
+about = "The URL ssh://us+er@forge.example.org/cases/shoalmark."
+carries = ["syntax/034-url-bad-user"]

@@ -1,0 +1,4 @@
+entry = "define.merge-independent"
+fact = "merge-independent"
+checks = ["code"]
+about = "The reviewer's key was revoked after the verdict, with a cut that names the verdict: the verdict stands. The commit of the change is signed by that key: an ended key ties a commit to its holder as an active one does. The reviewer reviewed its own work: refused."

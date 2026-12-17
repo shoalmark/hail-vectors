@@ -1,0 +1,4 @@
+rule = "use.model"
+checks = ["envelope", "vocabulary"]
+about = "The value of model is no word the rules give it."
+carries = ["model-three-words"]

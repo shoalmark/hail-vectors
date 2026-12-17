@@ -1,0 +1,4 @@
+rule = "rule.self"
+fact = "self-key-governs"
+checks = ["record"]
+about = "The own key that signs takes the namespace hail alone."

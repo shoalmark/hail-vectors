@@ -1,0 +1,4 @@
+rule = "rule.self"
+fact = "self-names-own"
+checks = ["record"]
+about = "It names the hail before it in supersedes and not among its ancestors."

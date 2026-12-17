@@ -1,0 +1,5 @@
+rule = "define.lead-acts"
+checks = ["envelope", "vocabulary", "body"]
+about = "Of the bots, a principal or a lead issues briefs."
+carries = ["grants/049-hail-brief-bot"]
+changed = "hail.brief was no act of the roster's edition; in hail/2 it is one, and a bot that is no principal and no lead may not hold it."

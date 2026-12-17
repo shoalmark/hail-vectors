@@ -1,0 +1,3 @@
+rule = "define.landing"
+checks = ["record"]
+about = "The same commit, and the governing hail names the bot's hail in after: the bot's hail lands first, and stands."

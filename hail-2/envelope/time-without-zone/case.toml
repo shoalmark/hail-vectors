@@ -1,0 +1,3 @@
+rule = "slot.written-at"
+checks = ["envelope"]
+about = "Neither Z nor an offset."

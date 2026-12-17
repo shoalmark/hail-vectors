@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "cut-in-ancestors"
+checks = ["record"]
+about = "A hail that revokes a key names in its cut, and in after, a second file by its id and its own hash. No reference names such a file: it is no parent and no ancestor."

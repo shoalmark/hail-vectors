@@ -1,0 +1,3 @@
+rule = "define.claim"
+checks = ["record"]
+about = "The owner makes option A a standing rule. A WILCO that names it claims nothing and stands as any receipt, from the bot that asked and from another. A standing decision does not lapse: the EXPIRE of it is void."

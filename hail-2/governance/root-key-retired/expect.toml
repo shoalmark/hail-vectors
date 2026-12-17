@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "e912ef9cbc5b6110d8343dd313170f0cc041b96d0c94733c045fc7b55958b45d"
+reports = []
+
+[[faults]]
+code = "h-identity-retired-live"
+location = "body record/root-keys"

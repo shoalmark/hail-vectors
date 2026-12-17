@@ -1,0 +1,3 @@
+rule = "define.signature-security-key"
+checks = ["record"]
+about = "The spare signs with presence and verification set, and a high counter."

@@ -1,0 +1,4 @@
+rule = "rule.self"
+fact = "self-no-tie"
+checks = ["record"]
+about = "Two first hails of one person in one commit, and between them a governing hail that changes nothing for them: each is rightly signed where it lands, against no standing hail. They tie."

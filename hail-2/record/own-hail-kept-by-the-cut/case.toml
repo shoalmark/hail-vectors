@@ -1,0 +1,3 @@
+rule = "define.revocation"
+checks = ["record"]
+about = "The cut names that hail: it stands. The revoked key is no key of the person any more; the key the hail gave is."

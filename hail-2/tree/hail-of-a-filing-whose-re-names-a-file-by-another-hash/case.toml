@@ -1,0 +1,4 @@
+entry = "check.filing"
+fact = "filing-names"
+checks = ["tree"]
+about = "A member brings a WILCO that names in re the id of the first hail and another hash than that of its file: refused. A reference names a file by both."

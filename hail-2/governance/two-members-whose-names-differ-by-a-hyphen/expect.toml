@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "29ca85650bdc4b7326687c5e2944b1d8b7aaca2706c42fa708294c366d0a67f8"
+reports = []
+
+[[faults]]
+code = "h-member-scope"
+location = "body people/alex/teams"

@@ -1,0 +1,4 @@
+rule = "rule.usage"
+fact = "usage-sender"
+checks = ["record"]
+about = "A team names two filers. A checkpoint for a session of a bot of the team from each of them stands: a filer of the bot's team may send it. Then a governing hail takes the second off the list: its next checkpoint is void, and that of the filer that is left stands."

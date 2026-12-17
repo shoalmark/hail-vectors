@@ -1,0 +1,4 @@
+rule = "define.citation"
+checks = ["envelope"]
+about = "A source no line cites."
+carries = ["edition-3/sources-uncited"]

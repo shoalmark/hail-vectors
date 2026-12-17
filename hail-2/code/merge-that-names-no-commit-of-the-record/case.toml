@@ -1,0 +1,4 @@
+entry = "define.merge-head"
+fact = "merge-head"
+checks = ["code"]
+about = "The trailer Hail-Head names a commit that the record which is given does not hold: refused."

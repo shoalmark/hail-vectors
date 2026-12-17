@@ -1,0 +1,4 @@
+entry = "check.filing"
+fact = "filing-by"
+checks = ["tree"]
+about = "The owner brings a hail of a bot that answers to a member: refused."

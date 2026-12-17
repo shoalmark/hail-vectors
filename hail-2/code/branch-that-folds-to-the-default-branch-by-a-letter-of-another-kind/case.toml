@@ -1,0 +1,3 @@
+entry = "define.holds-push"
+checks = ["code"]
+about = "The default branch is trunk. The builder pushes a branch whose name ends in the Kelvin sign U+212A, which folds to the letter k: folded, the name is trunk. Not held."

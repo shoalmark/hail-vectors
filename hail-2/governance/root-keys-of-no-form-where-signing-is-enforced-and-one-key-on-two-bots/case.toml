@@ -1,0 +1,3 @@
+rule = "define.key-unique"
+checks = ["envelope", "vocabulary", "body"]
+about = "Enforced signing names root keys, faulted or not: the keys of the bots stand, and one key is on two of them."

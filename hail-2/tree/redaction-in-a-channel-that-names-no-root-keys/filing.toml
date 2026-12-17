@@ -1,0 +1,8 @@
+by = "person.ana"
+
+[[commit]]
+id = "f1"
+
+[[commit.adds]]
+path = "events/governance/2026/12/09/20261209T1003Z-person.ana-n0bp1c.txt"
+file = "files/x1.hail"

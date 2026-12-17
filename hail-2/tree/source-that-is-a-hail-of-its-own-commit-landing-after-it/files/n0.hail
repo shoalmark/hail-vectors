@@ -1,0 +1,17 @@
+hail/2-draft
+id: 20261209T1030Z-person.alex-jx8ky9
+from: person.alex
+to: org.coordinator
+re: none
+marker: INFORMATION
+written-at: 2026-12-09T10:30:00Z
+after: 20261209T1001Z-person.morgan-7jx8ky d65844f05c79cdd86858bff1485a35c6d358fb9f1661994cc5415f1506bf9b1b
+sources: 0
+The lane is open.
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAghjYTv56jkj123kMU1B37PRP5Uq
+fdQs2Uxe/q8A5SkHgAAAAEaGFpbAAAAAAAAAAGc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUx
+OQAAAEDgpHbObpZEMjRVGs7MV8C7H1UOdoXD373ntzmpftUo7vUxtTJ2dmw3gFJudiRS4U
+xiSGM1LfR4Xb0pk3QXpoAK
+-----END SSH SIGNATURE-----

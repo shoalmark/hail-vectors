@@ -1,0 +1,4 @@
+rule = "rule.verdict"
+fact = "verdict-fits"
+checks = ["record"]
+about = "The VERDICT names the submission and another matter of the record: void."

@@ -1,0 +1,3 @@
+entry = "define.tier"
+checks = ["code"]
+about = "The pattern ops/*.toml names files of the folder ops. A file one folder deeper fits no pattern: an asterisk takes no slash. Standard."

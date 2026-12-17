@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "cf04744c851f756d82743b450bdbb00144bd6b44e071d200fc83f77d98a8f28a"
+reports = []
+
+[[faults]]
+code = "h-ask-twice"
+location = "body line 3"

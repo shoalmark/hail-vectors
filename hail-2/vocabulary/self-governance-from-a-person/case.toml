@@ -1,0 +1,3 @@
+rule = "marker.SELF-GOVERNANCE"
+checks = ["envelope", "vocabulary"]
+about = "A person's own part."

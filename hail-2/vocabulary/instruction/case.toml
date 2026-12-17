@@ -1,0 +1,4 @@
+rule = "define.never"
+checks = ["envelope", "vocabulary"]
+about = "The marker INSTRUCTION stands on no hail."
+carries = ["instruction"]

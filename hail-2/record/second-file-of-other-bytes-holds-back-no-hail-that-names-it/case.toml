@@ -1,0 +1,4 @@
+rule = "define.landing"
+fact = "names-head"
+checks = ["record"]
+about = "A hail holds its id from an earlier commit. A later commit brings two governing hails and a second file with that id and other bytes. The governing hail at the earlier path replaces the other, and names the second file in after by its id and its own hash. An after line names the file that holds the id, and the hash it names is not that file's: it names no file, and the hail waits for nothing. It lands first, by its path, names a head that is not the head, and is void, as it is without the second file."

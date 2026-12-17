@@ -1,0 +1,3 @@
+rule = "define.attachments"
+checks = ["envelope", "vocabulary", "body"]
+about = "A personal record that names no root keys lists a store."

@@ -1,0 +1,4 @@
+rule = "define.source-value"
+checks = ["envelope"]
+about = "A path that begins with a slash."
+carries = ["edition-3/source-malformed-path", "pointer-path-leading-slash"]

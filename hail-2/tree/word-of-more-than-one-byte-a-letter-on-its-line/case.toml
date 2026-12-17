@@ -1,0 +1,3 @@
+entry = "check.sources"
+checks = ["tree"]
+about = "The file holds letters of two bytes each. The source names line 2 with a word that begins with such a letter and stands in that line: allowed. Lines and words are bytes; a letter of two bytes is two of them."

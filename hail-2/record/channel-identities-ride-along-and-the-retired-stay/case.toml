@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "tables-kept"
+checks = ["record"]
+about = "A channel that names no root keys lists an identity for its host and one for a member. The host retires the member's identity and gives the member another: the hail stands, and the member is heard unsigned before and after, for replay reads no identity and nobody's right to file. A third hail drops the retired identity from its table: what is retired stays listed, in a channel as in every record."

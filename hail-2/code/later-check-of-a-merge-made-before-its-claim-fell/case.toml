@@ -1,0 +1,3 @@
+entry = "define.merge-head"
+checks = ["code"]
+about = "The key that signed the claim and the merge commit was revoked later, and the claim fell. The merge names the commit of the record that brought the claim. Asked later, the facts are asked at that head: the claim stood there and the key was active there. Allowed: what stood where a merge was made stays what it was made against."

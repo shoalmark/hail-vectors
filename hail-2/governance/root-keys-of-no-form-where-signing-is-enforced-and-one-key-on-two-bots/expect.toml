@@ -1,0 +1,13 @@
+format = 3
+verdict = "refuse"
+fault-count = 2
+file-sha256 = "397ea1ebd7b1145daf0f8bc6f5a48fb48f370d4098021518c0660471959a9d9f"
+reports = []
+
+[[faults]]
+code = "h-identity-duplicate"
+location = "body bots/rust.planner/keys/signing"
+
+[[faults]]
+code = "h-public-key-type"
+location = "body record/root-keys"

@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "root-signed"
+checks = ["record"]
+about = "Optional signing leaves no governing hail unsigned where the head names root keys."

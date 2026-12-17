@@ -1,0 +1,4 @@
+rule = "rule.genesis"
+fact = "genesis-signed"
+checks = ["record"]
+about = "A key the hail does not name signs in place of the root key."

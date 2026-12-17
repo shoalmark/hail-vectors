@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "d10f160d395635a2894de6c91f0960a340ce4a2b96f15e0006c0a96d8531e865"
+reports = []
+
+[[faults]]
+code = "h-gov-value"
+location = "body retired-keys/k1/holder"

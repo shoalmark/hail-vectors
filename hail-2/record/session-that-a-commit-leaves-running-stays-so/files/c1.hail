@@ -1,0 +1,15 @@
+hail/2-draft
+id: 20261209T1008Z-rust.builder-r3es4f
+from: rust.builder sess-b1
+to: org.coordinator
+re: none
+marker: CLAIM
+written-at: 2026-12-09T10:08:00Z
+after: 20261209T1004Z-person.morgan-w7jx8k b90eb11fc2d2d33133b47d81e609f7b1d36391c2eeaf2bb07bed887eb5a26f3b
+after: 20261209T1002Z-person.morgan-es4ft5 fea6f73be7fdf19e15f7b6574cf0706a6862f19b3b0e8d4d63c825e2b4f5d939
+matter: 20261209T1002Z-person.morgan-es4ft5 fea6f73be7fdf19e15f7b6574cf0706a6862f19b3b0e8d4d63c825e2b4f5d939
+bot: rust.builder
+session: sess-b1
+sources: 0
+Noted.
+end hail/2-draft

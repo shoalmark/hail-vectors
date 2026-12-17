@@ -1,0 +1,22 @@
+hail/2-draft
+id: 20261209T1004Z-person.alex-w7jx8k
+from: person.alex
+to: record
+re: none
+marker: SELF-GOVERNANCE
+written-at: 2026-12-09T10:04:00Z
+after: 20261209T1003Z-person.alex-n0bp1c 4aa20e4f08a94ba7c3328b583fd2db3cbca0825abe530985c23023e170dce9ce
+supersedes: 20261209T1003Z-person.alex-n0bp1c 4aa20e4f08a94ba7c3328b583fd2db3cbca0825abe530985c23023e170dce9ce
+sources: 0
+[self]
+[self.alex]
+[self.alex.retired-keys]
+[self.alex.retired-keys.k0-renamed]
+public = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICAvEPOo7B4QLchmH0uopMe27BVaSm+nq9xxrrYw+2C9"
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAghjYTv56jkj123kMU1B37PRP5Uq
+fdQs2Uxe/q8A5SkHgAAAAPaGFpbC1nb3Zlcm5hbmNlAAAAAAAAAAZzaGE1MTIAAABTAAAA
+C3NzaC1lZDI1NTE5AAAAQMkfjQvImdQnhX9CF8Oob9iLRPPDEmR69hr52FuL8rCK2I7ZxX
+i9+9+/lm7bS4rU5thtMKJ/49bk9bBR6JLjZQk=
+-----END SSH SIGNATURE-----

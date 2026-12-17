@@ -1,0 +1,4 @@
+rule = "define.body"
+checks = ["envelope"]
+about = "Four lines that only look like a frame line or an armor line are body text."
+carries = ["body-near-end-hail-1x", "body-near-hail-slash", "body-near-hail-upper-case", "body-near-armor-more-text"]

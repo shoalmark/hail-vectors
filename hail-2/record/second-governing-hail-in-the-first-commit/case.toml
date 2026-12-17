@@ -1,0 +1,3 @@
+rule = "rule.governance"
+checks = ["record"]
+about = "The first commit holds the first hail and a second that names it, also in after."

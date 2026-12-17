@@ -1,0 +1,3 @@
+rule = "key.for-team"
+checks = ["envelope", "vocabulary"]
+about = "The value of for-team does not fit its form."

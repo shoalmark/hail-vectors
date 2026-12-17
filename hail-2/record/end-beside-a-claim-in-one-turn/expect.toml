@@ -1,0 +1,49 @@
+format = "record-1"
+inputs-sha256 = "d4576af8d4ae087ee85527f8c048e803fe1646ca36ffae4501a878dcb1feb311"
+verdict = "read"
+record-id = "f9aa649f6d1baa4e1567e4ca4ebbb5e9bc24ba1aa6936787062f1f6a02bd214a"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+sessions = 0
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "f9aa649f6d1baa4e1567e4ca4ebbb5e9bc24ba1aa6936787062f1f6a02bd214a"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "f5702fdfa938fa36d89ffa035600ea4b65bcbbb13b7cbb16b13bfef477403ab8"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-rust.planner-n0bp1c"
+sha256 = "e9c8afa5b6699de7c46bede7545fdb59b75c29db6047be46aee0f9dc08dd73cc"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1004Z-rust.builder-w7jx8k"
+sha256 = "7246e4f4ee6ffbe1d788f5ab6eb57ad41a9d18e8e790479e8ac6a4cf392c4bd1"
+result = "void"
+code = "h-session-tie"
+by = "20261209T1005Z-rust.builder-3es4ft"
+
+[[hail]]
+id = "20261209T1005Z-rust.builder-3es4ft"
+sha256 = "db8ec94bf3c1dea46f790102d19826ca2871f249bd95539190a5c550f60cc8e8"
+result = "void"
+code = "h-session-tie"
+by = "20261209T1004Z-rust.builder-w7jx8k"
+
+[[hail]]
+id = "20261209T1006Z-rust.builder-an0bp1"
+sha256 = "a6273e9f29bb68f048c02ff18e06f47b74d8466a7ad7436f2d495036c60fa48f"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1007Z-person.morgan-hw7jx8"
+sha256 = "03b6ba548f6a8d42008084ab96e082aed724920ca40d59420bd0cdfbc508d3ba"
+result = "stands"
+cover = "unsigned"

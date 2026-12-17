@@ -1,0 +1,3 @@
+rule = "define.matters-there"
+checks = ["record"]
+about = "A member opens m1 with a key of their own; m2 hangs on it and serves it, and m5 hangs on it. The key is revoked and m1 falls. Its children stand, and each keeps a parent that is not there; m2 still serves it. A plain hail of m2 stands. A hail that names m1 as the parent of m2 says what m2 has, and is void all the same: it names a matter that is not there. A link from m3 to m2 stands: from m2 the steps lead to m1 alone, which is not there and leads nowhere. The lead gives m2 the parent m5; the served matter stays, for no hail takes a link away."

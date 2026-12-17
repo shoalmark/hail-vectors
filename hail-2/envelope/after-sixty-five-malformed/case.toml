@@ -1,0 +1,3 @@
+rule = "limit.after"
+checks = ["envelope"]
+about = "Sixty-five lines of after, each malformed."

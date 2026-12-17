@@ -1,0 +1,4 @@
+rule = "define.sandbox"
+checks = ["envelope", "vocabulary", "body"]
+about = "The host 1.2.3."
+carries = ["syntax/018-host-digits-dots"]

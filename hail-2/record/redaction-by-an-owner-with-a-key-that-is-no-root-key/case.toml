@@ -1,0 +1,4 @@
+rule = "rule.redaction"
+fact = "redaction-root"
+checks = ["record"]
+about = "A second owner files a REDACTION and signs it with that owner's first key, which lists the namespace of governing. The rule cover lets it stand as a signed hail of its sender. It redacts nothing: no key but a root key redacts. Void, and the hail it names stands."

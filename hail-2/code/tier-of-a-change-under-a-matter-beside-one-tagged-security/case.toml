@@ -1,0 +1,3 @@
+entry = "define.tier"
+checks = ["code"]
+about = "The record holds a matter that is tagged security and one that is not. The change is asked under the second: the tag of another matter raises nothing. Standard."

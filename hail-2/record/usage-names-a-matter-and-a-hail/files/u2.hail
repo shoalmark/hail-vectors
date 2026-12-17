@@ -1,0 +1,19 @@
+hail/2-draft
+id: 20261209T1005Z-rust.helper-3es4ft
+from: rust.helper sess-h7
+to: record
+re: 20261209T1003Z-rust.planner-n0bp1c 5002d0651a8d243ace8b10886febfc6b7e9e7b033e4d139c3ff0194690316c96
+marker: USAGE
+written-at: 2026-12-09T10:05:00Z
+after: 20261209T1002Z-person.morgan-es4ft5 1b6e0a7f216561023be577a1aa312db97181d607fe6b72fcd88746d69bb8e4f4
+after: 20261209T1003Z-rust.planner-n0bp1c 5002d0651a8d243ace8b10886febfc6b7e9e7b033e4d139c3ff0194690316c96
+matter: 20261209T1002Z-person.morgan-es4ft5 1b6e0a7f216561023be577a1aa312db97181d607fe6b72fcd88746d69bb8e4f4
+bot: rust.helper
+session: sess-h7
+sources: 0
+[usage]
+mode = "delta"
+[models.model-a]
+input = 20
+output = 2
+end hail/2-draft

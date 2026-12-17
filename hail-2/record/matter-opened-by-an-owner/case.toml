@@ -1,0 +1,4 @@
+rule = "rule.matter"
+fact = "matter-team"
+checks = ["record"]
+about = "An owner opens a matter for the team docs and needs no grant. A second opening hail of the owner names no team: a person belongs to no team, so the hail says which."

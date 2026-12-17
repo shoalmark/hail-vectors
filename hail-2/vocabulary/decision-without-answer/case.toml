@@ -1,0 +1,4 @@
+rule = "define.needed"
+checks = ["envelope", "vocabulary"]
+about = "A decision without its answer."
+carries = ["decision-without-answer"]

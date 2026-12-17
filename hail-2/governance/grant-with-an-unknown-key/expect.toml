@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "f0ad1d84210cafe5d3ef9a3815fccaae0d6fddcd829cac8203a4d44c7ef2bfa2"
+reports = []
+
+[[faults]]
+code = "h-unknown-grant-key"
+location = "body people/alex/grants/1/color"

@@ -1,0 +1,4 @@
+format = "record-1"
+inputs-sha256 = "77572197f95e41b432448041bd3c1c0514b2fbcbb3d88e85650690c0dc58d677"
+verdict = "halt"
+halt = "h-genesis"

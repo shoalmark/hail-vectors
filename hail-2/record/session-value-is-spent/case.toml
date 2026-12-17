@@ -1,0 +1,4 @@
+rule = "rule.start"
+fact = "start-new"
+checks = ["record"]
+about = "A session is started and ends itself. A START of the same value for that bot is void: the value is spent. A START of a new value stands."

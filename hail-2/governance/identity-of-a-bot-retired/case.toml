@@ -1,0 +1,4 @@
+rule = "define.identities"
+checks = ["envelope", "vocabulary", "body"]
+about = "An identity in use and retired."
+carries = ["grants/015-identity-live-retired"]

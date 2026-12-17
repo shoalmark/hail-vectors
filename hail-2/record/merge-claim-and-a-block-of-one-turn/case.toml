@@ -1,0 +1,3 @@
+rule = "define.merge-claim-open"
+checks = ["record"]
+about = "One commit brings a claim on the ready and a verdict of the audit principal that says blocked; neither names the other. A claim finds what the turns before it left: the ready is in force there, and the claim stands. A verdict is in no tie, and the block stands too: the ready is in force no more, and the claim stays the merge claim on the submission."

@@ -1,0 +1,5 @@
+rule = "define.answers"
+checks = ["envelope", "vocabulary"]
+about = "Two faults of one receipt."
+carries = ["receipt-re-before-key-not-allowed"]
+changed = "hail/1 gave the first fault it met; hail/2 gives every fault."

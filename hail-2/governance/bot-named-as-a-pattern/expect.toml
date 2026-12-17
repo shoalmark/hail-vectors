@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "76eb4fd58fa3a26ba61ed6a79bcfac3c8f5e4c7d03a753cf5da682cd6f9d4841"
+reports = []
+
+[[faults]]
+code = "h-gov-value"
+location = "body bots/rust.builder-*"

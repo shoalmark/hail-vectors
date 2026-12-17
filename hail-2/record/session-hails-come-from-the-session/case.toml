@@ -1,0 +1,4 @@
+rule = "rule.session"
+fact = "session-own"
+checks = ["record"]
+about = "A CLAIM names a running session of a bot. From another session of that bot it is void; from another bot, which states that same value of session, it is void; from the session itself it stands."

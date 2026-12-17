@@ -1,0 +1,3 @@
+rule = "define.covered"
+checks = ["record"]
+about = "One commit brings a VERDICT and a WILCO of a bot without a key that names it in re, vouched for by the filer of its team; the WILCO lies at the earlier path and lands first. A WILCO must be signed by its own sender where it names a VERDICT that landed before it; this one names a file that has not landed. It is covered as any hail of the bot, and stands. It is of the verdict's turn, finds no verdict, and claims nothing."

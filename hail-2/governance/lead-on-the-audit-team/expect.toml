@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "e1c0ee888b6b9aa518725972799ae1978aec09e7d9e968dfdd06590aed575941"
+reports = []
+
+[[faults]]
+code = "h-team-shape"
+location = "body teams/audit/lead"

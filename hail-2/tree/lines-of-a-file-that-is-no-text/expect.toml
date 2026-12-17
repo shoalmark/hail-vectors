@@ -1,0 +1,7 @@
+format = "tree-1"
+inputs-sha256 = "bc0b242fc065fd6ab0560981ad4134e0ab4ad41f0e75a4bfdce6280d016b17cd"
+verdict = "refused"
+check = "sources"
+fact = "source-text"
+code = "h-source-text"
+source = 1

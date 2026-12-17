@@ -1,0 +1,4 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "Each class of effort."
+carries = ["unknowns/019-effort-each-class"]

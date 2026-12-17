@@ -1,0 +1,3 @@
+entry = "define.fold"
+checks = ["code"]
+about = "The record lists docs/strasse.md among its critical paths. The change adds a file whose name holds the letter U+00DF in place of ss. The full case folding turns that letter into ss: folded, the path is the critical one. Critical."

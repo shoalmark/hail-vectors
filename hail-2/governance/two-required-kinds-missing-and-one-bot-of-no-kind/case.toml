@@ -1,0 +1,3 @@
+rule = "define.kinds"
+checks = ["envelope", "vocabulary", "body"]
+about = "One bot's kind is not known. It may be one of the two kinds the team lacks, not both."

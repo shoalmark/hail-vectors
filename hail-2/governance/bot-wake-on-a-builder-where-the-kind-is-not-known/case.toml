@@ -1,0 +1,3 @@
+rule = "define.lead-acts"
+checks = ["envelope", "vocabulary", "body"]
+about = "In an organisation's record the team names another bot; in any other the table of teams is not there. No team names the builder under any kind."

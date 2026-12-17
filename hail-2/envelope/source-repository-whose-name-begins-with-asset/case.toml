@@ -1,0 +1,3 @@
+rule = "define.source-value"
+checks = ["envelope"]
+about = "The word asset alone is reserved: a repository may be called assets or asset-1."

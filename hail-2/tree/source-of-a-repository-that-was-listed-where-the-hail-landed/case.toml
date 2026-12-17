@@ -1,0 +1,3 @@
+entry = "check.sources"
+checks = ["tree"]
+about = "The source names a repository that the governing state listed where the hail landed, and lists no more. A source is held to the state where its hail lands: allowed."

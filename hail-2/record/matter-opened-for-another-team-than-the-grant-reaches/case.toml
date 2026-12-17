@@ -1,0 +1,4 @@
+rule = "rule.matter"
+fact = "matter-act"
+checks = ["record"]
+about = "The lead of rust holds matter.open, which reaches its home. It opens a matter for the team docs."

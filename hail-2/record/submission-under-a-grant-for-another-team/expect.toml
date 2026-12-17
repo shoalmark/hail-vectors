@@ -1,0 +1,25 @@
+format = "record-1"
+inputs-sha256 = "6565e887b3d96f165ec30b3cef4c69ee14a898c95ebf674c41c3fae904ccb1da"
+verdict = "read"
+record-id = "7cb13e3d4c3321553ae7e232f0357ca6fd53ade4908fd71f33a8af25e6af68bb"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+submissions = 0
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "7cb13e3d4c3321553ae7e232f0357ca6fd53ade4908fd71f33a8af25e6af68bb"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "324f85a0cf3d3cdd80012a8e1b29f4ca01b505a90a79fe83eb23ec4d2517a56e"
+result = "stands"
+cover = "signed"
+signer = "person.morgan"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9"]
+
+[[hail]]
+id = "20261209T1003Z-rust.builder-n0bp1c"
+sha256 = "232b2702e11e77dbc4f9dd7cc6b3552df52791da783c0082e45cac1ddfd5d5a6"
+result = "void"
+code = "h-submission"

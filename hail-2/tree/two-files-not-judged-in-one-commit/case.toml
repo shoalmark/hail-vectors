@@ -1,0 +1,3 @@
+entry = "check.filing"
+checks = ["tree"]
+about = "One commit adds a file of the named form sealed and a governing hail of rules-version 2. The check is not judged, with the code of the first of them in the order of the bytes of their paths: the governing hail's."

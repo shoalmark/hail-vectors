@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "signed-directly"
+checks = ["record"]
+about = "A bot without a key sends a VERDICT, and its team's filer signs it: a verdict is never vouched for."

@@ -1,0 +1,4 @@
+entry = "define.filing-names"
+fact = "filing-names"
+checks = ["tree"]
+about = "The same, in the line of a matter that it serves: refused."

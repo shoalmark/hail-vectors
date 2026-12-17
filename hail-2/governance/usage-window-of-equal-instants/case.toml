@@ -1,0 +1,3 @@
+rule = "define.usage-window"
+checks = ["envelope", "vocabulary", "body"]
+about = "Eleven o'clock an hour east of Greenwich is ten o'clock there: the window ends where it begins, and that passes."

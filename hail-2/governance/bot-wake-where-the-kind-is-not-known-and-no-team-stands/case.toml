@@ -1,0 +1,3 @@
+rule = "define.lead-acts"
+checks = ["envelope", "vocabulary", "body"]
+about = "No table of teams is written, and none is asked for under any kind: no team names the bot, whatever the kind is."

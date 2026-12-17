@@ -1,0 +1,3 @@
+rule = "rule.cover"
+checks = ["record"]
+about = "The root holder signs one hail with the root key and one with the spare, a security key: a root key takes the three namespaces."

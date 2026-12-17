@@ -1,0 +1,21 @@
+format = 3
+verdict = "refuse"
+fault-count = 4
+file-sha256 = "4a8dc587f03221c1bf13984594035cdcbc90c7667b0be6fe2a54ad51dd2e12bf"
+reports = ["source-labels-not-checked"]
+
+[[faults]]
+code = "h-source-label"
+location = "source 1"
+
+[[faults]]
+code = "h-source-label"
+location = "source 2"
+
+[[faults]]
+code = "h-source-label"
+location = "source 3"
+
+[[faults]]
+code = "h-signature-block"
+location = "signature 1"

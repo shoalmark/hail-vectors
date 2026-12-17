@@ -1,0 +1,4 @@
+rule = "define.kinds"
+checks = ["envelope", "vocabulary", "body"]
+about = "A team of one bot owes no bot of a required kind."
+carries = ["teams/003-required-single-exempt"]

@@ -1,0 +1,3 @@
+rule = "rule.self"
+checks = ["record"]
+about = "The key is listed in the person's table of retired keys."

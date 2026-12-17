@@ -1,0 +1,4 @@
+rule = "rule.self"
+fact = "self-signed"
+checks = ["record"]
+about = "A member who has no key sets an interval for a bot of theirs, as they could where no root keys are named. Where root keys are named a SELF-GOVERNANCE hail is signed: until the root holder enrols a first key, the member sets none."

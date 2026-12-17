@@ -1,0 +1,3 @@
+rule = "define.lands-once"
+checks = ["record"]
+about = "One commit brings two files that state one id. The file at the earlier path names the other in after. Who holds an id is read off the paths before any file of the commit is read: the file at the earlier path holds it, its after line names no file, and the other is void."

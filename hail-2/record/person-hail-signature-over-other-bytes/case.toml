@@ -1,0 +1,6 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "The block is a good signature of the member's key over other bytes than this frame."
+carries = ["carried-signatures/103-rev66-c2-03"]
+changed = "The roster read the signature of a commit and refused the whole filing. hail/2 reads the signature in the hail's own file and voids that hail alone."

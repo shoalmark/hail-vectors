@@ -1,0 +1,3 @@
+rule = "define.words"
+checks = ["envelope", "vocabulary"]
+about = "Later, with an offset of twenty-four hours."

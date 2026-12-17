@@ -1,0 +1,22 @@
+hail/2-draft
+id: 20261209T1005Z-audit.auditor-3es4ft
+from: audit.auditor sess-1
+to: rust.builder
+re: 20261209T1003Z-rust.builder-n0bp1c 243e8bc3ab77bd760538a8d603d6410a059c6c475032e14efa59a18c4281033c
+marker: VERDICT
+written-at: 2026-12-09T10:05:00Z
+after: 20261209T1003Z-rust.builder-n0bp1c 243e8bc3ab77bd760538a8d603d6410a059c6c475032e14efa59a18c4281033c
+after: 20261209T1004Z-org.reviewer-w7jx8k 9ec476bf3acb0b819621b651f1c8be770b16a1cb2763757c1bb44adca5eaa748
+matter: 20261209T1002Z-person.morgan-es4ft5 a53d458f9d82dfc37b46b099669ad3af78c8d3396665161b1c8cd93c0a202c5c
+verdict: ready
+tier: standard
+sources: 1
+[src#1] rust@1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a
+The change is at [src#1].
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgZc/MGEwUi+2gjFRZdQUekE7ThW
+eyEyr+o1xZDDH4jZQAAAAEaGFpbAAAAAAAAAAGc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUx
+OQAAAEBSiJYuykmMR3QEwhU1oIPnO/uwyJFqMOyGv84X/m9gHFK9hrdgKOdVQLCUff4R7W
+5yb/1WrpUfZ0rmNnOwCpkL
+-----END SSH SIGNATURE-----

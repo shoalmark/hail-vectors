@@ -1,0 +1,20 @@
+hail/2-draft
+id: 20261209T1003Z-person.alex-n0bp1c
+from: person.alex
+to: record
+re: none
+marker: SELF-GOVERNANCE
+written-at: 2026-12-09T10:03:00Z
+after: 20261209T1002Z-person.alex-es4ft5 c4066624be86aeeb1380c6d60da1c96f1971da713da1a912b9f675d41c718b2f
+supersedes: 20261209T1002Z-person.alex-es4ft5 c4066624be86aeeb1380c6d60da1c96f1971da713da1a912b9f675d41c718b2f
+sources: 0
+[self]
+[self.alex]
+keys = { a = { public = "sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIChVp0o9RiXrGQfIxbvKkBeVWGtWKHrtjg2dQg5Z1BYVAAAACHNzaDp0eXBv", kind = "signing", namespaces = ["hail"], label = "laptop", added = "2026-12-09" } }
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAghjYTv56jkj123kMU1B37PRP5Uq
+fdQs2Uxe/q8A5SkHgAAAAPaGFpbC1nb3Zlcm5hbmNlAAAAAAAAAAZzaGE1MTIAAABTAAAA
+C3NzaC1lZDI1NTE5AAAAQAY7FVb7uPACzw1L0X22LTjz6vSRfBC/eypeMJ2YDmPug8xQLv
+YkT+9NocV1UCq+oACoa5Nqh63fVRU8+aHIJg8=
+-----END SSH SIGNATURE-----

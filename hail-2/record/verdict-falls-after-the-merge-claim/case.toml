@@ -1,0 +1,3 @@
+rule = "define.merge-claim"
+checks = ["record"]
+about = "A submission, a ready and a claim stand. Then the reviewer's key is revoked, and the verdict falls. The claim stood where it landed: it stays the merge claim on the submission, which now has no verdict in force. What must still be so when a merge is made is asked where the merge is checked."

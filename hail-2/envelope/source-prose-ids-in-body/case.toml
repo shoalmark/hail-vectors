@@ -1,0 +1,4 @@
+rule = "define.citation"
+checks = ["envelope"]
+about = "A short commit id and a branch name in the body are prose, not sources."
+carries = ["edition-3/source-id-in-body"]

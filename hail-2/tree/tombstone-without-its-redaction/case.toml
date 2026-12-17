@@ -1,0 +1,4 @@
+entry = "check.filing"
+fact = "filing-adds"
+checks = ["tree"]
+about = "A commit changes the file of a hail into a tombstone that names a REDACTION which the record does not hold: refused."

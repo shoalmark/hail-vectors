@@ -1,0 +1,3 @@
+rule = "define.matter-known"
+checks = ["record"]
+about = "A hail names a matter with the id of this record before it: the reference is read as one of this record. The second such hail closes the matter."

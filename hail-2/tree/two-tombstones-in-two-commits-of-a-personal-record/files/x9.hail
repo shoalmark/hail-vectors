@@ -1,0 +1,19 @@
+hail/2-draft
+id: 20261209T1005Z-person.morgan-3es4ft
+from: person.morgan
+to: record
+re: 20261209T1003Z-morgan.helper-n0bp1c 3aae98bbaa11634494f297c741fca4923a5f225913fab154215fe27e8074b9df
+marker: REDACTION
+written-at: 2026-12-09T10:05:00Z
+after: 20261209T1003Z-morgan.helper-n0bp1c 3aae98bbaa11634494f297c741fca4923a5f225913fab154215fe27e8074b9df
+reason: secret-leak
+original-after: 20261209T1001Z-person.morgan-7jx8ky 7557275fb2c25ea7f67ff0dbd4877f59e0ef3fb9ad4112e0a4e667a295777a47
+sources: 0
+A key was pasted into this hail.
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAg6u9GQzqYovRS/HIAcidSGB5lIu
+K1F5RPghHfU8WSmD0AAAAPaGFpbC1nb3Zlcm5hbmNlAAAAAAAAAAZzaGE1MTIAAABTAAAA
+C3NzaC1lZDI1NTE5AAAAQJk2XuULKXmJLk07MQFrUChs0+EsSZ9n7t6O9bU0Xpm6kFtc1U
+wLMEq9HnimG2Cj/JbHDaPPAcJUtYkAoUSgNAg=
+-----END SSH SIGNATURE-----

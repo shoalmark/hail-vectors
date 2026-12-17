@@ -1,0 +1,5 @@
+rule = "key.decide-by"
+checks = ["envelope", "vocabulary"]
+about = "A decide-by written with Z."
+carries = ["owner-ask-bad-decide-by"]
+changed = "hail/1 asked an offset in digits; hail/2 has one form of a time, the envelope's, which takes Z."

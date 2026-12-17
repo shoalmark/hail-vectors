@@ -1,0 +1,3 @@
+entry = "check.sources"
+checks = ["tree"]
+about = "The file holds a carriage return without a line feed between two words, and two line feeds. It has two lines. The source names line 2 with a word of the text after the first line feed: allowed."

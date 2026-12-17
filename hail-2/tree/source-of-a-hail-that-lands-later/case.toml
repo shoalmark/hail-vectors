@@ -1,0 +1,4 @@
+entry = "check.sources"
+fact = "source-hail"
+checks = ["tree"]
+about = "The source names a hail that lands one commit after this one: refused, a source names what is there."

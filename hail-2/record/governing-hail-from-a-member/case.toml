@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "may-govern"
+checks = ["record"]
+about = "A member signs a governing hail with a first key that takes the namespace of governing: only the root holder governs."

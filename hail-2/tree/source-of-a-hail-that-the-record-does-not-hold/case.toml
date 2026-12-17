@@ -1,0 +1,4 @@
+entry = "check.sources"
+fact = "source-hail"
+checks = ["tree"]
+about = "The source names an id that no file of the record holds: refused."

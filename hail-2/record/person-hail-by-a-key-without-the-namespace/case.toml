@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "key-takes-namespace"
+checks = ["record"]
+about = "The member's own key lists the namespace of governing alone, and signs a hail in the namespace hail: the block is good, and the key does not take it."

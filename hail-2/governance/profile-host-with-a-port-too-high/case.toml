@@ -1,0 +1,3 @@
+rule = "define.sandbox"
+checks = ["envelope", "vocabulary", "body"]
+about = "A port above 65535."

@@ -1,0 +1,3 @@
+rule = "rule.cover"
+checks = ["record"]
+about = "A member's hail, signed in the namespace hail with the member's first key."

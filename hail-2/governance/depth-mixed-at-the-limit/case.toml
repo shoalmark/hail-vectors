@@ -1,0 +1,3 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "A header of eight parts; in its table a dotted key of eight parts; its value eight inline tables one in another; and in the innermost nine arrays one in another. Counted on the tree the innermost array lies at depth 32, however each level is written. The body is read, and the first part of the header is a key no entry names."

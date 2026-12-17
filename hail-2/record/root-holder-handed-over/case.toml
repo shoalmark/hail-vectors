@@ -1,0 +1,3 @@
+rule = "rule.governance"
+checks = ["record"]
+about = "The root holder hands the record over: new root keys of another owner, each proven; the old keys retired."

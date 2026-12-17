@@ -1,0 +1,4 @@
+rule = "define.member-scope"
+checks = ["envelope", "vocabulary", "body"]
+about = "Two people share a team and neither names the other."
+carries = ["deciders/013-overlap-no-order"]

@@ -1,0 +1,18 @@
+hail/2-draft
+id: 20261209T1002Z-person.alex-es4ft5
+from: person.alex
+to: record
+re: none
+marker: PROFILE
+written-at: 2026-12-09T10:02:00Z
+after: 20261209T1001Z-person.morgan-7jx8ky b762bf80e1827dffbceffaa80a33f4ade615e2ca38fa67878ce25218bd3c84f5
+profile-for: person.morgan
+sources: 0
+display-name = "p1"
+end hail/2-draft
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAghjYTv56jkj123kMU1B37PRP5Uq
+fdQs2Uxe/q8A5SkHgAAAAEaGFpbAAAAAAAAAAGc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUx
+OQAAAEBkAe70uvXyuohFbtHydJHTrVnHwFpfW2Jddu0U/jaZY7bNIkBt2a/rrDS8Wwlbxv
+LxVsxsNc5zE6a5Op+Vo+cG
+-----END SSH SIGNATURE-----

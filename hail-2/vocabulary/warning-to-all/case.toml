@@ -1,0 +1,3 @@
+rule = "define.to-all"
+checks = ["envelope", "vocabulary"]
+about = "A warning does not go to everybody. That is its one fault: its receipt is not barred, for the bar is of a hail that may go to everybody."

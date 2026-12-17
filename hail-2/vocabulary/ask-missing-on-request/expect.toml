@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "7f05427b3c3de7c26e85cb23cb5802ed8a73eae81970915848d5d2cebab86c30"
+reports = []
+
+[[faults]]
+code = "h-ask-missing"
+location = "ask"

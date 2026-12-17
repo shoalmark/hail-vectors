@@ -1,0 +1,3 @@
+rule = "define.homes"
+checks = ["envelope", "vocabulary", "body"]
+about = "The home is a team and no person: answered-by is the team's name, not a person's address."

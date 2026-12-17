@@ -1,0 +1,63 @@
+format = "record-1"
+inputs-sha256 = "51bcd9bbde3109e91c78e9b6cb1ef7d5c72f8749e117f576c4009050daf11857"
+verdict = "read"
+record-id = "d70ad441fe67274efff05429d4f1822d717fd14eaf430a27361e9fb2d528545f"
+head = "20261209T1006Z-person.morgan-an0bp1"
+submissions = 1
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "d70ad441fe67274efff05429d4f1822d717fd14eaf430a27361e9fb2d528545f"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "a53d458f9d82dfc37b46b099669ad3af78c8d3396665161b1c8cd93c0a202c5c"
+result = "stands"
+cover = "signed"
+signer = "person.morgan"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9"]
+
+[[hail]]
+id = "20261209T1003Z-rust.builder-n0bp1c"
+sha256 = "243e8bc3ab77bd760538a8d603d6410a059c6c475032e14efa59a18c4281033c"
+result = "stands"
+cover = "signed"
+signer = "rust.builder"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKrF/WDxWYILMx3QRo76oSWakfbhAFqdZcmxHeo1+4Ij"]
+
+[[hail]]
+id = "20261209T1004Z-audit.auditor-w7jx8k"
+sha256 = "3a61f72fb89b6f1bc7de95cbe3f76d5d1263bc3ee4ac7054e63766553be0f5ce"
+result = "stands"
+cover = "signed"
+signer = "audit.auditor"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGXPzBhMFIvtoIxUWXUFHpBO04VnshMq/qNcWQwx+I2U"]
+
+[[hail]]
+id = "20261209T1005Z-org.reviewer-3es4ft"
+sha256 = "bfbccf6b750d49c6daeb10840d5c5d77157714d5c7333c6e643d1044ea377d27"
+result = "void"
+code = "h-key-revoked"
+by = "20261209T1006Z-person.morgan-an0bp1"
+
+[[hail]]
+id = "20261209T1006Z-person.morgan-an0bp1"
+sha256 = "4a5d5a3678dda6115705b655084d2b0a6b42fbd697bd7f1ed17f6a543f154b8b"
+result = "stands"
+
+[[hail]]
+id = "20261209T1007Z-person.morgan-hw7jx8"
+sha256 = "c078832190f80839ea5c661a0e269b89aa5cc45230195463dacac3e61e62dbf4"
+result = "stands"
+cover = "signed"
+signer = "person.morgan"
+keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOrvRkM6mKL0UvxyAHInUhgeZSLitReUT4IR31PFkpg9"]
+
+[[submission]]
+id = "20261209T1003Z-rust.builder-n0bp1c"
+sha256 = "243e8bc3ab77bd760538a8d603d6410a059c6c475032e14efa59a18c4281033c"
+head = "rust@1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a"
+matter = "20261209T1002Z-person.morgan-es4ft5 a53d458f9d82dfc37b46b099669ad3af78c8d3396665161b1c8cd93c0a202c5c"
+ready = ["20261209T1004Z-audit.auditor-w7jx8k 3a61f72fb89b6f1bc7de95cbe3f76d5d1263bc3ee4ac7054e63766553be0f5ce"]
+claim = "20261209T1007Z-person.morgan-hw7jx8 c078832190f80839ea5c661a0e269b89aa5cc45230195463dacac3e61e62dbf4"

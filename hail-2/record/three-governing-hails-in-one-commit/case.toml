@@ -1,0 +1,4 @@
+rule = "rule.governance"
+fact = "no-tie"
+checks = ["record"]
+about = "Three hails in one commit name the head: none stands."

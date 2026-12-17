@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "3a532feb1ae64b14e53a3da2c5da3ff0e24891d9ac7d08680d3a2d0f7331cf33"
+reports = ["vocabulary-not-checked"]
+
+[[faults]]
+code = "h-re"
+location = "header re"

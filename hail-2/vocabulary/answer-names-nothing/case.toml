@@ -1,0 +1,3 @@
+rule = "define.answers"
+checks = ["envelope", "vocabulary"]
+about = "An answer names the question it answers."

@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "524d6a3bf59dbc90b38654a48a677cffa35d8c066875838fa1c4a96836748f72"
+reports = []
+
+[[faults]]
+code = "h-value-form"
+location = "header redacted-asset"

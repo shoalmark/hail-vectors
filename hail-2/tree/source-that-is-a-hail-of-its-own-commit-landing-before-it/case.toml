@@ -1,0 +1,3 @@
+entry = "check.sources"
+checks = ["tree"]
+about = "One commit brings two hails, and the second names the first as a source and in after. The first landed before it: allowed."

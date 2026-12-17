@@ -1,0 +1,3 @@
+rule = "define.schema"
+checks = ["envelope", "vocabulary", "body"]
+about = "Root keys and root holder come together: the holder is needed wherever root keys are named."

@@ -1,0 +1,3 @@
+rule = "define.keys"
+checks = ["envelope", "vocabulary", "body"]
+about = "A channel whose host holds the root key. The member, the collaborator and the member's bot have no key yet."

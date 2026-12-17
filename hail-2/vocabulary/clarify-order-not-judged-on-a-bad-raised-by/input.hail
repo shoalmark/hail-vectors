@@ -1,0 +1,19 @@
+hail/2-draft
+id: 20261209T1100Z-org.coordinator-s8t9v2
+from: org.coordinator sess-1
+to: owner
+re: 20261209T1010Z-person.bob-p5q6r7 5555555555555555555555555555555555555555555555555555555555555555
+marker: QUESTION
+written-at: 2026-12-09T11:00:00Z
+after: 20261209T1010Z-person.bob-p5q6r7 5555555555555555555555555555555555555555555555555555555555555555
+kind: decide
+why: The owner sets which of two tasks comes first.
+clarify: rust.planner, org.coordinator
+raised-by: person.morgan
+decide-by: 2026-12-10T10:00:00+00:00
+option-a: Do the small check now.
+option-b: Keep the check queued.
+sources: 0
+The lane is open.
+ask: Choose A or B.
+end hail/2-draft

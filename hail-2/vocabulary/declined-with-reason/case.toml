@@ -1,0 +1,3 @@
+rule = "marker.DECLINED"
+checks = ["envelope", "vocabulary"]
+about = "Declined, with a reason of the set."

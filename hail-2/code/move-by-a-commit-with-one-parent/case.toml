@@ -1,0 +1,4 @@
+entry = "define.merge-parents"
+fact = "merge-parents"
+checks = ["code"]
+about = "The commit that would move the default branch has one parent, the head of the branch: a squash of the change. The default branch moves by the merge commit alone, an owner's change too: refused."

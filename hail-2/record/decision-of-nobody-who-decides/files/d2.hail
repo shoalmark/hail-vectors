@@ -1,0 +1,11 @@
+hail/2-draft
+id: 20261209T1005Z-person.alex-3es4ft
+from: person.alex
+to: rust.planner
+re: 20261209T1003Z-rust.planner-n0bp1c 2058988edb8519fb898dfbbbc43ff1504e4db54ab5d6681f8e2f24aa2d70385a
+marker: DECISION
+written-at: 2026-12-09T10:05:00Z
+after: 20261209T1003Z-rust.planner-n0bp1c 2058988edb8519fb898dfbbbc43ff1504e4db54ab5d6681f8e2f24aa2d70385a
+answer: yes
+sources: 0
+end hail/2-draft

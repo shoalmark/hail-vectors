@@ -1,0 +1,3 @@
+entry = "check.sources"
+checks = ["tree"]
+about = "The source names a change from a commit which is no object that the reader holds: not judged."

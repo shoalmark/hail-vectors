@@ -1,0 +1,3 @@
+rule = "define.cover-falls"
+checks = ["record"]
+about = "A bot's key is revoked: the hail it signed before falls."

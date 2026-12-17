@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "bcc73fe350065d4fc6880fd628b20cd70810ef3b1a9bb54b823644ee686336dd"
+reports = []
+
+[[faults]]
+code = "h-identity-duplicate"
+location = "body people/morgan/first-key/public"

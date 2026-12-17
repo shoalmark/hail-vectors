@@ -1,0 +1,3 @@
+rule = "define.active-keys"
+checks = ["record"]
+about = "The root holder lists a person's own key as retired: it is no key of the person from there."

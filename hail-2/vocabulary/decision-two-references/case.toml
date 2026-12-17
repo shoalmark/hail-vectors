@@ -1,0 +1,3 @@
+rule = "define.answers"
+checks = ["envelope", "vocabulary"]
+about = "A decision names its one ask."

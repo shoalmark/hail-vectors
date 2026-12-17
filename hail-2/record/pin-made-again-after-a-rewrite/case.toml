@@ -1,0 +1,3 @@
+rule = "define.pin-head"
+checks = ["record"]
+about = "The same branch, and the pin was made again: it holds a commit of the branch as it is. The hails stand as they stood: no id, no hash and no signature changed with the rewrite."

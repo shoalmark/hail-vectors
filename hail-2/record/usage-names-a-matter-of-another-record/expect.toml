@@ -1,0 +1,36 @@
+format = "record-1"
+inputs-sha256 = "b37fe1ab1141db4ab6e89820ddb3c3e218cbaf67b42562727138c96d5eab3cca"
+verdict = "read"
+record-id = "ddffa035788fc58fd71a5e6273456a46bd05306e0cf8db6cb955980ffa6d0037"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+checkpoints = 1
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "ddffa035788fc58fd71a5e6273456a46bd05306e0cf8db6cb955980ffa6d0037"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "1b6e0a7f216561023be577a1aa312db97181d607fe6b72fcd88746d69bb8e4f4"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-rust.builder-n0bp1c"
+sha256 = "450882f9fb06826b6f1df93f6cb9e86812e126598bbb2431f2bf5338bda59f12"
+result = "stands"
+cover = "unsigned"
+
+[[checkpoint]]
+id = "20261209T1003Z-rust.builder-n0bp1c"
+sha256 = "450882f9fb06826b6f1df93f6cb9e86812e126598bbb2431f2bf5338bda59f12"
+bot = "rust.builder"
+session = "sess-b1"
+by = "rust.builder"
+mode = "delta"
+matter = "7777777777777777777777777777777777777777777777777777777777777777/20261208T0900Z-person.zoe-a2b3c4 5555555555555555555555555555555555555555555555555555555555555555"
+re = []
+at = "2026-12-09T10:03:00Z"
+adds = { "model-a" = { input = 1, output = 1 } }
+marks = []

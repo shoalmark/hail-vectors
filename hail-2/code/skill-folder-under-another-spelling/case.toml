@@ -1,0 +1,3 @@
+entry = "define.merge-skills"
+checks = ["code"]
+about = "The tree holds the folder as Tools/Review-Skill. Paths are compared folded: it is the folder that the kind lists, and it holds a regular SKILL.md. Allowed."

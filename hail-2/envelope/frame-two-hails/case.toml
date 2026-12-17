@@ -1,0 +1,5 @@
+rule = "define.file"
+checks = ["envelope"]
+about = "Two frames in one file."
+carries = ["frame-two-hails", "frame-second-hail-refused"]
+changed = "hail/1 read a hail out of a message and rebuilt its canonical form first; a hail/2 file is canonical as filed and holds nothing else."

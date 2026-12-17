@@ -1,0 +1,3 @@
+rule = "key.original-after"
+checks = ["envelope", "vocabulary"]
+about = "The value of original-after does not fit its form."

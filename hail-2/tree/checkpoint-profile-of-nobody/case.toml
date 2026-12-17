@@ -1,0 +1,4 @@
+entry = "check.checkpoints"
+fact = "checkpoint-profiles"
+checks = ["tree"]
+about = "The same record. Under profiles lies one file more, for a person who has no profile: refused."

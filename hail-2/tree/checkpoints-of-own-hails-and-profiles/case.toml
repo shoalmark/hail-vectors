@@ -1,0 +1,3 @@
+entry = "define.checkpoints"
+checks = ["tree"]
+about = "Two people have an own hail that stands, a person and a team have a profile. hail.toml holds the body of the governing hail, then for each person in the order of the bytes of the names one line feed and the body of the own hail; under profiles lies the body of each profile: allowed."

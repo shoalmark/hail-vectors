@@ -1,0 +1,4 @@
+rule = "rule.expire"
+fact = "expire-may"
+checks = ["record"]
+about = "A channel. A collaborator has no part in an ask of a member's bot to the member: their EXPIRE is void. The host may expire any ask of the channel."

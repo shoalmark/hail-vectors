@@ -1,0 +1,4 @@
+rule = "define.teams"
+checks = ["envelope", "vocabulary", "body"]
+about = "Two audit teams."
+carries = ["teams/006-two-audit"]

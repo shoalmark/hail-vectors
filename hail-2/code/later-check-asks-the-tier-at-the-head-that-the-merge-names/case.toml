@@ -1,0 +1,4 @@
+entry = "define.merge-head"
+fact = "merge-critical-owner"
+checks = ["code"]
+about = "The same record and the same merge, asked later: at the head named the change is critical and the claim's sender is no owner: refused."

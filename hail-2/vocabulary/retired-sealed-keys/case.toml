@@ -1,0 +1,5 @@
+rule = "define.retired"
+checks = ["envelope", "vocabulary"]
+about = "The two keys of a sealed hail."
+carries = ["sealed-keys-on-plain", "sealed-to-on-plain", "min-class-on-plain"]
+changed = "hail/1 knew the key on a sealed hail; hail/2 has no sealed hail and retires the key."

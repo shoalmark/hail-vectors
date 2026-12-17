@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "5cd643dde77045ff26ab8aba955f7539863c2bf83f29829cd2afdc41571602b9"
+reports = []
+
+[[faults]]
+code = "h-gov-required"
+location = "body people/bob/standing"

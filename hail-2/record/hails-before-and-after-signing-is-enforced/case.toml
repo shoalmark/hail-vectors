@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "The owner names the root keys and enforces signing. The hail before it stands unsigned as it stood. After it a hail without a block is void, and signed hails stand."

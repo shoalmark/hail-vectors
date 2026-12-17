@@ -1,0 +1,3 @@
+entry = "check.filing"
+checks = ["tree"]
+about = "The commit brings a governing hail of rules-version 2 and the hail.toml of that version. A guard of this version cannot judge it: not judged."

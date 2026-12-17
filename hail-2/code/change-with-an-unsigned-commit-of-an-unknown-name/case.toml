@@ -1,0 +1,3 @@
+entry = "define.merge-commits-tied"
+checks = ["code"]
+about = "The commit of the change is not signed, and states an identity that the record gives nobody. No check can tie it to anybody: the sender of the submission answers for it. Allowed."

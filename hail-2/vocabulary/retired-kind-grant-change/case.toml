@@ -1,0 +1,4 @@
+rule = "define.retired-kind"
+checks = ["envelope", "vocabulary"]
+about = "The retired kind of ask."
+carries = ["retired-grant-change"]

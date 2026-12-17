@@ -1,0 +1,32 @@
+complete = true
+
+[[commit]]
+id = "c1"
+
+[[commit.adds]]
+path = "events/governance/2026/12/09/20261209T1001Z-person.morgan-7jx8ky.txt"
+file = "files/g0.hail"
+
+[[commit]]
+id = "c2"
+
+[[commit.adds]]
+path = "events/profiles/2026/12/09/20261209T1002Z-person.alex-es4ft5.txt"
+file = "files/p1.hail"
+
+[[commit.adds]]
+path = "events/assets/902cce0354e207eb9398557f69b78c38818fabf3db2c969bf0e149dc4b430471.png"
+file = "files/b-902cce0354e207eb"
+
+[[commit]]
+id = "c3"
+
+[[commit.adds]]
+path = "events/governance/2026/12/09/20261209T1003Z-person.morgan-n0bp1c.txt"
+file = "files/x1.hail"
+
+[[commit]]
+id = "c4"
+
+[[commit.removes]]
+path = "events/assets/902cce0354e207eb9398557f69b78c38818fabf3db2c969bf0e149dc4b430471.png"

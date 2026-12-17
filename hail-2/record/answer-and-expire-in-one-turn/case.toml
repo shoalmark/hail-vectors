@@ -1,0 +1,3 @@
+rule = "define.close-tie"
+checks = ["record"]
+about = "A REQUEST whose time has passed. One commit brings the DONE of the bot it is to and the EXPIRE of its sender. An answer is in no tie: the DONE stands and closes what the bot owed. The EXPIRE is held against the state before its turn, where something is still owed: it stands. The same with the EXPIRE at the earlier path. Nothing is owed for either."

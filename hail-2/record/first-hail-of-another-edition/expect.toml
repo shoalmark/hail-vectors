@@ -1,0 +1,4 @@
+format = "record-1"
+inputs-sha256 = "640d5b736d4a6240d23ad7ac8b5feb43faa57e9d73be567f5667f5e6d94e146c"
+verdict = "halt"
+halt = "h-unknown-form"

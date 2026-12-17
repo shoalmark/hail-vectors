@@ -1,0 +1,16 @@
+format = "record-1"
+inputs-sha256 = "61d3544d8c1e5bbd2f8ce71b5b95a143fcad61eb744699e7456e8d72481b1c84"
+verdict = "read"
+record-id = "0d617183ac475656f8403054d2b70593e203b7a8bd6b7731479dc4a4e45884dc"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "0d617183ac475656f8403054d2b70593e203b7a8bd6b7731479dc4a4e45884dc"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "a587396cccc8dbb5aeb86e3da9b07f984de01a54ffff71d1b77ed7a866940eee"
+result = "void"
+code = "h-gov-cover-dropped"

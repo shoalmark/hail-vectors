@@ -1,0 +1,3 @@
+rule = "define.profile-does"
+checks = ["record"]
+about = "A member has a profile and then leaves the record. What replay gives names the profiles of those who are of the record at the head: the owner's, and not the one of the person who left."

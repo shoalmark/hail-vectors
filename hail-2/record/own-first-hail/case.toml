@@ -1,0 +1,3 @@
+rule = "rule.self"
+checks = ["record"]
+about = "A person gives themself a second key: the first key signs, the new key proves itself."

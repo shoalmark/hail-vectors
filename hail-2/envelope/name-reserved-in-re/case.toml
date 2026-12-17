@@ -1,0 +1,3 @@
+rule = "define.reserved"
+checks = ["envelope"]
+about = "A reference whose id holds the reserved name con."

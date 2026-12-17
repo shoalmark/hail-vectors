@@ -1,0 +1,47 @@
+format = "record-1"
+inputs-sha256 = "a81d5019bb5a9161c13fb2f1f5c205852976ff8d60b48cafa23adb9e1d917214"
+verdict = "read"
+record-id = "632636623fb5a59ac7d12bfdacd861cbb81348671f7fbcb4d7843fddc01f4d1a"
+head = "20261209T1005Z-person.ana-3es4ft"
+matters = 1
+
+[[hail]]
+id = "20261209T1001Z-person.ana-7jx8ky"
+sha256 = "632636623fb5a59ac7d12bfdacd861cbb81348671f7fbcb4d7843fddc01f4d1a"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.ana-es4ft5"
+sha256 = "e26b8a97d3b307c9b406d2f070885baa113533af5d74938063ba1c3cd9e1df5e"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-person.ana-n0bp1c"
+sha256 = "fef287948cec28454b6dd965433d132aa5d984c18cef5e0adead82f32c9df047"
+result = "void"
+code = "h-gov-value"
+
+[[hail]]
+id = "20261209T1004Z-person.carol-w7jx8k"
+sha256 = "fd6804636245665f6ca570c4fd4bc178f4872cde0b3e043106e193b12f2c5f15"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1005Z-person.ana-3es4ft"
+sha256 = "5d4337bf459c7547789e0aa4a904752bfd7f454083558da3eaee0e832f91f73d"
+result = "stands"
+
+[[hail]]
+id = "20261209T1006Z-person.carol-an0bp1"
+sha256 = "afb0a5508e998edc94cc436c1e2da5e7fe7bc051f267bb2bc4bd4b50098c989c"
+result = "void"
+code = "h-collaborator-scope"
+
+[[matter]]
+id = "20261209T1002Z-person.ana-es4ft5"
+sha256 = "e26b8a97d3b307c9b406d2f070885baa113533af5d74938063ba1c3cd9e1df5e"
+name = "m1"
+title = "The lane"
+status = "open"

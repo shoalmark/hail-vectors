@@ -1,0 +1,76 @@
+hail/2-draft
+id: 20261209T1100Z-person.morgan-s8t9v2
+from: person.morgan
+to: record
+re: none
+marker: GOVERNANCE
+written-at: 2026-12-09T11:00:00Z
+after: 20261209T1010Z-person.bob-p5q6r7 5555555555555555555555555555555555555555555555555555555555555555
+sources: 0
+[record]
+spec = "hail/2-draft"
+rules-version = 1
+kind = "org"
+name = "Example org"
+signing = "enforced"
+date-depth = "day"
+root-keys = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEB", "sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIAICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAAAABHNzaDo="]
+root-holder = "person.morgan"
+[repositories]
+org = "https://forge.example.org/example/org"
+rust = "https://forge.example.org/example/rust"
+[people]
+[people.morgan]
+role = "owner"
+identities = ["morgan@forge.example.org"]
+[people.alex]
+role = "member"
+first-key = { id = "alex-1", public = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMD", namespaces = ["hail", "hail-decision", "hail-governance"], label = "laptop", added = "2026-12-01" }
+identities = ["alex@forge.example.org"]
+teams = ["rust"]
+grants = [{ act = "forge.merge", in = ["rust"], after = "ready", to = ["rust.*"] }]
+[teams]
+[teams.org]
+org = true
+places = ["org"]
+principal = "org.coordinator"
+filers = ["org.coordinator"]
+[teams.rust]
+places = ["rust"]
+lead = "rust.planner"
+filers = ["rust.planner"]
+[kinds]
+[kinds.planner]
+name = "Planner"
+model = "standard"
+effort = "high"
+[kinds.builder]
+name = "Builder"
+[bots]
+[bots."org.coordinator"]
+answered-by = "org"
+role = "principal"
+kind = "planner"
+signing-required = true
+keys = { signing = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQE" }
+identities = ["coordinator@bots.example.org"]
+grants = [{ act = "hail.file", teams = ["org"] }]
+[bots."rust.planner"]
+answered-by = "rust"
+role = "lead"
+kind = "planner"
+signing-required = true
+keys = { signing = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUF" }
+grants = [{ act = "hail.file", teams = ["rust"] }, { act = "hail.message", to = ["rust.*"] }]
+[bots."rust.builder"]
+answered-by = "rust"
+kind = "builder"
+keys = { signing = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIA0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0N" }
+grants = [{ act = "forge.push", in = ["rust"], branches = ["lane/*"] }]
+[bots."rust.helper"]
+answered-by = "rust"
+kind = "builder"
+grants = [{ act = "hail.message", to = ["rust.planner"] }]
+[owner-acts]
+acts = ["release"]
+end hail/2-draft

@@ -1,0 +1,4 @@
+rule = "rule.cover"
+fact = "covered"
+checks = ["record"]
+about = "A member who has a first key has cover: a hail in their name without a block is void, and the signed one stands."

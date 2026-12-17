@@ -1,0 +1,3 @@
+rule = "define.grants"
+checks = ["envelope", "vocabulary", "body"]
+about = "Every field of an organisation's record that the plain case leaves out, an audit team, and a grant of every act a grant may name."

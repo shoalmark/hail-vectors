@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "dc5aa3bcea289cf94ed4f23cfdbdf23afb504ff4208df01debc6f585baa8b65c"
+reports = []
+
+[[faults]]
+code = "h-clarify-order"
+location = "header clarify"

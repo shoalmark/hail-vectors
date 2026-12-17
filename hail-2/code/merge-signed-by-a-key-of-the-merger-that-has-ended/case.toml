@@ -1,0 +1,4 @@
+entry = "define.merge-signed"
+fact = "merge-signed"
+checks = ["code"]
+about = "The merger's key was replaced after the claim and stands in the table of retired keys; the claim stands. The merge names the head of the record and is signed by the old key. At the head asked that key is no active key of the merger: refused."

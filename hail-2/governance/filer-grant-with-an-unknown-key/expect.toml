@@ -1,0 +1,9 @@
+format = 3
+verdict = "refuse"
+fault-count = 1
+file-sha256 = "cd6d6998d4e72b70e5c8ce00bd2e2d25b40cdc9dee017980d0a71b2bfffb7c71"
+reports = []
+
+[[faults]]
+code = "h-unknown-grant-key"
+location = "body bots/org.coordinator/grants/1/color"

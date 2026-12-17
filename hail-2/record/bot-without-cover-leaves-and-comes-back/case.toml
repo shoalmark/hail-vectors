@@ -1,0 +1,3 @@
+rule = "define.cover-kept"
+checks = ["record"]
+about = "A bot that had no key, in a team that names no filer, leaves and comes back as it was. It never had cover: the hail stands, and the bot is heard unsigned as before."

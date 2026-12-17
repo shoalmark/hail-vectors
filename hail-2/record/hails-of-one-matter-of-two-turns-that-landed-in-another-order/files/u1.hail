@@ -1,0 +1,13 @@
+hail/2-draft
+id: 20261209T1008Z-person.zoe-r3es4f
+from: person.zoe
+to: org.coordinator
+re: none
+marker: INFORMATION
+written-at: 2026-12-09T10:08:00Z
+after: 20261209T1004Z-rust.planner-w7jx8k 29ead4cd71120846d6cb486491e84bcffb40de3f68b470cf0d3e5fa8899662a8
+after: 20261209T1006Z-person.morgan-an0bp1 f2be826fe8ddbf880328ef0107613ab1dba50d0722f6def15f4bd2a4578c28a4
+take-up: 20261209T1004Z-rust.planner-w7jx8k 29ead4cd71120846d6cb486491e84bcffb40de3f68b470cf0d3e5fa8899662a8
+sources: 0
+The lane is open.
+end hail/2-draft

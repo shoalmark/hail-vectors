@@ -1,0 +1,5 @@
+rule = "rule.start"
+fact = "start-may"
+checks = ["record"]
+about = "An owner starts a session of the principal of the organisation's team and one of the principal of the audit team: both stand. The organisation's principal, with a grant, starts one of the audit principal: void, for its grant reaches the leads of the other teams and the audit team has none. Nobody but an owner starts those two. The audit principal holds a grant of bot.wake too and starts a builder: void, for it is in no place that reaches a bot."
+carries = ["sessions/014-principal-org", "sessions/015-principal-audit", "sessions/016-owner-in-person"]

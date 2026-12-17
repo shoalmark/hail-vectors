@@ -1,0 +1,3 @@
+rule = "define.unknown-key-refused"
+checks = ["envelope", "vocabulary"]
+about = "On a decision a key no file names is refused whatever its first letters: the cause stands beside the fault."
