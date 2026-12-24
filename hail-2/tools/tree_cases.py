@@ -1332,3 +1332,34 @@ tk("stop-by-a-grant-after-the-hail-that-ends-it-named-in-after", r, FI,
 r, h = lane_gate(); stop(r, "t1", A, "rust.builder", by=[ALEX], after=["g1"]); of(r, "x1", A, "m1", status="closed", after=["g1", "m1", "t1"], by=[ALEX], commit=same(r))
 tk("stop-by-a-grant-before-the-hail-that-ends-it-named-in-after", r, FI,
    "The STOP lands first, and the hail that closes names it in after: allowed, and both stand.", GATED, head=h, by="person.alex")
+
+# ---------------------------------------------------------------------------------------------
+# Rules 2: a hail to the owner in a filing, and the move from rules-version 1 to 2 (rules-held = 2)
+# ---------------------------------------------------------------------------------------------
+def doc2():
+    d = put(O(), ("record", "rules-version"), 2)
+    d["bots"]["rust.builder"]["grants"] = d["bots"]["rust.builder"]["grants"] + [GR("hail.owner")]
+    return d
+
+
+def base2(doc):
+    r = Rec(); r.gov("g0", doc, by=BOTH)
+    return r
+
+
+r = base2(doc2()); h = at(r); say(r, "n1", BU, [BUILDER], to="owner")
+tk("rules-2-filing-of-a-hail-to-the-owner-from-a-bot-that-holds-the-grant", r, FI,
+   "The filer of the team brings a signed hail to the owner from a builder that holds a grant of hail.owner: allowed.", G0, head=h,
+   by="rust.planner", held=2)
+r = base2(doc2()); h = at(r); say(r, "n1", PL, [PLANNER], to="owner")
+tk("rules-2-filing-of-a-hail-to-the-owner-from-a-bot-without-the-grant", r, FI,
+   "The filer brings its own signed hail to the owner; it is a lead whose organisation's principal is there, so it does not hold hail.owner. "
+   "A filing does not ask who held the act of sending a hail: allowed.", G0, head=h, by="rust.planner", held=2)
+r = base2(doc2()); h = at(r); r.gov("g1", O(), sup="g0", after=["g0"], by=[ROOT])
+tk("rules-2-filing-that-goes-back-to-rules-version-1", r, FI,
+   "The record is at rules-version 2 and the commit brings a governing hail that states 1, with the hail.toml of it. It would be void by the "
+   "rule governance: refused.", {0: cp("g0"), 1: cp("g1")}, head=h, by="person.morgan", held=2, **refused("filing-covered", HF))
+r = base(); h = at(r); r.gov("g1", doc2(), sup="g0", after=["g0"], by=[ROOT])
+tk("rules-2-filing-that-moves-a-record-to-rules-version-2", r, FI,
+   "The record is at rules-version 1 and the commit brings a governing hail that states 2 and gives a builder hail.owner, with the hail.toml "
+   "of it. A guard that holds rules 2 judges it: allowed.", {0: cp("g0"), 1: cp("g1")}, head=h, by="person.morgan", held=2)

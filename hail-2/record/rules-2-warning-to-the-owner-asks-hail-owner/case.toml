@@ -1,0 +1,4 @@
+rule = "define.holds-warn"
+checks = ["record"]
+about = "A helper that holds a grant of hail.owner warns the word owner: it holds hail.owner, and no hail.warn toward the word owner. A builder without the grant holds neither, though it warns the bots of its own team."
+rules-held = 2

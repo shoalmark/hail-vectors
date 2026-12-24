@@ -1,0 +1,4 @@
+rule = "define.grant-in-force"
+checks = ["record"]
+about = "A helper holds hail.owner until a matter is closed, and it is open: the grant is in force. A builder's grant names a matter that is not there: it is not in force."
+rules-held = 2

@@ -1,0 +1,42 @@
+format = "record-1"
+inputs-sha256 = "bcfce7467fa3883a92bea01ed93aa660f2b9d61d5569b8b8ec51ea61ff16df96"
+verdict = "read"
+record-id = "6d07ef20ceb06288afa055bcde2891bce4f4343c5e8349a8179d917c22b7c973"
+head = "20261209T1003Z-person.morgan-n0bp1c"
+matters = 1
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "6d07ef20ceb06288afa055bcde2891bce4f4343c5e8349a8179d917c22b7c973"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "03eb1b785ff3c9f8e97a25818693fe7d7db58973fc456d5673325015119726bc"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-person.morgan-n0bp1c"
+sha256 = "13e0999390743be69ce196f551ea6b296366c481fec4d99f81f73b5c5c8ecc68"
+result = "stands"
+
+[[matter]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "03eb1b785ff3c9f8e97a25818693fe7d7db58973fc456d5673325015119726bc"
+name = "m1"
+title = "The lane"
+status = "open"
+team = "rust"
+
+[[holds]]
+who = "rust.helper"
+act = "hail.owner"
+to = "owner"
+holds = true
+
+[[holds]]
+who = "rust.builder"
+act = "hail.owner"
+to = "owner"
+holds = false

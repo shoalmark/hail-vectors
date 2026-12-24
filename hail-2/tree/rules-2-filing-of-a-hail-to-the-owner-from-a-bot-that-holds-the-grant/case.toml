@@ -1,0 +1,4 @@
+entry = "check.filing"
+checks = ["tree"]
+about = "The filer of the team brings a signed hail to the owner from a builder that holds a grant of hail.owner: allowed."
+rules-held = 2

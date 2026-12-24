@@ -9,7 +9,7 @@ The cases of `hail/2-draft`, rules-version 1, published as v0.2.0. The contract 
 [shoalmark/hail](https://github.com/shoalmark/hail), `spec/`. How a case is laid out is in
 [hail-2/README.md](hail-2/README.md). The draft is not locked.
 
-[SHA256SUMS-hail-2](SHA256SUMS-hail-2) gives the sha256 of every file under `hail-2/`, 14,896 files. To check the
+[SHA256SUMS-hail-2](SHA256SUMS-hail-2) gives the sha256 of every file under `hail-2/`, 15,076 files. To check the
 suite, run `sha256sum -c SHA256SUMS-hail-2` from this repository's root (on macOS, `shasum -a 256 -c`).
 
 What has been run against it for v0.2.0:

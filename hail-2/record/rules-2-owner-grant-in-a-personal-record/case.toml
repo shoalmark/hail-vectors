@@ -1,0 +1,4 @@
+rule = "define.holds-owner"
+checks = ["record"]
+about = "A personal record. One bot carries a grant of hail.owner and one carries none: both hold the act, by rule. The grant gives nothing more."
+rules-held = 2

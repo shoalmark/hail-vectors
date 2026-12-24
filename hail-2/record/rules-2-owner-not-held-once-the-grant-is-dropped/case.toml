@@ -1,0 +1,4 @@
+rule = "define.holds-owner"
+checks = ["record"]
+about = "The same record, and a later GOVERNANCE drops the grant. The helper holds hail.owner no more. A hail to the owner that it sends after that stands in replay, which asks nobody's right to send it (define.holds): a tool that sends asks, and refuses."
+rules-held = 2

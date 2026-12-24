@@ -1,0 +1,4 @@
+rule = "define.later-version"
+checks = ["record"]
+about = "A reader that holds rules 1 and 2 meets a GOVERNANCE that states rules-version 3: it and every hail after it is not judged, and the state is that of the last GOVERNANCE that stood, under which the helper holds hail.owner."
+rules-held = 2

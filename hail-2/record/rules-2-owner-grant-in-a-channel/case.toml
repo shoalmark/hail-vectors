@@ -1,0 +1,4 @@
+rule = "define.holds-owner"
+checks = ["record"]
+about = "A channel. A bot carries a grant of hail.owner: the governing hail stands, and nobody holds the act, the bot neither. The entry of the bot carries the key grants now, so it hails nobody by the rule of a bot without that key."
+rules-held = 2

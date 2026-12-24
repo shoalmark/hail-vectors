@@ -1,0 +1,4 @@
+rule = "define.grants"
+checks = ["envelope", "vocabulary", "body"]
+about = "Under rules-version 2 a grant of hail.owner stands in the entry of a bot that is no principal. It holds no key."
+rules-held = 2

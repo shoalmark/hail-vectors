@@ -1,0 +1,4 @@
+rule = "define.own-reading"
+checks = ["record"]
+about = "A GOVERNANCE that states rules-version 1 gives a helper hail.owner in a record of rules-version 2. Its own reading is that of the version it states, under which the grant may not stand: it is void with that code, before anything is asked of its place in the chain."
+rules-held = 2

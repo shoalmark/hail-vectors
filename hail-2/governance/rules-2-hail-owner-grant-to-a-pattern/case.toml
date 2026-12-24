@@ -1,0 +1,4 @@
+rule = "define.grants"
+checks = ["envelope", "vocabulary", "body"]
+about = "A grant of hail.owner holds no to: not a pattern of addresses."
+rules-held = 2

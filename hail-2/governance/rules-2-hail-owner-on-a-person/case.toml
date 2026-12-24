@@ -1,0 +1,4 @@
+rule = "define.holders"
+checks = ["envelope", "vocabulary", "body"]
+about = "The grant stands in the entry of a bot alone: on a person it is refused."
+rules-held = 2

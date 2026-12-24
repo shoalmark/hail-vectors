@@ -50,6 +50,10 @@ The other rules of a record add their cases to `record/`.
   - `about`: one sentence.
   - `carries`: the hail/1 cases whose intent this case carries, by their folder in this repository.
   - `changed`: where the result differs from hail/1's, why.
+  - `rules-held`: the newest rules file that the reader of the case holds; where it is absent, 1. A case that says 2, in
+    any folder, is read by a reader that holds `spec/rules-1.toml` and `spec/rules-2.toml`: it reads a GOVERNANCE that
+    states rules-version 2 under the second. A case without it is one of a reader that holds rules-version 1 alone: to
+    that reader such a hail is of a later version.
   - `[[under-rules-1]]`, on a case of `envelope/` that the envelope passes: each fault, with `code` and `location`,
     that the rules of one hail of rules-version 1 give the same file. The envelope takes what a later rules-version
     may use; this says what the present one makes of it. Where the table is absent, those rules add nothing.

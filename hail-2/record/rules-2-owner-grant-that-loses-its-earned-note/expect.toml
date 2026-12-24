@@ -1,0 +1,21 @@
+format = "record-1"
+inputs-sha256 = "1d899ea0aaa74ed13b882c81050c5fa9d4ef19d0b8d50099c91788a74ef78cce"
+verdict = "read"
+record-id = "382ad5cf966a14caf4698ce2eeda47b724b7aa19768a6f2782f7e686465e7cbf"
+head = "20261209T1002Z-person.morgan-es4ft5"
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "382ad5cf966a14caf4698ce2eeda47b724b7aa19768a6f2782f7e686465e7cbf"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "f772a7565b0082d58b4bbdfa263aea1463d54f263fb2b10a18313a5b597769c8"
+result = "stands"
+
+[[holds]]
+who = "rust.helper"
+act = "hail.owner"
+to = "owner"
+holds = true

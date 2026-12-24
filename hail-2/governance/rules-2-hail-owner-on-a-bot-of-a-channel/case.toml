@@ -1,0 +1,4 @@
+rule = "define.grants"
+checks = ["envelope", "vocabulary", "body"]
+about = "In a channel the grant stands. It gives nothing: nobody of a channel holds hail.owner."
+rules-held = 2

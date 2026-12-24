@@ -1,0 +1,33 @@
+format = "record-1"
+inputs-sha256 = "bcd047c136baedde608437d99c4d7664a21a0846ad755a46efa7233231e4d7a1"
+verdict = "read"
+record-id = "977310560a939fafff86e0d36ca16ee765e0cc6bc49470a006ba34a9cb611b02"
+head = "20261209T1003Z-person.morgan-n0bp1c"
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "977310560a939fafff86e0d36ca16ee765e0cc6bc49470a006ba34a9cb611b02"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-rust.helper-es4ft5"
+sha256 = "f498498d9fedfb4bb566d307d4e7aecbadf8e74373e301a801a7e17ed1888e03"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-person.morgan-n0bp1c"
+sha256 = "80f5934cbef241836ef14d3178b5bbb04b6c887f64e6c91da742af5fd9708902"
+result = "stands"
+
+[[hail]]
+id = "20261209T1004Z-rust.helper-w7jx8k"
+sha256 = "983421828f00f71c5eb8e965ecac219e8aff1b69a1f551b7d5dcdf976b882123"
+result = "stands"
+cover = "unsigned"
+
+[[holds]]
+who = "rust.helper"
+act = "hail.owner"
+to = "owner"
+holds = false

@@ -1,0 +1,4 @@
+rule = "rule.genesis"
+checks = ["record"]
+about = "A record begins at rules-version 2, signed by both root keys, and its first hail already gives a builder hail.owner. The builder's signed hail to the owner stands, and it holds the act; a lead without the grant does not."
+rules-held = 2

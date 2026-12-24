@@ -1,0 +1,4 @@
+entry = "check.filing"
+checks = ["tree"]
+about = "The record is at rules-version 1 and the commit brings a governing hail that states 2 and gives a builder hail.owner, with the hail.toml of it. A guard that holds rules 2 judges it: allowed."
+rules-held = 2
