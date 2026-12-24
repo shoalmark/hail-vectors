@@ -5,7 +5,9 @@ reference.
 
 ## The hail/2 draft: `hail-2/`
 
-The cases of `hail/2-draft`, rules-version 1, published as v0.2.0. The contract they hold is in
+The cases of `hail/2-draft`, rules-versions 1 and 2. The cases of rules-version 1 were published as v0.2.0. 33 cases
+more hold rules-version 2 (governance 9, record 20, tree 4); each says `rules-held = 2` in its `case.toml`, and the
+suite's README says how a reader takes that. The contract they hold is in
 [shoalmark/hail](https://github.com/shoalmark/hail), `spec/`. How a case is laid out is in
 [hail-2/README.md](hail-2/README.md). The draft is not locked.
 
@@ -19,6 +21,9 @@ What has been run against it for v0.2.0:
   but for 9, each named in its README with the reason. 23 rules are not modelled yet. The list, the 9 and the 23 are
   in that repository, and this suite claims no more for the oracle than the list gives. hail/2 is not locked before
   the oracle holds the whole suite.
+
+For rules-version 2, the six checkers of [shoalmark/hail](https://github.com/shoalmark/hail), `tools/hailspec/`, give
+the expected result on its 33 cases. No released `hail` reads rules-version 2 yet.
 
 A few files under `hail-2/` still name this repository by its earlier name, `hail-tests`. The cases are kept byte
 for byte as they were checked.
