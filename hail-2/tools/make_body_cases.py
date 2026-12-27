@@ -119,12 +119,12 @@ def hail(marker, body, frm="person.morgan", keys=()):
     return "\n".join(lines + list(body) + ["end " + H]) + "\n"
 
 
-def case(name, data, rule, about, faults=(), unjudged=(), carries=(), changed=None, reports=()):
+def case(name, data, rule, about, faults=(), unjudged=(), carries=(), changed=None, reports=(), held=None):
     assert name not in [c["name"] for c in CASES], name
     loc = [(c, p if p.startswith("header ") else ("body " + p if p else "body")) for c, p in faults]
     assert loc == sorted(loc, key=lambda x: x[1].encode()) or len({x[1] for x in loc}) < len(loc), (name, "faults are not in the order of their locations")
     CASES.append(dict(name=name, data=data.encode("utf-8"), rule=rule, about=about, faults=loc,
-                      unjudged=[(c, p if p.startswith("header ") else "body " + p) for c, p in unjudged], carries=list(carries), changed=changed, reports=list(reports),
+                      unjudged=[(c, p if p.startswith("header ") else "body " + p) for c, p in unjudged], carries=list(carries), changed=changed, reports=list(reports), held=held,
                       verdict="refuse" if faults else ("not-judged" if unjudged else "pass")))
     for old in carries:
         LEDGER.setdefault(old, {"to": [], "changed": None})
@@ -1506,6 +1506,38 @@ gov("kind-of-no-set-and-one-identity-on-two-people", [S(("record", "kind"), "bog
     "a fault whatever the kind is.", (DUP, "people/morgan/identities"), (VAL, "record/kind"))
 
 
+# ---------------------------------------------------------------------------------------------
+# Rules 2: a bot that is no principal may be granted hail.owner. The reader of each case holds rules-2.toml too (rules-held).
+# ---------------------------------------------------------------------------------------------
+V2 = S(("record", "rules-version"), 2)
+
+
+def rules2(name, muts, rule, about, *faults, base=ORG):
+    """A case of rules 2: a GOVERNANCE that states rules-version 2."""
+    gov(name, [V2] + muts, rule, about, *faults, base=base, held=2)
+
+
+rules2("rules-2-hail-owner-on-a-builder", [A(BG, {"act": "hail.owner"})], "define.grants",
+       "Under rules-version 2 a grant of hail.owner stands in the entry of a bot that is no principal. It holds no key.")
+rules2("rules-2-hail-owner-on-a-builder-until-a-matter", [A(BG, {"act": "hail.owner", "until": REF_P})], "define.grants",
+       "The same grant may end with a matter: it carries until.")
+rules2("rules-2-hail-owner-on-a-builder-earned", [A(BG, {"act": "hail.owner", "earned": "Three lanes delivered."})], "define.grants",
+       "The same grant may say how it was earned. No tool reads it.")
+gov("rules-2-hail-owner-grant-under-rules-version-1", [A(BG, {"act": "hail.owner", "until": REF_P, "earned": "Three lanes delivered."})],
+    "define.holders", "A reader that holds rules-2.toml reads a GOVERNANCE that states rules-version 1 under rules-1.toml: there the grant "
+    "of hail.owner is refused as before, and its other keys are held to no form.", (RA, "bots/rust.builder/grants/2/act"), held=2)
+rules2("rules-2-hail-owner-grant-to-the-word-owner", [A(BG, {"act": "hail.owner", "to": ["owner"]})], "define.grants",
+       "A grant of hail.owner holds no to: not even the word owner.", (NAK, "bots/rust.builder/grants/2/to"))
+rules2("rules-2-hail-owner-grant-to-a-pattern", [A(BG, {"act": "hail.owner", "to": ["rust.*"]})], "define.grants",
+       "A grant of hail.owner holds no to: not a pattern of addresses.", (NAK, "bots/rust.builder/grants/2/to"))
+rules2("rules-2-hail-owner-on-a-person", [A(AG, {"act": "hail.owner"})], "define.holders",
+       "The grant stands in the entry of a bot alone: on a person it is refused.", (RA, "people/alex/grants/2/act"))
+rules2("rules-2-hail-owner-on-a-bot-of-a-personal-record", [S(("bots", "morgan.helper", "grants"), [{"act": "hail.owner"}])], "define.grants",
+       "In a personal record the grant stands. It gives nothing more: every bot of such a record holds hail.owner by rule.", base=PERSONAL)
+rules2("rules-2-hail-owner-on-a-bot-of-a-channel", [S(("bots", "rust.planner", "grants"), [{"act": "hail.owner"}])], "define.grants",
+       "In a channel the grant stands. It gives nothing: nobody of a channel holds hail.owner.", base=CHANNEL)
+
+
 def write(ledger_path):
     led = tomllib.loads(pathlib.Path(ledger_path).read_text(encoding="utf-8"))
     stage2 = {c["case"]: c for c in led["case"] if led["home"][c["home"]]["kind"] == "rewrite" and led["home"][c["home"]].get("stage") == 2}
@@ -1525,6 +1557,7 @@ def write(ledger_path):
             lines.append("carries = [%s]" % ", ".join(q(full(x)) for x in c["carries"]))
         if c["changed"]:
             lines.append("changed = %s" % q("; ".join("%s: %s" % kv for kv in c["changed"].items()) if isinstance(c["changed"], dict) else c["changed"]))
+        lines += ["rules-held = %d" % c["held"]] if c["held"] else []      # the newest rules file the reader of the case holds
         (d / "case.toml").write_text("\n".join(lines) + "\n", encoding="utf-8")
         e = ["format = 3", "verdict = %s" % q(c["verdict"]), "fault-count = %d" % len(c["faults"]),
              "file-sha256 = %s" % q(hashlib.sha256(c["data"]).hexdigest()), "reports = [%s]" % ", ".join(q(x) for x in c["reports"])]

@@ -1,0 +1,4 @@
+rule = "define.grants"
+checks = ["envelope", "vocabulary", "body"]
+about = "The same grant may say how it was earned. No tool reads it."
+rules-held = 2

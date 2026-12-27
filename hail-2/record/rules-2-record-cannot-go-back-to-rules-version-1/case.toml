@@ -1,0 +1,5 @@
+rule = "rule.governance"
+fact = "version-kept"
+checks = ["record"]
+about = "A record that has moved to rules-version 2. A later GOVERNANCE states rules-version 1: it is void, and the record stays governed by the last that stood, under which the helper holds hail.owner."
+rules-held = 2

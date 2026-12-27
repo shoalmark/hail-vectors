@@ -894,3 +894,145 @@ ca("ask-in-a-channel-that-nobody-decides", r, "define.owed",
    "In a channel the bot of one person puts an ask to another person. Nobody decides it: a person decides for the bots they brought, and "
    "for no other. So nobody owes a decision for it, and the decision of the person it is to is void. The ask stays open until it "
    "expires or its sender withdraws it.", {"g0": ST, "q1": UN, "d1": DWHO}, [("q1", "open", None)], owed=[])
+
+# ---------------------------------------------------------------------------------------------
+# Rules 2: hail.owner by a grant, and the move from rules-version 1 to 2. The reader of each case holds rules-2.toml too
+# (rules-held = 2). Every expected result is written by hand from rules-2.toml.
+# ---------------------------------------------------------------------------------------------
+def v2(doc):
+    return put(doc, ("record", "rules-version"), 2)
+
+
+def owns(**grants):
+    """MO under rules-version 2: the organisation's record that names no root keys, with the grants."""
+    return v2(MO(**grants))
+
+
+def g2c(name, r, rule, about, results, **kw):
+    cx(name, r, rule, about, results, held=2, **kw)
+
+
+HG = lambda **keys: GR("hail.owner", **keys)
+VBACK, UNKV = "h-rules-version-back", ("not-judged", "h-rules-version-unknown")
+
+r = orgm(owns(rust_helper=[HG()]))
+g2c("rules-2-owner-held-by-a-grant", r, "define.holds-owner",
+    "An organisation's record with an organisation's team, whose principal is there. A helper, which is no principal and no lead, holds a "
+    "grant of hail.owner: it holds the act, toward the word owner and toward nothing else. A builder without the grant does not, and a lead "
+    "does not while the principal is there. The principals, a member and an owner hold it by rule. The grant gives no other act toward the "
+    "word owner.", {"g0": ST},
+    holds=[("rust.helper", HO, "owner", True), ("rust.builder", HO, "owner", False), ("rust.planner", HO, "owner", False),
+           ("org.coordinator", HO, "owner", True), ("audit.auditor", HO, "owner", True), (A, HO, "owner", True), (M, HO, "owner", True),
+           ("person.zed", HO, "owner", False), ("rust.helper", HO, "rust.planner", False), ("rust.helper", HA, "owner", False),
+           ("rust.helper", HW, "owner", False), ("rust.helper", HS, "owner", False), ("rust.helper", HM, "owner", False)])
+r = Rec(); r.gov("g0", v2(put(put(P(), ("bots", "morgan.helper", "grants"), [HG()]), ("bots", "morgan.second"), {"answered-by": "person.morgan"})))
+g2c("rules-2-owner-grant-in-a-personal-record", r, "define.holds-owner",
+    "A personal record. One bot carries a grant of hail.owner and one carries none: both hold the act, by rule. The grant gives nothing more.",
+    {"g0": ST}, holds=[("morgan.helper", HO, "owner", True), ("morgan.second", HO, "owner", True), (M, HO, "owner", True)])
+r = Rec(); r.gov("g0", v2(put(C(), ("bots", "rust.planner", "grants"), [HG()])), frm=AN)
+g2c("rules-2-owner-grant-in-a-channel", r, "define.holds-owner",
+    "A channel. A bot carries a grant of hail.owner: the governing hail stands, and nobody holds the act, the bot neither. The entry of the "
+    "bot carries the key grants now, so it hails nobody by the rule of a bot without that key.", {"g0": ST},
+    holds=[("rust.planner", HO, "owner", False), (BOB, HO, "owner", False), (AN, HO, "owner", False), ("rust.planner", HM, AN, False)])
+
+r = orgm(owns(rust_helper=[HG()])); say(r, "n1", HE, to="owner")
+g2c("rules-2-owner-held-before-the-grant-is-dropped", r, "define.holds-owner",
+    "A helper that holds a grant of hail.owner sends a hail to the owner: it holds the act.", {"g0": ST, "n1": UN},
+    holds=[("rust.helper", HO, "owner", True)])
+r = orgm(owns(rust_helper=[HG()])); say(r, "n1", HE, to="owner"); r.gov("g1", owns(), sup="g0", after=["g0", "n1"]); say(r, "n2", HE, to="owner", after=["g1"])
+g2c("rules-2-owner-not-held-once-the-grant-is-dropped", r, "define.holds-owner",
+    "The same record, and a later GOVERNANCE drops the grant. The helper holds hail.owner no more. A hail to the owner that it sends after "
+    "that stands in replay, which asks nobody's right to send it (define.holds): a tool that sends asks, and refuses.",
+    {"g0": ST, "n1": UN, "g1": ST, "n2": UN}, head="g1", holds=[("rust.helper", HO, "owner", False)])
+
+r = orgm(owns(rust_helper=[HG()]))
+say(r, "n1", M, marker="REQUEST", to="rust.helper, rust.builder", ask="Build lane 4.")
+answer(r, "y1", HE, "DONE", "n1", to="owner")
+g2c("rules-2-done-to-the-owner-asks-hail-owner", r, "define.holds-answer",
+    "A request of the owner is to a helper that holds a grant of hail.owner and to a builder that holds none. The helper says DONE to the "
+    "word owner: a hail to the word owner asks hail.owner, which the helper holds and the builder does not. Neither holds hail.answer toward "
+    "the word owner, not even for the request it answers; toward the person who asked, each does.", {"g0": ST, "n1": UN, "y1": UN},
+    holds=[("rust.helper", HO, "owner", True), ("rust.helper", HA, "owner", False, {"re": "n1"}), ("rust.helper", HA, M, True, {"re": "n1"}),
+           ("rust.builder", HO, "owner", False), ("rust.builder", HA, "owner", False, {"re": "n1"}), ("rust.builder", HA, M, True, {"re": "n1"})])
+r = orgm(owns(rust_helper=[HG()])); say(r, "w1", HE, marker="WARNING", to="owner", keys=RCV)
+g2c("rules-2-warning-to-the-owner-asks-hail-owner", r, "define.holds-warn",
+    "A helper that holds a grant of hail.owner warns the word owner: it holds hail.owner, and no hail.warn toward the word owner. A builder "
+    "without the grant holds neither, though it warns the bots of its own team.", {"g0": ST, "w1": UN},
+    holds=[("rust.helper", HO, "owner", True), ("rust.helper", HW, "owner", False), ("rust.builder", HO, "owner", False),
+           ("rust.builder", HW, "owner", False), ("rust.builder", HW, "rust.helper", True)])
+r = orgm(owns(rust_helper=[HG()])); stop(r, "t1", HE, "owner")
+g2c("rules-2-stop-to-the-owner-asks-hail-owner", r, "define.holds-stop",
+    "A helper that holds a grant of hail.owner sends a STOP to the word owner: the act of that hail is hail.owner, which it holds, and no "
+    "hail.stop goes toward the word owner. In replay the STOP is void, for a STOP is to bots and an owner is a person.",
+    {"g0": ST, "t1": "h-stop"}, fact="stop-act", stops=[],
+    holds=[("rust.helper", HO, "owner", True), ("rust.helper", HS, "owner", False), ("rust.builder", HO, "owner", False),
+           ("rust.builder", HS, "owner", False), (M, HS, "owner", False)])
+
+
+def until_case(closes):
+    """A record in which a matter is opened, then a GOVERNANCE gives the helper hail.owner until that matter is closed, and the builder hail.owner until a
+    matter that is not there; then the owner's hails of that matter, one for each status of closes."""
+    r = orgm(owns()); opens(r, "m1", M, team="rust")
+    r.gov("g1", owns(rust_helper=[HG(until=r.ref("m1"))], rust_builder=[HG(until=NOMATTER)]), sup="g0", after=["g0", "m1"])
+    last = "g1"
+    for i, status in enumerate(closes, 1):
+        of(r, "n%d" % i, M, "m1", status=status, after=[last]); last = "n%d" % i
+    return r
+
+
+r = until_case([])
+g2c("rules-2-owner-grant-that-ends-with-a-matter-that-is-open", r, "define.grant-in-force",
+    "A helper holds hail.owner until a matter is closed, and it is open: the grant is in force. A builder's grant names a matter that is not "
+    "there: it is not in force.", {"g0": ST, "m1": UN, "g1": ST}, head="g1", matters=[mat("m1", team="rust")],
+    holds=[("rust.helper", HO, "owner", True), ("rust.builder", HO, "owner", False)])
+r = until_case(["closed"])
+g2c("rules-2-owner-grant-that-ends-with-a-matter-that-is-closed", r, "define.grant-in-force",
+    "The same record, and the matter is closed: the grant has ended.", {"g0": ST, "m1": UN, "g1": ST, "n1": UN}, head="g1",
+    matters=[mat("m1", team="rust", status="closed")], holds=[("rust.helper", HO, "owner", False)])
+r = until_case(["closed", "open"])
+g2c("rules-2-owner-grant-that-ended-does-not-come-back", r, "define.grant-in-force",
+    "The matter is closed and opened again: the grant has ended and stays ended.", {"g0": ST, "m1": UN, "g1": ST, "n1": UN, "n2": UN}, head="g1",
+    matters=[mat("m1", team="rust")], holds=[("rust.helper", HO, "owner", False)])
+r = orgm(owns(rust_helper=[HG(earned="Three lanes delivered.")])); r.gov("g1", owns(), sup="g0", after=["g0"])
+g2c("rules-2-owner-grant-earned-and-withdrawn", r, "define.holds-owner",
+    "A grant of hail.owner says how it was earned, and a later GOVERNANCE takes it back: the helper holds the act no more.",
+    {"g0": ST, "g1": ST}, head="g1", holds=[("rust.helper", HO, "owner", False)])
+r = orgm(owns(rust_helper=[HG(earned="Three lanes delivered.")])); r.gov("g1", owns(rust_helper=[HG()]), sup="g0", after=["g0"])
+g2c("rules-2-owner-grant-that-loses-its-earned-note", r, "define.holds-owner",
+    "A later GOVERNANCE keeps the grant and takes the note of how it was earned away. No tool reads that note: the grant stands and is held.",
+    {"g0": ST, "g1": ST}, head="g1", holds=[("rust.helper", HO, "owner", True)])
+
+r = orgm(); say(r, "n1", HE, to="owner")
+g2c("rules-2-owner-not-held-before-the-move", r, "define.holds-owner",
+    "A record of rules-version 1. A helper sends a hail to the owner: it does not hold hail.owner, and no GOVERNANCE of this version can "
+    "give it.", {"g0": ST, "n1": UN}, holds=[("rust.helper", HO, "owner", False)])
+r = orgm(); say(r, "n1", HE, to="owner"); r.gov("g1", owns(rust_helper=[HG()]), sup="g0", after=["g0", "n1"]); say(r, "n2", HE, to="owner", after=["g1"])
+g2c("rules-2-record-moves-to-rules-version-2", r, "define.version-kept",
+    "The same record. A GOVERNANCE states rules-version 2 and gives the helper hail.owner: it stands and governs from where it lands. The "
+    "helper holds the act.", {"g0": ST, "n1": UN, "g1": ST, "n2": UN}, head="g1", holds=[("rust.helper", HO, "owner", True)])
+r = orgm(); r.gov("g1", owns(rust_helper=[HG()]), sup="g0", after=["g0"]); r.gov("g2", MO(), sup="g1", after=["g1"])
+g2c("rules-2-record-cannot-go-back-to-rules-version-1", r, "rule.governance",
+    "A record that has moved to rules-version 2. A later GOVERNANCE states rules-version 1: it is void, and the record stays governed by the "
+    "last that stood, under which the helper holds hail.owner.", {"g0": ST, "g1": ST, "g2": VBACK}, head="g1", fact="version-kept",
+    holds=[("rust.helper", HO, "owner", True)])
+r = orgm(owns()); r.gov("b1", MO(), sup="g0", after=["g0"]); r.gov("g1", owns(rust_helper=[HG()]), sup="g0", after=["g0"], commit=len(r.commits) - 1)
+g2c("rules-2-a-lower-rules-version-ties-with-nothing", r, "define.version-kept",
+    "One commit brings two governing hails that name the head: one states rules-version 1 and lands first, one states 2. The first is void by "
+    "its version, so it is in no tie: the second stands.", {"g0": ST, "b1": VBACK, "g1": ST}, head="g1", fact="version-kept",
+    holds=[("rust.helper", HO, "owner", True)])
+r = orgm(owns()); r.gov("g1", MO(rust_helper=[HG()]), sup="g0", after=["g0"])
+g2c("rules-2-a-lower-rules-version-is-read-by-its-own-rules", r, "define.own-reading",
+    "A GOVERNANCE that states rules-version 1 gives a helper hail.owner in a record of rules-version 2. Its own reading is that of the "
+    "version it states, under which the grant may not stand: it is void with that code, before anything is asked of its place in the chain.",
+    {"g0": ST, "g1": "h-role-act"}, head="g0", holds=[("rust.helper", HO, "owner", False)])
+r = orgm(owns(rust_helper=[HG()])); r.gov("g1", put(MO(), ("record", "rules-version"), 3), sup="g0", after=["g0"]); say(r, "n1", HE, to="owner", after=["g1"])
+g2c("rules-2-reader-meets-rules-version-3", r, "define.later-version",
+    "A reader that holds rules 1 and 2 meets a GOVERNANCE that states rules-version 3: it and every hail after it is not judged, and the state "
+    "is that of the last GOVERNANCE that stood, under which the helper holds hail.owner.",
+    {"g0": ST, "g1": UNKV, "n1": UNKV}, head="g0", holds=[("rust.helper", HO, "owner", True)])
+d = v2(O()); d["bots"]["rust.builder"]["grants"] = d["bots"]["rust.builder"]["grants"] + [HG()]
+r = Rec(); r.gov("g0", d, by=BOTH); say(r, "n1", BU, [BUILDER], to="owner")
+g2c("rules-2-record-begins-at-rules-version-2", r, "rule.genesis",
+    "A record begins at rules-version 2, signed by both root keys, and its first hail already gives a builder hail.owner. The builder's signed "
+    "hail to the owner stands, and it holds the act; a lead without the grant does not.", {"g0": ST, "n1": SG("rust.builder", BUILDER)},
+    holds=[("rust.builder", HO, "owner", True), ("rust.planner", HO, "owner", False)])

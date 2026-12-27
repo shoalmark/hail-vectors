@@ -1,0 +1,5 @@
+rule = "define.version-kept"
+fact = "version-kept"
+checks = ["record"]
+about = "One commit brings two governing hails that name the head: one states rules-version 1 and lands first, one states 2. The first is void by its version, so it is in no tie: the second stands."
+rules-held = 2

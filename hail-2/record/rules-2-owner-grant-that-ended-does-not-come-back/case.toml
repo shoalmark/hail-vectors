@@ -1,0 +1,4 @@
+rule = "define.grant-in-force"
+checks = ["record"]
+about = "The matter is closed and opened again: the grant has ended and stays ended."
+rules-held = 2

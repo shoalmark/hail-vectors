@@ -1,0 +1,4 @@
+rule = "define.holders"
+checks = ["envelope", "vocabulary", "body"]
+about = "A reader that holds rules-2.toml reads a GOVERNANCE that states rules-version 1 under rules-1.toml: there the grant of hail.owner is refused as before, and its other keys are held to no form."
+rules-held = 2

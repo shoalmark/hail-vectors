@@ -1,0 +1,4 @@
+rule = "define.holds-owner"
+checks = ["record"]
+about = "A later GOVERNANCE keeps the grant and takes the note of how it was earned away. No tool reads that note: the grant stands and is held."
+rules-held = 2

@@ -1,0 +1,4 @@
+entry = "check.filing"
+checks = ["tree"]
+about = "The filer brings its own signed hail to the owner; it is a lead whose organisation's principal is there, so it does not hold hail.owner. A filing does not ask who held the act of sending a hail: allowed."
+rules-held = 2

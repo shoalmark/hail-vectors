@@ -1,0 +1,4 @@
+rule = "define.holds-owner"
+checks = ["record"]
+about = "A record of rules-version 1. A helper sends a hail to the owner: it does not hold hail.owner, and no GOVERNANCE of this version can give it."
+rules-held = 2

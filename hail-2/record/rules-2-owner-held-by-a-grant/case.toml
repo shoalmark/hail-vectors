@@ -1,0 +1,4 @@
+rule = "define.holds-owner"
+checks = ["record"]
+about = "An organisation's record with an organisation's team, whose principal is there. A helper, which is no principal and no lead, holds a grant of hail.owner: it holds the act, toward the word owner and toward nothing else. A builder without the grant does not, and a lead does not while the principal is there. The principals, a member and an owner hold it by rule. The grant gives no other act toward the word owner."
+rules-held = 2

@@ -1,0 +1,5 @@
+rule = "define.holds-stop"
+fact = "stop-act"
+checks = ["record"]
+about = "A helper that holds a grant of hail.owner sends a STOP to the word owner: the act of that hail is hail.owner, which it holds, and no hail.stop goes toward the word owner. In replay the STOP is void, for a STOP is to bots and an owner is a person."
+rules-held = 2

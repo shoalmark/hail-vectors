@@ -1,0 +1,62 @@
+format = "record-1"
+inputs-sha256 = "969ca87d7e573319ee9633580dda35e4314d22b9b7d5f536c32f20eb2b254a49"
+verdict = "read"
+record-id = "977310560a939fafff86e0d36ca16ee765e0cc6bc49470a006ba34a9cb611b02"
+head = "20261209T1001Z-person.morgan-7jx8ky"
+
+[[hail]]
+id = "20261209T1001Z-person.morgan-7jx8ky"
+sha256 = "977310560a939fafff86e0d36ca16ee765e0cc6bc49470a006ba34a9cb611b02"
+result = "stands"
+
+[[hail]]
+id = "20261209T1002Z-person.morgan-es4ft5"
+sha256 = "598e4aa0c07b16ac3a5cf782a3f1d49b3162054ace88224a604e5b59428610f1"
+result = "stands"
+cover = "unsigned"
+
+[[hail]]
+id = "20261209T1003Z-rust.helper-n0bp1c"
+sha256 = "6655691a94bc7dff382535cd689578d32d52c55d2731b7e8440cb2674d75c282"
+result = "stands"
+cover = "unsigned"
+
+[[holds]]
+who = "rust.helper"
+act = "hail.owner"
+to = "owner"
+holds = true
+
+[[holds]]
+who = "rust.helper"
+act = "hail.answer"
+to = "owner"
+re = "20261209T1002Z-person.morgan-es4ft5 598e4aa0c07b16ac3a5cf782a3f1d49b3162054ace88224a604e5b59428610f1"
+holds = false
+
+[[holds]]
+who = "rust.helper"
+act = "hail.answer"
+to = "person.morgan"
+re = "20261209T1002Z-person.morgan-es4ft5 598e4aa0c07b16ac3a5cf782a3f1d49b3162054ace88224a604e5b59428610f1"
+holds = true
+
+[[holds]]
+who = "rust.builder"
+act = "hail.owner"
+to = "owner"
+holds = false
+
+[[holds]]
+who = "rust.builder"
+act = "hail.answer"
+to = "owner"
+re = "20261209T1002Z-person.morgan-es4ft5 598e4aa0c07b16ac3a5cf782a3f1d49b3162054ace88224a604e5b59428610f1"
+holds = false
+
+[[holds]]
+who = "rust.builder"
+act = "hail.answer"
+to = "person.morgan"
+re = "20261209T1002Z-person.morgan-es4ft5 598e4aa0c07b16ac3a5cf782a3f1d49b3162054ace88224a604e5b59428610f1"
+holds = true

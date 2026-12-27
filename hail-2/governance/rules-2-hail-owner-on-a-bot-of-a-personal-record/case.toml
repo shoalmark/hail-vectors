@@ -1,0 +1,4 @@
+rule = "define.grants"
+checks = ["envelope", "vocabulary", "body"]
+about = "In a personal record the grant stands. It gives nothing more: every bot of such a record holds hail.owner by rule."
+rules-held = 2

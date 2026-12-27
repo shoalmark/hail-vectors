@@ -1,0 +1,4 @@
+rule = "define.version-kept"
+checks = ["record"]
+about = "The same record. A GOVERNANCE states rules-version 2 and gives the helper hail.owner: it stands and governs from where it lands. The helper holds the act."
+rules-held = 2

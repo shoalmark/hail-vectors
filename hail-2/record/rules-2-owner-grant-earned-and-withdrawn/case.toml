@@ -1,0 +1,4 @@
+rule = "define.holds-owner"
+checks = ["record"]
+about = "A grant of hail.owner says how it was earned, and a later GOVERNANCE takes it back: the helper holds the act no more."
+rules-held = 2

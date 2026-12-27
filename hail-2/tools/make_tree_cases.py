@@ -101,7 +101,7 @@ def repos_text(repos):
 
 
 def tk(name, rec, entry, about, cps, head=None, by=None, extra=None, drift=None, parents=None, verdict="allowed", fact=None, code=None, check=None, sources=None,
-       repos=(), source=None):
+       repos=(), source=None, held=None):
     """rec: the commits of the record and, after them, those of the filing: the first `head` commits are the record (all of them where
     the checkpoints are asked). cps: {the index of a commit: the checkpoints as the tree holds them from that commit on}, or one such
     state for the last commit. extra: {the index of a commit: [(adds | changes | removes, path, bytes | ("link",) | ("submodule",) |
@@ -119,7 +119,7 @@ def tk(name, rec, entry, about, cps, head=None, by=None, extra=None, drift=None,
     assert (source is not None) == (verdict == "refused" and (check or asked) == "sources"), (name, "a refusal of the check sources names the source")
     TREE_CASES.append(dict(name=name, rec=ns["copy"].deepcopy(rec), entry=entry, about=about, cps=cps, head=head, by=by, extra=dict(extra or {}), drift=dict(drift or {}),
                            parents=dict(parents or {}), verdict=verdict, fact=fact, code=code, check=check or asked, asked=asked, sources=sources, repos=list(repos),
-                           source=source))
+                           source=source, held=held))
 
 
 def write():
@@ -181,6 +181,7 @@ def write():
                 lines += rows("commit.adds", per[i][0]) + rows("commit.changes", per[i][1]) + rows("commit.removes", per[i][2])
             (d / "filing.toml").write_text("\n".join(lines) + "\n", encoding="utf-8")
         t = ["entry = %s" % q(c["entry"])] + (["fact = %s" % q(c["fact"])] if c["fact"] else []) + ['checks = ["tree"]', "about = %s" % q(c["about"])]
+        t += ["rules-held = %d" % c["held"]] if c["held"] else []          # the newest rules file the reader of the case holds
         (d / "case.toml").write_text("\n".join(t) + "\n", encoding="utf-8")
         seen = hashlib.sha256()
         for f in sorted(p.relative_to(d).as_posix() for p in d.rglob("*") if p.is_file() and p.name not in ("expect.toml", "case.toml")):

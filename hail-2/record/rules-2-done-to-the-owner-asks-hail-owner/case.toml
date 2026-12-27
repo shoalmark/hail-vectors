@@ -1,0 +1,4 @@
+rule = "define.holds-answer"
+checks = ["record"]
+about = "A request of the owner is to a helper that holds a grant of hail.owner and to a builder that holds none. The helper says DONE to the word owner: a hail to the word owner asks hail.owner, which the helper holds and the builder does not. Neither holds hail.answer toward the word owner, not even for the request it answers; toward the person who asked, each does."
+rules-held = 2

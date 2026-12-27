@@ -125,7 +125,7 @@ def settled(rec):
 
 
 def case(name, rec, rule, about, head=None, results=None, halt=None, fact=None, own=None, keys=None, carries=(), changed=None, every=False, matters=None, asks=None, stops=None, away=None, owed=None, holds=None,
-         sessions=None, checkpoints=None, submissions=None, merge=None, mutated=None, redactions=None, profiles=None):
+         sessions=None, checkpoints=None, submissions=None, merge=None, mutated=None, redactions=None, profiles=None, held=None):
     """results: for every GOVERNANCE and SELF-GOVERNANCE hail by its short name, "stands", the code that voids it,
     (code, the short name of the hail that made it void), or ("not-judged", code). own: the standing SELF-GOVERNANCE
     hail of each person. keys: holder -> [(Key, namespaces)].
@@ -144,7 +144,7 @@ def case(name, rec, rule, about, head=None, results=None, halt=None, fact=None, 
         (name, "a case of a rule names the fact where it expects a code, and only there")
     CASES.append(dict(name=name, rec=settled(rec), rule=rule, about=about, head=head, results=results or {}, halt=halt, fact=fact,
                       own=own, keys=keys, carries=list(carries), changed=changed, matters=matters, asks=asks, stops=stops, away=away, owed=owed, holds=holds,
-                      sessions=sessions, checkpoints=checkpoints, submissions=submissions, merge=merge, mutated=mutated, redactions=redactions, profiles=profiles))
+                      sessions=sessions, checkpoints=checkpoints, submissions=submissions, merge=merge, mutated=mutated, redactions=redactions, profiles=profiles, held=held))
 
 
 def q(s):
@@ -177,6 +177,7 @@ def write():
         t = ["rule = %s" % q(c["rule"])] + (["fact = %s" % q(c["fact"])] if c["fact"] else []) + ['checks = ["record"]', "about = %s" % q(c["about"])]
         t += ["carries = [%s]" % ", ".join(q(x) for x in c["carries"])] if c["carries"] else []
         t += ["changed = %s" % q(c["changed"])] if c["changed"] else []
+        t += ["rules-held = %d" % c["held"]] if c["held"] else []          # the newest rules file the reader of the case holds
         (d / "case.toml").write_text("\n".join(t) + "\n", encoding="utf-8")
         first = rec.hails[rec.commits[0][0]] if rec.commits and rec.commits[0] else None
         seen = hashlib.sha256((d / "record.toml").read_bytes())
